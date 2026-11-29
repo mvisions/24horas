@@ -7706,8 +7706,8 @@
     "localidades_atendidas": [
       "Ferrol"
     ],
-    "lat": null,
-    "lng": null,
+    "lat": 43.4977145,
+    "lng": -8.2281849,
     "guardia_intervalos": [
       {
         "inicio": "2026-11-30T00:00:00",
@@ -7720,7 +7720,12 @@
     "guardia_franjas": [
       "Nocturno: 00:00 - 22:30"
     ],
-    "guardia_franja": "Nocturno: 00:00 - 22:30"
+    "guardia_franja": "Nocturno: 00:00 - 22:30",
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/4101923372",
+    "nota_ubicacion": "Ubicación contrastada: la dirección y una farmacia de OpenStreetMap coinciden a 8 m.",
+    "osm_id": "osm-4101923372",
+    "ajuste_ubicacion_m": 8.3
   },
   {
     "id": "cof-a-coruna-C-172-F",
