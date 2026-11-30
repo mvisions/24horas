@@ -1565,12 +1565,13 @@
     "cofm_id": "29000602",
     "direccion": "AV. LITORAL EDF. EUROPA LOCAL 6",
     "localidad": "Estepona",
+    "sector": "",
     "zona": "Estepona",
     "provincia": "Málaga",
     "guardia": false,
+    "fuente": "https://farmaciasguardia.farmaceuticos.com/web_guardias",
     "lat": null,
-    "lng": null,
-    "sector": ""
+    "lng": null
   },
   {
     "id": "29-29010162",
@@ -1917,24 +1918,26 @@
     "cofm_id": "29000101",
     "direccion": "SANTA MARGARITA, 9",
     "localidad": "Vélez-Málaga",
+    "sector": "TORRE DEL MAR",
     "zona": "Torre del Mar",
     "provincia": "Málaga",
     "guardia": false,
-    "lat": null,
-    "lng": null,
-    "sector": "TORRE DEL MAR"
+    "fuente": "https://farmaciasguardia.farmaceuticos.com/web_guardias",
+    "lat": 36.742206,
+    "lng": -4.0945329
   },
   {
     "id": "29-29000175",
     "cofm_id": "29000175",
     "direccion": "C/ MOLINO DE VELASCO NUM. 7",
     "localidad": "Velez-Malaga",
+    "sector": "",
     "zona": "Velez - Malaga",
     "provincia": "Málaga",
     "guardia": false,
+    "fuente": "https://farmaciasguardia.farmaceuticos.com/web_guardias",
     "lat": null,
-    "lng": null,
-    "sector": ""
+    "lng": null
   },
   {
     "id": "29-29000303",
@@ -2429,15 +2432,16 @@
   {
     "id": "29-29010154",
     "cofm_id": "29010154",
-    "direccion": "C/ ARMENGUAL DE LA MOTA NUM. 43",
+    "direccion": "C/ ARMENGUAL DE LA MOTA NUM. 43 - SECTOR CORTE INGLES",
     "localidad": "Málaga",
+    "sector": "CENTRO",
     "zona": "Málaga capital",
     "provincia": "Málaga",
     "guardia": false,
+    "fuente": "https://farmaciasguardia.farmaceuticos.com/web_guardias",
     "lat": 36.7214092,
     "lng": -4.429151,
-    "precision_ubicacion": "aproximada",
-    "sector": "SECTOR CORTE INGLES - CENTRO"
+    "precision_ubicacion": "aproximada"
   },
   {
     "id": "29-29010186",
@@ -3153,13 +3157,14 @@
     "cofm_id": "29000423",
     "direccion": "AVDA EUROPA, 111",
     "localidad": "Málaga",
+    "sector": "SECTOR CARRETERA DE CADIZ",
     "zona": "Málaga capital",
     "provincia": "Málaga",
     "guardia": false,
+    "fuente": "https://farmaciasguardia.farmaceuticos.com/web_guardias",
     "lat": 36.6987611,
     "lng": -4.4541749,
-    "precision_ubicacion": "aproximada",
-    "sector": "SECTOR CARRETERA DE CADIZ"
+    "precision_ubicacion": "aproximada"
   },
   {
     "id": "29-29000024",
@@ -3414,13 +3419,14 @@
     "cofm_id": "29010194",
     "direccion": "C/ CANALES NÚM. 2 (JUNTO GIMNASIO O2 WELLNESS)",
     "localidad": "Málaga",
+    "sector": "SECTOR ESTACION DE RENFE",
     "zona": "Málaga capital",
     "provincia": "Málaga",
     "guardia": false,
+    "fuente": "https://farmaciasguardia.farmaceuticos.com/web_guardias",
     "lat": 36.7118229,
     "lng": -4.4268971,
-    "precision_ubicacion": "aproximada",
-    "sector": "SECTOR ESTACION DE RENFE"
+    "precision_ubicacion": "aproximada"
   },
   {
     "id": "29-29000468",
@@ -3790,12 +3796,13 @@
     "cofm_id": "29010204",
     "direccion": "CARRETERA DE ALMERÍA NÚM. 190 (JUNTO AL ESTANCO DEL MORCHE)",
     "localidad": "Torrox",
+    "sector": "Torrox - Torrox Costa",
     "zona": "Torrox - Torrox Costa",
     "provincia": "Málaga",
     "guardia": false,
+    "fuente": "https://farmaciasguardia.farmaceuticos.com/web_guardias",
     "lat": null,
-    "lng": null,
-    "sector": "Torrox - Torrox Costa"
+    "lng": null
   },
   {
     "id": "29-29000523",
@@ -4029,13 +4036,14 @@
     "cofm_id": "29010069",
     "direccion": "C/ ANDRÉS BERNÁLDEZ, 13",
     "localidad": "Málaga",
+    "sector": "SECTOR COLONIA DE SANTA INES",
     "zona": "Málaga capital",
     "provincia": "Málaga",
     "guardia": false,
+    "fuente": "https://farmaciasguardia.farmaceuticos.com/web_guardias",
     "lat": 36.7222423,
     "lng": -4.4664097,
-    "precision_ubicacion": "aproximada",
-    "sector": "SECTOR COLONIA DE SANTA INES"
+    "precision_ubicacion": "aproximada"
   },
   {
     "id": "29-29010171",

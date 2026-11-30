@@ -855,6 +855,32 @@
     "ajuste_ubicacion_m": 2.7
   },
   {
+    "id": "cof-alicante-100132",
+    "provincia": "Alicante",
+    "localidad": "Alicante/Alacant",
+    "direccion": "C/ PINTOR GISBERT, Nº50",
+    "lat": 38.3480025,
+    "lng": -0.4973919,
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/6339932927",
+    "nota_ubicacion": "Ubicación contrastada: una farmacia de OpenStreetMap y una fuente independiente coinciden a 6.9 m.",
+    "ajuste_ubicacion_m": 6.9,
+    "osm_id": "osm-6339932927"
+  },
+  {
+    "id": "cof-alicante-100268",
+    "provincia": "Alicante",
+    "localidad": "Alcoy/Alcoi",
+    "direccion": "C/ SANTA ROSA, Nº19",
+    "lat": 38.6974348,
+    "lng": -0.4839011,
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/2564715457",
+    "nota_ubicacion": "Ubicación contrastada: la dirección y una farmacia de OpenStreetMap coinciden a 2 m.",
+    "osm_id": "osm-2564715457",
+    "ajuste_ubicacion_m": 1.6
+  },
+  {
     "id": "cof-alicante-100273",
     "provincia": "Alicante",
     "localidad": "Alicante/Alacant",
@@ -2162,6 +2188,19 @@
     "ajuste_ubicacion_m": 4.6
   },
   {
+    "id": "cof-tenerife-puerto-de-la-cruz-lcda-da-constancia-ma-perez-trujillo-ruiz-2026-12-01",
+    "provincia": "Santa Cruz de Tenerife",
+    "localidad": "PUERTO DE LA CRUZ",
+    "direccion": "C/ San Felipe, 9",
+    "lat": 28.4167994,
+    "lng": -16.5520461,
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/886087835",
+    "nota_ubicacion": "Ubicación contrastada: la dirección y una farmacia de OpenStreetMap coinciden a 5 m.",
+    "osm_id": "osm-886087835",
+    "ajuste_ubicacion_m": 4.6
+  },
+  {
     "id": "cof-tenerife-santa-cruz-de-la-palma-lcda-da-carmen-yelitza-hernandez-perez-2026-11-06",
     "provincia": "Santa Cruz de Tenerife",
     "localidad": "SANTA CRUZ DE LA PALMA",
@@ -2397,6 +2436,19 @@
   },
   {
     "id": "cof-tenerife-santa-cruz-de-la-palma-lcdos-d-emerio-henriquez-martin-d-leopoldo-martin-martin-2026-11-28",
+    "provincia": "Santa Cruz de Tenerife",
+    "localidad": "SANTA CRUZ DE LA PALMA",
+    "direccion": "C/Anselmo Pérez Brito, 4",
+    "lat": 28.6836407,
+    "lng": -17.7643824,
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/583228378",
+    "nota_ubicacion": "Ubicación contrastada: la dirección y una farmacia de OpenStreetMap coinciden a 5 m.",
+    "osm_id": "osm-583228378",
+    "ajuste_ubicacion_m": 5.0
+  },
+  {
+    "id": "cof-tenerife-santa-cruz-de-la-palma-lcdos-d-emerio-henriquez-martin-d-leopoldo-martin-martin-2026-12-01",
     "provincia": "Santa Cruz de Tenerife",
     "localidad": "SANTA CRUZ DE LA PALMA",
     "direccion": "C/Anselmo Pérez Brito, 4",
