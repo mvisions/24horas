@@ -24106,8 +24106,13 @@
     "fuente": "https://analisis.datosabiertos.jcyl.es/explore/dataset/registro-de-establecimientos-farmaceuticos-de-castilla-y-leon/",
     "guardia": false,
     "guardia_franja": null,
-    "lat": null,
-    "lng": null
+    "lat": 41.501817,
+    "lng": -5.7562096,
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/12518446436",
+    "nota_ubicacion": "Ubicación contrastada: la dirección y una farmacia de OpenStreetMap coinciden a 8 m.",
+    "osm_id": "osm-12518446436",
+    "ajuste_ubicacion_m": 7.7
   },
   {
     "id": "jcyl-49-e1-00175",

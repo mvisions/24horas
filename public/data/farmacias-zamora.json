@@ -191,7 +191,7 @@
     "telefono": "980531417",
     "fuente": "https://cofzamora.es/admin/config/media/ver_mes_completo",
     "guardia": false,
-    "fecha_guardia": "2026-11-19",
+    "fecha_guardia": "2026-12-01",
     "localidades_atendidas": [
       "Zamora"
     ],
@@ -686,5 +686,33 @@
     "lat": null,
     "lng": null,
     "ubicacion_requiere_verificacion": true
+  },
+  {
+    "id": "jcyl-49-e1-00174",
+    "nombre": "VICENTE GOMEZ, REBECA",
+    "direccion": "CALLE ALMARAZ, 3",
+    "localidad": "Zamora",
+    "provincia": "Zamora",
+    "telefono": "980524675",
+    "fuente": "https://cofzamora.es/admin/config/media/ver_mes_completo",
+    "guardia": false,
+    "fecha_guardia": "2026-12-01",
+    "localidades_atendidas": [
+      "Zamora"
+    ],
+    "guardia_franja": "Guardia nocturna COF Zamora; horario exacto pendiente, confirmar por teléfono.",
+    "guardia_franjas": [
+      "Guardia nocturna COF Zamora; horario exacto pendiente, confirmar por teléfono."
+    ],
+    "guardia_intervalos": [],
+    "guardia_apertura": "desconocida",
+    "lat": 41.501817,
+    "lng": -5.7562096,
+    "ubicacion_requiere_verificacion": true,
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/12518446436",
+    "nota_ubicacion": "Ubicación contrastada: la dirección y una farmacia de OpenStreetMap coinciden a 8 m.",
+    "osm_id": "osm-12518446436",
+    "ajuste_ubicacion_m": 7.7
   }
 ]

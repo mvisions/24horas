@@ -5,14 +5,15 @@
   "completa": false,
   "consultas": [
     {
-      "nombre": "Calendario COF Zamora",
-      "estado": "error",
-      "error": "El calendario seleccionado es 2026-11, no 2026-12."
+      "nombre": "Zamora Capital",
+      "estado": "parcial",
+      "farmacias": 2,
+      "error": "El calendario mensual confirma los turnos de Zamora Capital, pero no publica horarios exactos ni confirma las otras zonas de la provincia."
     }
   ],
-  "farmacias": 0,
-  "farmacias_confirmadas": 0,
-  "con_coordenadas": 0,
-  "calendario_actualizado": false,
+  "farmacias": 2,
+  "farmacias_confirmadas": 2,
+  "con_coordenadas": 2,
+  "calendario_actualizado": true,
   "guardias_conservadas_no_reconfirmadas": 0
 }
