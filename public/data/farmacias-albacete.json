@@ -119,32 +119,32 @@
       "Albacete"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-01",
+    "fecha_guardia": "2026-12-02",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-01T00:00:00",
-        "fin": "2026-12-01T09:30:00",
-        "inicio_original": "2026-11-30T21:30:00",
-        "fin_original": "2026-12-01T09:30:00"
-      },
-      {
-        "inicio": "2026-12-01T21:30:00",
-        "fin": "2026-12-02T00:00:00",
+        "inicio": "2026-12-02T00:00:00",
+        "fin": "2026-12-02T09:30:00",
         "inicio_original": "2026-12-01T21:30:00",
         "fin_original": "2026-12-02T09:30:00"
+      },
+      {
+        "inicio": "2026-12-02T21:30:00",
+        "fin": "2026-12-03T00:00:00",
+        "inicio_original": "2026-12-02T21:30:00",
+        "fin_original": "2026-12-03T09:30:00"
       }
     ],
     "guardia_franjas": [
-      "30/11/2026 21:30–01/12/2026 09:30",
-      "01/12/2026 21:30–02/12/2026 09:30"
+      "01/12/2026 21:30–02/12/2026 09:30",
+      "02/12/2026 21:30–03/12/2026 09:30"
     ],
     "lat": 38.988688,
     "lng": -1.853709,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "30/11/2026 21:30–01/12/2026 09:30 · 01/12/2026 21:30–02/12/2026 09:30"
+    "guardia_franja": "01/12/2026 21:30–02/12/2026 09:30 · 02/12/2026 21:30–03/12/2026 09:30"
   },
   {
     "id": "cof-albacete-AB-0130-F",
@@ -196,32 +196,32 @@
       "Albacete"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-01",
+    "fecha_guardia": "2026-12-02",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-01T00:00:00",
-        "fin": "2026-12-01T09:30:00",
-        "inicio_original": "2026-11-30T21:30:00",
-        "fin_original": "2026-12-01T09:30:00"
-      },
-      {
-        "inicio": "2026-12-01T21:30:00",
-        "fin": "2026-12-02T00:00:00",
+        "inicio": "2026-12-02T00:00:00",
+        "fin": "2026-12-02T09:30:00",
         "inicio_original": "2026-12-01T21:30:00",
         "fin_original": "2026-12-02T09:30:00"
+      },
+      {
+        "inicio": "2026-12-02T21:30:00",
+        "fin": "2026-12-03T00:00:00",
+        "inicio_original": "2026-12-02T21:30:00",
+        "fin_original": "2026-12-03T09:30:00"
       }
     ],
     "guardia_franjas": [
-      "30/11/2026 21:30–01/12/2026 09:30",
-      "01/12/2026 21:30–02/12/2026 09:30"
+      "01/12/2026 21:30–02/12/2026 09:30",
+      "02/12/2026 21:30–03/12/2026 09:30"
     ],
     "lat": 38.983724,
     "lng": -1.853938,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "30/11/2026 21:30–01/12/2026 09:30 · 01/12/2026 21:30–02/12/2026 09:30"
+    "guardia_franja": "01/12/2026 21:30–02/12/2026 09:30 · 02/12/2026 21:30–03/12/2026 09:30"
   },
   {
     "id": "cof-albacete-AB-0175-F",
@@ -379,13 +379,13 @@
       "Casas De Lazaro"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-01",
+    "fecha_guardia": "2026-12-02",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-01T10:00:00",
-        "fin": "2026-12-02T00:00:00",
+        "inicio": "2026-12-02T00:00:00",
+        "fin": "2026-12-02T10:00:00",
         "inicio_original": "2026-12-01T10:00:00",
         "fin_original": "2026-12-02T10:00:00"
       }
@@ -483,13 +483,13 @@
       "El Bonillo"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-01",
+    "fecha_guardia": "2026-12-02",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-01T09:30:00",
-        "fin": "2026-12-02T00:00:00",
+        "inicio": "2026-12-02T00:00:00",
+        "fin": "2026-12-02T09:30:00",
         "inicio_original": "2026-12-01T09:30:00",
         "fin_original": "2026-12-02T09:30:00"
       }
@@ -621,13 +621,13 @@
       "La Roda"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-01",
+    "fecha_guardia": "2026-12-02",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-01T09:30:00",
-        "fin": "2026-12-02T00:00:00",
+        "inicio": "2026-12-02T00:00:00",
+        "fin": "2026-12-02T09:30:00",
         "inicio_original": "2026-12-01T09:30:00",
         "fin_original": "2026-12-02T09:30:00"
       }
@@ -691,13 +691,13 @@
       "Molinicos"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-01",
+    "fecha_guardia": "2026-12-02",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-01T00:00:00",
-        "fin": "2026-12-02T00:00:00",
+        "inicio": "2026-12-02T00:00:00",
+        "fin": "2026-12-03T00:00:00",
         "inicio_original": "2026-07-01T09:30:00",
         "fin_original": "2027-01-01T09:30:00"
       }
@@ -727,13 +727,13 @@
       "Munera"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-01",
+    "fecha_guardia": "2026-12-02",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-01T09:30:00",
-        "fin": "2026-12-02T00:00:00",
+        "inicio": "2026-12-02T00:00:00",
+        "fin": "2026-12-02T09:30:00",
         "inicio_original": "2026-12-01T09:30:00",
         "fin_original": "2026-12-02T09:30:00"
       }
@@ -761,13 +761,13 @@
       "Nerpio"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-01",
+    "fecha_guardia": "2026-12-02",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-01T00:00:00",
-        "fin": "2026-12-02T00:00:00",
+        "inicio": "2026-12-02T00:00:00",
+        "fin": "2026-12-03T00:00:00",
         "inicio_original": "2026-07-01T10:00:00",
         "fin_original": "2027-01-01T10:00:00"
       }
@@ -865,13 +865,13 @@
       "Pozo-Cañada"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-01",
+    "fecha_guardia": "2026-12-02",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-01T00:00:00",
-        "fin": "2026-12-02T00:00:00",
+        "inicio": "2026-12-02T00:00:00",
+        "fin": "2026-12-03T00:00:00",
         "inicio_original": "2026-11-30T10:00:00",
         "fin_original": "2026-12-07T10:00:00"
       }
@@ -1005,13 +1005,13 @@
       "Tazona-Socovos"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-01",
+    "fecha_guardia": "2026-12-02",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-01T00:00:00",
-        "fin": "2026-12-02T00:00:00",
+        "inicio": "2026-12-02T00:00:00",
+        "fin": "2026-12-03T00:00:00",
         "inicio_original": "2026-11-30T10:00:00",
         "fin_original": "2026-12-07T10:00:00"
       }
@@ -1041,13 +1041,13 @@
       "Tobarra"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-01",
+    "fecha_guardia": "2026-12-02",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-01T09:30:00",
-        "fin": "2026-12-02T00:00:00",
+        "inicio": "2026-12-02T00:00:00",
+        "fin": "2026-12-03T00:00:00",
         "inicio_original": "2026-12-01T09:30:00",
         "fin_original": "2026-12-03T09:30:00"
       }
@@ -1077,13 +1077,13 @@
       "Villalgordo"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-01",
+    "fecha_guardia": "2026-12-02",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-01T00:00:00",
-        "fin": "2026-12-02T00:00:00",
+        "inicio": "2026-12-02T00:00:00",
+        "fin": "2026-12-03T00:00:00",
         "inicio_original": "2026-11-30T09:30:00",
         "fin_original": "2026-12-07T09:30:00"
       }
@@ -1147,25 +1147,25 @@
       "Villarrobledo"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-11-17",
+    "fecha_guardia": "2026-12-02",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-11-17T00:00:00",
-        "fin": "2026-11-17T09:30:00",
-        "inicio_original": "2026-11-16T21:30:00",
-        "fin_original": "2026-11-17T09:30:00"
+        "inicio": "2026-12-02T21:30:00",
+        "fin": "2026-12-03T00:00:00",
+        "inicio_original": "2026-12-02T21:30:00",
+        "fin_original": "2026-12-03T09:30:00"
       }
     ],
     "guardia_franjas": [
-      "16/11/2026 21:30–17/11/2026 09:30"
+      "02/12/2026 21:30–03/12/2026 09:30"
     ],
     "lat": 39.2652856,
     "lng": -2.6009813,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "16/11/2026 21:30–17/11/2026 09:30"
+    "guardia_franja": "02/12/2026 21:30–03/12/2026 09:30"
   },
   {
     "id": "cof-albacete-AB-0121-F",
@@ -1253,13 +1253,13 @@
       "Yeste"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-01",
+    "fecha_guardia": "2026-12-02",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-01T00:00:00",
-        "fin": "2026-12-02T00:00:00",
+        "inicio": "2026-12-02T00:00:00",
+        "fin": "2026-12-03T00:00:00",
         "inicio_original": "2026-07-01T09:30:00",
         "fin_original": "2027-01-01T09:30:00"
       }
@@ -1431,13 +1431,13 @@
       "Casas Ibañez"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-01",
+    "fecha_guardia": "2026-12-02",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-01T00:00:00",
-        "fin": "2026-12-02T00:00:00",
+        "inicio": "2026-12-02T00:00:00",
+        "fin": "2026-12-03T00:00:00",
         "inicio_original": "2026-11-30T09:30:00",
         "fin_original": "2026-12-07T09:30:00"
       }
@@ -1465,13 +1465,13 @@
       "Cotillas"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-01",
+    "fecha_guardia": "2026-12-02",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-01T00:00:00",
-        "fin": "2026-12-02T00:00:00",
+        "inicio": "2026-12-02T00:00:00",
+        "fin": "2026-12-03T00:00:00",
         "inicio_original": "2026-11-30T10:00:00",
         "fin_original": "2026-12-04T10:00:00"
       }
@@ -1605,13 +1605,13 @@
       "Madrigueras"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-01",
+    "fecha_guardia": "2026-12-02",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-01T00:00:00",
-        "fin": "2026-12-02T00:00:00",
+        "inicio": "2026-12-02T00:00:00",
+        "fin": "2026-12-03T00:00:00",
         "inicio_original": "2026-11-30T09:30:00",
         "fin_original": "2026-12-07T09:30:00"
       }
@@ -1641,13 +1641,13 @@
       "Montealegre"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-01",
+    "fecha_guardia": "2026-12-02",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-01T00:00:00",
-        "fin": "2026-12-02T00:00:00",
+        "inicio": "2026-12-02T00:00:00",
+        "fin": "2026-12-03T00:00:00",
         "inicio_original": "2026-11-30T10:00:00",
         "fin_original": "2026-12-07T10:00:00"
       }
@@ -1677,25 +1677,25 @@
       "Munera"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-01",
+    "fecha_guardia": "2026-12-02",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-01T00:00:00",
-        "fin": "2026-12-01T09:30:00",
-        "inicio_original": "2026-11-30T09:30:00",
-        "fin_original": "2026-12-01T09:30:00"
+        "inicio": "2026-12-02T09:30:00",
+        "fin": "2026-12-03T00:00:00",
+        "inicio_original": "2026-12-02T09:30:00",
+        "fin_original": "2026-12-03T09:30:00"
       }
     ],
     "guardia_franjas": [
-      "30/11/2026 09:30–01/12/2026 09:30"
+      "02/12/2026 09:30–03/12/2026 09:30"
     ],
     "lat": 39.0417625,
     "lng": -2.4800931,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "30/11/2026 09:30–01/12/2026 09:30"
+    "guardia_franja": "02/12/2026 09:30–03/12/2026 09:30"
   },
   {
     "id": "cof-albacete-AB-0083-F",
@@ -1713,13 +1713,13 @@
       "Peñas De San Pedro"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-01",
+    "fecha_guardia": "2026-12-02",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-01T10:00:00",
-        "fin": "2026-12-02T00:00:00",
+        "inicio": "2026-12-02T00:00:00",
+        "fin": "2026-12-02T10:00:00",
         "inicio_original": "2026-12-01T10:00:00",
         "fin_original": "2026-12-02T10:00:00"
       }
@@ -1785,13 +1785,13 @@
       "Tarazona De La Mancha"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-01",
+    "fecha_guardia": "2026-12-02",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-01T00:00:00",
-        "fin": "2026-12-02T00:00:00",
+        "inicio": "2026-12-02T00:00:00",
+        "fin": "2026-12-03T00:00:00",
         "inicio_original": "2026-11-30T09:00:00",
         "fin_original": "2026-12-07T09:00:00"
       }
@@ -1925,13 +1925,13 @@
       "Villamalea"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-01",
+    "fecha_guardia": "2026-12-02",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-01T00:00:00",
-        "fin": "2026-12-02T00:00:00",
+        "inicio": "2026-12-02T00:00:00",
+        "fin": "2026-12-03T00:00:00",
         "inicio_original": "2026-11-30T09:30:00",
         "fin_original": "2026-12-07T09:30:00"
       }
@@ -1995,25 +1995,32 @@
       "Villarrobledo"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-01",
+    "fecha_guardia": "2026-12-02",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-01T09:30:00",
-        "fin": "2026-12-02T00:00:00",
+        "inicio": "2026-12-02T00:00:00",
+        "fin": "2026-12-02T09:30:00",
         "inicio_original": "2026-12-01T09:30:00",
         "fin_original": "2026-12-02T09:30:00"
+      },
+      {
+        "inicio": "2026-12-02T09:30:00",
+        "fin": "2026-12-02T21:30:00",
+        "inicio_original": "2026-12-02T09:30:00",
+        "fin_original": "2026-12-02T21:30:00"
       }
     ],
     "guardia_franjas": [
-      "01/12/2026 09:30–02/12/2026 09:30"
+      "01/12/2026 09:30–02/12/2026 09:30",
+      "02/12/2026 09:30–02/12/2026 21:30"
     ],
     "lat": 39.270493,
     "lng": -2.595947,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "01/12/2026 09:30–02/12/2026 09:30"
+    "guardia_franja": "01/12/2026 09:30–02/12/2026 09:30 · 02/12/2026 09:30–02/12/2026 21:30"
   },
   {
     "id": "cof-albacete-AB-0182-F",
@@ -2101,25 +2108,25 @@
       "Albacete"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-11-21",
+    "fecha_guardia": "2026-12-02",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-11-21T09:30:00",
-        "fin": "2026-11-21T21:30:00",
-        "inicio_original": "2026-11-21T09:30:00",
-        "fin_original": "2026-11-21T21:30:00"
+        "inicio": "2026-12-02T09:30:00",
+        "fin": "2026-12-02T21:30:00",
+        "inicio_original": "2026-12-02T09:30:00",
+        "fin_original": "2026-12-02T21:30:00"
       }
     ],
     "guardia_franjas": [
-      "21/11/2026 09:30–21/11/2026 21:30"
+      "02/12/2026 09:30–02/12/2026 21:30"
     ],
     "lat": 38.9843663,
     "lng": -1.8475286,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "21/11/2026 09:30–21/11/2026 21:30"
+    "guardia_franja": "02/12/2026 09:30–02/12/2026 21:30"
   },
   {
     "id": "cof-albacete-AB-0050-F",
@@ -2203,25 +2210,25 @@
       "Ayna"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-11-27",
+    "fecha_guardia": "2026-12-02",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-11-27T00:00:00",
-        "fin": "2026-11-27T10:00:00",
-        "inicio_original": "2026-11-26T10:00:00",
-        "fin_original": "2026-11-27T10:00:00"
+        "inicio": "2026-12-02T10:00:00",
+        "fin": "2026-12-03T00:00:00",
+        "inicio_original": "2026-12-02T10:00:00",
+        "fin_original": "2026-12-03T10:00:00"
       }
     ],
     "guardia_franjas": [
-      "26/11/2026 10:00–27/11/2026 10:00"
+      "02/12/2026 10:00–03/12/2026 10:00"
     ],
     "lat": 38.5537531,
     "lng": -2.0719176,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "26/11/2026 10:00–27/11/2026 10:00"
+    "guardia_franja": "02/12/2026 10:00–03/12/2026 10:00"
   },
   {
     "id": "cof-albacete-AB-0052-F",
@@ -2273,25 +2280,25 @@
       "Casas De Ves"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-11-23",
+    "fecha_guardia": "2026-12-02",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-11-23T10:00:00",
-        "fin": "2026-11-23T22:00:00",
-        "inicio_original": "2026-11-23T10:00:00",
-        "fin_original": "2026-11-23T22:00:00"
+        "inicio": "2026-12-02T10:00:00",
+        "fin": "2026-12-02T22:00:00",
+        "inicio_original": "2026-12-02T10:00:00",
+        "fin_original": "2026-12-02T22:00:00"
       }
     ],
     "guardia_franjas": [
-      "23/11/2026 10:00–23/11/2026 22:00"
+      "02/12/2026 10:00–02/12/2026 22:00"
     ],
     "lat": 39.2586584,
     "lng": -1.3326309,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "23/11/2026 10:00–23/11/2026 22:00"
+    "guardia_franja": "02/12/2026 10:00–02/12/2026 22:00"
   },
   {
     "id": "cof-albacete-AB-0149-F",
@@ -2345,13 +2352,13 @@
       "Elche De La Sierra"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-01",
+    "fecha_guardia": "2026-12-02",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-01T00:00:00",
-        "fin": "2026-12-02T00:00:00",
+        "inicio": "2026-12-02T00:00:00",
+        "fin": "2026-12-03T00:00:00",
         "inicio_original": "2026-11-30T09:00:00",
         "fin_original": "2026-12-07T09:00:00"
       }
@@ -2737,25 +2744,25 @@
       "Albacete"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-11-10",
+    "fecha_guardia": "2026-12-02",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-11-10T09:30:00",
-        "fin": "2026-11-10T21:30:00",
-        "inicio_original": "2026-11-10T09:30:00",
-        "fin_original": "2026-11-10T21:30:00"
+        "inicio": "2026-12-02T09:30:00",
+        "fin": "2026-12-02T21:30:00",
+        "inicio_original": "2026-12-02T09:30:00",
+        "fin_original": "2026-12-02T21:30:00"
       }
     ],
     "guardia_franjas": [
-      "10/11/2026 09:30–10/11/2026 21:30"
+      "02/12/2026 09:30–02/12/2026 21:30"
     ],
     "lat": 39.0020449,
     "lng": -1.870933,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "10/11/2026 09:30–10/11/2026 21:30"
+    "guardia_franja": "02/12/2026 09:30–02/12/2026 21:30"
   },
   {
     "id": "cof-albacete-AB-0061-F",
@@ -2805,25 +2812,25 @@
       "El Bonillo"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-01",
+    "fecha_guardia": "2026-12-02",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-01T00:00:00",
-        "fin": "2026-12-01T09:30:00",
-        "inicio_original": "2026-11-30T09:30:00",
-        "fin_original": "2026-12-01T09:30:00"
+        "inicio": "2026-12-02T09:30:00",
+        "fin": "2026-12-03T00:00:00",
+        "inicio_original": "2026-12-02T09:30:00",
+        "fin_original": "2026-12-03T09:30:00"
       }
     ],
     "guardia_franjas": [
-      "30/11/2026 09:30–01/12/2026 09:30"
+      "02/12/2026 09:30–03/12/2026 09:30"
     ],
     "lat": 38.9496467,
     "lng": -2.539326,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "30/11/2026 09:30–01/12/2026 09:30"
+    "guardia_franja": "02/12/2026 09:30–03/12/2026 09:30"
   },
   {
     "id": "cof-albacete-AB-0074-F",
@@ -2875,13 +2882,13 @@
       "Hellin"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-01",
+    "fecha_guardia": "2026-12-02",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-01T09:00:00",
-        "fin": "2026-12-02T00:00:00",
+        "inicio": "2026-12-02T00:00:00",
+        "fin": "2026-12-02T09:00:00",
         "inicio_original": "2026-12-01T09:00:00",
         "fin_original": "2026-12-02T09:00:00"
       }
@@ -2945,25 +2952,25 @@
       "Mahora"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-11-25",
+    "fecha_guardia": "2026-12-02",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-11-25T09:30:00",
-        "fin": "2026-11-25T21:30:00",
-        "inicio_original": "2026-11-25T09:30:00",
-        "fin_original": "2026-11-25T21:30:00"
+        "inicio": "2026-12-02T09:30:00",
+        "fin": "2026-12-02T21:30:00",
+        "inicio_original": "2026-12-02T09:30:00",
+        "fin_original": "2026-12-02T21:30:00"
       }
     ],
     "guardia_franjas": [
-      "25/11/2026 09:30–25/11/2026 21:30"
+      "02/12/2026 09:30–02/12/2026 21:30"
     ],
     "lat": 39.2115947,
     "lng": -1.7223941,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "25/11/2026 09:30–25/11/2026 21:30"
+    "guardia_franja": "02/12/2026 09:30–02/12/2026 21:30"
   },
   {
     "id": "cof-albacete-AB-0084-F",
@@ -3087,25 +3094,25 @@
       "Santiago Mora"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-11-25",
+    "fecha_guardia": "2026-12-02",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-11-25T10:00:00",
-        "fin": "2026-11-25T22:00:00",
-        "inicio_original": "2026-11-25T10:00:00",
-        "fin_original": "2026-11-25T22:00:00"
+        "inicio": "2026-12-02T10:00:00",
+        "fin": "2026-12-02T22:00:00",
+        "inicio_original": "2026-12-02T10:00:00",
+        "fin_original": "2026-12-02T22:00:00"
       }
     ],
     "guardia_franjas": [
-      "25/11/2026 10:00–25/11/2026 22:00"
+      "02/12/2026 10:00–02/12/2026 22:00"
     ],
     "lat": 38.569597,
     "lng": -1.597816,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "25/11/2026 10:00–25/11/2026 22:00"
+    "guardia_franja": "02/12/2026 10:00–02/12/2026 22:00"
   },
   {
     "id": "cof-albacete-AB-0230-F",
@@ -3719,13 +3726,13 @@
       "Alcaraz"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-01",
+    "fecha_guardia": "2026-12-02",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-01T10:00:00",
-        "fin": "2026-12-02T00:00:00",
+        "inicio": "2026-12-02T00:00:00",
+        "fin": "2026-12-02T10:00:00",
         "inicio_original": "2026-12-01T10:00:00",
         "fin_original": "2026-12-02T10:00:00"
       }
@@ -3855,25 +3862,25 @@
       "Hellin"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-11-20",
+    "fecha_guardia": "2026-12-02",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-11-20T00:00:00",
-        "fin": "2026-11-20T09:00:00",
-        "inicio_original": "2026-11-19T09:00:00",
-        "fin_original": "2026-11-20T09:00:00"
+        "inicio": "2026-12-02T09:00:00",
+        "fin": "2026-12-03T00:00:00",
+        "inicio_original": "2026-12-02T09:00:00",
+        "fin_original": "2026-12-03T09:00:00"
       }
     ],
     "guardia_franjas": [
-      "19/11/2026 09:00–20/11/2026 09:00"
+      "02/12/2026 09:00–03/12/2026 09:00"
     ],
     "lat": 38.5122158,
     "lng": -1.7021455,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "19/11/2026 09:00–20/11/2026 09:00"
+    "guardia_franja": "02/12/2026 09:00–03/12/2026 09:00"
   },
   {
     "id": "cof-albacete-AB-0219-F",
@@ -4031,25 +4038,25 @@
       "Albacete"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-11-17",
+    "fecha_guardia": "2026-12-02",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-11-17T09:30:00",
-        "fin": "2026-11-17T21:30:00",
-        "inicio_original": "2026-11-17T09:30:00",
-        "fin_original": "2026-11-17T21:30:00"
+        "inicio": "2026-12-02T09:30:00",
+        "fin": "2026-12-02T21:30:00",
+        "inicio_original": "2026-12-02T09:30:00",
+        "fin_original": "2026-12-02T21:30:00"
       }
     ],
     "guardia_franjas": [
-      "17/11/2026 09:30–17/11/2026 21:30"
+      "02/12/2026 09:30–02/12/2026 21:30"
     ],
     "lat": 38.9940413,
     "lng": -1.8565129,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "17/11/2026 09:30–17/11/2026 21:30"
+    "guardia_franja": "02/12/2026 09:30–02/12/2026 21:30"
   },
   {
     "id": "cof-albacete-AB-0032-F",
@@ -4173,25 +4180,25 @@
       "La Herrera"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-11-27",
+    "fecha_guardia": "2026-12-02",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-11-27T00:00:00",
-        "fin": "2026-11-27T10:00:00",
-        "inicio_original": "2026-11-26T10:00:00",
-        "fin_original": "2026-11-27T10:00:00"
+        "inicio": "2026-12-02T10:00:00",
+        "fin": "2026-12-03T00:00:00",
+        "inicio_original": "2026-12-02T10:00:00",
+        "fin_original": "2026-12-03T10:00:00"
       }
     ],
     "guardia_franjas": [
-      "26/11/2026 10:00–27/11/2026 10:00"
+      "02/12/2026 10:00–03/12/2026 10:00"
     ],
     "lat": 38.9621651,
     "lng": -2.1266398,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "26/11/2026 10:00–27/11/2026 10:00"
+    "guardia_franja": "02/12/2026 10:00–03/12/2026 10:00"
   },
   {
     "id": "cof-albacete-AB-0112-F",
@@ -4665,13 +4672,13 @@
       "Fuentealamo"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-01",
+    "fecha_guardia": "2026-12-02",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-01T00:00:00",
-        "fin": "2026-12-02T00:00:00",
+        "inicio": "2026-12-02T00:00:00",
+        "fin": "2026-12-03T00:00:00",
         "inicio_original": "2026-11-30T10:00:00",
         "fin_original": "2026-12-07T10:00:00"
       }
@@ -5580,13 +5587,13 @@
       "Almansa"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-01",
+    "fecha_guardia": "2026-12-02",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-01T09:30:00",
-        "fin": "2026-12-02T00:00:00",
+        "inicio": "2026-12-02T00:00:00",
+        "fin": "2026-12-02T09:30:00",
         "inicio_original": "2026-12-01T09:30:00",
         "fin_original": "2026-12-02T09:30:00"
       }
@@ -5652,25 +5659,25 @@
       "Almansa"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-11-16",
+    "fecha_guardia": "2026-12-02",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-11-16T00:00:00",
-        "fin": "2026-11-16T09:30:00",
-        "inicio_original": "2026-11-15T09:30:00",
-        "fin_original": "2026-11-16T09:30:00"
+        "inicio": "2026-12-02T09:30:00",
+        "fin": "2026-12-03T00:00:00",
+        "inicio_original": "2026-12-02T09:30:00",
+        "fin_original": "2026-12-03T09:30:00"
       }
     ],
     "guardia_franjas": [
-      "15/11/2026 09:30–16/11/2026 09:30"
+      "02/12/2026 09:30–03/12/2026 09:30"
     ],
     "lat": 38.8699367,
     "lng": -1.1044198,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "15/11/2026 09:30–16/11/2026 09:30"
+    "guardia_franja": "02/12/2026 09:30–03/12/2026 09:30"
   },
   {
     "id": "cof-albacete-AB-0090-F",
@@ -5758,25 +5765,25 @@
       "Albacete"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-11-24",
+    "fecha_guardia": "2026-12-02",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-11-24T09:30:00",
-        "fin": "2026-11-24T21:30:00",
-        "inicio_original": "2026-11-24T09:30:00",
-        "fin_original": "2026-11-24T21:30:00"
+        "inicio": "2026-12-02T09:30:00",
+        "fin": "2026-12-02T21:30:00",
+        "inicio_original": "2026-12-02T09:30:00",
+        "fin_original": "2026-12-02T21:30:00"
       }
     ],
     "guardia_franjas": [
-      "24/11/2026 09:30–24/11/2026 21:30"
+      "02/12/2026 09:30–02/12/2026 21:30"
     ],
     "lat": 38.9951147,
     "lng": -1.8642507,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "24/11/2026 09:30–24/11/2026 21:30"
+    "guardia_franja": "02/12/2026 09:30–02/12/2026 21:30"
   },
   {
     "id": "cof-albacete-AB-0064-F",
@@ -5898,25 +5905,25 @@
       "La Roda"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-11-25",
+    "fecha_guardia": "2026-12-02",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-11-25T00:00:00",
-        "fin": "2026-11-25T09:30:00",
-        "inicio_original": "2026-11-24T09:30:00",
-        "fin_original": "2026-11-25T09:30:00"
+        "inicio": "2026-12-02T09:30:00",
+        "fin": "2026-12-03T00:00:00",
+        "inicio_original": "2026-12-02T09:30:00",
+        "fin_original": "2026-12-03T09:30:00"
       }
     ],
     "guardia_franjas": [
-      "24/11/2026 09:30–25/11/2026 09:30"
+      "02/12/2026 09:30–03/12/2026 09:30"
     ],
     "lat": 39.2057948,
     "lng": -2.1594855,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "24/11/2026 09:30–25/11/2026 09:30"
+    "guardia_franja": "02/12/2026 09:30–03/12/2026 09:30"
   },
   {
     "id": "cof-albacete-AB-0135-F",
@@ -6038,25 +6045,25 @@
       "Povedilla"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-01",
+    "fecha_guardia": "2026-12-02",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-01T00:00:00",
-        "fin": "2026-12-01T10:00:00",
-        "inicio_original": "2026-11-30T10:00:00",
-        "fin_original": "2026-12-01T10:00:00"
+        "inicio": "2026-12-02T10:00:00",
+        "fin": "2026-12-03T00:00:00",
+        "inicio_original": "2026-12-02T10:00:00",
+        "fin_original": "2026-12-03T10:00:00"
       }
     ],
     "guardia_franjas": [
-      "30/11/2026 10:00–01/12/2026 10:00"
+      "02/12/2026 10:00–03/12/2026 10:00"
     ],
     "lat": 38.699999,
     "lng": -2.60248,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "30/11/2026 10:00–01/12/2026 10:00"
+    "guardia_franja": "02/12/2026 10:00–03/12/2026 10:00"
   },
   {
     "id": "cof-albacete-AB-0206-F",
@@ -6591,13 +6598,13 @@
       "Caudete"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-01",
+    "fecha_guardia": "2026-12-02",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-01T00:00:00",
-        "fin": "2026-12-02T00:00:00",
+        "inicio": "2026-12-02T00:00:00",
+        "fin": "2026-12-03T00:00:00",
         "inicio_original": "2026-11-27T09:30:00",
         "fin_original": "2026-12-04T09:30:00"
       }
@@ -6628,25 +6635,25 @@
       "Lietor"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-11-30",
+    "fecha_guardia": "2026-12-02",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-11-30T10:00:00",
-        "fin": "2026-11-30T22:00:00",
-        "inicio_original": "2026-11-30T10:00:00",
-        "fin_original": "2026-11-30T22:00:00"
+        "inicio": "2026-12-02T10:00:00",
+        "fin": "2026-12-03T00:00:00",
+        "inicio_original": "2026-12-02T10:00:00",
+        "fin_original": "2026-12-04T22:00:00"
       }
     ],
     "guardia_franjas": [
-      "30/11/2026 10:00–30/11/2026 22:00"
+      "02/12/2026 10:00–04/12/2026 22:00"
     ],
     "lat": 38.5422805,
     "lng": -1.9558065,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "30/11/2026 10:00–30/11/2026 22:00"
+    "guardia_franja": "02/12/2026 10:00–04/12/2026 22:00"
   },
   {
     "id": "cof-albacete-AB-0158-F",
@@ -6662,13 +6669,13 @@
       "Pozo-Lorente"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-01",
+    "fecha_guardia": "2026-12-02",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-01T00:00:00",
-        "fin": "2026-12-02T00:00:00",
+        "inicio": "2026-12-02T00:00:00",
+        "fin": "2026-12-03T00:00:00",
         "inicio_original": "2026-11-30T10:00:00",
         "fin_original": "2026-12-07T10:00:00"
       }

@@ -284,8 +284,8 @@
     "localidades_atendidas": [
       "Ourense"
     ],
-    "lat": null,
-    "lng": null,
+    "lat": 42.3445299,
+    "lng": -7.8640652,
     "guardia_intervalos": [
       {
         "inicio": "2026-11-22T00:00:00",
@@ -298,7 +298,12 @@
     "guardia_franjas": [
       "Nocturna: 2026-11-22T00:00:00–2026-11-22T09:30:00"
     ],
-    "guardia_franja": "Nocturna: 2026-11-22T00:00:00–2026-11-22T09:30:00"
+    "guardia_franja": "Nocturna: 2026-11-22T00:00:00–2026-11-22T09:30:00",
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/1850145546",
+    "nota_ubicacion": "Ubicación contrastada: la dirección y una farmacia de OpenStreetMap coinciden a 12 m.",
+    "osm_id": "osm-1850145546",
+    "ajuste_ubicacion_m": 12.5
   },
   {
     "id": "cof-ourense-0647",

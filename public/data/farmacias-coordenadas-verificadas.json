@@ -1955,6 +1955,19 @@
     "ajuste_ubicacion_m": 5.9
   },
   {
+    "id": "cof-ourense-0646",
+    "provincia": "Ourense",
+    "localidad": "Ourense",
+    "direccion": "SAENZ DIEZ. Nº 23",
+    "lat": 42.3445299,
+    "lng": -7.8640652,
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/1850145546",
+    "nota_ubicacion": "Ubicación contrastada: la dirección y una farmacia de OpenStreetMap coinciden a 12 m.",
+    "osm_id": "osm-1850145546",
+    "ajuste_ubicacion_m": 12.5
+  },
+  {
     "id": "cof-ourense-0647",
     "provincia": "Ourense",
     "localidad": "Ourense",
@@ -3135,6 +3148,19 @@
     "ajuste_ubicacion_m": 3.5
   },
   {
+    "id": "jcyl-42-e1-00059",
+    "provincia": "Soria",
+    "localidad": "Soria",
+    "direccion": "Avenida Valladolid 18",
+    "lat": 41.7658596,
+    "lng": -2.4761157,
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/541474468",
+    "nota_ubicacion": "Ubicación contrastada: la dirección y una farmacia de OpenStreetMap coinciden a 3 m.",
+    "osm_id": "osm-541474468",
+    "ajuste_ubicacion_m": 3.5
+  },
+  {
     "id": "jcyl-42-e1-00060",
     "provincia": "Soria",
     "localidad": "Soria",
@@ -3470,5 +3496,18 @@
     "nota_ubicacion": "Ubicación contrastada: la dirección y una farmacia de OpenStreetMap coinciden a 14 m.",
     "osm_id": "osm-13346843363",
     "ajuste_ubicacion_m": 14.3
+  },
+  {
+    "id": "navarra-f00538",
+    "provincia": "Navarra",
+    "localidad": "Tudela",
+    "direccion": "C/ Herrerías, 29",
+    "lat": 42.0628034,
+    "lng": -1.607857,
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/13346843354",
+    "nota_ubicacion": "Ubicación contrastada: la dirección y una farmacia de OpenStreetMap coinciden a 7 m.",
+    "osm_id": "osm-13346843354",
+    "ajuste_ubicacion_m": 7.0
   }
 ]

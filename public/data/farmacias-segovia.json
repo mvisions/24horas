@@ -236,18 +236,23 @@
     "telefono": "921463165",
     "fuente": "https://cofsegovia.com/wp-content/uploads/2026/09/CALENDARIO-GUARDIAS-SEGOVIA-CAPITAL-2026.pdf",
     "guardia": false,
-    "fecha_guardia": "2026-11-27",
+    "fecha_guardia": "2026-12-02",
     "localidades_atendidas": [
       "Segovia"
     ],
-    "guardia_franja": "Guardia COF Segovia · diurna 27/11 10:15–27/11 22:00",
+    "guardia_franja": "Guardia COF Segovia · diurna 02/12 10:15–02/12 22:00 · Guardia COF Segovia · nocturna 02/12 22:00–03/12 10:15",
     "guardia_franjas": [
-      "Guardia COF Segovia · diurna 27/11 10:15–27/11 22:00"
+      "Guardia COF Segovia · diurna 02/12 10:15–02/12 22:00",
+      "Guardia COF Segovia · nocturna 02/12 22:00–03/12 10:15"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-11-27T10:15:00+01:00",
-        "fin": "2026-11-27T22:00:00+01:00"
+        "inicio": "2026-12-02T10:15:00+01:00",
+        "fin": "2026-12-02T22:00:00+01:00"
+      },
+      {
+        "inicio": "2026-12-02T22:00:00+01:00",
+        "fin": "2026-12-03T10:15:00+01:00"
       }
     ],
     "lat": 40.9480956,
@@ -291,7 +296,7 @@
     "telefono": "921143093",
     "fuente": "https://cofsegovia.com/wp-content/uploads/2026/01/GUARDIAS-CUELLAR_2026.pdf",
     "guardia": false,
-    "fecha_guardia": "2026-12-01",
+    "fecha_guardia": "2026-12-02",
     "localidades_atendidas": [
       "Cuéllar"
     ],
@@ -332,7 +337,7 @@
     "telefono": "921470017",
     "fuente": "https://cofsegovia.com/wp-content/uploads/2026/11/SERVICIOS-DE-URGENCIA-RURALES-2026.pdf",
     "guardia": false,
-    "fecha_guardia": "2026-12-01",
+    "fecha_guardia": "2026-12-02",
     "localidades_atendidas": [
       "La Granja"
     ],
@@ -342,8 +347,8 @@
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-01T10:00:00+01:00",
-        "fin": "2026-12-01T22:00:00+01:00"
+        "inicio": "2026-12-02T10:00:00+01:00",
+        "fin": "2026-12-02T22:00:00+01:00"
       }
     ],
     "lat": null,
@@ -497,7 +502,7 @@
     "telefono": "921198173",
     "fuente": "https://cofsegovia.com/wp-content/uploads/2026/11/SERVICIOS-DE-URGENCIA-RURALES-2026.pdf",
     "guardia": false,
-    "fecha_guardia": "2026-12-01",
+    "fecha_guardia": "2026-12-02",
     "localidades_atendidas": [
       "Villacastín"
     ],
@@ -507,8 +512,8 @@
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-01T10:00:00+01:00",
-        "fin": "2026-12-01T20:00:00+01:00"
+        "inicio": "2026-12-02T10:00:00+01:00",
+        "fin": "2026-12-02T20:00:00+01:00"
       }
     ],
     "lat": null,
@@ -769,7 +774,7 @@
     "telefono": "921533507",
     "fuente": "https://cofsegovia.com/wp-content/uploads/2026/11/SERVICIOS-DE-URGENCIA-RURALES-2026.pdf",
     "guardia": false,
-    "fecha_guardia": "2026-11-24",
+    "fecha_guardia": "2026-12-02",
     "localidades_atendidas": [
       "Fuentidueña"
     ],
@@ -779,8 +784,8 @@
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-11-24T10:00:00+01:00",
-        "fin": "2026-11-24T20:00:00+01:00"
+        "inicio": "2026-12-02T10:00:00+01:00",
+        "fin": "2026-12-02T20:00:00+01:00"
       }
     ],
     "lat": null,
@@ -824,20 +829,15 @@
     "telefono": "921423641",
     "fuente": "https://cofsegovia.com/wp-content/uploads/2026/09/CALENDARIO-GUARDIAS-SEGOVIA-CAPITAL-2026.pdf",
     "guardia": false,
-    "fecha_guardia": "2026-12-01",
+    "fecha_guardia": "2026-12-02",
     "localidades_atendidas": [
       "Segovia"
     ],
-    "guardia_franja": "Guardia COF Segovia · diurna 01/12 10:15–01/12 22:00 · Guardia COF Segovia · nocturna 01/12 22:00–02/12 10:15",
+    "guardia_franja": "Guardia COF Segovia · nocturna 01/12 22:00–02/12 10:15",
     "guardia_franjas": [
-      "Guardia COF Segovia · diurna 01/12 10:15–01/12 22:00",
       "Guardia COF Segovia · nocturna 01/12 22:00–02/12 10:15"
     ],
     "guardia_intervalos": [
-      {
-        "inicio": "2026-12-01T10:15:00+01:00",
-        "fin": "2026-12-01T22:00:00+01:00"
-      },
       {
         "inicio": "2026-12-01T22:00:00+01:00",
         "fin": "2026-12-02T10:15:00+01:00"
@@ -881,7 +881,7 @@
     "telefono": "921181171",
     "fuente": "https://cofsegovia.com/wp-content/uploads/2026/01/Guardias-EL-ESPINAR_2026.pdf",
     "guardia": false,
-    "fecha_guardia": "2026-12-01",
+    "fecha_guardia": "2026-12-02",
     "localidades_atendidas": [
       "El Espinar"
     ],
@@ -1474,7 +1474,7 @@
     "telefono": "921506193",
     "fuente": "https://cofsegovia.com/wp-content/uploads/2026/11/SERVICIOS-DE-URGENCIA-RURALES-2026.pdf",
     "guardia": false,
-    "fecha_guardia": "2026-11-25",
+    "fecha_guardia": "2026-12-02",
     "localidades_atendidas": [
       "Torreval"
     ],
@@ -1484,8 +1484,8 @@
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-11-25T10:00:00+01:00",
-        "fin": "2026-11-25T20:00:00+01:00"
+        "inicio": "2026-12-02T10:00:00+01:00",
+        "fin": "2026-12-02T20:00:00+01:00"
       }
     ],
     "lat": null,
@@ -1524,9 +1524,9 @@
     "localidad": "Zarzuela Pinar",
     "provincia": "Segovia",
     "telefono": "921574353",
-    "fuente": "https://cofsegovia.com/wp-content/uploads/2026/10/SERVICIOS-DE-URGENCIA-RURALES-2026.pdf",
+    "fuente": "https://cofsegovia.com/wp-content/uploads/2026/11/SERVICIOS-DE-URGENCIA-RURALES-2026.pdf",
     "guardia": false,
-    "fecha_guardia": "2026-11-19",
+    "fecha_guardia": "2026-12-02",
     "localidades_atendidas": [
       "Zarzuela Pinar"
     ],
@@ -1536,8 +1536,8 @@
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-11-19T10:00:00+01:00",
-        "fin": "2026-11-19T20:00:00+01:00"
+        "inicio": "2026-12-02T10:00:00+01:00",
+        "fin": "2026-12-02T20:00:00+01:00"
       }
     ],
     "lat": null,

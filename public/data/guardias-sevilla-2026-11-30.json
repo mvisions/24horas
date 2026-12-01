@@ -979,7 +979,7 @@
     "id": "cof-sevilla-30bbc7c32b444bf2",
     "cofm_id": null,
     "nombre": "",
-    "direccion": "Plaza Virgen del Rocío, 10",
+    "direccion": "(De 8:00 a 9:30 h) - Plaza Virgen del Rocío, 10",
     "localidad": "Umbrete",
     "provincia": "Sevilla",
     "sector": "",
@@ -988,10 +988,10 @@
       "604916488"
     ],
     "guardia": true,
-    "guardia_franja": "Día (de 9:30 a 22:00) · Día (de 9:30 a 22:00); (De 8:00 a 9:30 h) · Noche (de 22:00 a 09:30); (De 22:00 a 23:59 h)",
+    "guardia_franja": "Día (de 9:30 a 22:00); (De 8:00 a 9:30 h) · Día (de 9:30 a 22:00) · Noche (de 22:00 a 09:30); (De 22:00 a 23:59 h)",
     "guardia_franjas": [
-      "Día (de 9:30 a 22:00)",
       "Día (de 9:30 a 22:00); (De 8:00 a 9:30 h)",
+      "Día (de 9:30 a 22:00)",
       "Noche (de 22:00 a 09:30); (De 22:00 a 23:59 h)"
     ],
     "fecha_guardia": "2026-11-30",
@@ -1133,33 +1133,6 @@
     "fuente": "https://servicios.farmaceuticosdesevilla.es/images/farmaciasguardia/T4/Aljarafe.pdf",
     "lat": 37.3566078,
     "lng": -6.0373243,
-    "fuentes": [
-      "https://servicios.farmaceuticosdesevilla.es/images/farmaciasguardia/T4/Aljarafe.pdf"
-    ],
-    "precision_ubicacion": "farmacia",
-    "fuente_coordenadas": "https://www.openstreetmap.org"
-  },
-  {
-    "id": "cof-sevilla-b4dcda56586204d3",
-    "cofm_id": null,
-    "nombre": "",
-    "direccion": "Concejo, 2",
-    "localidad": "Villamanrique de la Condesa http://www.farmaceuticosdesevilla.es",
-    "provincia": "Sevilla",
-    "sector": "",
-    "telefono": "955755535",
-    "telefonos": [
-      "955755535"
-    ],
-    "guardia": true,
-    "guardia_franja": "Noche (de 22:00 a 09:30)",
-    "guardia_franjas": [
-      "Noche (de 22:00 a 09:30)"
-    ],
-    "fecha_guardia": "2026-11-30",
-    "fuente": "https://servicios.farmaceuticosdesevilla.es/images/farmaciasguardia/T4/Aljarafe.pdf",
-    "lat": 37.2452225,
-    "lng": -6.3067122,
     "fuentes": [
       "https://servicios.farmaceuticosdesevilla.es/images/farmaciasguardia/T4/Aljarafe.pdf"
     ],
