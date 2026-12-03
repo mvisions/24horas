@@ -2,7 +2,7 @@
   "fecha": "2026-12-09",
   "provincia": "Sevilla",
   "fuente": "https://www.farmaceuticosdesevilla.es/ciudadanos/utilidades/localizador-de-farmacias/",
-  "consultado": "2026-12-01T10:12:46.811848+00:00",
+  "consultado": "2026-12-03T12:17:46.817396+00:00",
   "completa": false,
   "municipios": [
     {
@@ -1706,8 +1706,8 @@
     },
     {
       "url": "https://servicios.farmaceuticosdesevilla.es/images/farmaciasguardia/T4/elvisodelalcor.pdf",
-      "estado": "disponible",
-      "farmacias": 1,
+      "estado": "sin_fecha",
+      "farmacias": 0,
       "revision_visual": false
     },
     {
@@ -1778,8 +1778,8 @@
     },
     {
       "url": "https://servicios.farmaceuticosdesevilla.es/images/farmaciasguardia/T4/utrera.pdf",
-      "estado": "disponible",
-      "farmacias": 4,
+      "estado": "sin_fecha",
+      "farmacias": 0,
       "revision_visual": false
     },
     {
@@ -1789,7 +1789,7 @@
       "revision_visual": false
     }
   ],
-  "farmacias": 148,
-  "con_coordenadas": 137,
+  "farmacias": 144,
+  "con_coordenadas": 133,
   "calendario_actualizado": false
 }

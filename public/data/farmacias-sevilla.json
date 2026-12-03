@@ -5048,7 +5048,7 @@
       "Día (de 9:30 a 22:00)",
       "Noche (de 22:00 a 09:30)"
     ],
-    "fecha_guardia": "2026-12-06",
+    "fecha_guardia": "2026-12-03",
     "fuente": "https://servicios.farmaceuticosdesevilla.es/images/farmaciasguardia/T4/tocina-losrosales.pdf",
     "lat": 37.6101125,
     "lng": -5.7344094,
@@ -9240,7 +9240,7 @@
     "id": "cof-sevilla-5ac17196793c369e",
     "cofm_id": null,
     "nombre": "Fco. Carlos y Josefa V. Godoy Sánchez",
-    "direccion": "A 14:30) - Miguel Hernández, 13",
+    "direccion": "Miguel Hernández, 13",
     "localidad": "Las Cabezas de San Juan",
     "provincia": "Sevilla",
     "sector": "",
@@ -9249,11 +9249,12 @@
       "955870648"
     ],
     "guardia": false,
-    "guardia_franja": "Día (de 9:30 a 22:00)",
+    "guardia_franja": "Día (de 9:30 a 22:00) · Noche (de 22:00 a 09:30)",
     "guardia_franjas": [
-      "Día (de 9:30 a 22:00)"
+      "Día (de 9:30 a 22:00)",
+      "Noche (de 22:00 a 09:30)"
     ],
-    "fecha_guardia": "2026-12-05",
+    "fecha_guardia": "2026-12-03",
     "fuente": "https://servicios.farmaceuticosdesevilla.es/images/farmaciasguardia/T4/lascabezasdesanjuan.pdf",
     "lat": 36.9782251,
     "lng": -5.9398783,
@@ -10047,7 +10048,7 @@
     "id": "cof-sevilla-2aa1dec91419c6e8",
     "cofm_id": null,
     "nombre": "",
-    "direccion": "Torre del Oro, 2 (Mercadona)",
+    "direccion": "(De 8:00 a 9:30 h) - Torre del Oro, 2 (loc. 3) - Rotonda Torre del MAS",
     "localidad": "Espartinas",
     "provincia": "Sevilla",
     "sector": "",
@@ -10056,11 +10057,12 @@
       "955640099"
     ],
     "guardia": false,
-    "guardia_franja": "Noche (de 22:00 a 09:30)",
+    "guardia_franja": "Día (de 9:30 a 22:00); (De 8:00 a 9:30 h) · Día (de 9:30 a 22:00)",
     "guardia_franjas": [
-      "Noche (de 22:00 a 09:30)"
+      "Día (de 9:30 a 22:00); (De 8:00 a 9:30 h)",
+      "Día (de 9:30 a 22:00)"
     ],
-    "fecha_guardia": "2026-12-12",
+    "fecha_guardia": "2026-12-03",
     "fuente": "https://servicios.farmaceuticosdesevilla.es/images/farmaciasguardia/T4/Aljarafe.pdf",
     "lat": 37.3827764,
     "lng": -6.1173607,

@@ -1,0 +1,25 @@
+{
+  "fecha": "2026-12-04",
+  "provincia": "Soria",
+  "fuente": "https://www.cofsoria.es/ciudadanos/farmacias-de-guardia/",
+  "completa": false,
+  "consultas": [
+    {
+      "nombre": "Soria Capital",
+      "estado": "parcial",
+      "farmacias": 1,
+      "error": "No se confirma la guardia de la madrugada (día anterior): No se identifica de forma única en el registro oficial JCyL: Soria · Calle VICENTE TUTOR 8 · ELENA CARRASCOSA MARTINEZ"
+    },
+    {
+      "nombre": "Provincia de Soria",
+      "estado": "parcial",
+      "farmacias": 6,
+      "error": "El COF publica las farmacias de guardia de la provincia («hasta las 22:00» o «24 horas»), pero no la hora de inicio; pueden ser guardias localizadas."
+    }
+  ],
+  "farmacias": 7,
+  "farmacias_confirmadas": 7,
+  "con_coordenadas": 1,
+  "calendario_actualizado": true,
+  "guardias_conservadas_no_reconfirmadas": 0
+}

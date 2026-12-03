@@ -2,8 +2,8 @@
   "fecha": "2026-12-08",
   "provincia": "Sevilla",
   "fuente": "https://www.farmaceuticosdesevilla.es/ciudadanos/utilidades/localizador-de-farmacias/",
-  "consultado": "2026-12-01T10:12:46.806665+00:00",
-  "completa": true,
+  "consultado": "2026-12-03T12:17:46.815565+00:00",
+  "completa": false,
   "municipios": [
     {
       "municipio": "Aguadulce",
@@ -1707,8 +1707,8 @@
     },
     {
       "url": "https://servicios.farmaceuticosdesevilla.es/images/farmaciasguardia/T4/elvisodelalcor.pdf",
-      "estado": "disponible",
-      "farmacias": 2,
+      "estado": "sin_fecha",
+      "farmacias": 0,
       "revision_visual": false
     },
     {
@@ -1779,8 +1779,8 @@
     },
     {
       "url": "https://servicios.farmaceuticosdesevilla.es/images/farmaciasguardia/T4/utrera.pdf",
-      "estado": "disponible",
-      "farmacias": 4,
+      "estado": "sin_fecha",
+      "farmacias": 0,
       "revision_visual": false
     },
     {
@@ -1790,7 +1790,7 @@
       "revision_visual": false
     }
   ],
-  "farmacias": 184,
-  "con_coordenadas": 171,
-  "calendario_actualizado": true
+  "farmacias": 179,
+  "con_coordenadas": 165,
+  "calendario_actualizado": false
 }

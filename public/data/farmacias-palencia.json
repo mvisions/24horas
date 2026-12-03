@@ -66,10 +66,10 @@
     "localidad": "Palencia",
     "provincia": "Palencia",
     "fuente": "https://www.cofpalencia.org/PUBLICO/CALENDARIOS%20DE%20GUARDIA/calendarios%20de%20guardias%2026.pdf",
-    "lat": 42.0074447,
-    "lng": -4.531163,
+    "lat": null,
+    "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-03",
+    "fecha_guardia": "2026-12-04",
     "localidades_atendidas": [
       "Palencia"
     ],
@@ -81,9 +81,7 @@
       "Guardia diurna · Palencia · Horario exacto pendiente; confirmar por teléfono"
     ],
     "guardia_franja": "Guardia diurna · Palencia · Horario exacto pendiente; confirmar por teléfono",
-    "telefono": "979706277",
-    "precision_ubicacion": "farmacia",
-    "fuente_coordenadas": "https://www.openstreetmap.org"
+    "telefono": "979706277"
   },
   {
     "id": "cof-palencia-ca3224e529118bc3",
@@ -110,7 +108,7 @@
     "lat": 42.0184185,
     "lng": -4.533055,
     "guardia": false,
-    "fecha_guardia": "2026-12-03",
+    "fecha_guardia": "2026-12-04",
     "localidades_atendidas": [
       "Palencia"
     ],
@@ -119,14 +117,14 @@
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-03T22:00:00+01:00",
+        "inicio": "2026-12-04T00:00:00+01:00",
         "fin": "2026-12-04T10:00:00+01:00"
       }
     ],
     "guardia_franjas": [
-      "Guardia nocturna · Palencia · 22:00–10:00"
+      "Madrugada del día anterior · Palencia · 00:00–10:00"
     ],
-    "guardia_franja": "Guardia nocturna · Palencia · 22:00–10:00",
+    "guardia_franja": "Madrugada del día anterior · Palencia · 00:00–10:00",
     "telefono": "979741410",
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://www.openstreetmap.org"
@@ -317,7 +315,8 @@
     "guardia": false,
     "telefono": "979724347",
     "precision_ubicacion": "farmacia",
-    "fuente_coordenadas": "https://www.openstreetmap.org"
+    "fuente_coordenadas": "https://www.openstreetmap.org",
+    "nota_ubicacion": null
   },
   {
     "id": "cof-palencia-63fe14a503b28984",
@@ -374,7 +373,7 @@
     "lat": 42.0079184,
     "lng": -4.5260357,
     "guardia": false,
-    "fecha_guardia": "2026-12-03",
+    "fecha_guardia": "2026-12-04",
     "localidades_atendidas": [
       "Palencia"
     ],
@@ -383,14 +382,14 @@
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-03T00:00:00+01:00",
-        "fin": "2026-12-03T10:00:00+01:00"
+        "inicio": "2026-12-04T22:00:00+01:00",
+        "fin": "2026-12-05T10:00:00+01:00"
       }
     ],
     "guardia_franjas": [
-      "Madrugada del día anterior · Palencia · 00:00–10:00"
+      "Guardia nocturna · Palencia · 22:00–10:00"
     ],
-    "guardia_franja": "Madrugada del día anterior · Palencia · 00:00–10:00",
+    "guardia_franja": "Guardia nocturna · Palencia · 22:00–10:00",
     "telefono": "979722626",
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://www.openstreetmap.org"
@@ -808,7 +807,7 @@
     "lng": null,
     "guardia": false,
     "telefono": "683364986",
-    "fecha_guardia": "2026-12-03",
+    "fecha_guardia": "2026-12-04",
     "localidades_atendidas": [
       "Aguilar De Campoo"
     ],
@@ -893,7 +892,7 @@
     "lng": -4.4980314,
     "guardia": false,
     "telefono": "979870093",
-    "fecha_guardia": "2026-12-03",
+    "fecha_guardia": "2026-12-04",
     "localidades_atendidas": [
       "Cervera De Pisuerga"
     ],
@@ -981,7 +980,7 @@
     "lng": null,
     "guardia": false,
     "telefono": "979853015",
-    "fecha_guardia": "2026-12-03",
+    "fecha_guardia": "2026-12-04",
     "localidades_atendidas": [
       "Guardo"
     ],
@@ -1005,7 +1004,7 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-03",
+    "fecha_guardia": "2026-12-04",
     "localidades_atendidas": [
       "Carrión de los Condes"
     ],
@@ -1014,8 +1013,8 @@
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-03T10:00:00+01:00",
-        "fin": "2026-12-03T22:00:00+01:00"
+        "inicio": "2026-12-04T10:00:00+01:00",
+        "fin": "2026-12-04T22:00:00+01:00"
       }
     ],
     "guardia_franjas": [
@@ -1033,7 +1032,7 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-03",
+    "fecha_guardia": "2026-12-04",
     "localidades_atendidas": [
       "Carrión de los Condes",
       "Saldaña"
@@ -1043,16 +1042,16 @@
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-03T22:00:00+01:00",
+        "inicio": "2026-12-04T22:00:00+01:00",
+        "fin": "2026-12-05T10:00:00+01:00"
+      },
+      {
+        "inicio": "2026-12-04T00:00:00+01:00",
         "fin": "2026-12-04T10:00:00+01:00"
       },
       {
-        "inicio": "2026-12-03T00:00:00+01:00",
-        "fin": "2026-12-03T10:00:00+01:00"
-      },
-      {
-        "inicio": "2026-12-03T10:00:00+01:00",
-        "fin": "2026-12-03T22:00:00+01:00"
+        "inicio": "2026-12-04T10:00:00+01:00",
+        "fin": "2026-12-04T22:00:00+01:00"
       }
     ],
     "guardia_franjas": [
@@ -1123,7 +1122,7 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-01",
+    "fecha_guardia": "2026-12-04",
     "localidades_atendidas": [
       "Palencia"
     ],

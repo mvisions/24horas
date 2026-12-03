@@ -62,7 +62,7 @@
       "FARMACIA DE GUARDIA HASTA LAS 22:00 HORAS",
       "FARMACIA DE GUARDIA TODA LA NOCHE"
     ],
-    "fecha_guardia": "2026-12-03",
+    "fecha_guardia": "2026-12-04",
     "lat": null,
     "lng": null,
     "fuente": "https://www.cofco.org/aplicaciones/guardias/farmacias2026.php",
@@ -110,7 +110,7 @@
     "guardia_franjas": [
       "FARMACIA DE GUARDIA HASTA LAS 22:00 HORAS"
     ],
-    "fecha_guardia": "2026-12-03",
+    "fecha_guardia": "2026-12-04",
     "lat": null,
     "lng": null,
     "fuente": "https://www.cofco.org/aplicaciones/guardias/farmacias2026.php",
@@ -313,7 +313,7 @@
       "FARMACIA DE GUARDIA HASTA LAS 22:00 HORAS",
       "FARMACIA DE GUARDIA TODA LA NOCHE"
     ],
-    "fecha_guardia": "2026-12-03",
+    "fecha_guardia": "2026-12-04",
     "lat": null,
     "lng": null,
     "fuente": "https://www.cofco.org/aplicaciones/guardias/farmacias2026.php",
@@ -500,20 +500,20 @@
     "direccion": "Mª AUXILIADORA, 5",
     "localidad": "Guadalcazar",
     "localidades_atendidas": [
-      "GUADALCAZAR"
+      "LA VICTORIA"
     ],
     "sector": "",
     "provincia": "Córdoba",
     "telefono": "957342026",
     "guardia": false,
     "guardia_franjas": [
-      "FARMACIA DE GUARDIA HASTA LAS 22:00 HORAS"
+      "FARMACIA DE GUARDIA TODA LA NOCHE"
     ],
-    "fecha_guardia": "2026-11-24",
+    "fecha_guardia": "2026-12-04",
     "lat": null,
     "lng": null,
     "fuente": "https://www.cofco.org/aplicaciones/guardias/farmacias2026.php",
-    "guardia_franja": "FARMACIA DE GUARDIA HASTA LAS 22:00 HORAS"
+    "guardia_franja": "FARMACIA DE GUARDIA TODA LA NOCHE"
   },
   {
     "id": "cof-cordoba-329",
@@ -679,23 +679,20 @@
     "direccion": "EL SOL, 13",
     "localidad": "La Victoria",
     "localidades_atendidas": [
-      "GUADALCAZAR",
-      "LA VICTORIA",
-      "S.SEBASTIAN BALLLESTEROS"
+      "LA VICTORIA"
     ],
     "sector": "",
     "provincia": "Córdoba",
     "telefono": "957308261",
     "guardia": false,
     "guardia_franjas": [
-      "FARMACIA DE GUARDIA TODA LA NOCHE",
       "FARMACIA DE GUARDIA HASTA LAS 22:00 HORAS"
     ],
-    "fecha_guardia": "2026-11-24",
+    "fecha_guardia": "2026-12-04",
     "lat": 37.6815574,
     "lng": -4.8520374,
     "fuente": "https://www.cofco.org/aplicaciones/guardias/farmacias2026.php",
-    "guardia_franja": "FARMACIA DE GUARDIA TODA LA NOCHE · FARMACIA DE GUARDIA HASTA LAS 22:00 HORAS",
+    "guardia_franja": "FARMACIA DE GUARDIA HASTA LAS 22:00 HORAS",
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://www.openstreetmap.org",
     "nota_ubicacion": null
@@ -1797,14 +1794,13 @@
     "telefono": "957360214",
     "guardia": false,
     "guardia_franjas": [
-      "FARMACIA DE GUARDIA HASTA LAS 22:00 HORAS",
-      "FARMACIA DE GUARDIA TODA LA NOCHE"
+      "FARMACIA DE GUARDIA HASTA LAS 22:00 HORAS"
     ],
-    "fecha_guardia": "2026-11-18",
+    "fecha_guardia": "2026-12-04",
     "lat": 38.076673,
     "lng": -5.0160752,
     "fuente": "https://www.cofco.org/aplicaciones/guardias/farmacias2026.php",
-    "guardia_franja": "FARMACIA DE GUARDIA HASTA LAS 22:00 HORAS · FARMACIA DE GUARDIA TODA LA NOCHE",
+    "guardia_franja": "FARMACIA DE GUARDIA HASTA LAS 22:00 HORAS",
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://www.openstreetmap.org/node/3486199141",
     "nota_ubicacion": "Ubicación contrastada: la dirección y una farmacia de OpenStreetMap coinciden a 2 m."
@@ -3246,7 +3242,7 @@
       "FARMACIA DE GUARDIA HASTA LAS 22:00 HORAS",
       "FARMACIA DE GUARDIA TODA LA NOCHE"
     ],
-    "fecha_guardia": "2026-11-28",
+    "fecha_guardia": "2026-12-04",
     "lat": null,
     "lng": null,
     "fuente": "https://www.cofco.org/aplicaciones/guardias/farmacias2026.php",
@@ -3267,7 +3263,7 @@
     "guardia_franjas": [
       "FARMACIA DE GUARDIA TODA LA NOCHE"
     ],
-    "fecha_guardia": "2026-12-03",
+    "fecha_guardia": "2026-12-04",
     "lat": null,
     "lng": null,
     "fuente": "https://www.cofco.org/aplicaciones/guardias/farmacias2026.php",
@@ -3286,13 +3282,14 @@
     "telefono": "957670793",
     "guardia": false,
     "guardia_franjas": [
-      "FARMACIA DE GUARDIA HASTA LAS 22:00 HORAS"
+      "FARMACIA DE GUARDIA HASTA LAS 22:00 HORAS",
+      "FARMACIA DE GUARDIA TODA LA NOCHE"
     ],
-    "fecha_guardia": "2026-12-01",
+    "fecha_guardia": "2026-12-04",
     "lat": null,
     "lng": null,
     "fuente": "https://www.cofco.org/aplicaciones/guardias/farmacias2026.php",
-    "guardia_franja": "FARMACIA DE GUARDIA HASTA LAS 22:00 HORAS"
+    "guardia_franja": "FARMACIA DE GUARDIA HASTA LAS 22:00 HORAS · FARMACIA DE GUARDIA TODA LA NOCHE"
   },
   {
     "id": "cof-cordoba-394",
@@ -3507,7 +3504,7 @@
       "FARMACIA DE GUARDIA HASTA LAS 22:00 HORAS",
       "FARMACIA DE GUARDIA TODA LA NOCHE"
     ],
-    "fecha_guardia": "2026-12-03",
+    "fecha_guardia": "2026-12-04",
     "lat": null,
     "lng": null,
     "fuente": "https://www.cofco.org/aplicaciones/guardias/farmacias2026.php",
@@ -3573,7 +3570,7 @@
       "FARMACIA DE GUARDIA HASTA LAS 22:00 HORAS",
       "FARMACIA DE GUARDIA TODA LA NOCHE"
     ],
-    "fecha_guardia": "2026-12-03",
+    "fecha_guardia": "2026-12-04",
     "lat": null,
     "lng": null,
     "fuente": "https://www.cofco.org/aplicaciones/guardias/farmacias2026.php",
@@ -3840,7 +3837,7 @@
       "FARMACIA DE GUARDIA HASTA LAS 22:00 HORAS",
       "FARMACIA DE GUARDIA TODA LA NOCHE"
     ],
-    "fecha_guardia": "2026-11-26",
+    "fecha_guardia": "2026-12-04",
     "lat": null,
     "lng": null,
     "fuente": "https://www.cofco.org/aplicaciones/guardias/farmacias2026.php",
@@ -3927,7 +3924,7 @@
       "FARMACIA DE GUARDIA HASTA LAS 22:00 HORAS",
       "FARMACIA DE GUARDIA TODA LA NOCHE"
     ],
-    "fecha_guardia": "2026-11-24",
+    "fecha_guardia": "2026-12-04",
     "lat": null,
     "lng": null,
     "fuente": "https://www.cofco.org/aplicaciones/guardias/farmacias2026.php",
@@ -4167,7 +4164,7 @@
       "FARMACIA DE GUARDIA HASTA LAS 22:00 HORAS",
       "FARMACIA DE GUARDIA TODA LA NOCHE"
     ],
-    "fecha_guardia": "2026-11-24",
+    "fecha_guardia": "2026-12-04",
     "lat": null,
     "lng": null,
     "fuente": "https://www.cofco.org/aplicaciones/guardias/farmacias2026.php",
@@ -4275,14 +4272,13 @@
     "telefono": "957360036",
     "guardia": false,
     "guardia_franjas": [
-      "FARMACIA DE GUARDIA HASTA LAS 22:00 HORAS",
       "FARMACIA DE GUARDIA TODA LA NOCHE"
     ],
-    "fecha_guardia": "2026-11-24",
+    "fecha_guardia": "2026-12-04",
     "lat": 38.0755477,
     "lng": -5.0149782,
     "fuente": "https://www.cofco.org/aplicaciones/guardias/farmacias2026.php",
-    "guardia_franja": "FARMACIA DE GUARDIA HASTA LAS 22:00 HORAS · FARMACIA DE GUARDIA TODA LA NOCHE",
+    "guardia_franja": "FARMACIA DE GUARDIA TODA LA NOCHE",
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://www.openstreetmap.org/node/3484474554",
     "nota_ubicacion": "Ubicación contrastada: la dirección y una farmacia de OpenStreetMap coinciden a 2 m."
@@ -5148,7 +5144,7 @@
       "FARMACIA DE GUARDIA HASTA LAS 22:00 HORAS",
       "FARMACIA DE GUARDIA TODA LA NOCHE"
     ],
-    "fecha_guardia": "2026-12-03",
+    "fecha_guardia": "2026-12-04",
     "lat": null,
     "lng": null,
     "fuente": "https://www.cofco.org/aplicaciones/guardias/farmacias2026.php",
