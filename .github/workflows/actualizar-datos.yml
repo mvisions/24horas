@@ -40,6 +40,9 @@ jobs:
           node-version: 22
           cache: npm
 
+      - name: Instalar dependencias web
+        run: npm ci
+
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -108,10 +111,6 @@ jobs:
             git push
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
-
-      - name: Instalar dependencias web
-        if: steps.commit.outputs.changed == 'true'
-        run: npm ci
 
       - name: Construir web para GitHub Pages
         if: steps.commit.outputs.changed == 'true'
