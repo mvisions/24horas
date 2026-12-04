@@ -123,39 +123,39 @@
       "Cabanillas Del Campo"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-04",
+    "fecha_guardia": "2026-12-05",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-04T00:00:00",
-        "fin": "2026-12-04T09:15:00",
-        "inicio_original": "2026-12-03T21:15:00",
-        "fin_original": "2026-12-04T09:15:00"
-      },
-      {
-        "inicio": "2026-12-04T09:15:00",
-        "fin": "2026-12-04T21:15:00",
-        "inicio_original": "2026-12-04T09:15:00",
-        "fin_original": "2026-12-04T21:15:00"
-      },
-      {
-        "inicio": "2026-12-04T21:15:00",
-        "fin": "2026-12-05T00:00:00",
+        "inicio": "2026-12-05T00:00:00",
+        "fin": "2026-12-05T09:15:00",
         "inicio_original": "2026-12-04T21:15:00",
         "fin_original": "2026-12-05T09:15:00"
+      },
+      {
+        "inicio": "2026-12-05T09:15:00",
+        "fin": "2026-12-05T21:15:00",
+        "inicio_original": "2026-12-05T09:15:00",
+        "fin_original": "2026-12-05T21:15:00"
+      },
+      {
+        "inicio": "2026-12-05T21:15:00",
+        "fin": "2026-12-06T00:00:00",
+        "inicio_original": "2026-12-05T21:15:00",
+        "fin_original": "2026-12-06T09:15:00"
       }
     ],
     "guardia_franjas": [
-      "03/12/2026 21:15–04/12/2026 09:15",
-      "04/12/2026 09:15–04/12/2026 21:15",
-      "04/12/2026 21:15–05/12/2026 09:15"
+      "04/12/2026 21:15–05/12/2026 09:15",
+      "05/12/2026 09:15–05/12/2026 21:15",
+      "05/12/2026 21:15–06/12/2026 09:15"
     ],
     "lat": 40.6263924,
     "lng": -3.2368471,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "03/12/2026 21:15–04/12/2026 09:15 · 04/12/2026 09:15–04/12/2026 21:15 · 04/12/2026 21:15–05/12/2026 09:15"
+    "guardia_franja": "04/12/2026 21:15–05/12/2026 09:15 · 05/12/2026 09:15–05/12/2026 21:15 · 05/12/2026 21:15–06/12/2026 09:15"
   },
   {
     "id": "cof-guadalajara-GU-1037-F",
@@ -243,13 +243,13 @@
       "Fuentenovilla"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-04",
+    "fecha_guardia": "2026-12-05",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-04T10:00:00",
-        "fin": "2026-12-05T00:00:00",
+        "inicio": "2026-12-05T00:00:00",
+        "fin": "2026-12-05T10:00:00",
         "inicio_original": "2026-12-04T10:00:00",
         "fin_original": "2026-12-05T10:00:00"
       }
@@ -351,25 +351,25 @@
       "Guadalajara"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-01",
+    "fecha_guardia": "2026-12-05",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-01T09:15:00",
-        "fin": "2026-12-01T21:15:00",
-        "inicio_original": "2026-12-01T09:15:00",
-        "fin_original": "2026-12-01T21:15:00"
+        "inicio": "2026-12-05T09:15:00",
+        "fin": "2026-12-05T21:15:00",
+        "inicio_original": "2026-12-05T09:15:00",
+        "fin_original": "2026-12-05T21:15:00"
       }
     ],
     "guardia_franjas": [
-      "01/12/2026 09:15–01/12/2026 21:15"
+      "05/12/2026 09:15–05/12/2026 21:15"
     ],
     "lat": 40.6331721,
     "lng": -3.166406,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "01/12/2026 09:15–01/12/2026 21:15"
+    "guardia_franja": "05/12/2026 09:15–05/12/2026 21:15"
   },
   {
     "id": "cof-guadalajara-GU-1013-F",
@@ -675,13 +675,13 @@
       "Yunquera De Henares"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-04",
+    "fecha_guardia": "2026-12-05",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-04T10:00:00",
-        "fin": "2026-12-05T00:00:00",
+        "inicio": "2026-12-05T00:00:00",
+        "fin": "2026-12-05T10:00:00",
         "inicio_original": "2026-12-04T10:00:00",
         "fin_original": "2026-12-05T10:00:00"
       }
@@ -853,32 +853,32 @@
       "Marchamalo"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-04",
+    "fecha_guardia": "2026-12-05",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-04T00:00:00",
-        "fin": "2026-12-04T09:30:00",
-        "inicio_original": "2026-12-03T09:30:00",
-        "fin_original": "2026-12-04T09:30:00"
-      },
-      {
-        "inicio": "2026-12-04T09:30:00",
-        "fin": "2026-12-05T00:00:00",
+        "inicio": "2026-12-05T00:00:00",
+        "fin": "2026-12-05T09:30:00",
         "inicio_original": "2026-12-04T09:30:00",
         "fin_original": "2026-12-05T09:30:00"
+      },
+      {
+        "inicio": "2026-12-05T09:30:00",
+        "fin": "2026-12-06T00:00:00",
+        "inicio_original": "2026-12-05T09:30:00",
+        "fin_original": "2026-12-06T09:30:00"
       }
     ],
     "guardia_franjas": [
-      "03/12/2026 09:30–04/12/2026 09:30",
-      "04/12/2026 09:30–05/12/2026 09:30"
+      "04/12/2026 09:30–05/12/2026 09:30",
+      "05/12/2026 09:30–06/12/2026 09:30"
     ],
     "lat": 40.6635213,
     "lng": -3.2000687,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "03/12/2026 09:30–04/12/2026 09:30 · 04/12/2026 09:30–05/12/2026 09:30"
+    "guardia_franja": "04/12/2026 09:30–05/12/2026 09:30 · 05/12/2026 09:30–06/12/2026 09:30"
   },
   {
     "id": "cof-guadalajara-GU-1109-F",
@@ -896,32 +896,32 @@
       "Molina De Aragón"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-04",
+    "fecha_guardia": "2026-12-05",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-04T00:00:00",
-        "fin": "2026-12-04T10:00:00",
-        "inicio_original": "2026-12-03T10:00:00",
-        "fin_original": "2026-12-04T10:00:00"
-      },
-      {
-        "inicio": "2026-12-04T10:00:00",
-        "fin": "2026-12-05T00:00:00",
+        "inicio": "2026-12-05T00:00:00",
+        "fin": "2026-12-05T10:00:00",
         "inicio_original": "2026-12-04T10:00:00",
         "fin_original": "2026-12-05T10:00:00"
+      },
+      {
+        "inicio": "2026-12-05T10:00:00",
+        "fin": "2026-12-06T00:00:00",
+        "inicio_original": "2026-12-05T10:00:00",
+        "fin_original": "2026-12-06T10:00:00"
       }
     ],
     "guardia_franjas": [
-      "03/12/2026 10:00–04/12/2026 10:00",
-      "04/12/2026 10:00–05/12/2026 10:00"
+      "04/12/2026 10:00–05/12/2026 10:00",
+      "05/12/2026 10:00–06/12/2026 10:00"
     ],
     "lat": 40.8434172,
     "lng": -1.8854796,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "03/12/2026 10:00–04/12/2026 10:00 · 04/12/2026 10:00–05/12/2026 10:00"
+    "guardia_franja": "04/12/2026 10:00–05/12/2026 10:00 · 05/12/2026 10:00–06/12/2026 10:00"
   },
   {
     "id": "cof-guadalajara-GU-1028-F",
@@ -975,25 +975,32 @@
       "Saelices De La Sal"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-04",
+    "fecha_guardia": "2026-12-05",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-04T10:00:00",
-        "fin": "2026-12-05T00:00:00",
+        "inicio": "2026-12-05T00:00:00",
+        "fin": "2026-12-05T10:00:00",
         "inicio_original": "2026-12-04T10:00:00",
         "fin_original": "2026-12-05T10:00:00"
+      },
+      {
+        "inicio": "2026-12-05T10:00:00",
+        "fin": "2026-12-06T00:00:00",
+        "inicio_original": "2026-12-05T10:00:00",
+        "fin_original": "2026-12-06T10:00:00"
       }
     ],
     "guardia_franjas": [
-      "04/12/2026 10:00–05/12/2026 10:00"
+      "04/12/2026 10:00–05/12/2026 10:00",
+      "05/12/2026 10:00–06/12/2026 10:00"
     ],
     "lat": 40.906102,
     "lng": -2.324595,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "04/12/2026 10:00–05/12/2026 10:00"
+    "guardia_franja": "04/12/2026 10:00–05/12/2026 10:00 · 05/12/2026 10:00–06/12/2026 10:00"
   },
   {
     "id": "cof-guadalajara-GU-1117-F",
@@ -1081,13 +1088,13 @@
       "Valdeluz"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-04",
+    "fecha_guardia": "2026-12-05",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-04T10:00:00",
-        "fin": "2026-12-05T00:00:00",
+        "inicio": "2026-12-05T00:00:00",
+        "fin": "2026-12-05T10:00:00",
         "inicio_original": "2026-12-04T10:00:00",
         "fin_original": "2026-12-05T10:00:00"
       }
@@ -1189,25 +1196,32 @@
       "Atienza"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-04",
+    "fecha_guardia": "2026-12-05",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-04T10:00:00",
-        "fin": "2026-12-05T00:00:00",
+        "inicio": "2026-12-05T00:00:00",
+        "fin": "2026-12-05T10:00:00",
         "inicio_original": "2026-12-04T10:00:00",
         "fin_original": "2026-12-05T10:00:00"
+      },
+      {
+        "inicio": "2026-12-05T10:00:00",
+        "fin": "2026-12-06T00:00:00",
+        "inicio_original": "2026-12-05T10:00:00",
+        "fin_original": "2026-12-06T10:00:00"
       }
     ],
     "guardia_franjas": [
-      "04/12/2026 10:00–05/12/2026 10:00"
+      "04/12/2026 10:00–05/12/2026 10:00",
+      "05/12/2026 10:00–06/12/2026 10:00"
     ],
     "lat": 41.19991,
     "lng": -2.87105,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "04/12/2026 10:00–05/12/2026 10:00"
+    "guardia_franja": "04/12/2026 10:00–05/12/2026 10:00 · 05/12/2026 10:00–06/12/2026 10:00"
   },
   {
     "id": "cof-guadalajara-GU-0150-F",
@@ -1297,25 +1311,32 @@
       "Cifuentes"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-04",
+    "fecha_guardia": "2026-12-05",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-04T10:00:00",
-        "fin": "2026-12-05T00:00:00",
+        "inicio": "2026-12-05T00:00:00",
+        "fin": "2026-12-05T10:00:00",
         "inicio_original": "2026-12-04T10:00:00",
         "fin_original": "2026-12-05T10:00:00"
+      },
+      {
+        "inicio": "2026-12-05T10:00:00",
+        "fin": "2026-12-06T00:00:00",
+        "inicio_original": "2026-12-05T10:00:00",
+        "fin_original": "2026-12-06T10:00:00"
       }
     ],
     "guardia_franjas": [
-      "04/12/2026 10:00–05/12/2026 10:00"
+      "04/12/2026 10:00–05/12/2026 10:00",
+      "05/12/2026 10:00–06/12/2026 10:00"
     ],
     "lat": 40.785274,
     "lng": -2.622358,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "04/12/2026 10:00–05/12/2026 10:00"
+    "guardia_franja": "04/12/2026 10:00–05/12/2026 10:00 · 05/12/2026 10:00–06/12/2026 10:00"
   },
   {
     "id": "cof-guadalajara-GU-1004-F",
@@ -1439,25 +1460,25 @@
       "Horche"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-11-28",
+    "fecha_guardia": "2026-12-05",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-11-28T00:00:00",
-        "fin": "2026-11-28T10:00:00",
-        "inicio_original": "2026-11-27T10:00:00",
-        "fin_original": "2026-11-28T10:00:00"
+        "inicio": "2026-12-05T10:00:00",
+        "fin": "2026-12-06T00:00:00",
+        "inicio_original": "2026-12-05T10:00:00",
+        "fin_original": "2026-12-06T10:00:00"
       }
     ],
     "guardia_franjas": [
-      "27/11/2026 10:00–28/11/2026 10:00"
+      "05/12/2026 10:00–06/12/2026 10:00"
     ],
     "lat": 40.566393,
     "lng": -3.064263,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "27/11/2026 10:00–28/11/2026 10:00"
+    "guardia_franja": "05/12/2026 10:00–06/12/2026 10:00"
   },
   {
     "id": "cof-guadalajara-GU-1027-F",
@@ -1581,25 +1602,25 @@
       "Urb. Los Arenales (El Casar)"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-04",
+    "fecha_guardia": "2026-12-05",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-04T00:00:00",
-        "fin": "2026-12-04T09:00:00",
-        "inicio_original": "2026-12-03T21:00:00",
-        "fin_original": "2026-12-04T09:00:00"
+        "inicio": "2026-12-05T09:00:00",
+        "fin": "2026-12-05T21:00:00",
+        "inicio_original": "2026-12-05T09:00:00",
+        "fin_original": "2026-12-05T21:00:00"
       }
     ],
     "guardia_franjas": [
-      "03/12/2026 21:00–04/12/2026 09:00"
+      "05/12/2026 09:00–05/12/2026 21:00"
     ],
     "lat": 40.6929334,
     "lng": -3.4580269,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "03/12/2026 21:00–04/12/2026 09:00"
+    "guardia_franja": "05/12/2026 09:00–05/12/2026 21:00"
   },
   {
     "id": "cof-guadalajara-GU-1084-F",
@@ -1903,32 +1924,32 @@
       "Sigüenza"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-04",
+    "fecha_guardia": "2026-12-05",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-04T00:00:00",
-        "fin": "2026-12-04T10:00:00",
-        "inicio_original": "2026-12-03T10:00:00",
-        "fin_original": "2026-12-04T10:00:00"
-      },
-      {
-        "inicio": "2026-12-04T10:00:00",
-        "fin": "2026-12-05T00:00:00",
+        "inicio": "2026-12-05T00:00:00",
+        "fin": "2026-12-05T10:00:00",
         "inicio_original": "2026-12-04T10:00:00",
         "fin_original": "2026-12-05T10:00:00"
+      },
+      {
+        "inicio": "2026-12-05T10:00:00",
+        "fin": "2026-12-06T00:00:00",
+        "inicio_original": "2026-12-05T10:00:00",
+        "fin_original": "2026-12-06T10:00:00"
       }
     ],
     "guardia_franjas": [
-      "03/12/2026 10:00–04/12/2026 10:00",
-      "04/12/2026 10:00–05/12/2026 10:00"
+      "04/12/2026 10:00–05/12/2026 10:00",
+      "05/12/2026 10:00–06/12/2026 10:00"
     ],
     "lat": 41.0688165,
     "lng": -2.6443095,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "03/12/2026 10:00–04/12/2026 10:00 · 04/12/2026 10:00–05/12/2026 10:00"
+    "guardia_franja": "04/12/2026 10:00–05/12/2026 10:00 · 05/12/2026 10:00–06/12/2026 10:00"
   },
   {
     "id": "cof-guadalajara-GU-0165-F",
@@ -2052,25 +2073,25 @@
       "Cogolludo"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-11-30",
+    "fecha_guardia": "2026-12-05",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-11-30T00:00:00",
-        "fin": "2026-11-30T10:00:00",
-        "inicio_original": "2026-11-29T10:00:00",
-        "fin_original": "2026-11-30T10:00:00"
+        "inicio": "2026-12-05T10:00:00",
+        "fin": "2026-12-06T00:00:00",
+        "inicio_original": "2026-12-05T10:00:00",
+        "fin_original": "2026-12-06T10:00:00"
       }
     ],
     "guardia_franjas": [
-      "29/11/2026 10:00–30/11/2026 10:00"
+      "05/12/2026 10:00–06/12/2026 10:00"
     ],
     "lat": 40.945581,
     "lng": -3.0910842,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "29/11/2026 10:00–30/11/2026 10:00"
+    "guardia_franja": "05/12/2026 10:00–06/12/2026 10:00"
   },
   {
     "id": "cof-guadalajara-GU-2081-F",
@@ -2417,25 +2438,25 @@
       "Guadalajara"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-11-07",
+    "fecha_guardia": "2026-12-05",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-11-07T00:00:00",
-        "fin": "2026-11-07T09:15:00",
-        "inicio_original": "2026-11-06T21:15:00",
-        "fin_original": "2026-11-07T09:15:00"
+        "inicio": "2026-12-05T21:15:00",
+        "fin": "2026-12-06T00:00:00",
+        "inicio_original": "2026-12-05T21:15:00",
+        "fin_original": "2026-12-06T09:15:00"
       }
     ],
     "guardia_franjas": [
-      "06/11/2026 21:15–07/11/2026 09:15"
+      "05/12/2026 21:15–06/12/2026 09:15"
     ],
     "lat": 40.6324948,
     "lng": -3.1920928,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "06/11/2026 21:15–07/11/2026 09:15"
+    "guardia_franja": "05/12/2026 21:15–06/12/2026 09:15"
   },
   {
     "id": "cof-guadalajara-GU-1139-F",
@@ -2489,25 +2510,25 @@
       "Mazuecos"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-11-21",
+    "fecha_guardia": "2026-12-05",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-11-21T00:00:00",
-        "fin": "2026-11-21T10:00:00",
-        "inicio_original": "2026-11-20T10:00:00",
-        "fin_original": "2026-11-21T10:00:00"
+        "inicio": "2026-12-05T10:00:00",
+        "fin": "2026-12-06T00:00:00",
+        "inicio_original": "2026-12-05T10:00:00",
+        "fin_original": "2026-12-06T10:00:00"
       }
     ],
     "guardia_franjas": [
-      "20/11/2026 10:00–21/11/2026 10:00"
+      "05/12/2026 10:00–06/12/2026 10:00"
     ],
     "lat": 40.261934,
     "lng": -3.00902,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "20/11/2026 10:00–21/11/2026 10:00"
+    "guardia_franja": "05/12/2026 10:00–06/12/2026 10:00"
   },
   {
     "id": "cof-guadalajara-GU-1092-F",
@@ -2525,25 +2546,25 @@
       "Urb. Caraquiz (Uceda)"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-11-07",
+    "fecha_guardia": "2026-12-05",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-11-07T00:00:00",
-        "fin": "2026-11-07T09:00:00",
-        "inicio_original": "2026-11-06T21:00:00",
-        "fin_original": "2026-11-07T09:00:00"
+        "inicio": "2026-12-05T21:00:00",
+        "fin": "2026-12-06T00:00:00",
+        "inicio_original": "2026-12-05T21:00:00",
+        "fin_original": "2026-12-06T09:00:00"
       }
     ],
     "guardia_franjas": [
-      "06/11/2026 21:00–07/11/2026 09:00"
+      "05/12/2026 21:00–06/12/2026 09:00"
     ],
     "lat": 40.78798865,
     "lng": -3.48977735,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "06/11/2026 21:00–07/11/2026 09:00"
+    "guardia_franja": "05/12/2026 21:00–06/12/2026 09:00"
   },
   {
     "id": "cof-guadalajara-GU-2112-F",
@@ -2777,25 +2798,25 @@
       "Guadalajara"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-11-30",
+    "fecha_guardia": "2026-12-05",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-11-30T09:15:00",
-        "fin": "2026-11-30T21:15:00",
-        "inicio_original": "2026-11-30T09:15:00",
-        "fin_original": "2026-11-30T21:15:00"
+        "inicio": "2026-12-05T09:15:00",
+        "fin": "2026-12-05T21:15:00",
+        "inicio_original": "2026-12-05T09:15:00",
+        "fin_original": "2026-12-05T21:15:00"
       }
     ],
     "guardia_franjas": [
-      "30/11/2026 09:15–30/11/2026 21:15"
+      "05/12/2026 09:15–05/12/2026 21:15"
     ],
     "lat": 40.6281287,
     "lng": -3.1693549,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "30/11/2026 09:15–30/11/2026 21:15"
+    "guardia_franja": "05/12/2026 09:15–05/12/2026 21:15"
   },
   {
     "id": "cof-guadalajara-GU-1017-F",
@@ -3421,13 +3442,13 @@
       "Urb. Montelar (Galápagos)"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-04",
+    "fecha_guardia": "2026-12-05",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-04T21:00:00",
-        "fin": "2026-12-05T00:00:00",
+        "inicio": "2026-12-05T00:00:00",
+        "fin": "2026-12-05T09:00:00",
         "inicio_original": "2026-12-04T21:00:00",
         "fin_original": "2026-12-05T09:00:00"
       }
@@ -3457,32 +3478,25 @@
       "Azuqueca De Henares"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-04",
+    "fecha_guardia": "2026-12-05",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-04T09:00:00",
-        "fin": "2026-12-04T21:00:00",
-        "inicio_original": "2026-12-04T09:00:00",
-        "fin_original": "2026-12-04T21:00:00"
-      },
-      {
-        "inicio": "2026-12-04T21:00:00",
-        "fin": "2026-12-05T00:00:00",
+        "inicio": "2026-12-05T00:00:00",
+        "fin": "2026-12-05T09:00:00",
         "inicio_original": "2026-12-04T21:00:00",
         "fin_original": "2026-12-05T09:00:00"
       }
     ],
     "guardia_franjas": [
-      "04/12/2026 09:00–04/12/2026 21:00",
       "04/12/2026 21:00–05/12/2026 09:00"
     ],
     "lat": 40.5740568,
     "lng": -3.2625107,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "04/12/2026 09:00–04/12/2026 21:00 · 04/12/2026 21:00–05/12/2026 09:00"
+    "guardia_franja": "04/12/2026 21:00–05/12/2026 09:00"
   },
   {
     "id": "cof-guadalajara-GU-1098-F",
@@ -3642,25 +3656,32 @@
       "Peñalver"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-04",
+    "fecha_guardia": "2026-12-05",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-04T10:00:00",
-        "fin": "2026-12-05T00:00:00",
+        "inicio": "2026-12-05T00:00:00",
+        "fin": "2026-12-05T10:00:00",
         "inicio_original": "2026-12-04T10:00:00",
         "fin_original": "2026-12-05T10:00:00"
+      },
+      {
+        "inicio": "2026-12-05T10:00:00",
+        "fin": "2026-12-06T00:00:00",
+        "inicio_original": "2026-12-05T10:00:00",
+        "fin_original": "2026-12-06T10:00:00"
       }
     ],
     "guardia_franjas": [
-      "04/12/2026 10:00–05/12/2026 10:00"
+      "04/12/2026 10:00–05/12/2026 10:00",
+      "05/12/2026 10:00–06/12/2026 10:00"
     ],
     "lat": 40.5804437,
     "lng": -2.888012,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "04/12/2026 10:00–05/12/2026 10:00"
+    "guardia_franja": "04/12/2026 10:00–05/12/2026 10:00 · 05/12/2026 10:00–06/12/2026 10:00"
   },
   {
     "id": "cof-guadalajara-GU-2002-F",
@@ -3678,25 +3699,32 @@
       "Azuqueca De Henares"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-11-29",
+    "fecha_guardia": "2026-12-05",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-11-29T09:00:00",
-        "fin": "2026-11-29T21:00:00",
-        "inicio_original": "2026-11-29T09:00:00",
-        "fin_original": "2026-11-29T21:00:00"
+        "inicio": "2026-12-05T09:00:00",
+        "fin": "2026-12-05T21:00:00",
+        "inicio_original": "2026-12-05T09:00:00",
+        "fin_original": "2026-12-05T21:00:00"
+      },
+      {
+        "inicio": "2026-12-05T21:00:00",
+        "fin": "2026-12-06T00:00:00",
+        "inicio_original": "2026-12-05T21:00:00",
+        "fin_original": "2026-12-06T09:00:00"
       }
     ],
     "guardia_franjas": [
-      "29/11/2026 09:00–29/11/2026 21:00"
+      "05/12/2026 09:00–05/12/2026 21:00",
+      "05/12/2026 21:00–06/12/2026 09:00"
     ],
     "lat": 40.5703151,
     "lng": -3.2645509,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "29/11/2026 09:00–29/11/2026 21:00"
+    "guardia_franja": "05/12/2026 09:00–05/12/2026 21:00 · 05/12/2026 21:00–06/12/2026 09:00"
   },
   {
     "id": "cof-guadalajara-GU-2116-F",
@@ -4036,32 +4064,32 @@
       "Ledanca"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-04",
+    "fecha_guardia": "2026-12-05",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-04T00:00:00",
-        "fin": "2026-12-04T10:00:00",
-        "inicio_original": "2026-12-03T10:00:00",
-        "fin_original": "2026-12-04T10:00:00"
-      },
-      {
-        "inicio": "2026-12-04T10:00:00",
-        "fin": "2026-12-05T00:00:00",
+        "inicio": "2026-12-05T00:00:00",
+        "fin": "2026-12-05T10:00:00",
         "inicio_original": "2026-12-04T10:00:00",
         "fin_original": "2026-12-05T10:00:00"
+      },
+      {
+        "inicio": "2026-12-05T10:00:00",
+        "fin": "2026-12-06T00:00:00",
+        "inicio_original": "2026-12-05T10:00:00",
+        "fin_original": "2026-12-06T10:00:00"
       }
     ],
     "guardia_franjas": [
-      "03/12/2026 10:00–04/12/2026 10:00",
-      "04/12/2026 10:00–05/12/2026 10:00"
+      "04/12/2026 10:00–05/12/2026 10:00",
+      "05/12/2026 10:00–06/12/2026 10:00"
     ],
     "lat": 40.8681361,
     "lng": -2.8440579,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "03/12/2026 10:00–04/12/2026 10:00 · 04/12/2026 10:00–05/12/2026 10:00"
+    "guardia_franja": "04/12/2026 10:00–05/12/2026 10:00 · 05/12/2026 10:00–06/12/2026 10:00"
   },
   {
     "id": "cof-guadalajara-GU-1039-F",
@@ -4906,13 +4934,13 @@
       "Guadalajara"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-04",
+    "fecha_guardia": "2026-12-05",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-04T21:15:00",
-        "fin": "2026-12-05T00:00:00",
+        "inicio": "2026-12-05T00:00:00",
+        "fin": "2026-12-05T09:15:00",
         "inicio_original": "2026-12-04T21:15:00",
         "fin_original": "2026-12-05T09:15:00"
       }

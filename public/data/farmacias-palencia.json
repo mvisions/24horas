@@ -61,27 +61,17 @@
   },
   {
     "id": "cof-palencia-13af108029d828d5",
-    "nombre": "Rafael Becerril Ramos",
-    "direccion": "C/ Colón, nº 20",
+    "nombre": "BECERRIL RAMOS, RAFAEL",
+    "direccion": "C/ COLON, 20",
     "localidad": "Palencia",
     "provincia": "Palencia",
-    "fuente": "https://www.cofpalencia.org/PUBLICO/CALENDARIOS%20DE%20GUARDIA/calendarios%20de%20guardias%2026.pdf",
-    "lat": null,
-    "lng": null,
+    "fuente": "https://www.cofpalencia.org/PUBLICO/FARMACIA/capital.htm",
+    "lat": 42.0074447,
+    "lng": -4.531163,
     "guardia": false,
-    "fecha_guardia": "2026-12-04",
-    "localidades_atendidas": [
-      "Palencia"
-    ],
-    "provincias_atendidas": [
-      "Palencia"
-    ],
-    "guardia_intervalos": [],
-    "guardia_franjas": [
-      "Guardia diurna · Palencia · Horario exacto pendiente; confirmar por teléfono"
-    ],
-    "guardia_franja": "Guardia diurna · Palencia · Horario exacto pendiente; confirmar por teléfono",
-    "telefono": "979706277"
+    "telefono": "979706277",
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.openstreetmap.org"
   },
   {
     "id": "cof-palencia-ca3224e529118bc3",
@@ -100,31 +90,14 @@
   },
   {
     "id": "cof-palencia-802740223c13fb46",
-    "nombre": "Carmen Calvo Garcia",
-    "direccion": "C/Don Pelayo nº18",
+    "nombre": "CALVO GARCIA, CARMEN",
+    "direccion": "C/ DON PELAYO, 18",
     "localidad": "Palencia",
     "provincia": "Palencia",
-    "fuente": "https://www.cofpalencia.org/PUBLICO/CALENDARIOS%20DE%20GUARDIA/calendarios%20de%20guardias%2026.pdf",
+    "fuente": "https://www.cofpalencia.org/PUBLICO/FARMACIA/capital.htm",
     "lat": 42.0184185,
     "lng": -4.533055,
     "guardia": false,
-    "fecha_guardia": "2026-12-04",
-    "localidades_atendidas": [
-      "Palencia"
-    ],
-    "provincias_atendidas": [
-      "Palencia"
-    ],
-    "guardia_intervalos": [
-      {
-        "inicio": "2026-12-04T00:00:00+01:00",
-        "fin": "2026-12-04T10:00:00+01:00"
-      }
-    ],
-    "guardia_franjas": [
-      "Madrugada del día anterior · Palencia · 00:00–10:00"
-    ],
-    "guardia_franja": "Madrugada del día anterior · Palencia · 00:00–10:00",
     "telefono": "979741410",
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://www.openstreetmap.org"
@@ -373,7 +346,7 @@
     "lat": 42.0079184,
     "lng": -4.5260357,
     "guardia": false,
-    "fecha_guardia": "2026-12-04",
+    "fecha_guardia": "2026-12-05",
     "localidades_atendidas": [
       "Palencia"
     ],
@@ -382,14 +355,19 @@
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-04T22:00:00+01:00",
+        "inicio": "2026-12-05T00:00:00+01:00",
         "fin": "2026-12-05T10:00:00+01:00"
+      },
+      {
+        "inicio": "2026-12-05T22:00:00+01:00",
+        "fin": "2026-12-06T10:00:00+01:00"
       }
     ],
     "guardia_franjas": [
+      "Madrugada del día anterior · Palencia · 00:00–10:00",
       "Guardia nocturna · Palencia · 22:00–10:00"
     ],
-    "guardia_franja": "Guardia nocturna · Palencia · 22:00–10:00",
+    "guardia_franja": "Madrugada del día anterior · Palencia · 00:00–10:00 · Guardia nocturna · Palencia · 22:00–10:00",
     "telefono": "979722626",
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://www.openstreetmap.org"
@@ -807,7 +785,7 @@
     "lng": null,
     "guardia": false,
     "telefono": "683364986",
-    "fecha_guardia": "2026-12-04",
+    "fecha_guardia": "2026-12-05",
     "localidades_atendidas": [
       "Aguilar De Campoo"
     ],
@@ -892,7 +870,7 @@
     "lng": -4.4980314,
     "guardia": false,
     "telefono": "979870093",
-    "fecha_guardia": "2026-12-04",
+    "fecha_guardia": "2026-12-05",
     "localidades_atendidas": [
       "Cervera De Pisuerga"
     ],
@@ -980,7 +958,7 @@
     "lng": null,
     "guardia": false,
     "telefono": "979853015",
-    "fecha_guardia": "2026-12-04",
+    "fecha_guardia": "2026-12-05",
     "localidades_atendidas": [
       "Guardo"
     ],
@@ -1004,7 +982,7 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-04",
+    "fecha_guardia": "2026-12-05",
     "localidades_atendidas": [
       "Carrión de los Condes"
     ],
@@ -1013,8 +991,8 @@
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-04T10:00:00+01:00",
-        "fin": "2026-12-04T22:00:00+01:00"
+        "inicio": "2026-12-05T10:00:00+01:00",
+        "fin": "2026-12-05T22:00:00+01:00"
       }
     ],
     "guardia_franjas": [
@@ -1032,7 +1010,7 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-04",
+    "fecha_guardia": "2026-12-05",
     "localidades_atendidas": [
       "Carrión de los Condes",
       "Saldaña"
@@ -1042,16 +1020,16 @@
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-04T22:00:00+01:00",
+        "inicio": "2026-12-05T22:00:00+01:00",
+        "fin": "2026-12-06T10:00:00+01:00"
+      },
+      {
+        "inicio": "2026-12-05T00:00:00+01:00",
         "fin": "2026-12-05T10:00:00+01:00"
       },
       {
-        "inicio": "2026-12-04T00:00:00+01:00",
-        "fin": "2026-12-04T10:00:00+01:00"
-      },
-      {
-        "inicio": "2026-12-04T10:00:00+01:00",
-        "fin": "2026-12-04T22:00:00+01:00"
+        "inicio": "2026-12-05T10:00:00+01:00",
+        "fin": "2026-12-05T22:00:00+01:00"
       }
     ],
     "guardia_franjas": [
@@ -1088,7 +1066,7 @@
   },
   {
     "id": "cof-palencia-810249a959587526",
-    "nombre": "Francisco Garcia-Malvar Gutiérrez",
+    "nombre": "Garcia-Malvar Gutiérrez",
     "direccion": "Avda. de Madrid nº37",
     "localidad": "Palencia",
     "provincia": "Palencia",
@@ -1096,7 +1074,7 @@
     "lat": 41.9918109,
     "lng": -4.5175543,
     "guardia": false,
-    "fecha_guardia": "2026-12-03",
+    "fecha_guardia": "2026-12-05",
     "localidades_atendidas": [
       "Palencia"
     ],
@@ -1183,7 +1161,7 @@
     "lat": 42.0116694,
     "lng": -4.5337901,
     "guardia": false,
-    "fecha_guardia": "2026-12-02",
+    "fecha_guardia": "2026-12-05",
     "localidades_atendidas": [
       "Palencia"
     ],

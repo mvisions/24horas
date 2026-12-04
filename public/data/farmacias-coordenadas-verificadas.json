@@ -284,6 +284,19 @@
     "ajuste_ubicacion_m": 1.1
   },
   {
+    "id": "50-50000055",
+    "provincia": "Zaragoza",
+    "localidad": "Zaragoza",
+    "direccion": "C/ MOLINO DE LAS ARMAS, 54",
+    "lat": 41.6605589,
+    "lng": -0.8649741,
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/1792486873",
+    "nota_ubicacion": "Ubicación contrastada: la dirección y una farmacia de OpenStreetMap coinciden a 1 m.",
+    "osm_id": "osm-1792486873",
+    "ajuste_ubicacion_m": 0.8
+  },
+  {
     "id": "50-50000093",
     "provincia": "Zaragoza",
     "localidad": "Zaragoza",
@@ -336,6 +349,19 @@
     "osm_id": "osm-1792486062"
   },
   {
+    "id": "50-50000158",
+    "provincia": "Zaragoza",
+    "localidad": "Zaragoza",
+    "direccion": "AVD. DE AMERICA, 52",
+    "lat": 41.629954,
+    "lng": -0.8859607,
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/7820096747",
+    "nota_ubicacion": "Ubicación contrastada: la dirección y una farmacia de OpenStreetMap coinciden a 5 m.",
+    "osm_id": "osm-7820096747",
+    "ajuste_ubicacion_m": 4.5
+  },
+  {
     "id": "50-50000173",
     "provincia": "Zaragoza",
     "localidad": "Utebo",
@@ -347,6 +373,19 @@
     "nota_ubicacion": "Ubicación contrastada: la dirección y una farmacia de OpenStreetMap coinciden a 3 m.",
     "osm_id": "osm-1485705625",
     "ajuste_ubicacion_m": 3.4
+  },
+  {
+    "id": "50-50000177",
+    "provincia": "Zaragoza",
+    "localidad": "ZARAGOZA",
+    "direccion": "C/ ALFONSO I, 40",
+    "lat": 41.6559196,
+    "lng": -0.879193,
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/1792487734",
+    "nota_ubicacion": "Ubicación contrastada: la dirección y una farmacia de OpenStreetMap coinciden a 5 m.",
+    "osm_id": "osm-1792487734",
+    "ajuste_ubicacion_m": 5.2
   },
   {
     "id": "50-50000184",
@@ -425,6 +464,19 @@
     "nota_ubicacion": "Ubicación contrastada: una farmacia de OpenStreetMap y una fuente independiente coinciden a 1.0 m.",
     "ajuste_ubicacion_m": 1.0,
     "osm_id": "osm-1792300569"
+  },
+  {
+    "id": "50-50000308",
+    "provincia": "Zaragoza",
+    "localidad": "ZARAGOZA",
+    "direccion": "C/ SAN LUIS DE FRANCIA,17-19",
+    "lat": 41.6415189,
+    "lng": -0.8709992,
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/1792487603",
+    "nota_ubicacion": "Ubicación contrastada: la dirección y una farmacia de OpenStreetMap coinciden a 1 m.",
+    "osm_id": "osm-1792487603",
+    "ajuste_ubicacion_m": 1.1
   },
   {
     "id": "50-50000346",
@@ -762,6 +814,19 @@
     "nota_ubicacion": "Ubicación contrastada: la dirección y una farmacia de OpenStreetMap coinciden a 12 m.",
     "osm_id": "osm-4101929751",
     "ajuste_ubicacion_m": 11.8
+  },
+  {
+    "id": "cof-a-coruna-C-184-F",
+    "provincia": "A Coruña",
+    "localidad": "Cee",
+    "direccion": "Plaza de la Constitución 16",
+    "lat": 42.9549487,
+    "lng": -9.1887495,
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/4101924817",
+    "nota_ubicacion": "Ubicación contrastada: una farmacia de OpenStreetMap y una fuente independiente coinciden a 6.3 m.",
+    "ajuste_ubicacion_m": 6.3,
+    "osm_id": "osm-4101924817"
   },
   {
     "id": "cof-a-coruna-C-233-F",
@@ -1786,6 +1851,19 @@
     "ajuste_ubicacion_m": 6.4
   },
   {
+    "id": "cof-ourense-0602",
+    "provincia": "Ourense",
+    "localidad": "Ourense",
+    "direccion": "RUA VICTORIA KENT. Nº 2",
+    "lat": 42.3477272,
+    "lng": -7.8731659,
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/3297671679",
+    "nota_ubicacion": "Ubicación contrastada: la dirección y una farmacia de OpenStreetMap coinciden a 5 m.",
+    "osm_id": "osm-3297671679",
+    "ajuste_ubicacion_m": 5.2
+  },
+  {
     "id": "cof-ourense-0623",
     "provincia": "Ourense",
     "localidad": "Ourense",
@@ -2345,6 +2423,19 @@
   },
   {
     "id": "cof-tenerife-santa-cruz-de-la-palma-lcda-da-carmen-yelitza-hernandez-perez-2026-12-04",
+    "provincia": "Santa Cruz de Tenerife",
+    "localidad": "SANTA CRUZ DE LA PALMA",
+    "direccion": "C/ O`Daly, 42",
+    "lat": 28.6814462,
+    "lng": -17.76663,
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/583228368",
+    "nota_ubicacion": "Ubicación contrastada: la dirección y una farmacia de OpenStreetMap coinciden a 13 m.",
+    "osm_id": "osm-583228368",
+    "ajuste_ubicacion_m": 13.2
+  },
+  {
+    "id": "cof-tenerife-santa-cruz-de-la-palma-lcda-da-carmen-yelitza-hernandez-perez-2026-12-05",
     "provincia": "Santa Cruz de Tenerife",
     "localidad": "SANTA CRUZ DE LA PALMA",
     "direccion": "C/ O`Daly, 42",
