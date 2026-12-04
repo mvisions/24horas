@@ -9,6 +9,12 @@ prepara las guardias de mañana a las 10:00 UTC y comprueba las de hoy a las
 05:00 y 23:00 UTC. Conserva las cachés entre ejecuciones, sube los JSON nuevos a
 `main` y publica la web cuando hay cambios. GitHub puede retrasar la hora de
 inicio; también se puede lanzar manualmente desde la pestaña **Actions**.
+Las dependencias web se instalan con `npm ci` antes de actualizar las fuentes,
+porque `scripts/daily_update.sh` también compila la web con Vite.
+Si una fuente falla o informa cobertura parcial, se publican los cambios
+disponibles y el trabajo `informar` marca la ejecución como fallida para avisar;
+esto no implica que el despliegue haya fallado. El detalle se consulta en el
+paso **Mostrar registro de actualización** y en los informes de cobertura.
 GitHub Pages sirve archivos estáticos; las funciones de administración
 requieren un servidor PocketBase independiente y no están disponibles en esta web.
 
