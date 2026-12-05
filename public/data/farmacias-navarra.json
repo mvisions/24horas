@@ -36,7 +36,7 @@
     "provincia": "Navarra",
     "telefono": "948245030",
     "guardia": false,
-    "fecha_guardia": "2026-12-05",
+    "fecha_guardia": "2026-12-06",
     "fuente": "https://datosabiertos.navarra.es/es/dataset/farmacias-de-guardia",
     "fuente_licencia": "https://creativecommons.org/licenses/by/4.0/",
     "localidades_atendidas": [
@@ -75,7 +75,7 @@
     "provincia": "Navarra",
     "telefono": "948198191",
     "guardia": false,
-    "fecha_guardia": "2026-12-05",
+    "fecha_guardia": "2026-12-06",
     "fuente": "https://datosabiertos.navarra.es/es/dataset/farmacias-de-guardia",
     "fuente_licencia": "https://creativecommons.org/licenses/by/4.0/",
     "localidades_atendidas": [
@@ -84,20 +84,15 @@
     "lat": null,
     "lng": null,
     "guardia_franjas": [
-      "Fuente: desde 10, hasta 21; horario y cambio de fecha pendientes de confirmar.",
       "Fuente: desde 21, hasta 10; horario y cambio de fecha pendientes de confirmar."
     ],
     "horarios_fuente": [
-      {
-        "desde": "10",
-        "hasta": "21"
-      },
       {
         "desde": "21",
         "hasta": "10"
       }
     ],
-    "guardia_franja": "Fuente: desde 10, hasta 21; horario y cambio de fecha pendientes de confirmar. · Fuente: desde 21, hasta 10; horario y cambio de fecha pendientes de confirmar."
+    "guardia_franja": "Fuente: desde 21, hasta 10; horario y cambio de fecha pendientes de confirmar."
   },
   {
     "id": "navarra-f00060",
@@ -108,7 +103,7 @@
     "provincia": "Navarra",
     "telefono": "948546920",
     "guardia": false,
-    "fecha_guardia": "2026-11-19",
+    "fecha_guardia": "2026-12-06",
     "fuente": "https://datosabiertos.navarra.es/es/dataset/farmacias-de-guardia",
     "fuente_licencia": "https://creativecommons.org/licenses/by/4.0/",
     "localidades_atendidas": [
@@ -596,7 +591,7 @@
     "provincia": "Navarra",
     "telefono": "948820430",
     "guardia": false,
-    "fecha_guardia": "2026-11-05",
+    "fecha_guardia": "2026-12-06",
     "fuente": "https://datosabiertos.navarra.es/es/dataset/farmacias-de-guardia",
     "fuente_licencia": "https://creativecommons.org/licenses/by/4.0/",
     "localidades_atendidas": [
@@ -605,15 +600,20 @@
     "lat": 42.061738,
     "lng": -1.6070619,
     "guardia_franjas": [
+      "Fuente: desde 9, hasta 21; horario y cambio de fecha pendientes de confirmar.",
       "Fuente: desde 21, hasta 9; horario y cambio de fecha pendientes de confirmar."
     ],
     "horarios_fuente": [
+      {
+        "desde": "9",
+        "hasta": "21"
+      },
       {
         "desde": "21",
         "hasta": "9"
       }
     ],
-    "guardia_franja": "Fuente: desde 21, hasta 9; horario y cambio de fecha pendientes de confirmar.",
+    "guardia_franja": "Fuente: desde 9, hasta 21; horario y cambio de fecha pendientes de confirmar. · Fuente: desde 21, hasta 9; horario y cambio de fecha pendientes de confirmar.",
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://www.openstreetmap.org/node/13346843360",
     "nota_ubicacion": "Ubicación contrastada: la dirección y una farmacia de OpenStreetMap coinciden a 11 m.",
@@ -1999,5 +1999,38 @@
       }
     ],
     "guardia_franja": "Fuente: desde 10, hasta 21; horario y cambio de fecha pendientes de confirmar."
+  },
+  {
+    "id": "navarra-f00628",
+    "cofm_id": null,
+    "nombre": "Baile Jimenez, Ferran",
+    "direccion": "Avda Pamplona, 25 . Echavacoiz Norte. Frente Barañáin",
+    "localidad": "Pamplona / Iruña",
+    "provincia": "Navarra",
+    "telefono": "948180643",
+    "guardia": false,
+    "fecha_guardia": "2026-12-06",
+    "fuente": "https://datosabiertos.navarra.es/es/dataset/farmacias-de-guardia",
+    "fuente_licencia": "https://creativecommons.org/licenses/by/4.0/",
+    "localidades_atendidas": [
+      "Pamplona / Iruña"
+    ],
+    "lat": 42.8035152,
+    "lng": -1.6773491,
+    "guardia_franjas": [
+      "Fuente: desde 10, hasta 21; horario y cambio de fecha pendientes de confirmar."
+    ],
+    "horarios_fuente": [
+      {
+        "desde": "10",
+        "hasta": "21"
+      }
+    ],
+    "guardia_franja": "Fuente: desde 10, hasta 21; horario y cambio de fecha pendientes de confirmar.",
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/9363858560",
+    "nota_ubicacion": "Ubicación contrastada: la dirección y una farmacia de OpenStreetMap coinciden a 7 m.",
+    "osm_id": "osm-9363858560",
+    "ajuste_ubicacion_m": 7.2
   }
 ]

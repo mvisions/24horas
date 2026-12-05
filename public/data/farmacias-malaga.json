@@ -3372,14 +3372,15 @@
   {
     "id": "29-29010090",
     "cofm_id": "29010090",
-    "direccion": "AV. ESTRELLA DEL MAR NUM. 18",
-    "localidad": "C.C. NUEVA TORREQUEBRADA LOCAL 1 - Benalmadena - Costa",
+    "direccion": "AV. ESTRELLA DEL MAR NUM. 18 - C.C. NUEVA TORREQUEBRADA LOCAL 1 - Benalmadena",
+    "localidad": "Costa",
+    "sector": "",
     "zona": "Benalmadena",
     "provincia": "Málaga",
     "guardia": false,
+    "fuente": "https://farmaciasguardia.farmaceuticos.com/web_guardias",
     "lat": null,
-    "lng": null,
-    "sector": ""
+    "lng": null
   },
   {
     "id": "29-29000053",
@@ -3694,14 +3695,15 @@
     "cofm_id": "29000587",
     "direccion": "PLAZA DEL PORTICHUELO, 4",
     "localidad": "Antequera",
+    "sector": "",
     "zona": "Antequera",
     "provincia": "Málaga",
     "guardia": false,
+    "fuente": "https://farmaciasguardia.farmaceuticos.com/web_guardias",
     "lat": 37.013904,
     "lng": -4.5598867,
     "precision_ubicacion": "aproximada",
-    "fuente_coordenadas": "https://www.openstreetmap.org",
-    "sector": ""
+    "fuente_coordenadas": "https://www.openstreetmap.org"
   },
   {
     "id": "29-29010116",
@@ -3883,12 +3885,13 @@
     "cofm_id": "29000112",
     "direccion": "JUAN MARTINEZ MONTAÑEZ, 6-8 LOCAL N  5",
     "localidad": "Málaga",
+    "sector": "SECTOR CARRETERA DE CADIZ",
     "zona": "Málaga capital",
     "provincia": "Málaga",
     "guardia": false,
+    "fuente": "https://farmaciasguardia.farmaceuticos.com/web_guardias",
     "lat": null,
-    "lng": null,
-    "sector": "SECTOR CARRETERA DE CADIZ"
+    "lng": null
   },
   {
     "id": "29-29010067",

@@ -296,7 +296,7 @@
     "telefono": "921143093",
     "fuente": "https://cofsegovia.com/wp-content/uploads/2026/01/GUARDIAS-CUELLAR_2026.pdf",
     "guardia": false,
-    "fecha_guardia": "2026-12-05",
+    "fecha_guardia": "2026-12-06",
     "localidades_atendidas": [
       "Cuéllar"
     ],
@@ -337,7 +337,7 @@
     "telefono": "921470017",
     "fuente": "https://cofsegovia.com/wp-content/uploads/2026/11/SERVICIOS-DE-URGENCIA-RURALES-2026.pdf",
     "guardia": false,
-    "fecha_guardia": "2026-12-05",
+    "fecha_guardia": "2026-12-06",
     "localidades_atendidas": [
       "La Granja"
     ],
@@ -347,8 +347,8 @@
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-05T10:00:00+01:00",
-        "fin": "2026-12-05T22:00:00+01:00"
+        "inicio": "2026-12-06T10:00:00+01:00",
+        "fin": "2026-12-06T22:00:00+01:00"
       }
     ],
     "lat": null,
@@ -502,7 +502,7 @@
     "telefono": "921198173",
     "fuente": "https://cofsegovia.com/wp-content/uploads/2026/11/SERVICIOS-DE-URGENCIA-RURALES-2026.pdf",
     "guardia": false,
-    "fecha_guardia": "2026-12-05",
+    "fecha_guardia": "2026-12-06",
     "localidades_atendidas": [
       "Villacastín"
     ],
@@ -512,8 +512,8 @@
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-05T10:00:00+01:00",
-        "fin": "2026-12-05T20:00:00+01:00"
+        "inicio": "2026-12-06T10:00:00+01:00",
+        "fin": "2026-12-06T20:00:00+01:00"
       }
     ],
     "lat": null,
@@ -667,18 +667,23 @@
     "telefono": "921435749",
     "fuente": "https://cofsegovia.com/wp-content/uploads/2026/09/CALENDARIO-GUARDIAS-SEGOVIA-CAPITAL-2026.pdf",
     "guardia": false,
-    "fecha_guardia": "2026-12-05",
+    "fecha_guardia": "2026-12-06",
     "localidades_atendidas": [
       "Segovia"
     ],
-    "guardia_franja": "Guardia COF Segovia · diurna 05/12 10:15–05/12 22:00",
+    "guardia_franja": "Guardia COF Segovia · diurna 06/12 10:15–06/12 22:00 · Guardia COF Segovia · nocturna 06/12 22:00–07/12 10:15",
     "guardia_franjas": [
-      "Guardia COF Segovia · diurna 05/12 10:15–05/12 22:00"
+      "Guardia COF Segovia · diurna 06/12 10:15–06/12 22:00",
+      "Guardia COF Segovia · nocturna 06/12 22:00–07/12 10:15"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-05T10:15:00+01:00",
-        "fin": "2026-12-05T22:00:00+01:00"
+        "inicio": "2026-12-06T10:15:00+01:00",
+        "fin": "2026-12-06T22:00:00+01:00"
+      },
+      {
+        "inicio": "2026-12-06T22:00:00+01:00",
+        "fin": "2026-12-07T10:15:00+01:00"
       }
     ],
     "lat": null,
@@ -748,7 +753,7 @@
     "telefono": "921586677",
     "fuente": "https://cofsegovia.com/wp-content/uploads/2026/11/SERVICIOS-DE-URGENCIA-RURALES-2026.pdf",
     "guardia": false,
-    "fecha_guardia": "2026-12-05",
+    "fecha_guardia": "2026-12-06",
     "localidades_atendidas": [
       "Coca"
     ],
@@ -758,8 +763,8 @@
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-05T10:00:00+01:00",
-        "fin": "2026-12-05T20:00:00+01:00"
+        "inicio": "2026-12-06T10:00:00+01:00",
+        "fin": "2026-12-06T20:00:00+01:00"
       }
     ],
     "lat": null,
@@ -881,7 +886,7 @@
     "telefono": "921181171",
     "fuente": "https://cofsegovia.com/wp-content/uploads/2026/01/Guardias-EL-ESPINAR_2026.pdf",
     "guardia": false,
-    "fecha_guardia": "2026-12-05",
+    "fecha_guardia": "2026-12-06",
     "localidades_atendidas": [
       "El Espinar"
     ],
@@ -1069,7 +1074,7 @@
     "telefono": "921169250",
     "fuente": "https://cofsegovia.com/wp-content/uploads/2026/11/SERVICIOS-DE-URGENCIA-RURALES-2026.pdf",
     "guardia": false,
-    "fecha_guardia": "2026-12-05",
+    "fecha_guardia": "2026-12-06",
     "localidades_atendidas": [
       "Lastras De Cuéllar"
     ],
@@ -1079,8 +1084,8 @@
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-05T10:00:00+01:00",
-        "fin": "2026-12-05T20:00:00+01:00"
+        "inicio": "2026-12-06T10:00:00+01:00",
+        "fin": "2026-12-06T20:00:00+01:00"
       }
     ],
     "lat": null,
@@ -1124,7 +1129,7 @@
     "telefono": "921434858",
     "fuente": "https://cofsegovia.com/wp-content/uploads/2026/09/CALENDARIO-GUARDIAS-SEGOVIA-CAPITAL-2026.pdf",
     "guardia": false,
-    "fecha_guardia": "2026-12-05",
+    "fecha_guardia": "2026-12-06",
     "localidades_atendidas": [
       "Segovia"
     ],

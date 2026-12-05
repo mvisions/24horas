@@ -143,7 +143,7 @@
     "lat": 37.2549,
     "lng": -6.95431,
     "guardia": false,
-    "fecha_guardia": "2026-12-05",
+    "fecha_guardia": "2026-12-06",
     "guardia_franjas": [
       "DIURNO ( 9:30 A 22:00 HORAS)"
     ],
@@ -165,7 +165,7 @@
     "lat": 37.2553,
     "lng": -6.93116,
     "guardia": false,
-    "fecha_guardia": "2026-12-05",
+    "fecha_guardia": "2026-12-06",
     "guardia_franjas": [
       "DIURNO ( 9:30 A 22:00 HORAS)"
     ],
@@ -187,7 +187,7 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-05",
+    "fecha_guardia": "2026-12-06",
     "guardia_franjas": [
       "DIURNO ( 9:30 A 22:00 HORAS)"
     ],
@@ -207,7 +207,7 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-05",
+    "fecha_guardia": "2026-12-06",
     "guardia_franjas": [
       "Farmacia 24 horas"
     ],
@@ -227,7 +227,7 @@
     "lat": 37.2687,
     "lng": -6.93343,
     "guardia": false,
-    "fecha_guardia": "2026-12-05",
+    "fecha_guardia": "2026-12-06",
     "guardia_franjas": [
       "Farmacia 24 horas"
     ],
@@ -4001,7 +4001,7 @@
     "lat": 37.2564,
     "lng": -7.20132,
     "guardia": false,
-    "fecha_guardia": "2026-12-05",
+    "fecha_guardia": "2026-12-06",
     "guardia_franjas": [
       "DIURNO ( 9:30 A 22:00 HORAS)"
     ],
@@ -4023,7 +4023,7 @@
     "lat": 37.2545,
     "lng": -7.19713,
     "guardia": false,
-    "fecha_guardia": "2026-12-05",
+    "fecha_guardia": "2026-12-06",
     "guardia_franjas": [
       "Farmacia 24 horas"
     ],
@@ -8083,6 +8083,28 @@
       "Guardia según calendario municipal; consultar horario del cartel y confirmar por teléfono · *GUARDIAS LOCALIZADAS (NO PRESENCIALES) DE LUNES A SÁBADO A MEDIODÍA"
     ],
     "fuente": "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1710&localty=San%20Silvestre%20de%20Guzm%C3%A1n%20Diciembre%202026",
+    "guardia_franja": "Guardia según calendario municipal; consultar horario del cartel y confirmar por teléfono · *GUARDIAS LOCALIZADAS (NO PRESENCIALES) DE LUNES A SÁBADO A MEDIODÍA"
+  },
+  {
+    "id": "cof-huelva-f9f85823e6e98f92",
+    "nombre": "Farmacia Pulido",
+    "direccion": "c/ Sor Eloisa, 28",
+    "localidad": "Ayamonte 13 (Hasta Las 23:00H)",
+    "localidades_atendidas": [
+      "Ayamonte",
+      "Punta del Moral",
+      "San Silvestre de Guzmán"
+    ],
+    "provincia": "Huelva",
+    "telefono": null,
+    "lat": null,
+    "lng": null,
+    "guardia": false,
+    "fecha_guardia": "2026-12-06",
+    "guardia_franjas": [
+      "Guardia según calendario municipal; consultar horario del cartel y confirmar por teléfono · *GUARDIAS LOCALIZADAS (NO PRESENCIALES) DE LUNES A SÁBADO A MEDIODÍA"
+    ],
+    "fuente": "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1665&localty=Ayamonte%20Diciembre%202026",
     "guardia_franja": "Guardia según calendario municipal; consultar horario del cartel y confirmar por teléfono · *GUARDIAS LOCALIZADAS (NO PRESENCIALES) DE LUNES A SÁBADO A MEDIODÍA"
   }
 ]

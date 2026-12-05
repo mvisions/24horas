@@ -71,7 +71,8 @@
     "guardia": false,
     "telefono": "979706277",
     "precision_ubicacion": "farmacia",
-    "fuente_coordenadas": "https://www.openstreetmap.org"
+    "fuente_coordenadas": "https://www.openstreetmap.org",
+    "nota_ubicacion": null
   },
   {
     "id": "cof-palencia-ca3224e529118bc3",
@@ -90,14 +91,32 @@
   },
   {
     "id": "cof-palencia-802740223c13fb46",
-    "nombre": "CALVO GARCIA, CARMEN",
-    "direccion": "C/ DON PELAYO, 18",
+    "nombre": "Carmen Calvo Garcia",
+    "direccion": "C/Don Pelayo nº18",
     "localidad": "Palencia",
     "provincia": "Palencia",
-    "fuente": "https://www.cofpalencia.org/PUBLICO/FARMACIA/capital.htm",
+    "fuente": "https://www.cofpalencia.org/PUBLICO/CALENDARIOS%20DE%20GUARDIA/calendarios%20de%20guardias%2026.pdf",
     "lat": 42.0184185,
     "lng": -4.533055,
     "guardia": false,
+    "fecha_guardia": "2026-12-06",
+    "localidades_atendidas": [
+      "Palencia"
+    ],
+    "provincias_atendidas": [
+      "Palencia"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-06T22:00:00+01:00",
+        "fin": "2026-12-07T10:00:00+01:00"
+      }
+    ],
+    "guardia_franjas": [
+      "Guardia diurna · Palencia · Horario exacto pendiente; confirmar por teléfono",
+      "Guardia nocturna · Palencia · 22:00–10:00"
+    ],
+    "guardia_franja": "Guardia diurna · Palencia · Horario exacto pendiente; confirmar por teléfono · Guardia nocturna · Palencia · 22:00–10:00",
     "telefono": "979741410",
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://www.openstreetmap.org"
@@ -263,18 +282,27 @@
   },
   {
     "id": "cof-palencia-87d7aba04eab4730",
-    "nombre": "NEBREDA CANTERIO, RODRIGO MANUEL",
-    "direccion": "C/ SAN JUAN DE LA CRUZ, 42",
+    "nombre": "Rodrigo Manuel Nebreda Cantero",
+    "direccion": "C/San Juan de la Cruz,nº42",
     "localidad": "Palencia",
     "provincia": "Palencia",
-    "fuente": "https://www.cofpalencia.org/PUBLICO/FARMACIA/capital.htm",
-    "lat": 41.9991181,
-    "lng": -4.5291611,
+    "fuente": "https://www.cofpalencia.org/PUBLICO/CALENDARIOS%20DE%20GUARDIA/calendarios%20de%20guardias%2026.pdf",
+    "lat": null,
+    "lng": null,
     "guardia": false,
-    "telefono": "979710959",
-    "precision_ubicacion": "farmacia",
-    "fuente_coordenadas": "https://www.openstreetmap.org",
-    "nota_ubicacion": null
+    "fecha_guardia": "2026-12-06",
+    "localidades_atendidas": [
+      "Palencia"
+    ],
+    "provincias_atendidas": [
+      "Palencia"
+    ],
+    "guardia_intervalos": [],
+    "guardia_franjas": [
+      "Guardia diurna · Palencia · Horario exacto pendiente; confirmar por teléfono"
+    ],
+    "guardia_franja": "Guardia diurna · Palencia · Horario exacto pendiente; confirmar por teléfono",
+    "telefono": "979710959"
   },
   {
     "id": "cof-palencia-9ede28e46d70bc7e",
@@ -346,7 +374,7 @@
     "lat": 42.0079184,
     "lng": -4.5260357,
     "guardia": false,
-    "fecha_guardia": "2026-12-05",
+    "fecha_guardia": "2026-12-06",
     "localidades_atendidas": [
       "Palencia"
     ],
@@ -355,19 +383,14 @@
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-05T00:00:00+01:00",
-        "fin": "2026-12-05T10:00:00+01:00"
-      },
-      {
-        "inicio": "2026-12-05T22:00:00+01:00",
+        "inicio": "2026-12-06T00:00:00+01:00",
         "fin": "2026-12-06T10:00:00+01:00"
       }
     ],
     "guardia_franjas": [
-      "Madrugada del día anterior · Palencia · 00:00–10:00",
-      "Guardia nocturna · Palencia · 22:00–10:00"
+      "Madrugada del día anterior · Palencia · 00:00–10:00"
     ],
-    "guardia_franja": "Madrugada del día anterior · Palencia · 00:00–10:00 · Guardia nocturna · Palencia · 22:00–10:00",
+    "guardia_franja": "Madrugada del día anterior · Palencia · 00:00–10:00",
     "telefono": "979722626",
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://www.openstreetmap.org"
@@ -785,7 +808,7 @@
     "lng": null,
     "guardia": false,
     "telefono": "683364986",
-    "fecha_guardia": "2026-12-05",
+    "fecha_guardia": "2026-12-06",
     "localidades_atendidas": [
       "Aguilar De Campoo"
     ],
@@ -870,7 +893,7 @@
     "lng": -4.4980314,
     "guardia": false,
     "telefono": "979870093",
-    "fecha_guardia": "2026-12-05",
+    "fecha_guardia": "2026-12-06",
     "localidades_atendidas": [
       "Cervera De Pisuerga"
     ],
@@ -958,7 +981,7 @@
     "lng": null,
     "guardia": false,
     "telefono": "979853015",
-    "fecha_guardia": "2026-12-05",
+    "fecha_guardia": "2026-12-06",
     "localidades_atendidas": [
       "Guardo"
     ],
@@ -982,7 +1005,7 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-05",
+    "fecha_guardia": "2026-12-06",
     "localidades_atendidas": [
       "Carrión de los Condes"
     ],
@@ -991,8 +1014,8 @@
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-05T10:00:00+01:00",
-        "fin": "2026-12-05T22:00:00+01:00"
+        "inicio": "2026-12-06T10:00:00+01:00",
+        "fin": "2026-12-06T22:00:00+01:00"
       }
     ],
     "guardia_franjas": [
@@ -1010,26 +1033,27 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-05",
+    "fecha_guardia": "2026-12-06",
     "localidades_atendidas": [
       "Carrión de los Condes",
-      "Saldaña"
+      "Saldaña",
+      "Villada"
     ],
     "provincias_atendidas": [
       "Palencia"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-05T22:00:00+01:00",
+        "inicio": "2026-12-06T22:00:00+01:00",
+        "fin": "2026-12-07T10:00:00+01:00"
+      },
+      {
+        "inicio": "2026-12-06T00:00:00+01:00",
         "fin": "2026-12-06T10:00:00+01:00"
       },
       {
-        "inicio": "2026-12-05T00:00:00+01:00",
-        "fin": "2026-12-05T10:00:00+01:00"
-      },
-      {
-        "inicio": "2026-12-05T10:00:00+01:00",
-        "fin": "2026-12-05T22:00:00+01:00"
+        "inicio": "2026-12-06T10:00:00+01:00",
+        "fin": "2026-12-06T22:00:00+01:00"
       }
     ],
     "guardia_franjas": [
@@ -1037,9 +1061,11 @@
       "Madrugada del día anterior · Carrión de los Condes · 00:00–10:00",
       "Guardia diurna · Saldaña · 10:00–22:00",
       "Guardia nocturna · Saldaña · 22:00–10:00",
-      "Madrugada del día anterior · Saldaña · 00:00–10:00"
+      "Madrugada del día anterior · Saldaña · 00:00–10:00",
+      "Guardia 24 horas · Villada · Horario exacto pendiente; confirmar por teléfono",
+      "Madrugada del día anterior · Villada · Horario exacto pendiente; confirmar por teléfono"
     ],
-    "guardia_franja": "Guardia nocturna · Carrión de los Condes · 22:00–10:00 · Madrugada del día anterior · Carrión de los Condes · 00:00–10:00 · Guardia diurna · Saldaña · 10:00–22:00 · Guardia nocturna · Saldaña · 22:00–10:00 · Madrugada del día anterior · Saldaña · 00:00–10:00"
+    "guardia_franja": "Guardia nocturna · Carrión de los Condes · 22:00–10:00 · Madrugada del día anterior · Carrión de los Condes · 00:00–10:00 · Guardia diurna · Saldaña · 10:00–22:00 · Guardia nocturna · Saldaña · 22:00–10:00 · Madrugada del día anterior · Saldaña · 00:00–10:00 · Guardia 24 horas · Villada · Horario exacto pendiente; confirmar por teléfono · Madrugada del día anterior · Villada · Horario exacto pendiente; confirmar por teléfono"
   },
   {
     "id": "cof-palencia-1597f845a28fceb5",
@@ -1331,5 +1357,48 @@
       "Guardia diurna · Palencia · Horario exacto pendiente; confirmar por teléfono"
     ],
     "guardia_franja": "Guardia diurna · Palencia · Horario exacto pendiente; confirmar por teléfono"
+  },
+  {
+    "id": "cof-palencia-c54d0735e55eabc8",
+    "nombre": "JUAN PABLO ZAMARRIEGO FERNÁNDEZ (*)",
+    "direccion": "Avda. 1º de Junio,46",
+    "localidad": "Venta de Baños",
+    "provincia": "Palencia",
+    "fuente": "https://www.cofpalencia.org/PUBLICO/CALENDARIOS%20DE%20GUARDIA/calendarios%20de%20guardias%2021.pdf",
+    "lat": null,
+    "lng": null,
+    "guardia": false,
+    "fecha_guardia": "2026-12-06",
+    "localidades_atendidas": [
+      "Venta de Baños"
+    ],
+    "provincias_atendidas": [
+      "Palencia"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-06T09:30:00+01:00",
+        "fin": "2026-12-06T20:00:00+01:00"
+      },
+      {
+        "inicio": "2026-12-06T20:00:00+01:00",
+        "fin": "2026-12-06T22:00:00+01:00"
+      },
+      {
+        "inicio": "2026-12-06T22:00:00+01:00",
+        "fin": "2026-12-07T09:30:00+01:00"
+      },
+      {
+        "inicio": "2026-12-06T00:00:00+01:00",
+        "fin": "2026-12-06T09:30:00+01:00"
+      }
+    ],
+    "guardia_franjas": [
+      "Guardia diurna · Venta de Baños · 09:30–20:00",
+      "Guardia diurna · Venta de Baños · 20:00–22:00",
+      "Guardia nocturna · Venta de Baños · 22:00–09:30",
+      "Madrugada del día anterior · Venta de Baños · 00:00–09:30"
+    ],
+    "guardia_franja": "Guardia diurna · Venta de Baños · 09:30–20:00 · Guardia diurna · Venta de Baños · 20:00–22:00 · Guardia nocturna · Venta de Baños · 22:00–09:30 · Madrugada del día anterior · Venta de Baños · 00:00–09:30"
   }
 ]
