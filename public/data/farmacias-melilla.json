@@ -61,7 +61,7 @@
     "provincia": "Melilla",
     "guardia": false,
     "guardia_franja": "Guardia fechada según CGCOF; consultar horas del cartel y confirmar por teléfono. · Madrugada: guardia nocturna/24h del día anterior; confirmar hora de cierre.",
-    "fecha_guardia": "2026-12-06",
+    "fecha_guardia": "2026-12-07",
     "fuente": "https://farmaciasguardia.farmaceuticos.com/web_guardias",
     "lat": null,
     "lng": null,
@@ -160,7 +160,7 @@
     "provincia": "Melilla",
     "guardia": false,
     "guardia_franja": "Guardia fechada según CGCOF; consultar horas del cartel y confirmar por teléfono.",
-    "fecha_guardia": "2026-12-06",
+    "fecha_guardia": "2026-12-07",
     "fuente": "https://farmaciasguardia.farmaceuticos.com/web_guardias",
     "lat": 35.293387,
     "lng": -2.9376744,
@@ -570,5 +570,28 @@
     "telefono": "951577110",
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://www.openstreetmap.org"
+  },
+  {
+    "id": "52-52000021",
+    "cofm_id": "52000021",
+    "direccion": "Carretera de Hidum, 6",
+    "localidad": "MELILLA",
+    "sector": "",
+    "zona": "MELILLA",
+    "provincia": "Melilla",
+    "guardia": false,
+    "guardia_franja": "Guardia fechada según CGCOF; consultar horas del cartel y confirmar por teléfono.",
+    "fecha_guardia": "2026-12-07",
+    "fuente": "https://farmaciasguardia.farmaceuticos.com/web_guardias",
+    "lat": null,
+    "lng": null,
+    "localidades_atendidas": [
+      "MELILLA"
+    ],
+    "guardia_franjas": [
+      "Guardia fechada según CGCOF; consultar horas del cartel y confirmar por teléfono."
+    ],
+    "nombre": "Abdelazis Maanan Benaisa",
+    "telefono": "952682025"
   }
 ]
