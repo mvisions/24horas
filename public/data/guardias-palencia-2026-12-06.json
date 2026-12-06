@@ -230,8 +230,8 @@
     "localidad": "Palencia",
     "provincia": "Palencia",
     "fuente": "https://www.cofpalencia.org/PUBLICO/CALENDARIOS%20DE%20GUARDIA/calendarios%20de%20guardias%2026.pdf",
-    "lat": null,
-    "lng": null,
+    "lat": 41.9991181,
+    "lng": -4.5291611,
     "guardia": true,
     "fecha_guardia": "2026-12-06",
     "localidades_atendidas": [
@@ -245,7 +245,12 @@
       "Guardia diurna · Palencia · Horario exacto pendiente; confirmar por teléfono"
     ],
     "guardia_franja": "Guardia diurna · Palencia · Horario exacto pendiente; confirmar por teléfono",
-    "telefono": "979710959"
+    "telefono": "979710959",
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/1940274822",
+    "nota_ubicacion": "Ubicación contrastada: la dirección y una farmacia de OpenStreetMap coinciden a 10 m.",
+    "osm_id": "osm-1940274822",
+    "ajuste_ubicacion_m": 9.7
   },
   {
     "id": "cof-palencia-802740223c13fb46",

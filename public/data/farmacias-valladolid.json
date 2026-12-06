@@ -4272,7 +4272,7 @@
     "provincia": "Valladolid",
     "telefono": "983627939",
     "guardia": false,
-    "fecha_guardia": "2026-11-28",
+    "fecha_guardia": "2026-12-06",
     "guardia_franjas": [
       "Diurna capital: laborables 09:30–22:00; sábados, domingos y festivos 10:00–22:00"
     ],
@@ -4690,7 +4690,7 @@
     "provincia": "Valladolid",
     "telefono": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-05",
+    "fecha_guardia": "2026-12-06",
     "guardia_franjas": [
       "Nocturna capital: 22:00–09:30; sábados, domingos y festivos hasta 10:00 del día siguiente"
     ],
@@ -4776,7 +4776,7 @@
     "provincia": "Valladolid",
     "telefono": "615953266",
     "guardia": false,
-    "fecha_guardia": "2026-12-05",
+    "fecha_guardia": "2026-12-06",
     "guardia_franjas": [
       "Día y noche: 24 horas según el cuadro provincial. Guardia localizada/no presencial; llamar antes de acudir."
     ],
@@ -4798,7 +4798,7 @@
     "provincia": "Valladolid",
     "telefono": "663170883",
     "guardia": false,
-    "fecha_guardia": "2026-12-05",
+    "fecha_guardia": "2026-12-06",
     "guardia_franjas": [
       "Día y noche: 24 horas según el cuadro provincial. Guardia localizada/no presencial; llamar antes de acudir."
     ],
@@ -5580,11 +5580,11 @@
     "localidad": "Valladolid",
     "sector": "CENTRO-GAMAZO",
     "provincia": "Valladolid",
-    "telefono": null,
+    "telefono": "983331210",
     "guardia": false,
-    "fecha_guardia": "2026-11-06",
+    "fecha_guardia": "2026-12-06",
     "guardia_franjas": [
-      "Nocturna capital: 22:00–09:30; sábados, domingos y festivos hasta 10:00 del día siguiente"
+      "Diurna capital: laborables 09:30–22:00; sábados, domingos y festivos 10:00–22:00"
     ],
     "localidades_atendidas": [
       "Valladolid"
@@ -5626,7 +5626,7 @@
     "provincia": "Valladolid",
     "telefono": "676825736",
     "guardia": false,
-    "fecha_guardia": "2026-12-05",
+    "fecha_guardia": "2026-12-06",
     "guardia_franjas": [
       "Día y noche: 24 horas según el cuadro provincial. Guardia localizada/no presencial; llamar antes de acudir."
     ],
@@ -5824,7 +5824,7 @@
     "provincia": "Valladolid",
     "telefono": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-05",
+    "fecha_guardia": "2026-12-06",
     "guardia_franjas": [
       "Nocturna capital: 22:00–09:30; sábados, domingos y festivos hasta 10:00 del día siguiente"
     ],
@@ -6130,7 +6130,7 @@
     "provincia": "Valladolid",
     "telefono": "644019739",
     "guardia": false,
-    "fecha_guardia": "2026-12-05",
+    "fecha_guardia": "2026-12-06",
     "guardia_franjas": [
       "Diurna provincial: hasta las 22:00; confirmar hora de inicio. Guardia localizada/no presencial; llamar antes de acudir."
     ],
@@ -6152,7 +6152,7 @@
     "provincia": "Valladolid",
     "telefono": "983611789",
     "guardia": false,
-    "fecha_guardia": "2026-12-05",
+    "fecha_guardia": "2026-12-06",
     "guardia_franjas": [
       "Día y noche: 24 horas según el cuadro provincial. Guardia localizada/no presencial; llamar antes de acudir."
     ],
@@ -6218,7 +6218,7 @@
     "provincia": "Valladolid",
     "telefono": "663086309",
     "guardia": false,
-    "fecha_guardia": "2026-12-05",
+    "fecha_guardia": "2026-12-06",
     "guardia_franjas": [
       "Día y noche: 24 horas según el cuadro provincial. Guardia localizada/no presencial; llamar antes de acudir."
     ],
@@ -8278,7 +8278,7 @@
     "provincia": "Valladolid",
     "telefono": "983543654",
     "guardia": false,
-    "fecha_guardia": "2026-12-05",
+    "fecha_guardia": "2026-12-06",
     "guardia_franjas": [
       "Día y noche: 24 horas según el cuadro provincial."
     ],
@@ -8300,7 +8300,7 @@
     "provincia": "Valladolid",
     "telefono": "983804662",
     "guardia": false,
-    "fecha_guardia": "2026-12-05",
+    "fecha_guardia": "2026-12-06",
     "guardia_franjas": [
       "Día y noche: 24 horas según el cuadro provincial."
     ],
@@ -8309,6 +8309,116 @@
     ],
     "lat": 41.3033,
     "lng": -4.9173,
+    "fuente": "https://ciudadanos.farmaceuticosdevalladolid.es/FarmaciasGuardia.aspx",
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://ciudadanos.farmaceuticosdevalladolid.es/FarmaciasGuardia.aspx"
+  },
+  {
+    "id": "cof-valladolid-guardia-17",
+    "nombre": "",
+    "direccion": "Calle Regalado , 3",
+    "localidad": "Valladolid",
+    "sector": "CENTRO-GAMAZO",
+    "provincia": "Valladolid",
+    "telefono": "983351343",
+    "guardia": false,
+    "fecha_guardia": "2026-12-06",
+    "guardia_franjas": [
+      "Diurna capital: laborables 09:30–22:00; sábados, domingos y festivos 10:00–22:00"
+    ],
+    "localidades_atendidas": [
+      "Valladolid"
+    ],
+    "lat": 41.6513,
+    "lng": -4.7266,
+    "fuente": "https://ciudadanos.farmaceuticosdevalladolid.es/FarmaciasGuardia.aspx",
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://ciudadanos.farmaceuticosdevalladolid.es/FarmaciasGuardia.aspx"
+  },
+  {
+    "id": "cof-valladolid-guardia-24",
+    "nombre": "",
+    "direccion": "Plaza de las Batallas , 1",
+    "localidad": "Valladolid",
+    "sector": "PILARICA",
+    "provincia": "Valladolid",
+    "telefono": "983291764",
+    "guardia": false,
+    "fecha_guardia": "2026-12-06",
+    "guardia_franjas": [
+      "Diurna capital: laborables 09:30–22:00; sábados, domingos y festivos 10:00–22:00"
+    ],
+    "localidades_atendidas": [
+      "Valladolid"
+    ],
+    "lat": 41.654,
+    "lng": -4.7137,
+    "fuente": "https://ciudadanos.farmaceuticosdevalladolid.es/FarmaciasGuardia.aspx",
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://ciudadanos.farmaceuticosdevalladolid.es/FarmaciasGuardia.aspx"
+  },
+  {
+    "id": "cof-valladolid-guardia-157",
+    "nombre": "",
+    "direccion": "Calle Hernando de Acuña , 1",
+    "localidad": "Valladolid",
+    "sector": "PARQUESOL",
+    "provincia": "Valladolid",
+    "telefono": "983371464",
+    "guardia": false,
+    "fecha_guardia": "2026-12-06",
+    "guardia_franjas": [
+      "Diurna capital: laborables 09:30–22:00; sábados, domingos y festivos 10:00–22:00"
+    ],
+    "localidades_atendidas": [
+      "Valladolid"
+    ],
+    "lat": 41.6381,
+    "lng": -4.7558,
+    "fuente": "https://ciudadanos.farmaceuticosdevalladolid.es/FarmaciasGuardia.aspx",
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://ciudadanos.farmaceuticosdevalladolid.es/FarmaciasGuardia.aspx"
+  },
+  {
+    "id": "cof-valladolid-guardia-204",
+    "nombre": "",
+    "direccion": "Calle Embajadores , 92",
+    "localidad": "Valladolid",
+    "sector": "DELICIAS II",
+    "provincia": "Valladolid",
+    "telefono": "983271676",
+    "guardia": false,
+    "fecha_guardia": "2026-12-06",
+    "guardia_franjas": [
+      "Diurna capital: laborables 09:30–22:00; sábados, domingos y festivos 10:00–22:00"
+    ],
+    "localidades_atendidas": [
+      "Valladolid"
+    ],
+    "lat": 41.631,
+    "lng": -4.723,
+    "fuente": "https://ciudadanos.farmaceuticosdevalladolid.es/FarmaciasGuardia.aspx",
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://ciudadanos.farmaceuticosdevalladolid.es/FarmaciasGuardia.aspx"
+  },
+  {
+    "id": "cof-valladolid-guardia-58",
+    "nombre": "",
+    "direccion": "Paseo Zorrilla , 53",
+    "localidad": "Valladolid",
+    "sector": "ESPERANTO",
+    "provincia": "Valladolid",
+    "telefono": null,
+    "guardia": false,
+    "fecha_guardia": "2026-12-06",
+    "guardia_franjas": [
+      "Nocturna capital: 22:00–09:30; sábados, domingos y festivos hasta 10:00 del día siguiente"
+    ],
+    "localidades_atendidas": [
+      "Valladolid"
+    ],
+    "lat": 41.6383,
+    "lng": -4.7385,
     "fuente": "https://ciudadanos.farmaceuticosdevalladolid.es/FarmaciasGuardia.aspx",
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://ciudadanos.farmaceuticosdevalladolid.es/FarmaciasGuardia.aspx"

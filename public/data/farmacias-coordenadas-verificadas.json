@@ -803,6 +803,19 @@
     "ajuste_ubicacion_m": 8.3
   },
   {
+    "id": "cof-a-coruna-C-087-F",
+    "provincia": "A Coruña",
+    "localidad": "Ferrol",
+    "direccion": "Real 203",
+    "lat": 43.4820491,
+    "lng": -8.2375712,
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/4101924187",
+    "nota_ubicacion": "Ubicación contrastada: la dirección y una farmacia de OpenStreetMap coinciden a 6 m.",
+    "osm_id": "osm-4101924187",
+    "ajuste_ubicacion_m": 5.6
+  },
+  {
     "id": "cof-a-coruna-C-171-F",
     "provincia": "A Coruña",
     "localidad": "Cambre",
@@ -2070,6 +2083,19 @@
     "nota_ubicacion": "Ubicación contrastada: la dirección y una farmacia de OpenStreetMap coinciden a 15 m.",
     "osm_id": "cof-ourense-0648",
     "ajuste_ubicacion_m": 14.9
+  },
+  {
+    "id": "cof-palencia-87d7aba04eab4730",
+    "provincia": "Palencia",
+    "localidad": "Palencia",
+    "direccion": "C/San Juan de la Cruz,nº42",
+    "lat": 41.9991181,
+    "lng": -4.5291611,
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/1940274822",
+    "nota_ubicacion": "Ubicación contrastada: la dirección y una farmacia de OpenStreetMap coinciden a 10 m.",
+    "osm_id": "osm-1940274822",
+    "ajuste_ubicacion_m": 9.7
   },
   {
     "id": "cof-palencia-ca3224e529118bc3",
