@@ -103,14 +103,14 @@
     {
       "codigo": "91",
       "nombre": "CARDEÑA",
-      "estado": "error",
-      "error": "HTTP Error 429: Too Many Requests"
+      "estado": "disponible",
+      "farmacias": 1
     },
     {
       "codigo": "40",
       "nombre": "CASTRO DEL RIO",
-      "estado": "disponible",
-      "farmacias": 1
+      "estado": "error",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "codigo": "41",
@@ -157,8 +157,8 @@
     {
       "codigo": "2",
       "nombre": "EL CARPIO",
-      "estado": "error",
-      "error": "HTTP Error 429: Too Many Requests"
+      "estado": "disponible",
+      "farmacias": 1
     },
     {
       "codigo": "46",
@@ -217,8 +217,8 @@
     {
       "codigo": "83",
       "nombre": "FUENTE TOJAR",
-      "estado": "disponible",
-      "farmacias": 1
+      "estado": "error",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "codigo": "54",
@@ -325,8 +325,8 @@
     {
       "codigo": "69",
       "nombre": "MORILES",
-      "estado": "disponible",
-      "farmacias": 1
+      "estado": "error",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "codigo": "12",
@@ -409,8 +409,8 @@
     {
       "codigo": "37",
       "nombre": "SANTA EUFEMIA",
-      "estado": "error",
-      "error": "HTTP Error 429: Too Many Requests"
+      "estado": "disponible",
+      "farmacias": 1
     },
     {
       "codigo": "56",
@@ -421,8 +421,8 @@
     {
       "codigo": "81",
       "nombre": "TORRECAMPO",
-      "estado": "disponible",
-      "farmacias": 1
+      "estado": "error",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "codigo": "34",
@@ -469,8 +469,8 @@
     {
       "codigo": "16",
       "nombre": "VILLANUEVA DEL REY",
-      "estado": "disponible",
-      "farmacias": 1
+      "estado": "error",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "codigo": "63",
@@ -491,9 +491,9 @@
       "error": "HTTP Error 429: Too Many Requests"
     }
   ],
-  "farmacias": 13,
-  "farmacias_confirmadas": 13,
+  "farmacias": 15,
+  "farmacias_confirmadas": 11,
   "con_coordenadas": 1,
   "calendario_actualizado": true,
-  "guardias_conservadas_no_reconfirmadas": 0
+  "guardias_conservadas_no_reconfirmadas": 4
 }

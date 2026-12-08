@@ -177,16 +177,16 @@
     "guardia_franja": "FARMACIA DE GUARDIA HASTA LAS 22:00 HORAS · FARMACIA DE GUARDIA TODA LA NOCHE"
   },
   {
-    "id": "cof-cordoba-181",
+    "id": "cof-cordoba-178",
     "nombre": "",
-    "direccion": "ANCHA, 27",
-    "localidad": "Castro Del Rio",
+    "direccion": "IGLESIA, 4",
+    "localidad": "Cardeña",
     "localidades_atendidas": [
-      "CASTRO DEL RIO"
+      "CARDEÑA"
     ],
     "sector": "",
     "provincia": "Córdoba",
-    "telefono": "957372237",
+    "telefono": "957174030",
     "guardia": true,
     "guardia_franjas": [
       "FARMACIA DE GUARDIA HASTA LAS 22:00 HORAS",
@@ -199,38 +199,16 @@
     "guardia_franja": "FARMACIA DE GUARDIA HASTA LAS 22:00 HORAS · FARMACIA DE GUARDIA TODA LA NOCHE"
   },
   {
-    "id": "cof-cordoba-274",
+    "id": "cof-cordoba-238",
     "nombre": "",
-    "direccion": "ANCHA, 7",
-    "localidad": "Fuente-Tojar",
+    "direccion": "PLAZA FRAY LUIS CABELLO, 1",
+    "localidad": "El Carpio",
     "localidades_atendidas": [
-      "FUENTE TOJAR"
+      "EL CARPIO"
     ],
     "sector": "",
     "provincia": "Córdoba",
-    "telefono": "957705116",
-    "guardia": true,
-    "guardia_franjas": [
-      "FARMACIA DE GUARDIA HASTA LAS 22:00 HORAS",
-      "FARMACIA DE GUARDIA TODA LA NOCHE"
-    ],
-    "fecha_guardia": "2026-12-09",
-    "lat": null,
-    "lng": null,
-    "fuente": "https://www.cofco.org/aplicaciones/guardias/farmacias2026.php",
-    "guardia_franja": "FARMACIA DE GUARDIA HASTA LAS 22:00 HORAS · FARMACIA DE GUARDIA TODA LA NOCHE"
-  },
-  {
-    "id": "cof-cordoba-116",
-    "nombre": "",
-    "direccion": "SEVILLA, 8",
-    "localidad": "Moriles",
-    "localidades_atendidas": [
-      "MORILES"
-    ],
-    "sector": "",
-    "provincia": "Córdoba",
-    "telefono": "957537048",
+    "telefono": "957180246",
     "guardia": true,
     "guardia_franjas": [
       "FARMACIA DE GUARDIA HASTA LAS 22:00 HORAS",
@@ -248,7 +226,7 @@
     "direccion": "AVDA. DE ANDALUCIA, 16",
     "localidad": "El Guijo",
     "localidades_atendidas": [
-      "TORRECAMPO"
+      "SANTA EUFEMIA"
     ],
     "sector": "",
     "provincia": "Córdoba",
@@ -268,6 +246,78 @@
     "nota_ubicacion": null
   },
   {
+    "id": "cof-cordoba-181",
+    "nombre": "",
+    "direccion": "ANCHA, 27",
+    "localidad": "Castro Del Rio",
+    "localidades_atendidas": [
+      "CASTRO DEL RIO"
+    ],
+    "sector": "",
+    "provincia": "Córdoba",
+    "telefono": "957372237",
+    "guardia": true,
+    "guardia_franjas": [
+      "FARMACIA DE GUARDIA HASTA LAS 22:00 HORAS",
+      "FARMACIA DE GUARDIA TODA LA NOCHE",
+      "Guardia anterior no reconfirmada; confirmar por teléfono"
+    ],
+    "fecha_guardia": "2026-12-09",
+    "lat": null,
+    "lng": null,
+    "fuente": "https://www.cofco.org/aplicaciones/guardias/farmacias2026.php",
+    "guardia_franja": "FARMACIA DE GUARDIA HASTA LAS 22:00 HORAS · FARMACIA DE GUARDIA TODA LA NOCHE · Guardia anterior no reconfirmada; confirmar por teléfono",
+    "guardia_reconfirmada": false
+  },
+  {
+    "id": "cof-cordoba-274",
+    "nombre": "",
+    "direccion": "ANCHA, 7",
+    "localidad": "Fuente-Tojar",
+    "localidades_atendidas": [
+      "FUENTE TOJAR"
+    ],
+    "sector": "",
+    "provincia": "Córdoba",
+    "telefono": "957705116",
+    "guardia": true,
+    "guardia_franjas": [
+      "FARMACIA DE GUARDIA HASTA LAS 22:00 HORAS",
+      "FARMACIA DE GUARDIA TODA LA NOCHE",
+      "Guardia anterior no reconfirmada; confirmar por teléfono"
+    ],
+    "fecha_guardia": "2026-12-09",
+    "lat": null,
+    "lng": null,
+    "fuente": "https://www.cofco.org/aplicaciones/guardias/farmacias2026.php",
+    "guardia_franja": "FARMACIA DE GUARDIA HASTA LAS 22:00 HORAS · FARMACIA DE GUARDIA TODA LA NOCHE · Guardia anterior no reconfirmada; confirmar por teléfono",
+    "guardia_reconfirmada": false
+  },
+  {
+    "id": "cof-cordoba-116",
+    "nombre": "",
+    "direccion": "SEVILLA, 8",
+    "localidad": "Moriles",
+    "localidades_atendidas": [
+      "MORILES"
+    ],
+    "sector": "",
+    "provincia": "Córdoba",
+    "telefono": "957537048",
+    "guardia": true,
+    "guardia_franjas": [
+      "FARMACIA DE GUARDIA HASTA LAS 22:00 HORAS",
+      "FARMACIA DE GUARDIA TODA LA NOCHE",
+      "Guardia anterior no reconfirmada; confirmar por teléfono"
+    ],
+    "fecha_guardia": "2026-12-09",
+    "lat": null,
+    "lng": null,
+    "fuente": "https://www.cofco.org/aplicaciones/guardias/farmacias2026.php",
+    "guardia_franja": "FARMACIA DE GUARDIA HASTA LAS 22:00 HORAS · FARMACIA DE GUARDIA TODA LA NOCHE · Guardia anterior no reconfirmada; confirmar por teléfono",
+    "guardia_reconfirmada": false
+  },
+  {
     "id": "cof-cordoba-170",
     "nombre": "",
     "direccion": "PLAZA DEL AYUNTAMIENTO, 5",
@@ -281,12 +331,14 @@
     "guardia": true,
     "guardia_franjas": [
       "FARMACIA DE GUARDIA HASTA LAS 22:00 HORAS",
-      "FARMACIA DE GUARDIA TODA LA NOCHE"
+      "FARMACIA DE GUARDIA TODA LA NOCHE",
+      "Guardia anterior no reconfirmada; confirmar por teléfono"
     ],
     "fecha_guardia": "2026-12-09",
     "lat": null,
     "lng": null,
     "fuente": "https://www.cofco.org/aplicaciones/guardias/farmacias2026.php",
-    "guardia_franja": "FARMACIA DE GUARDIA HASTA LAS 22:00 HORAS · FARMACIA DE GUARDIA TODA LA NOCHE"
+    "guardia_franja": "FARMACIA DE GUARDIA HASTA LAS 22:00 HORAS · FARMACIA DE GUARDIA TODA LA NOCHE · Guardia anterior no reconfirmada; confirmar por teléfono",
+    "guardia_reconfirmada": false
   }
 ]
