@@ -3141,14 +3141,15 @@
   {
     "id": "29-29010115",
     "cofm_id": "29010115",
-    "direccion": "AV. LAS PALMERAS LCAL. 1 PUEBLO EVITA (FRENTE MERCADONA Y CLUB DE RAQUETA)",
-    "localidad": "Benalmadena - Costa",
+    "direccion": "AV. LAS PALMERAS LCAL. 1 PUEBLO EVITA (FRENTE MERCADONA Y CLUB DE RAQUETA) - Benalmadena",
+    "localidad": "Costa",
+    "sector": "",
     "zona": "Benalmadena",
     "provincia": "Málaga",
     "guardia": false,
+    "fuente": "https://farmaciasguardia.farmaceuticos.com/web_guardias",
     "lat": null,
-    "lng": null,
-    "sector": ""
+    "lng": null
   },
   {
     "id": "29-29000086",
@@ -3485,24 +3486,26 @@
     "cofm_id": "29000606",
     "direccion": "AVDA DEL SOL EDIF AZALEA BQ 1 LOC 2",
     "localidad": "Vélez-Málaga",
+    "sector": "TORRE DEL MAR",
     "zona": "Torre del Mar",
     "provincia": "Málaga",
     "guardia": false,
+    "fuente": "https://farmaciasguardia.farmaceuticos.com/web_guardias",
     "lat": null,
-    "lng": null,
-    "sector": "TORRE DEL MAR"
+    "lng": null
   },
   {
     "id": "29-29010083",
     "cofm_id": "29010083",
     "direccion": "PLAZA ECCE HOMO",
     "localidad": "Velez-Malaga",
+    "sector": "",
     "zona": "Velez - Malaga",
     "provincia": "Málaga",
     "guardia": false,
+    "fuente": "https://farmaciasguardia.farmaceuticos.com/web_guardias",
     "lat": null,
-    "lng": null,
-    "sector": ""
+    "lng": null
   },
   {
     "id": "29-29000127",
@@ -4037,25 +4040,27 @@
     "cofm_id": "29010020",
     "direccion": "P  MART. ANTONIO MACHADO N  60 (FRENTE ESTATUA DEL MARENGO)",
     "localidad": "Málaga",
+    "sector": "SECTOR CARRETERA DE CADIZ",
     "zona": "Málaga capital",
     "provincia": "Málaga",
     "guardia": false,
+    "fuente": "https://farmaciasguardia.farmaceuticos.com/web_guardias",
     "lat": null,
-    "lng": null,
-    "sector": "SECTOR CARRETERA DE CADIZ"
+    "lng": null
   },
   {
     "id": "29-29000235",
     "cofm_id": "29000235",
     "direccion": "PALMA DEL RIO, 35 LOCAL 3",
     "localidad": "Málaga",
+    "sector": "SECTOR CARRETERA DE CADIZ",
     "zona": "Málaga capital",
     "provincia": "Málaga",
     "guardia": false,
+    "fuente": "https://farmaciasguardia.farmaceuticos.com/web_guardias",
     "lat": 36.6902441,
     "lng": -4.454427,
-    "precision_ubicacion": "aproximada",
-    "sector": "SECTOR CARRETERA DE CADIZ"
+    "precision_ubicacion": "aproximada"
   },
   {
     "id": "29-29010069",
@@ -5158,6 +5163,19 @@
     "lng": -4.4340185,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://www.openstreetmap.org"
+  },
+  {
+    "id": "29-29010014",
+    "cofm_id": "29010014",
+    "direccion": "C/ SIERRA GRAZALEMA NUM. 32 PINOS DEL LIMONAR",
+    "localidad": "Málaga",
+    "sector": "SECTOR EL PALO",
+    "zona": "Málaga capital",
+    "provincia": "Málaga",
+    "guardia": false,
+    "fuente": "https://farmaciasguardia.farmaceuticos.com/web_guardias",
+    "lat": null,
+    "lng": null
   },
   {
     "id": "29-29010031",
