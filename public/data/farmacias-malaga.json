@@ -3767,12 +3767,13 @@
     "cofm_id": "29010167",
     "direccion": "C/ GRAL. MOLA EDIF. ORIO (ECHEVARRÍA)",
     "localidad": "Málaga",
+    "sector": "SECTOR GAMARRA",
     "zona": "Málaga capital",
     "provincia": "Málaga",
     "guardia": false,
+    "fuente": "https://farmaciasguardia.farmaceuticos.com/web_guardias",
     "lat": null,
-    "lng": null,
-    "sector": "SECTOR GAMARRA"
+    "lng": null
   },
   {
     "id": "29-29000236",
@@ -4142,25 +4143,27 @@
     "cofm_id": "29010022",
     "direccion": "C/ HEROE DE SOSTOA NUM. 120",
     "localidad": "Málaga",
+    "sector": "SECTOR CARRETERA DE CADIZ",
     "zona": "Málaga capital",
     "provincia": "Málaga",
     "guardia": false,
+    "fuente": "https://farmaciasguardia.farmaceuticos.com/web_guardias",
     "lat": 36.7047766,
     "lng": -4.4393336,
-    "precision_ubicacion": "aproximada",
-    "sector": "SECTOR CARRETERA DE CADIZ"
+    "precision_ubicacion": "aproximada"
   },
   {
     "id": "29-29010012",
     "cofm_id": "29010012",
     "direccion": "C/ CARRIL DEL PATO NUM. 21  LAS PIRAMIDES",
     "localidad": "Málaga",
+    "sector": "SECTOR CARRETERA DE CADIZ",
     "zona": "Málaga capital",
     "provincia": "Málaga",
     "guardia": false,
+    "fuente": "https://farmaciasguardia.farmaceuticos.com/web_guardias",
     "lat": null,
-    "lng": null,
-    "sector": "SECTOR CARRETERA DE CADIZ"
+    "lng": null
   },
   {
     "id": "29-29000020",
@@ -5079,8 +5082,8 @@
     "provincia": "Málaga",
     "guardia": false,
     "fuente": "https://farmaciasguardia.farmaceuticos.com/web_guardias",
-    "lat": null,
-    "lng": null
+    "lat": 37.0168975,
+    "lng": -4.5578206
   },
   {
     "id": "29-29010209",
@@ -5155,5 +5158,23 @@
     "lng": -4.4340185,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://www.openstreetmap.org"
+  },
+  {
+    "id": "29-29010031",
+    "cofm_id": "29010031",
+    "direccion": "AV. JUAN SEBASTIAN ELCANO NUM. 84",
+    "localidad": "Málaga",
+    "sector": "SECTOR EL PALO",
+    "zona": "Málaga capital",
+    "provincia": "Málaga",
+    "guardia": false,
+    "fuente": "https://farmaciasguardia.farmaceuticos.com/web_guardias",
+    "lat": 36.7223122,
+    "lng": -4.3738549,
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/6033621455",
+    "nota_ubicacion": "Ubicación contrastada: una farmacia de OpenStreetMap y una fuente independiente coinciden a 8.8 m.",
+    "osm_id": "osm-6033621455",
+    "ajuste_ubicacion_m": 8.8
   }
 ]
