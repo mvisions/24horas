@@ -42570,21 +42570,6 @@
     "lng": -4.7695467
   },
   {
-    "id": "osm-13408470362",
-    "cofm_id": null,
-    "nombre": "Farmacia Eloy Ruiz Huelves",
-    "direccion": "Plaza Andalucía 2",
-    "localidad": "Abrucena",
-    "zona": "",
-    "provincia": "Almería",
-    "telefono": null,
-    "horario": null,
-    "guardia": false,
-    "guardia_franja": null,
-    "lat": 37.133497,
-    "lng": -2.7964975
-  },
-  {
     "id": "osm-13415566769",
     "cofm_id": null,
     "nombre": "San Pedrp",
@@ -246063,21 +246048,6 @@
     "lng": null
   },
   {
-    "id": "jcyl-24-e1-00080",
-    "num_reg": "24-E1-00080",
-    "nombre": "Farmacia Ojembarrena Casaseca, Lucia",
-    "direccion": "Calle Pio de Cela, 17",
-    "localidad": "Veguellina de Orbigo",
-    "provincia": "León",
-    "codigo_postal": "24350",
-    "telefono": null,
-    "fuente": "https://analisis.datosabiertos.jcyl.es/explore/dataset/registro-de-establecimientos-farmaceuticos-de-castilla-y-leon/",
-    "guardia": false,
-    "guardia_franja": null,
-    "lat": null,
-    "lng": null
-  },
-  {
     "id": "jcyl-24-e1-00081",
     "num_reg": "24-E1-00081",
     "nombre": "Farmacia Sierra Llanos, Maria Paz",
@@ -282851,16 +282821,22 @@
     "telefono": "950284986",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T09:00:00",
-        "fin": "2026-12-10T21:00:00",
+        "inicio": "2026-12-11T00:00:00",
+        "fin": "2026-12-11T08:00:00",
+        "tipo": "presencial"
+      },
+      {
+        "inicio": "2026-12-11T09:00:00",
+        "fin": "2026-12-11T21:00:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 09:00–10/12 21:00"
+      "presencial: 11/12 00:00–11/12 08:00",
+      "presencial: 11/12 09:00–11/12 21:00"
     ],
     "lat": null,
     "lng": null,
@@ -282876,16 +282852,16 @@
     "telefono": "950489373",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T07:00:00",
-        "fin": "2026-12-11T00:00:00",
+        "inicio": "2026-12-11T07:00:00",
+        "fin": "2026-12-12T00:00:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 07:00–11/12 00:00"
+      "presencial: 11/12 07:00–12/12 00:00"
     ],
     "lat": null,
     "lng": null,
@@ -282901,16 +282877,16 @@
     "telefono": "950553201",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T08:00:00",
-        "fin": "2026-12-10T22:00:00",
+        "inicio": "2026-12-11T08:00:00",
+        "fin": "2026-12-11T22:00:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 08:00–10/12 22:00"
+      "presencial: 11/12 08:00–11/12 22:00"
     ],
     "lat": null,
     "lng": null,
@@ -282926,16 +282902,16 @@
     "telefono": "950320975",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T08:00:00",
-        "fin": "2026-12-10T22:00:00",
+        "inicio": "2026-12-11T08:00:00",
+        "fin": "2026-12-11T22:00:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 08:00–10/12 22:00"
+      "presencial: 11/12 08:00–11/12 22:00"
     ],
     "lat": 36.7629255,
     "lng": -2.6117803,
@@ -282953,16 +282929,16 @@
     "telefono": "950290199",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T08:00:00",
-        "fin": "2026-12-10T22:00:00",
+        "inicio": "2026-12-11T08:00:00",
+        "fin": "2026-12-11T22:00:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 08:00–10/12 22:00"
+      "presencial: 11/12 08:00–11/12 22:00"
     ],
     "lat": null,
     "lng": null,
@@ -282978,16 +282954,16 @@
     "telefono": "950481105",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T08:00:00",
-        "fin": "2026-12-11T00:00:00",
+        "inicio": "2026-12-11T08:00:00",
+        "fin": "2026-12-12T00:00:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 08:00–11/12 00:00"
+      "presencial: 11/12 08:00–12/12 00:00"
     ],
     "lat": null,
     "lng": null,
@@ -283003,16 +282979,16 @@
     "telefono": "950320778",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T08:00:00",
-        "fin": "2026-12-11T00:00:00",
+        "inicio": "2026-12-11T08:00:00",
+        "fin": "2026-12-12T00:00:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 08:00–11/12 00:00"
+      "presencial: 11/12 08:00–12/12 00:00"
     ],
     "lat": 36.7576271,
     "lng": -2.6087539,
@@ -283030,16 +283006,16 @@
     "telefono": "950231260",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T08:00:00",
-        "fin": "2026-12-11T00:00:00",
+        "inicio": "2026-12-11T08:00:00",
+        "fin": "2026-12-12T00:00:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 08:00–11/12 00:00"
+      "presencial: 11/12 08:00–12/12 00:00"
     ],
     "lat": null,
     "lng": null,
@@ -283055,16 +283031,16 @@
     "telefono": "950280600",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T08:00:00",
-        "fin": "2026-12-11T00:00:00",
+        "inicio": "2026-12-11T08:00:00",
+        "fin": "2026-12-12T00:00:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 08:00–11/12 00:00"
+      "presencial: 11/12 08:00–12/12 00:00"
     ],
     "lat": 36.8316387,
     "lng": -2.4534204,
@@ -283082,16 +283058,16 @@
     "telefono": "950340242",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T08:30:00",
-        "fin": "2026-12-10T21:30:00",
+        "inicio": "2026-12-11T08:30:00",
+        "fin": "2026-12-11T21:30:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 08:30–10/12 21:30"
+      "presencial: 11/12 08:30–11/12 21:30"
     ],
     "lat": null,
     "lng": null,
@@ -283107,23 +283083,21 @@
     "telefono": "950341659",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T08:30:00",
-        "fin": "2026-12-10T21:30:00",
+        "inicio": "2026-12-11T08:30:00",
+        "fin": "2026-12-11T21:30:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 08:30–10/12 21:30",
-      "Guardia publicada para la fecha; horario oficial inválido, confirmar por teléfono"
+      "presencial: 11/12 08:30–11/12 21:30"
     ],
     "lat": null,
     "lng": null,
     "fuente": "https://www.cofalmeria.com/buscador-de-farmacias/?activo_guardias=on",
-    "guardia_franja": null,
-    "nota_horario": "Vicar, AV. CARLOS III, 2 (FARMACIA): intervalo oficial no válido (2026-12-10 09:00:00–2026-12-10 09:00:00); no se supone una guardia de 24 horas."
+    "guardia_franja": null
   },
   {
     "id": "alm-383db190-3afd-48ab-8fdd-af433660ec19",
@@ -283134,16 +283108,16 @@
     "telefono": "950611319",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T08:30:00",
-        "fin": "2026-12-10T21:00:00",
+        "inicio": "2026-12-11T08:30:00",
+        "fin": "2026-12-11T21:00:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 08:30–10/12 21:00"
+      "presencial: 11/12 08:30–11/12 21:00"
     ],
     "lat": 36.9389858,
     "lng": -2.1339708,
@@ -283161,16 +283135,16 @@
     "telefono": "950385358",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T09:00:00",
-        "fin": "2026-12-10T22:00:00",
+        "inicio": "2026-12-11T09:00:00",
+        "fin": "2026-12-11T22:00:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 09:00–10/12 22:00"
+      "presencial: 11/12 09:00–11/12 22:00"
     ],
     "lat": null,
     "lng": null,
@@ -283186,16 +283160,16 @@
     "telefono": "950480314",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T09:00:00",
-        "fin": "2026-12-10T22:00:00",
+        "inicio": "2026-12-11T09:00:00",
+        "fin": "2026-12-11T22:00:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 09:00–10/12 22:00"
+      "presencial: 11/12 09:00–11/12 22:00"
     ],
     "lat": null,
     "lng": null,
@@ -283211,16 +283185,16 @@
     "telefono": "950145331",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T09:00:00",
-        "fin": "2026-12-10T22:00:00",
+        "inicio": "2026-12-11T09:00:00",
+        "fin": "2026-12-11T22:00:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 09:00–10/12 22:00"
+      "presencial: 11/12 09:00–11/12 22:00"
     ],
     "lat": 36.8529797,
     "lng": -2.4459841,
@@ -283258,23 +283232,21 @@
     "telefono": "950135427",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T08:00:00",
-        "fin": "2026-12-10T21:30:00",
+        "inicio": "2026-12-11T08:00:00",
+        "fin": "2026-12-11T21:30:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 08:00–10/12 21:30",
-      "Guardia publicada para la fecha; horario oficial inválido, confirmar por teléfono"
+      "presencial: 11/12 08:00–11/12 21:30"
     ],
     "lat": null,
     "lng": null,
     "fuente": "https://www.cofalmeria.com/buscador-de-farmacias/?activo_guardias=on",
-    "guardia_franja": null,
-    "nota_horario": "Huercal-overa, C/ GUILLERMO REYNA, 64: intervalo oficial no válido (2026-12-10 09:00:00–2026-12-10 09:00:00); no se supone una guardia de 24 horas."
+    "guardia_franja": null
   },
   {
     "id": "alm-e9653e88-ec51-4bef-8438-3055b4308313",
@@ -283285,7 +283257,7 @@
     "telefono": "950253557",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [],
     "guardia_franjas": [
       "Guardia publicada para la fecha; horario oficial inválido, confirmar por teléfono"
@@ -283293,7 +283265,7 @@
     "lat": null,
     "lng": null,
     "fuente": "https://www.cofalmeria.com/buscador-de-farmacias/?activo_guardias=on",
-    "nota_horario": "Almería, CTRA. DE RONDA, 325: intervalo oficial no válido (2026-12-10 09:00:00–2026-12-10 09:00:00); no se supone una guardia de 24 horas.",
+    "nota_horario": "Almería, CTRA. DE RONDA, 325: intervalo oficial no válido (2026-12-11 09:00:00–2026-12-11 09:00:00); no se supone una guardia de 24 horas.",
     "guardia_franja": null
   },
   {
@@ -283325,7 +283297,7 @@
     "telefono": "950130011",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [],
     "guardia_franjas": [
       "Guardia publicada para la fecha; horario oficial inválido, confirmar por teléfono"
@@ -283333,7 +283305,7 @@
     "lat": null,
     "lng": null,
     "fuente": "https://www.cofalmeria.com/buscador-de-farmacias/?activo_guardias=on",
-    "nota_horario": "Carboneras, AV. GARRUCHA, 10: intervalo oficial no válido (2026-12-10 09:00:00–2026-12-10 09:00:00); no se supone una guardia de 24 horas.",
+    "nota_horario": "Carboneras, AV. GARRUCHA, 10: intervalo oficial no válido (2026-12-11 09:00:00–2026-12-11 09:00:00); no se supone una guardia de 24 horas.",
     "guardia_franja": null
   },
   {
@@ -283345,7 +283317,7 @@
     "telefono": "950126299",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [],
     "guardia_franjas": [
       "Guardia publicada para la fecha; horario oficial inválido, confirmar por teléfono"
@@ -283353,7 +283325,7 @@
     "lat": null,
     "lng": null,
     "fuente": "https://www.cofalmeria.com/buscador-de-farmacias/?activo_guardias=on",
-    "nota_horario": "Macael, PLAZA CONSTITUCION, 2: intervalo oficial no válido (2026-12-10 09:00:00–2026-12-10 09:00:00); no se supone una guardia de 24 horas.",
+    "nota_horario": "Macael, PLAZA CONSTITUCION, 2: intervalo oficial no válido (2026-12-11 09:00:00–2026-12-11 09:00:00); no se supone una guardia de 24 horas.",
     "guardia_franja": null
   },
   {
@@ -283365,16 +283337,16 @@
     "telefono": "950145211",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T09:00:00",
-        "fin": "2026-12-10T22:00:00",
+        "inicio": "2026-12-11T09:00:00",
+        "fin": "2026-12-11T22:00:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 09:00–10/12 22:00"
+      "presencial: 11/12 09:00–11/12 22:00"
     ],
     "lat": 36.8698192,
     "lng": -2.4395505,
@@ -283432,16 +283404,16 @@
     "telefono": "950472661",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T21:00:00",
-        "fin": "2026-12-11T00:00:00",
+        "inicio": "2026-12-11T00:00:00",
+        "fin": "2026-12-11T09:00:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 21:00–11/12 00:00"
+      "presencial: 11/12 00:00–11/12 09:00"
     ],
     "lat": 37.144222,
     "lng": -1.8268699,
@@ -283499,16 +283471,16 @@
     "telefono": "679920873",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-11-05",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-11-05T09:00:00",
-        "fin": "2026-11-05T22:00:00",
+        "inicio": "2026-12-11T09:00:00",
+        "fin": "2026-12-11T22:00:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 05/11 09:00–05/11 22:00"
+      "presencial: 11/12 09:00–11/12 22:00"
     ],
     "lat": null,
     "lng": null,
@@ -283557,7 +283529,7 @@
     "telefono": "950401678",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-11-05",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [],
     "guardia_franjas": [
       "Guardia publicada para la fecha; horario oficial inválido, confirmar por teléfono"
@@ -283565,7 +283537,7 @@
     "lat": 36.7486494,
     "lng": -3.0155477,
     "fuente": "https://www.cofalmeria.com/buscador-de-farmacias/?activo_guardias=on",
-    "nota_horario": "Adra, C/ NATALIO RIVAS, 35: intervalo oficial no válido (2026-11-05 09:00:00–2026-11-05 09:00:00); no se supone una guardia de 24 horas.",
+    "nota_horario": "Adra, C/ NATALIO RIVAS, 35: intervalo oficial no válido (2026-12-11 09:00:00–2026-12-11 09:00:00); no se supone una guardia de 24 horas.",
     "guardia_franja": null,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://www.openstreetmap.org/node/10896085626"
@@ -283579,16 +283551,16 @@
     "telefono": "950320933",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T09:00:00",
-        "fin": "2026-12-10T21:00:00",
+        "inicio": "2026-12-11T09:00:00",
+        "fin": "2026-12-11T21:00:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 09:00–10/12 21:00"
+      "presencial: 11/12 09:00–11/12 21:00"
     ],
     "lat": null,
     "lng": null,
@@ -283604,16 +283576,16 @@
     "telefono": "950304437",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T09:00:00",
-        "fin": "2026-12-10T21:00:00",
+        "inicio": "2026-12-11T09:00:00",
+        "fin": "2026-12-11T21:00:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 09:00–10/12 21:00"
+      "presencial: 11/12 09:00–11/12 21:00"
     ],
     "lat": null,
     "lng": null,
@@ -283629,16 +283601,16 @@
     "telefono": "950341744",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T08:30:00",
-        "fin": "2026-12-10T21:30:00",
+        "inicio": "2026-12-11T08:30:00",
+        "fin": "2026-12-11T21:30:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 08:30–10/12 21:30"
+      "presencial: 11/12 08:30–11/12 21:30"
     ],
     "lat": null,
     "lng": null,
@@ -283654,16 +283626,16 @@
     "telefono": "950250423",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T09:00:00",
-        "fin": "2026-12-10T21:30:00",
+        "inicio": "2026-12-11T09:00:00",
+        "fin": "2026-12-11T21:30:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 09:00–10/12 21:30"
+      "presencial: 11/12 09:00–11/12 21:30"
     ],
     "lat": null,
     "lng": null,
@@ -283679,7 +283651,7 @@
     "telefono": "950647192",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [],
     "guardia_franjas": [
       "Guardia publicada para la fecha; horario oficial inválido, confirmar por teléfono"
@@ -283687,7 +283659,7 @@
     "lat": null,
     "lng": null,
     "fuente": "https://www.cofalmeria.com/buscador-de-farmacias/?activo_guardias=on",
-    "nota_horario": "Ragol, AV. DE LA PAZ, 3: intervalo oficial no válido (2026-12-10 09:30:00–2026-12-10 09:30:00); no se supone una guardia de 24 horas.",
+    "nota_horario": "Ragol, AV. DE LA PAZ, 3: intervalo oficial no válido (2026-12-11 09:30:00–2026-12-11 09:30:00); no se supone una guardia de 24 horas.",
     "guardia_franja": null
   },
   {
@@ -283739,16 +283711,16 @@
     "telefono": "950347600",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T09:00:00",
-        "fin": "2026-12-10T22:00:00",
+        "inicio": "2026-12-11T09:00:00",
+        "fin": "2026-12-11T22:00:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 09:00–10/12 22:00"
+      "presencial: 11/12 09:00–11/12 22:00"
     ],
     "lat": null,
     "lng": null,
@@ -283764,22 +283736,16 @@
     "telefono": "950326393",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T00:00:00",
-        "fin": "2026-12-10T09:00:00",
-        "tipo": "presencial"
-      },
-      {
-        "inicio": "2026-12-10T09:00:00",
-        "fin": "2026-12-10T21:30:00",
+        "inicio": "2026-12-11T09:00:00",
+        "fin": "2026-12-11T21:30:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 00:00–10/12 09:00",
-      "presencial: 10/12 09:00–10/12 21:30"
+      "presencial: 11/12 09:00–11/12 21:30"
     ],
     "lat": 36.7657715,
     "lng": -2.6109043,
@@ -283797,16 +283763,16 @@
     "telefono": "950345009",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T09:30:00",
-        "fin": "2026-12-10T20:30:00",
+        "inicio": "2026-12-11T09:30:00",
+        "fin": "2026-12-11T20:30:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 09:30–10/12 20:30"
+      "presencial: 11/12 09:30–11/12 20:30"
     ],
     "lat": null,
     "lng": null,
@@ -283842,7 +283808,7 @@
     "telefono": "950410033",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-11-26",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [],
     "guardia_franjas": [
       "Guardia publicada para la fecha; horario oficial inválido, confirmar por teléfono"
@@ -283850,7 +283816,7 @@
     "lat": 37.6502102,
     "lng": -2.0747938,
     "fuente": "https://www.cofalmeria.com/buscador-de-farmacias/?activo_guardias=on",
-    "nota_horario": "Velez-Rubio, C/ CARRIL, 19: intervalo oficial no válido (2026-11-26 20:00:00–2026-11-26 20:00:00); no se supone una guardia de 24 horas.",
+    "nota_horario": "Velez-Rubio, C/ CARRIL, 19: intervalo oficial no válido (2026-12-11 20:00:00–2026-12-11 20:00:00); no se supone una guardia de 24 horas.",
     "guardia_franja": null,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://www.openstreetmap.org/node/7701939798"
@@ -283864,7 +283830,7 @@
     "telefono": "950415437",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-03",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [],
     "guardia_franjas": [
       "Guardia publicada para la fecha; horario oficial inválido, confirmar por teléfono"
@@ -283872,7 +283838,7 @@
     "lat": 37.6921185,
     "lng": -2.0959197,
     "fuente": "https://www.cofalmeria.com/buscador-de-farmacias/?activo_guardias=on",
-    "nota_horario": "Velez-Blanco, C/ CLAVEL, 3: intervalo oficial no válido (2026-12-03 20:00:00–2026-12-03 20:00:00); no se supone una guardia de 24 horas.",
+    "nota_horario": "Velez-Blanco, C/ CLAVEL, 3: intervalo oficial no válido (2026-12-11 20:00:00–2026-12-11 20:00:00); no se supone una guardia de 24 horas.",
     "guardia_franja": null,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://www.openstreetmap.org/node/9162530148"
@@ -283886,21 +283852,23 @@
     "telefono": "950456083",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T09:00:00",
-        "fin": "2026-12-10T22:00:00",
+        "inicio": "2026-12-11T09:00:00",
+        "fin": "2026-12-11T22:00:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 09:00–10/12 22:00"
+      "presencial: 11/12 09:00–11/12 22:00",
+      "Guardia publicada para la fecha; horario oficial inválido, confirmar por teléfono"
     ],
     "lat": null,
     "lng": null,
     "fuente": "https://www.cofalmeria.com/buscador-de-farmacias/?activo_guardias=on",
-    "guardia_franja": null
+    "guardia_franja": null,
+    "nota_horario": "Cuevas del Almanzora, C/ POETA ALVAREZ SOTOMAYOR, 3: intervalo oficial no válido (2026-12-11 21:00:00–2026-12-11 21:00:00); no se supone una guardia de 24 horas."
   },
   {
     "id": "alm-d9b85a0b-25c1-47bc-a1e6-399a9e14f7b0",
@@ -283936,16 +283904,16 @@
     "telefono": "950482561",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T08:30:00",
-        "fin": "2026-12-10T21:00:00",
+        "inicio": "2026-12-11T08:30:00",
+        "fin": "2026-12-11T21:00:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 08:30–10/12 21:00"
+      "presencial: 11/12 08:30–11/12 21:00"
     ],
     "lat": 36.7675789,
     "lng": -2.8202296,
@@ -283963,16 +283931,16 @@
     "telefono": "950322671",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T07:30:00",
-        "fin": "2026-12-10T21:00:00",
+        "inicio": "2026-12-11T07:30:00",
+        "fin": "2026-12-11T21:00:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 07:30–10/12 21:00"
+      "presencial: 11/12 07:30–11/12 21:00"
     ],
     "lat": null,
     "lng": null,
@@ -283988,16 +283956,16 @@
     "telefono": "950243868",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T08:00:00",
-        "fin": "2026-12-10T22:00:00",
+        "inicio": "2026-12-11T08:00:00",
+        "fin": "2026-12-11T22:00:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 08:00–10/12 22:00"
+      "presencial: 11/12 08:00–11/12 22:00"
     ],
     "lat": 36.8331399,
     "lng": -2.4481984,
@@ -284015,16 +283983,16 @@
     "telefono": "950470082",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T08:00:00",
-        "fin": "2026-12-10T22:00:00",
+        "inicio": "2026-12-11T08:00:00",
+        "fin": "2026-12-11T22:00:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 08:00–10/12 22:00"
+      "presencial: 11/12 08:00–11/12 22:00"
     ],
     "lat": null,
     "lng": null,
@@ -284040,16 +284008,16 @@
     "telefono": "950230501",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T08:00:00",
-        "fin": "2026-12-10T22:00:00",
+        "inicio": "2026-12-11T08:00:00",
+        "fin": "2026-12-11T22:00:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 08:00–10/12 22:00"
+      "presencial: 11/12 08:00–11/12 22:00"
     ],
     "lat": 36.831623,
     "lng": -2.4566136,
@@ -284067,16 +284035,16 @@
     "telefono": "950244425",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T08:00:00",
-        "fin": "2026-12-10T22:00:00",
+        "inicio": "2026-12-11T08:00:00",
+        "fin": "2026-12-11T22:00:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 08:00–10/12 22:00"
+      "presencial: 11/12 08:00–11/12 22:00"
     ],
     "lat": null,
     "lng": null,
@@ -284092,22 +284060,16 @@
     "telefono": "950310028",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T00:00:00",
-        "fin": "2026-12-10T09:00:00",
-        "tipo": "presencial"
-      },
-      {
-        "inicio": "2026-12-10T08:00:00",
-        "fin": "2026-12-10T21:30:00",
+        "inicio": "2026-12-11T08:00:00",
+        "fin": "2026-12-11T21:30:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 00:00–10/12 09:00",
-      "presencial: 10/12 08:00–10/12 21:30"
+      "presencial: 11/12 08:00–11/12 21:30"
     ],
     "lat": null,
     "lng": null,
@@ -284123,16 +284085,16 @@
     "telefono": "950281119",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T08:00:00",
-        "fin": "2026-12-10T21:30:00",
+        "inicio": "2026-12-11T08:00:00",
+        "fin": "2026-12-11T21:30:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 08:00–10/12 21:30"
+      "presencial: 11/12 08:00–11/12 21:30"
     ],
     "lat": null,
     "lng": null,
@@ -284148,16 +284110,16 @@
     "telefono": "950322532",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T08:00:00",
-        "fin": "2026-12-10T21:30:00",
+        "inicio": "2026-12-11T08:00:00",
+        "fin": "2026-12-11T21:30:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 08:00–10/12 21:30"
+      "presencial: 11/12 08:00–11/12 21:30"
     ],
     "lat": null,
     "lng": null,
@@ -284173,16 +284135,16 @@
     "telefono": "950470040",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T08:00:00",
-        "fin": "2026-12-10T21:30:00",
+        "inicio": "2026-12-11T08:00:00",
+        "fin": "2026-12-11T21:30:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 08:00–10/12 21:30"
+      "presencial: 11/12 08:00–11/12 21:30"
     ],
     "lat": 37.3909233,
     "lng": -1.9435164,
@@ -284200,16 +284162,16 @@
     "telefono": "950254636",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T08:30:00",
-        "fin": "2026-12-10T21:30:00",
+        "inicio": "2026-12-11T08:30:00",
+        "fin": "2026-12-11T21:30:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 08:30–10/12 21:30"
+      "presencial: 11/12 08:30–11/12 21:30"
     ],
     "lat": 36.8475031,
     "lng": -2.4549318,
@@ -284227,16 +284189,16 @@
     "telefono": "950255289",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T08:30:00",
-        "fin": "2026-12-10T21:30:00",
+        "inicio": "2026-12-11T08:30:00",
+        "fin": "2026-12-11T21:30:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 08:30–10/12 21:30"
+      "presencial: 11/12 08:30–11/12 21:30"
     ],
     "lat": 36.8379046,
     "lng": -2.4528582,
@@ -284254,16 +284216,16 @@
     "telefono": "950268468",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T08:30:00",
-        "fin": "2026-12-10T21:30:00",
+        "inicio": "2026-12-11T08:30:00",
+        "fin": "2026-12-11T21:30:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 08:30–10/12 21:30"
+      "presencial: 11/12 08:30–11/12 21:30"
     ],
     "lat": null,
     "lng": null,
@@ -284279,22 +284241,22 @@
     "telefono": "950327244",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T08:30:00",
-        "fin": "2026-12-10T21:30:00",
+        "inicio": "2026-12-11T00:00:00",
+        "fin": "2026-12-11T09:00:00",
         "tipo": "presencial"
       },
       {
-        "inicio": "2026-12-10T22:00:00",
-        "fin": "2026-12-11T00:00:00",
+        "inicio": "2026-12-11T08:30:00",
+        "fin": "2026-12-11T21:30:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 08:30–10/12 21:30",
-      "presencial: 10/12 22:00–11/12 00:00"
+      "presencial: 11/12 00:00–11/12 09:00",
+      "presencial: 11/12 08:30–11/12 21:30"
     ],
     "lat": null,
     "lng": null,
@@ -284310,16 +284272,16 @@
     "telefono": "950237047",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T08:30:00",
-        "fin": "2026-12-10T21:30:00",
+        "inicio": "2026-12-11T08:30:00",
+        "fin": "2026-12-11T21:30:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 08:30–10/12 21:30"
+      "presencial: 11/12 08:30–11/12 21:30"
     ],
     "lat": 36.8370251,
     "lng": -2.4652395,
@@ -284337,16 +284299,16 @@
     "telefono": "950470014",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T08:30:00",
-        "fin": "2026-12-10T21:30:00",
+        "inicio": "2026-12-11T08:30:00",
+        "fin": "2026-12-11T21:30:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 08:30–10/12 21:30"
+      "presencial: 11/12 08:30–11/12 21:30"
     ],
     "lat": null,
     "lng": null,
@@ -284362,16 +284324,16 @@
     "telefono": "950580501",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T08:30:00",
-        "fin": "2026-12-10T20:30:00",
+        "inicio": "2026-12-11T08:30:00",
+        "fin": "2026-12-11T20:30:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 08:30–10/12 20:30"
+      "presencial: 11/12 08:30–11/12 20:30"
     ],
     "lat": null,
     "lng": null,
@@ -284387,16 +284349,16 @@
     "telefono": "950297850",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T08:30:00",
-        "fin": "2026-12-10T20:30:00",
+        "inicio": "2026-12-11T08:30:00",
+        "fin": "2026-12-11T20:30:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 08:30–10/12 20:30"
+      "presencial: 11/12 08:30–11/12 20:30"
     ],
     "lat": null,
     "lng": null,
@@ -284412,16 +284374,16 @@
     "telefono": "950587553",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T08:30:00",
-        "fin": "2026-12-10T20:30:00",
+        "inicio": "2026-12-11T08:30:00",
+        "fin": "2026-12-11T20:30:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 08:30–10/12 20:30"
+      "presencial: 11/12 08:30–11/12 20:30"
     ],
     "lat": null,
     "lng": null,
@@ -284437,16 +284399,16 @@
     "telefono": "950220065",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T08:30:00",
-        "fin": "2026-12-10T20:30:00",
+        "inicio": "2026-12-11T08:30:00",
+        "fin": "2026-12-11T20:30:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 08:30–10/12 20:30"
+      "presencial: 11/12 08:30–11/12 20:30"
     ],
     "lat": null,
     "lng": null,
@@ -284462,16 +284424,16 @@
     "telefono": "950254343",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T08:30:00",
-        "fin": "2026-12-10T20:30:00",
+        "inicio": "2026-12-11T08:30:00",
+        "fin": "2026-12-11T20:30:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 08:30–10/12 20:30"
+      "presencial: 11/12 08:30–11/12 20:30"
     ],
     "lat": null,
     "lng": null,
@@ -284487,22 +284449,16 @@
     "telefono": "950486573",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T00:00:00",
-        "fin": "2026-12-10T08:00:00",
-        "tipo": "presencial"
-      },
-      {
-        "inicio": "2026-12-10T08:30:00",
-        "fin": "2026-12-10T20:30:00",
+        "inicio": "2026-12-11T08:30:00",
+        "fin": "2026-12-11T20:30:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 00:00–10/12 08:00",
-      "presencial: 10/12 08:30–10/12 20:30"
+      "presencial: 11/12 08:30–11/12 20:30"
     ],
     "lat": null,
     "lng": null,
@@ -284518,16 +284474,16 @@
     "telefono": "950230090",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T08:30:00",
-        "fin": "2026-12-10T20:30:00",
+        "inicio": "2026-12-11T08:30:00",
+        "fin": "2026-12-11T20:30:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 08:30–10/12 20:30"
+      "presencial: 11/12 08:30–11/12 20:30"
     ],
     "lat": 36.8342957,
     "lng": -2.4546265,
@@ -284545,22 +284501,22 @@
     "telefono": "950236192",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T08:30:00",
-        "fin": "2026-12-10T20:30:00",
+        "inicio": "2026-12-11T08:30:00",
+        "fin": "2026-12-11T20:30:00",
         "tipo": "presencial"
       },
       {
-        "inicio": "2026-12-10T08:30:00",
-        "fin": "2026-12-10T21:00:00",
+        "inicio": "2026-12-11T08:30:00",
+        "fin": "2026-12-11T21:00:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 08:30–10/12 20:30",
-      "presencial: 10/12 08:30–10/12 21:00"
+      "presencial: 11/12 08:30–11/12 20:30",
+      "presencial: 11/12 08:30–11/12 21:00"
     ],
     "lat": null,
     "lng": null,
@@ -284576,21 +284532,23 @@
     "telefono": "950330008",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T08:30:00",
-        "fin": "2026-12-10T21:00:00",
+        "inicio": "2026-12-11T08:30:00",
+        "fin": "2026-12-11T21:00:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 08:30–10/12 21:00"
+      "presencial: 11/12 08:30–11/12 21:00",
+      "Guardia publicada para la fecha; horario oficial inválido, confirmar por teléfono"
     ],
     "lat": null,
     "lng": null,
     "fuente": "https://www.cofalmeria.com/buscador-de-farmacias/?activo_guardias=on",
-    "guardia_franja": null
+    "guardia_franja": null,
+    "nota_horario": "La Mojonera, AV. EUROPA, 78: intervalo oficial no válido (2026-12-11 09:00:00–2026-12-11 09:00:00); no se supone una guardia de 24 horas."
   },
   {
     "id": "alm-0b935bf5-042f-40c7-9f1b-7ac5a23d5c35",
@@ -284601,16 +284559,16 @@
     "telefono": "950315052",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T08:30:00",
-        "fin": "2026-12-10T21:00:00",
+        "inicio": "2026-12-11T08:30:00",
+        "fin": "2026-12-11T21:00:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 08:30–10/12 21:00"
+      "presencial: 11/12 08:30–11/12 21:00"
     ],
     "lat": null,
     "lng": null,
@@ -284626,16 +284584,16 @@
     "telefono": "950277121",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T08:30:00",
-        "fin": "2026-12-10T21:00:00",
+        "inicio": "2026-12-11T08:30:00",
+        "fin": "2026-12-11T21:00:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 08:30–10/12 21:00"
+      "presencial: 11/12 08:30–11/12 21:00"
     ],
     "lat": 36.8320553,
     "lng": -2.4409624,
@@ -284653,16 +284611,16 @@
     "telefono": "950480561",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T08:30:00",
-        "fin": "2026-12-10T21:00:00",
+        "inicio": "2026-12-11T08:30:00",
+        "fin": "2026-12-11T21:00:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 08:30–10/12 21:00"
+      "presencial: 11/12 08:30–11/12 21:00"
     ],
     "lat": 36.7691292,
     "lng": -2.8012869,
@@ -284680,16 +284638,16 @@
     "telefono": "950533601",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T08:30:00",
-        "fin": "2026-12-10T21:00:00",
+        "inicio": "2026-12-11T08:30:00",
+        "fin": "2026-12-11T21:00:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 08:30–10/12 21:00"
+      "presencial: 11/12 08:30–11/12 21:00"
     ],
     "lat": 36.8433082,
     "lng": -2.4438581,
@@ -284707,16 +284665,16 @@
     "telefono": "950234979",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T08:30:00",
-        "fin": "2026-12-10T21:00:00",
+        "inicio": "2026-12-11T08:30:00",
+        "fin": "2026-12-11T21:00:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 08:30–10/12 21:00"
+      "presencial: 11/12 08:30–11/12 21:00"
     ],
     "lat": null,
     "lng": null,
@@ -284732,16 +284690,16 @@
     "telefono": "950300148",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T08:30:00",
-        "fin": "2026-12-10T21:00:00",
+        "inicio": "2026-12-11T08:30:00",
+        "fin": "2026-12-11T21:00:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 08:30–10/12 21:00"
+      "presencial: 11/12 08:30–11/12 21:00"
     ],
     "lat": null,
     "lng": null,
@@ -284757,16 +284715,16 @@
     "telefono": "950226257",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T08:30:00",
-        "fin": "2026-12-10T21:00:00",
+        "inicio": "2026-12-11T08:30:00",
+        "fin": "2026-12-11T21:00:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 08:30–10/12 21:00"
+      "presencial: 11/12 08:30–11/12 21:00"
     ],
     "lat": null,
     "lng": null,
@@ -284782,16 +284740,16 @@
     "telefono": "950274658",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T08:30:00",
-        "fin": "2026-12-10T22:00:00",
+        "inicio": "2026-12-11T08:30:00",
+        "fin": "2026-12-11T22:00:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 08:30–10/12 22:00"
+      "presencial: 11/12 08:30–11/12 22:00"
     ],
     "lat": null,
     "lng": null,
@@ -284807,16 +284765,16 @@
     "telefono": "950573681",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T08:30:00",
-        "fin": "2026-12-10T22:00:00",
+        "inicio": "2026-12-11T08:30:00",
+        "fin": "2026-12-11T22:00:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 08:30–10/12 22:00"
+      "presencial: 11/12 08:30–11/12 22:00"
     ],
     "lat": null,
     "lng": null,
@@ -284832,16 +284790,16 @@
     "telefono": "950230930",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T09:00:00",
-        "fin": "2026-12-10T22:00:00",
+        "inicio": "2026-12-11T09:00:00",
+        "fin": "2026-12-11T22:00:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 09:00–10/12 22:00"
+      "presencial: 11/12 09:00–11/12 22:00"
     ],
     "lat": 36.8409083,
     "lng": -2.4639252,
@@ -284859,16 +284817,16 @@
     "telefono": "950221599",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T09:00:00",
-        "fin": "2026-12-10T22:00:00",
+        "inicio": "2026-12-11T09:00:00",
+        "fin": "2026-12-11T22:00:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 09:00–10/12 22:00"
+      "presencial: 11/12 09:00–11/12 22:00"
     ],
     "lat": null,
     "lng": null,
@@ -284884,23 +284842,21 @@
     "telefono": "950456339",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T09:00:00",
-        "fin": "2026-12-10T22:00:00",
+        "inicio": "2026-12-11T09:00:00",
+        "fin": "2026-12-11T22:00:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 09:00–10/12 22:00",
-      "Guardia publicada para la fecha; horario oficial inválido, confirmar por teléfono"
+      "presencial: 11/12 09:00–11/12 22:00"
     ],
     "lat": null,
     "lng": null,
     "fuente": "https://www.cofalmeria.com/buscador-de-farmacias/?activo_guardias=on",
-    "guardia_franja": null,
-    "nota_horario": "Cuevas del Almanzora, AV. BARCELONA, 109: intervalo oficial no válido (2026-12-10 21:00:00–2026-12-10 21:00:00); no se supone una guardia de 24 horas."
+    "guardia_franja": null
   },
   {
     "id": "alm-aa9b4261-da8f-41b2-903a-9ed01575f57b",
@@ -284911,16 +284867,16 @@
     "telefono": "950554827",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T09:00:00",
-        "fin": "2026-12-10T22:00:00",
+        "inicio": "2026-12-11T09:00:00",
+        "fin": "2026-12-11T22:00:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 09:00–10/12 22:00"
+      "presencial: 11/12 09:00–11/12 22:00"
     ],
     "lat": null,
     "lng": null,
@@ -284936,16 +284892,16 @@
     "telefono": "950237703",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T09:00:00",
-        "fin": "2026-12-10T22:00:00",
+        "inicio": "2026-12-11T09:00:00",
+        "fin": "2026-12-11T22:00:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 09:00–10/12 22:00"
+      "presencial: 11/12 09:00–11/12 22:00"
     ],
     "lat": 36.8386513,
     "lng": -2.4632639,
@@ -284963,16 +284919,16 @@
     "telefono": "950250438",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T09:00:00",
-        "fin": "2026-12-10T22:00:00",
+        "inicio": "2026-12-11T09:00:00",
+        "fin": "2026-12-11T22:00:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 09:00–10/12 22:00"
+      "presencial: 11/12 09:00–11/12 22:00"
     ],
     "lat": 36.8452898,
     "lng": -2.4525888,
@@ -285030,7 +284986,7 @@
     "telefono": "950475282",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-03",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [],
     "guardia_franjas": [
       "Guardia publicada para la fecha; horario oficial inválido, confirmar por teléfono"
@@ -285038,7 +284994,7 @@
     "lat": 37.1334055,
     "lng": -1.8305031,
     "fuente": "https://www.cofalmeria.com/buscador-de-farmacias/?activo_guardias=on",
-    "nota_horario": "Mojácar, C/ PIEDRA VILLAZAR, 2: intervalo oficial no válido (2026-12-03 09:00:00–2026-12-03 09:00:00); no se supone una guardia de 24 horas.",
+    "nota_horario": "Mojácar, C/ PIEDRA VILLAZAR, 2: intervalo oficial no válido (2026-12-11 09:00:00–2026-12-11 09:00:00); no se supone una guardia de 24 horas.",
     "guardia_franja": null,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://www.openstreetmap.org/node/1120010218"
@@ -285178,16 +285134,16 @@
     "telefono": "950224791",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T09:00:00",
-        "fin": "2026-12-10T21:00:00",
+        "inicio": "2026-12-11T09:00:00",
+        "fin": "2026-12-11T21:00:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 09:00–10/12 21:00"
+      "presencial: 11/12 09:00–11/12 21:00"
     ],
     "lat": 36.8444156,
     "lng": -2.4501961,
@@ -285205,16 +285161,16 @@
     "telefono": "950141034",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T09:00:00",
-        "fin": "2026-12-10T21:00:00",
+        "inicio": "2026-12-11T09:00:00",
+        "fin": "2026-12-11T21:00:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 09:00–10/12 21:00"
+      "presencial: 11/12 09:00–11/12 21:00"
     ],
     "lat": 36.8556659,
     "lng": -2.4446019,
@@ -285232,16 +285188,16 @@
     "telefono": "950172566",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T09:00:00",
-        "fin": "2026-12-10T21:00:00",
+        "inicio": "2026-12-11T09:00:00",
+        "fin": "2026-12-11T21:00:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 09:00–10/12 21:00"
+      "presencial: 11/12 09:00–11/12 21:00"
     ],
     "lat": 36.84032103533417,
     "lng": -2.455798380340805,
@@ -285259,16 +285215,16 @@
     "telefono": "950271424",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T09:00:00",
-        "fin": "2026-12-10T21:00:00",
+        "inicio": "2026-12-11T09:00:00",
+        "fin": "2026-12-11T21:00:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 09:00–10/12 21:00"
+      "presencial: 11/12 09:00–11/12 21:00"
     ],
     "lat": null,
     "lng": null,
@@ -285284,16 +285240,16 @@
     "telefono": "950268213",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T09:00:00",
-        "fin": "2026-12-10T21:00:00",
+        "inicio": "2026-12-11T09:00:00",
+        "fin": "2026-12-11T21:00:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 09:00–10/12 21:00"
+      "presencial: 11/12 09:00–11/12 21:00"
     ],
     "lat": null,
     "lng": null,
@@ -285309,16 +285265,16 @@
     "telefono": "950225431",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T09:00:00",
-        "fin": "2026-12-10T21:00:00",
+        "inicio": "2026-12-11T09:00:00",
+        "fin": "2026-12-11T21:00:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 09:00–10/12 21:00"
+      "presencial: 11/12 09:00–11/12 21:00"
     ],
     "lat": 36.8437749,
     "lng": -2.447479,
@@ -285336,16 +285292,16 @@
     "telefono": "950330780",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T09:00:00",
-        "fin": "2026-12-10T21:00:00",
+        "inicio": "2026-12-11T09:00:00",
+        "fin": "2026-12-11T21:00:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 09:00–10/12 21:00"
+      "presencial: 11/12 09:00–11/12 21:00"
     ],
     "lat": null,
     "lng": null,
@@ -285361,16 +285317,16 @@
     "telefono": "950343402",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T09:00:00",
-        "fin": "2026-12-10T21:00:00",
+        "inicio": "2026-12-11T09:00:00",
+        "fin": "2026-12-11T21:00:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 09:00–10/12 21:00"
+      "presencial: 11/12 09:00–11/12 21:00"
     ],
     "lat": null,
     "lng": null,
@@ -285386,16 +285342,16 @@
     "telefono": "950576267",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T09:00:00",
-        "fin": "2026-12-10T21:00:00",
+        "inicio": "2026-12-11T09:00:00",
+        "fin": "2026-12-11T21:00:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 09:00–10/12 21:00"
+      "presencial: 11/12 09:00–11/12 21:00"
     ],
     "lat": 37.1188906,
     "lng": -1.8350841,
@@ -285413,16 +285369,16 @@
     "telefono": "950207144",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T09:00:00",
-        "fin": "2026-12-10T21:00:00",
+        "inicio": "2026-12-11T09:00:00",
+        "fin": "2026-12-11T21:00:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 09:00–10/12 21:00"
+      "presencial: 11/12 09:00–11/12 21:00"
     ],
     "lat": 36.8339423,
     "lng": -2.313107,
@@ -285440,16 +285396,16 @@
     "telefono": "950323805",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T09:00:00",
-        "fin": "2026-12-10T21:00:00",
+        "inicio": "2026-12-11T09:00:00",
+        "fin": "2026-12-11T21:00:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 09:00–10/12 21:00"
+      "presencial: 11/12 09:00–11/12 21:00"
     ],
     "lat": 36.7427706,
     "lng": -2.6158523,
@@ -285467,20 +285423,15 @@
     "telefono": "950366500",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
-    "guardia_intervalos": [
-      {
-        "inicio": "2026-12-10T09:00:00",
-        "fin": "2026-12-10T21:00:00",
-        "tipo": "presencial"
-      }
-    ],
+    "fecha_guardia": "2026-12-11",
+    "guardia_intervalos": [],
     "guardia_franjas": [
-      "presencial: 10/12 09:00–10/12 21:00"
+      "Guardia publicada para la fecha; horario oficial inválido, confirmar por teléfono"
     ],
     "lat": null,
     "lng": null,
     "fuente": "https://www.cofalmeria.com/buscador-de-farmacias/?activo_guardias=on",
+    "nota_horario": "San Isidro de Nijar, AV. CONSTITUCIÓN, 143 ESQ. C/ DEL DEPORTE: intervalo oficial no válido (2026-12-11 09:00:00–2026-12-11 09:00:00); no se supone una guardia de 24 horas.",
     "guardia_franja": null
   },
   {
@@ -285492,16 +285443,16 @@
     "telefono": "950589135",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T09:00:00",
-        "fin": "2026-12-10T21:00:00",
+        "inicio": "2026-12-11T09:00:00",
+        "fin": "2026-12-11T21:00:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 09:00–10/12 21:00"
+      "presencial: 11/12 09:00–11/12 21:00"
     ],
     "lat": null,
     "lng": null,
@@ -285517,16 +285468,16 @@
     "telefono": "950301980",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T09:00:00",
-        "fin": "2026-12-10T21:00:00",
+        "inicio": "2026-12-11T09:00:00",
+        "fin": "2026-12-11T21:00:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 09:00–10/12 21:00"
+      "presencial: 11/12 09:00–11/12 21:00"
     ],
     "lat": null,
     "lng": null,
@@ -285542,16 +285493,16 @@
     "telefono": "950573112",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T09:00:00",
-        "fin": "2026-12-10T21:00:00",
+        "inicio": "2026-12-11T09:00:00",
+        "fin": "2026-12-11T21:00:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 09:00–10/12 21:00"
+      "presencial: 11/12 09:00–11/12 21:00"
     ],
     "lat": null,
     "lng": null,
@@ -285567,20 +285518,22 @@
     "telefono": "950605598",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T09:00:00",
-        "fin": "2026-12-10T21:00:00",
+        "inicio": "2026-12-11T22:00:00",
+        "fin": "2026-12-12T00:00:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 09:00–10/12 21:00"
+      "Guardia publicada para la fecha; horario oficial inválido, confirmar por teléfono",
+      "presencial: 11/12 22:00–12/12 00:00"
     ],
     "lat": null,
     "lng": null,
     "fuente": "https://www.cofalmeria.com/buscador-de-farmacias/?activo_guardias=on",
+    "nota_horario": "Berja, CAMINO VIEJO DE BENEJÍ, S/N LOCAL 1 Y 2: intervalo oficial no válido (2026-12-11 09:00:00–2026-12-11 09:00:00); no se supone una guardia de 24 horas.",
     "guardia_franja": null
   },
   {
@@ -285592,16 +285545,16 @@
     "telefono": "950300157",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T09:00:00",
-        "fin": "2026-12-10T21:00:00",
+        "inicio": "2026-12-11T09:00:00",
+        "fin": "2026-12-11T21:00:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 09:00–10/12 21:00"
+      "presencial: 11/12 09:00–11/12 21:00"
     ],
     "lat": null,
     "lng": null,
@@ -285617,16 +285570,16 @@
     "telefono": "950349252",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T09:00:00",
-        "fin": "2026-12-10T21:30:00",
+        "inicio": "2026-12-11T09:00:00",
+        "fin": "2026-12-11T21:30:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 09:00–10/12 21:30"
+      "presencial: 11/12 09:00–11/12 21:30"
     ],
     "lat": null,
     "lng": null,
@@ -285642,16 +285595,16 @@
     "telefono": "950532692",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T09:00:00",
-        "fin": "2026-12-10T21:30:00",
+        "inicio": "2026-12-11T09:00:00",
+        "fin": "2026-12-11T21:30:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 09:00–10/12 21:30"
+      "presencial: 11/12 09:00–11/12 21:30"
     ],
     "lat": null,
     "lng": null,
@@ -285667,16 +285620,16 @@
     "telefono": "950235455",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T09:00:00",
-        "fin": "2026-12-10T21:30:00",
+        "inicio": "2026-12-11T09:00:00",
+        "fin": "2026-12-11T21:30:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 09:00–10/12 21:30"
+      "presencial: 11/12 09:00–11/12 21:30"
     ],
     "lat": null,
     "lng": null,
@@ -285692,16 +285645,16 @@
     "telefono": "950486306",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T09:00:00",
-        "fin": "2026-12-10T20:30:00",
+        "inicio": "2026-12-11T09:00:00",
+        "fin": "2026-12-11T20:30:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 09:00–10/12 20:30"
+      "presencial: 11/12 09:00–11/12 20:30"
     ],
     "lat": null,
     "lng": null,
@@ -285717,16 +285670,16 @@
     "telefono": "950553287",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T09:15:00",
-        "fin": "2026-12-10T20:30:00",
+        "inicio": "2026-12-11T09:15:00",
+        "fin": "2026-12-11T20:30:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 09:15–10/12 20:30"
+      "presencial: 11/12 09:15–11/12 20:30"
     ],
     "lat": null,
     "lng": null,
@@ -285782,16 +285735,16 @@
     "telefono": "950973447",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T09:30:00",
-        "fin": "2026-12-10T21:30:00",
+        "inicio": "2026-12-11T09:30:00",
+        "fin": "2026-12-11T21:30:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 09:30–10/12 21:30"
+      "presencial: 11/12 09:30–11/12 21:30"
     ],
     "lat": null,
     "lng": null,
@@ -285807,16 +285760,16 @@
     "telefono": null,
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T09:30:00",
-        "fin": "2026-12-10T22:30:00",
+        "inicio": "2026-12-11T09:30:00",
+        "fin": "2026-12-11T22:30:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 09:30–10/12 22:30"
+      "presencial: 11/12 09:30–11/12 22:30"
     ],
     "lat": null,
     "lng": null,
@@ -285949,7 +285902,7 @@
     "telefono": "950365231",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [],
     "guardia_franjas": [
       "Guardia publicada para la fecha; horario oficial inválido, confirmar por teléfono"
@@ -285957,7 +285910,7 @@
     "lat": null,
     "lng": null,
     "fuente": "https://www.cofalmeria.com/buscador-de-farmacias/?activo_guardias=on",
-    "nota_horario": "Tabernas, C/ ZAMORA, 4: intervalo oficial no válido (2026-12-10 09:30:00–2026-12-10 09:30:00); no se supone una guardia de 24 horas.",
+    "nota_horario": "Tabernas, C/ ZAMORA, 4: intervalo oficial no válido (2026-12-11 09:30:00–2026-12-11 09:30:00); no se supone una guardia de 24 horas.",
     "guardia_franja": null
   },
   {
@@ -286016,7 +285969,7 @@
     "telefono": "950426416",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [],
     "guardia_franjas": [
       "Guardia publicada para la fecha; horario oficial inválido, confirmar por teléfono"
@@ -286024,7 +285977,7 @@
     "lat": null,
     "lng": null,
     "fuente": "https://www.cofalmeria.com/buscador-de-farmacias/?activo_guardias=on",
-    "nota_horario": "Serón, C/ VELAZQUEZ, 2: intervalo oficial no válido (2026-12-10 09:00:00–2026-12-10 09:00:00); no se supone una guardia de 24 horas.",
+    "nota_horario": "Serón, C/ VELAZQUEZ, 2: intervalo oficial no válido (2026-12-11 09:00:00–2026-12-11 09:00:00); no se supone una guardia de 24 horas.",
     "guardia_franja": null
   },
   {
@@ -286132,16 +286085,16 @@
     "telefono": "950303183",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T22:00:00",
-        "fin": "2026-12-11T00:00:00",
+        "inicio": "2026-12-11T00:00:00",
+        "fin": "2026-12-11T09:00:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 22:00–11/12 00:00"
+      "presencial: 11/12 00:00–11/12 09:00"
     ],
     "lat": null,
     "lng": null,
@@ -286182,7 +286135,7 @@
     "telefono": "950124202",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [],
     "guardia_franjas": [
       "Guardia publicada para la fecha; horario oficial inválido, confirmar por teléfono"
@@ -286190,7 +286143,7 @@
     "lat": null,
     "lng": null,
     "fuente": "https://www.cofalmeria.com/buscador-de-farmacias/?activo_guardias=on",
-    "nota_horario": "Albanchez, C/ GARCIA LOPEZ, 14: intervalo oficial no válido (2026-12-10 09:00:00–2026-12-10 09:00:00); no se supone una guardia de 24 horas.",
+    "nota_horario": "Albanchez, C/ GARCIA LOPEZ, 14: intervalo oficial no válido (2026-12-11 09:00:00–2026-12-11 09:00:00); no se supone una guardia de 24 horas.",
     "guardia_franja": null
   },
   {
@@ -286202,15 +286155,20 @@
     "telefono": "950645203",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-11-29",
-    "guardia_intervalos": [],
+    "fecha_guardia": "2026-12-11",
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-11T22:00:00",
+        "fin": "2026-12-12T00:00:00",
+        "tipo": "presencial"
+      }
+    ],
     "guardia_franjas": [
-      "Guardia publicada para la fecha; horario oficial inválido, confirmar por teléfono"
+      "presencial: 11/12 22:00–12/12 00:00"
     ],
     "lat": null,
     "lng": null,
     "fuente": "https://www.cofalmeria.com/buscador-de-farmacias/?activo_guardias=on",
-    "nota_horario": "Gádor, AV. DE LA PAZ, 2: intervalo oficial no válido (2026-11-29 09:00:00–2026-11-29 09:00:00); no se supone una guardia de 24 horas.",
     "guardia_franja": null
   },
   {
@@ -286269,29 +286227,21 @@
     "telefono": "950492939",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T00:00:00",
-        "fin": "2026-12-10T09:00:00",
-        "tipo": "presencial"
-      },
-      {
-        "inicio": "2026-12-10T22:00:00",
-        "fin": "2026-12-11T00:00:00",
+        "inicio": "2026-12-11T00:00:00",
+        "fin": "2026-12-11T09:00:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 10/12 00:00–10/12 09:00",
-      "Guardia publicada para la fecha; horario oficial inválido, confirmar por teléfono",
-      "presencial: 10/12 22:00–11/12 00:00"
+      "presencial: 11/12 00:00–11/12 09:00"
     ],
     "lat": null,
     "lng": null,
     "fuente": "https://www.cofalmeria.com/buscador-de-farmacias/?activo_guardias=on",
-    "guardia_franja": null,
-    "nota_horario": "Berja, C/ MARQUES DE INIZA, 11: intervalo oficial no válido (2026-12-10 09:00:00–2026-12-10 09:00:00); no se supone una guardia de 24 horas."
+    "guardia_franja": null
   },
   {
     "id": "alm-5a94f85e-2b23-4f8e-b2d0-ae8315d4f28c",
@@ -286302,7 +286252,7 @@
     "telefono": "950470131",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-03",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [],
     "guardia_franjas": [
       "Guardia publicada para la fecha; horario oficial inválido, confirmar por teléfono"
@@ -286310,7 +286260,7 @@
     "lat": null,
     "lng": null,
     "fuente": "https://www.cofalmeria.com/buscador-de-farmacias/?activo_guardias=on",
-    "nota_horario": "Huercal-overa, C/ DOCTOR JIMENEZ DIAZ, 26: intervalo oficial no válido (2026-12-03 09:00:00–2026-12-03 09:00:00); no se supone una guardia de 24 horas.",
+    "nota_horario": "Huercal-overa, C/ DOCTOR JIMENEZ DIAZ, 26: intervalo oficial no válido (2026-12-11 09:00:00–2026-12-11 09:00:00); no se supone una guardia de 24 horas.",
     "guardia_franja": null
   },
   {
@@ -286649,7 +286599,7 @@
     "telefono": "950619589",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [],
     "guardia_franjas": [
       "Guardia publicada para la fecha; horario oficial inválido, confirmar por teléfono"
@@ -286657,7 +286607,7 @@
     "lat": null,
     "lng": null,
     "fuente": "https://www.cofalmeria.com/buscador-de-farmacias/?activo_guardias=on",
-    "nota_horario": "La Fuente, AV. LAS POSADAS, 5: intervalo oficial no válido (2026-12-10 09:00:00–2026-12-10 09:00:00); no se supone una guardia de 24 horas.",
+    "nota_horario": "La Fuente, AV. LAS POSADAS, 5: intervalo oficial no válido (2026-12-11 09:00:00–2026-12-11 09:00:00); no se supone una guardia de 24 horas.",
     "guardia_franja": null
   },
   {
@@ -286669,7 +286619,7 @@
     "telefono": "950390136",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [],
     "guardia_franjas": [
       "Guardia publicada para la fecha; horario oficial inválido, confirmar por teléfono"
@@ -286677,7 +286627,7 @@
     "lat": 37.2476335,
     "lng": -1.8701344,
     "fuente": "https://www.cofalmeria.com/buscador-de-farmacias/?activo_guardias=on",
-    "nota_horario": "Vera, C/ ALFREDO ALMUNIA, 18: intervalo oficial no válido (2026-12-10 09:00:00–2026-12-10 09:00:00); no se supone una guardia de 24 horas.",
+    "nota_horario": "Vera, C/ ALFREDO ALMUNIA, 18: intervalo oficial no válido (2026-12-11 09:00:00–2026-12-11 09:00:00); no se supone una guardia de 24 horas.",
     "guardia_franja": null,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://www.openstreetmap.org/node/11008018069"
@@ -286808,7 +286758,7 @@
     "telefono": "950121079",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [],
     "guardia_franjas": [
       "Guardia publicada para la fecha; horario oficial inválido, confirmar por teléfono"
@@ -286816,7 +286766,7 @@
     "lat": null,
     "lng": null,
     "fuente": "https://www.cofalmeria.com/buscador-de-farmacias/?activo_guardias=on",
-    "nota_horario": "ALBOX, PLAZA DEL PUEBLO,S/N: intervalo oficial no válido (2026-12-10 09:00:00–2026-12-10 09:00:00); no se supone una guardia de 24 horas.",
+    "nota_horario": "ALBOX, PLAZA DEL PUEBLO,S/N: intervalo oficial no válido (2026-12-11 09:00:00–2026-12-11 09:00:00); no se supone una guardia de 24 horas.",
     "guardia_franja": null
   },
   {
@@ -287610,16 +287560,16 @@
     "telefono": "950324070",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-11-26",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [
       {
-        "inicio": "2026-11-26T00:00:00",
-        "fin": "2026-11-26T09:00:00",
+        "inicio": "2026-12-11T22:00:00",
+        "fin": "2026-12-12T00:00:00",
         "tipo": "presencial"
       }
     ],
     "guardia_franjas": [
-      "presencial: 26/11 00:00–26/11 09:00"
+      "presencial: 11/12 22:00–12/12 00:00"
     ],
     "lat": 36.7488276,
     "lng": -2.6105519,
@@ -287885,7 +287835,7 @@
     "telefono": "950640041",
     "telefono_guardia": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_intervalos": [],
     "guardia_franjas": [
       "Guardia publicada para la fecha; horario oficial inválido, confirmar por teléfono"
@@ -287893,8 +287843,30 @@
     "lat": null,
     "lng": null,
     "fuente": "https://www.cofalmeria.com/buscador-de-farmacias/?activo_guardias=on",
-    "nota_horario": "Huecija, C/ BUENAVISTA, S/N: intervalo oficial no válido (2026-12-10 09:30:00–2026-12-10 09:30:00); no se supone una guardia de 24 horas.",
+    "nota_horario": "Huecija, C/ BUENAVISTA, S/N: intervalo oficial no válido (2026-12-11 09:30:00–2026-12-11 09:30:00); no se supone una guardia de 24 horas.",
     "guardia_franja": null
+  },
+  {
+    "id": "alm-30c4f628-ff36-4ebd-af84-a5bbd614500c",
+    "nombre": "RUIZ HUELVES, ELOY ALBERTO",
+    "direccion": "PLAZA DE ANDALUCIA, 2",
+    "localidad": "Abrucena",
+    "provincia": "Almería",
+    "telefono": "950350021",
+    "telefono_guardia": null,
+    "guardia": false,
+    "fecha_guardia": "2026-12-11",
+    "guardia_intervalos": [],
+    "guardia_franjas": [
+      "Guardia publicada para la fecha; horario oficial inválido, confirmar por teléfono"
+    ],
+    "lat": 37.133497,
+    "lng": -2.7964975,
+    "fuente": "https://www.cofalmeria.com/buscador-de-farmacias/?activo_guardias=on",
+    "nota_horario": "Abrucena, PLAZA DE ANDALUCIA, 2: intervalo oficial no válido (2026-12-11 20:00:00–2026-12-11 20:00:00); no se supone una guardia de 24 horas.",
+    "guardia_franja": null,
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/13408470362"
   },
   {
     "id": "govern-andorra-e383a2372dd4c480",
@@ -357798,7 +357770,7 @@
     "telefono": "927147381",
     "fuente": "https://farmacias.cofcaceres.es/",
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "localidades_atendidas": [
       "DESCARGAMARIA",
       "GATA",
@@ -357856,7 +357828,7 @@
     "telefono": "927430224",
     "fuente": "https://farmacias.cofcaceres.es/",
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "localidades_atendidas": [
       "ACEITUNA",
       "AHIGAL",
@@ -357994,15 +357966,12 @@
     "telefono": "927369288",
     "fuente": "https://farmacias.cofcaceres.es/",
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "localidades_atendidas": [
       "ALIA",
       "CAÑAMERO",
-      "CASTAÑAR DE IBOR",
       "GUADALUPE",
-      "LOGROSAN",
-      "NAVALVILLAR DE IBOR",
-      "ROBLEDOLLANO"
+      "LOGROSAN"
     ],
     "guardia_franja": null,
     "guardia_franjas": [
@@ -358024,7 +357993,7 @@
     "telefono": "927270054",
     "fuente": "https://farmacias.cofcaceres.es/",
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "localidades_atendidas": [
       "ALISEDA",
       "ARROYO DE LA LUZ"
@@ -358049,7 +358018,7 @@
     "telefono": "927530278",
     "fuente": "https://farmacias.cofcaceres.es/",
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "localidades_atendidas": [
       "ALMARAZ",
       "BELVIS DE MONROY",
@@ -358058,18 +358027,15 @@
       "CARRASCALEJO",
       "CASAS DE MIRAVETE",
       "CASATEJADA",
-      "CASTAÑAR DE IBOR",
       "DELEITOSA",
       "GORDO, EL",
       "MAJADAS DE TIETAR",
       "MILLANES DE LA MATA",
       "NAVALMORAL DE LA MATA",
-      "NAVALVILLAR DE IBOR",
       "Oropesa",
       "PERALEDA DE LA MATA",
       "PERALEDA DE SAN ROMAN",
       "PUEBLONUEVO DE MIRAMONTES",
-      "ROBLEDOLLANO",
       "ROSALEJO",
       "SAUCEDILLA",
       "TALAYUELA",
@@ -358097,13 +358063,10 @@
     "telefono": "927151676",
     "fuente": "https://farmacias.cofcaceres.es/",
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "localidades_atendidas": [
       "BERZOCANA",
-      "CASTAÑAR DE IBOR",
-      "NAVALVILLAR DE IBOR",
       "NAVEZUELAS",
-      "ROBLEDOLLANO",
       "ROTURAS (CABAÑAS DEL CASTILLO)"
     ],
     "guardia_franja": null,
@@ -358184,7 +358147,7 @@
     "telefono": "927674114",
     "fuente": "https://farmacias.cofcaceres.es/",
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "localidades_atendidas": [
       "CAMINOMORISCO",
       "CASARES DE HURDES",
@@ -358211,7 +358174,7 @@
     "telefono": "927290016",
     "fuente": "https://farmacias.cofcaceres.es/",
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "localidades_atendidas": [
       "CAÑAVERAL",
       "CASAR DE CACERES",
@@ -358347,7 +358310,7 @@
     "telefono": "927580023",
     "fuente": "https://farmacias.cofcaceres.es/",
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "localidades_atendidas": [
       "CARBAJO",
       "CEDILLO",
@@ -358901,7 +358864,7 @@
     "telefono": "927303149",
     "fuente": "https://farmacias.cofcaceres.es/",
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "localidades_atendidas": [
       "HOLGUERA",
       "TORREJONCILLO"
@@ -359002,7 +358965,7 @@
     "telefono": "927554054",
     "fuente": "https://farmacias.cofcaceres.es/",
     "guardia": false,
-    "fecha_guardia": "2026-12-09",
+    "fecha_guardia": "2026-12-11",
     "localidades_atendidas": [
       "CASTAÑAR DE IBOR",
       "NAVALVILLAR DE IBOR",
@@ -359028,7 +358991,7 @@
     "telefono": "927347302",
     "fuente": "https://farmacias.cofcaceres.es/",
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "localidades_atendidas": [
       "ABERTURA",
       "ALBALA",
@@ -359111,7 +359074,7 @@
     "telefono": "927390464",
     "fuente": "https://farmacias.cofcaceres.es/",
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "localidades_atendidas": [
       "ACEHUCHE",
       "ALCANTARA",
@@ -359178,7 +359141,7 @@
     "telefono": "927461412",
     "fuente": "https://farmacias.cofcaceres.es/",
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "localidades_atendidas": [
       "ALDEANUEVA DE LA VERA",
       "ARROYOMOLINOS DE LA VERA",
@@ -359386,7 +359349,7 @@
     "telefono": "927500138",
     "fuente": "https://farmacias.cofcaceres.es/",
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "localidades_atendidas": [
       "CALZADILLA",
       "CASAS DE DON GOMEZ",
@@ -359475,7 +359438,7 @@
     "telefono": "927570293",
     "fuente": "https://farmacias.cofcaceres.es/",
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "localidades_atendidas": [
       "GUIJO DE SANTA BARBARA",
       "JARANDILLA",
@@ -360276,7 +360239,7 @@
     "telefono": "927510718",
     "fuente": "https://farmacias.cofcaceres.es/",
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "localidades_atendidas": [
       "ACEBO",
       "CILLEROS",
@@ -360308,7 +360271,7 @@
     "telefono": "927322912",
     "fuente": "https://farmacias.cofcaceres.es/",
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "localidades_atendidas": [
       "ALDEA DEL OBISPO",
       "ALDEACENTENERA",
@@ -360347,7 +360310,7 @@
     "telefono": "927395257",
     "fuente": "https://farmacias.cofcaceres.es/",
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "localidades_atendidas": [
       "BROZAS",
       "GARROVILLAS",
@@ -427699,18 +427662,18 @@
     "provincia": "León",
     "telefono": "987261531",
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "localidades_atendidas": [
       "Leon"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T00:00:00+01:00",
-        "fin": "2026-12-10T09:30:00+01:00"
+        "inicio": "2026-12-11T00:00:00+01:00",
+        "fin": "2026-12-11T09:30:00+01:00"
       },
       {
-        "inicio": "2026-12-10T22:00:00+01:00",
-        "fin": "2026-12-11T09:30:00+01:00"
+        "inicio": "2026-12-11T22:00:00+01:00",
+        "fin": "2026-12-12T09:30:00+01:00"
       }
     ],
     "guardia_franjas": [
@@ -427764,25 +427727,27 @@
     "provincia": "León",
     "telefono": "987616400",
     "guardia": false,
-    "fecha_guardia": "2026-12-04",
+    "fecha_guardia": "2026-12-11",
     "localidades_atendidas": [
       "Astorga"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-04T00:00:00+01:00",
-        "fin": "2026-12-04T09:30:00+01:00"
+        "inicio": "2026-12-11T22:00:00+01:00",
+        "fin": "2026-12-12T09:30:00+01:00"
       }
     ],
     "guardia_franjas": [
-      "Madrugada de guardia nocturna anterior · 00:00–09:30"
+      "Guardia diurna COF León; horario exacto pendiente, confirmar por teléfono.",
+      "Guardia nocturna COF León · 22:00–09:30"
     ],
     "lat": null,
     "lng": null,
     "fuente": "https://www.cofleon.es/index.php/farmacias-de-guardia/",
     "ubicacion_requiere_verificacion": true,
-    "guardia_desde_ayer": true,
-    "guardia_franja": null
+    "guardia_apertura": "desconocida",
+    "guardia_franja": null,
+    "guardia_desde_ayer": false
   },
   {
     "id": "cof-leon-a1fc955f1a07343a",
@@ -427820,7 +427785,7 @@
     "provincia": "León",
     "telefono": "987410070",
     "guardia": false,
-    "fecha_guardia": "2026-12-09",
+    "fecha_guardia": "2026-12-11",
     "localidades_atendidas": [
       "Ponferrada"
     ],
@@ -427883,18 +427848,18 @@
     "provincia": "León",
     "telefono": "987750072",
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "localidades_atendidas": [
       "Valencia De Don Juan"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T00:00:00+01:00",
-        "fin": "2026-12-10T09:30:00+01:00"
+        "inicio": "2026-12-11T00:00:00+01:00",
+        "fin": "2026-12-11T09:30:00+01:00"
       },
       {
-        "inicio": "2026-12-10T22:00:00+01:00",
-        "fin": "2026-12-11T09:30:00+01:00"
+        "inicio": "2026-12-11T22:00:00+01:00",
+        "fin": "2026-12-12T09:30:00+01:00"
       }
     ],
     "guardia_franjas": [
@@ -427981,25 +427946,27 @@
     "provincia": "León",
     "telefono": "987644446",
     "guardia": false,
-    "fecha_guardia": "2026-12-07",
+    "fecha_guardia": "2026-12-11",
     "localidades_atendidas": [
       "Bañeza (La)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-07T00:00:00+01:00",
-        "fin": "2026-12-07T09:30:00+01:00"
+        "inicio": "2026-12-11T22:00:00+01:00",
+        "fin": "2026-12-12T09:30:00+01:00"
       }
     ],
     "guardia_franjas": [
-      "Madrugada de guardia nocturna anterior · 00:00–09:30"
+      "Guardia diurna COF León; horario exacto pendiente, confirmar por teléfono.",
+      "Guardia nocturna COF León · 22:00–09:30"
     ],
     "lat": null,
     "lng": null,
     "fuente": "https://www.cofleon.es/index.php/farmacias-de-guardia/",
     "ubicacion_requiere_verificacion": true,
-    "guardia_desde_ayer": true,
-    "guardia_franja": null
+    "guardia_apertura": "desconocida",
+    "guardia_franja": null,
+    "guardia_desde_ayer": false
   },
   {
     "id": "cof-leon-f63192efbac8513c",
@@ -428126,18 +428093,18 @@
     "provincia": "León",
     "telefono": "987551435",
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "localidades_atendidas": [
       "Fabero"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T00:00:00+01:00",
-        "fin": "2026-12-10T09:30:00+01:00"
+        "inicio": "2026-12-11T00:00:00+01:00",
+        "fin": "2026-12-11T09:30:00+01:00"
       },
       {
-        "inicio": "2026-12-10T22:00:00+01:00",
-        "fin": "2026-12-11T09:30:00+01:00"
+        "inicio": "2026-12-11T22:00:00+01:00",
+        "fin": "2026-12-12T09:30:00+01:00"
       }
     ],
     "guardia_franjas": [
@@ -428275,18 +428242,18 @@
     "provincia": "León",
     "telefono": "987510027",
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "localidades_atendidas": [
       "Bembibre"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T00:00:00+01:00",
-        "fin": "2026-12-10T09:30:00+01:00"
+        "inicio": "2026-12-11T00:00:00+01:00",
+        "fin": "2026-12-11T09:30:00+01:00"
       },
       {
-        "inicio": "2026-12-10T22:00:00+01:00",
-        "fin": "2026-12-11T09:30:00+01:00"
+        "inicio": "2026-12-11T22:00:00+01:00",
+        "fin": "2026-12-12T09:30:00+01:00"
       }
     ],
     "guardia_franjas": [
@@ -428310,7 +428277,7 @@
     "provincia": "León",
     "telefono": "987546977",
     "guardia": false,
-    "fecha_guardia": "2026-12-03",
+    "fecha_guardia": "2026-12-11",
     "localidades_atendidas": [
       "Cacabelos"
     ],
@@ -428338,7 +428305,7 @@
     "provincia": "León",
     "telefono": "987542156",
     "guardia": false,
-    "fecha_guardia": "2026-11-26",
+    "fecha_guardia": "2026-12-11",
     "localidades_atendidas": [
       "Villafranca Del Bierzo"
     ],
@@ -428475,18 +428442,18 @@
     "provincia": "León",
     "telefono": "987735350",
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "localidades_atendidas": [
       "Boñar"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T00:00:00+01:00",
-        "fin": "2026-12-10T09:30:00+01:00"
+        "inicio": "2026-12-11T00:00:00+01:00",
+        "fin": "2026-12-11T09:30:00+01:00"
       },
       {
-        "inicio": "2026-12-10T22:00:00+01:00",
-        "fin": "2026-12-11T09:30:00+01:00"
+        "inicio": "2026-12-11T22:00:00+01:00",
+        "fin": "2026-12-12T09:30:00+01:00"
       }
     ],
     "guardia_franjas": [
@@ -428538,23 +428505,22 @@
     "provincia": "León",
     "telefono": "987420809",
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "localidades_atendidas": [
       "Ponferrada"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T00:00:00+01:00",
-        "fin": "2026-12-10T09:30:00+01:00"
+        "inicio": "2026-12-11T00:00:00+01:00",
+        "fin": "2026-12-11T09:30:00+01:00"
       },
       {
-        "inicio": "2026-12-10T22:00:00+01:00",
-        "fin": "2026-12-11T09:30:00+01:00"
+        "inicio": "2026-12-11T22:00:00+01:00",
+        "fin": "2026-12-12T09:30:00+01:00"
       }
     ],
     "guardia_franjas": [
       "Madrugada de guardia nocturna anterior · 00:00–09:30",
-      "Guardia diurna COF León; horario exacto pendiente, confirmar por teléfono.",
       "Guardia nocturna COF León · 22:00–09:30"
     ],
     "lat": null,
@@ -428562,8 +428528,7 @@
     "fuente": "https://www.cofleon.es/index.php/farmacias-de-guardia/",
     "ubicacion_requiere_verificacion": true,
     "guardia_desde_ayer": true,
-    "guardia_franja": null,
-    "guardia_apertura": "desconocida"
+    "guardia_franja": null
   },
   {
     "id": "cof-leon-5cb09a7aafc07faf",
@@ -428629,7 +428594,7 @@
     "provincia": "León",
     "telefono": "987333532",
     "guardia": false,
-    "fecha_guardia": "2026-11-26",
+    "fecha_guardia": "2026-12-11",
     "localidades_atendidas": [
       "Cubillas De Rueda"
     ],
@@ -428828,7 +428793,7 @@
     "provincia": "León",
     "telefono": "987413603",
     "guardia": false,
-    "fecha_guardia": "2026-12-09",
+    "fecha_guardia": "2026-12-11",
     "localidades_atendidas": [
       "Ponferrada"
     ],
@@ -429240,27 +429205,25 @@
     "provincia": "León",
     "telefono": "987655305",
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "localidades_atendidas": [
       "Bañeza (La)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T22:00:00+01:00",
+        "inicio": "2026-12-11T00:00:00+01:00",
         "fin": "2026-12-11T09:30:00+01:00"
       }
     ],
     "guardia_franjas": [
-      "Guardia diurna COF León; horario exacto pendiente, confirmar por teléfono.",
-      "Guardia nocturna COF León · 22:00–09:30"
+      "Madrugada de guardia nocturna anterior · 00:00–09:30"
     ],
     "lat": null,
     "lng": null,
     "fuente": "https://www.cofleon.es/index.php/farmacias-de-guardia/",
     "ubicacion_requiere_verificacion": true,
-    "guardia_apertura": "desconocida",
-    "guardia_franja": null,
-    "guardia_desde_ayer": false
+    "guardia_desde_ayer": true,
+    "guardia_franja": null
   },
   {
     "id": "cof-leon-5aef2c445edd7fe5",
@@ -429270,7 +429233,7 @@
     "provincia": "León",
     "telefono": "987452304",
     "guardia": false,
-    "fecha_guardia": "2026-12-09",
+    "fecha_guardia": "2026-12-11",
     "localidades_atendidas": [
       "Pombriego"
     ],
@@ -429353,25 +429316,27 @@
     "provincia": "León",
     "telefono": "987570013",
     "guardia": false,
-    "fecha_guardia": "2026-11-20",
+    "fecha_guardia": "2026-12-11",
     "localidades_atendidas": [
       "Robla (La)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-11-20T00:00:00+01:00",
-        "fin": "2026-11-20T09:30:00+01:00"
+        "inicio": "2026-12-11T22:00:00+01:00",
+        "fin": "2026-12-12T09:30:00+01:00"
       }
     ],
     "guardia_franjas": [
-      "Madrugada de guardia nocturna anterior · 00:00–09:30"
+      "Guardia diurna COF León; horario exacto pendiente, confirmar por teléfono.",
+      "Guardia nocturna COF León · 22:00–09:30"
     ],
     "lat": null,
     "lng": null,
     "fuente": "https://www.cofleon.es/index.php/farmacias-de-guardia/",
     "ubicacion_requiere_verificacion": true,
-    "guardia_desde_ayer": true,
-    "guardia_franja": null
+    "guardia_apertura": "desconocida",
+    "guardia_franja": null,
+    "guardia_desde_ayer": false
   },
   {
     "id": "cof-leon-bc2cb8bfe1ae8845",
@@ -429577,18 +429542,18 @@
     "provincia": "León",
     "telefono": "987740045",
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "localidades_atendidas": [
       "Lario"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T00:00:00+01:00",
-        "fin": "2026-12-10T09:30:00+01:00"
+        "inicio": "2026-12-11T00:00:00+01:00",
+        "fin": "2026-12-11T09:30:00+01:00"
       },
       {
-        "inicio": "2026-12-10T22:00:00+01:00",
-        "fin": "2026-12-11T09:30:00+01:00"
+        "inicio": "2026-12-11T22:00:00+01:00",
+        "fin": "2026-12-12T09:30:00+01:00"
       }
     ],
     "guardia_franjas": [
@@ -429612,7 +429577,7 @@
     "provincia": "León",
     "telefono": "987225786",
     "guardia": false,
-    "fecha_guardia": "2026-12-05",
+    "fecha_guardia": "2026-12-11",
     "localidades_atendidas": [
       "Leon"
     ],
@@ -429691,7 +429656,7 @@
     "provincia": "León",
     "telefono": "987527223",
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "localidades_atendidas": [
       "Toreno"
     ],
@@ -429742,7 +429707,7 @@
     "provincia": "León",
     "telefono": "987488839",
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "localidades_atendidas": [
       "Cabrillanes"
     ],
@@ -429793,7 +429758,7 @@
     "provincia": "León",
     "telefono": "987246446",
     "guardia": false,
-    "fecha_guardia": "2026-12-07",
+    "fecha_guardia": "2026-12-11",
     "localidades_atendidas": [
       "Leon"
     ],
@@ -429862,25 +429827,27 @@
     "provincia": "León",
     "telefono": "987351056",
     "guardia": false,
-    "fecha_guardia": "2026-12-08",
+    "fecha_guardia": "2026-12-11",
     "localidades_atendidas": [
       "Laguna Dalga"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-08T00:00:00+01:00",
-        "fin": "2026-12-08T09:30:00+01:00"
+        "inicio": "2026-12-11T22:00:00+01:00",
+        "fin": "2026-12-12T09:30:00+01:00"
       }
     ],
     "guardia_franjas": [
-      "Madrugada de guardia nocturna anterior · 00:00–09:30"
+      "Guardia diurna COF León; horario exacto pendiente, confirmar por teléfono.",
+      "Guardia nocturna COF León · 22:00–09:30"
     ],
     "lat": null,
     "lng": null,
     "fuente": "https://www.cofleon.es/index.php/farmacias-de-guardia/",
     "ubicacion_requiere_verificacion": true,
-    "guardia_desde_ayer": true,
-    "guardia_franja": null
+    "guardia_apertura": "desconocida",
+    "guardia_franja": null,
+    "guardia_desde_ayer": false
   },
   {
     "id": "cof-leon-c654f7b9e624e829",
@@ -429964,27 +429931,25 @@
     "provincia": "León",
     "telefono": "987616170",
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "localidades_atendidas": [
       "Astorga"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T22:00:00+01:00",
+        "inicio": "2026-12-11T00:00:00+01:00",
         "fin": "2026-12-11T09:30:00+01:00"
       }
     ],
     "guardia_franjas": [
-      "Guardia diurna COF León; horario exacto pendiente, confirmar por teléfono.",
-      "Guardia nocturna COF León · 22:00–09:30"
+      "Madrugada de guardia nocturna anterior · 00:00–09:30"
     ],
     "lat": null,
     "lng": null,
     "fuente": "https://www.cofleon.es/index.php/farmacias-de-guardia/",
     "ubicacion_requiere_verificacion": true,
-    "guardia_apertura": "desconocida",
-    "guardia_franja": null,
-    "guardia_desde_ayer": false
+    "guardia_desde_ayer": true,
+    "guardia_franja": null
   },
   {
     "id": "cof-leon-d1771d40009cfa01",
@@ -429994,27 +429959,25 @@
     "provincia": "León",
     "telefono": "987755006",
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "localidades_atendidas": [
       "Laguna De Negrillos"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T22:00:00+01:00",
+        "inicio": "2026-12-11T00:00:00+01:00",
         "fin": "2026-12-11T09:30:00+01:00"
       }
     ],
     "guardia_franjas": [
-      "Guardia diurna COF León; horario exacto pendiente, confirmar por teléfono.",
-      "Guardia nocturna COF León · 22:00–09:30"
+      "Madrugada de guardia nocturna anterior · 00:00–09:30"
     ],
     "lat": null,
     "lng": null,
     "fuente": "https://www.cofleon.es/index.php/farmacias-de-guardia/",
     "ubicacion_requiere_verificacion": true,
-    "guardia_apertura": "desconocida",
-    "guardia_franja": null,
-    "guardia_desde_ayer": false
+    "guardia_desde_ayer": true,
+    "guardia_franja": null
   },
   {
     "id": "cof-leon-b2d3b4eeb8fcb84d",
@@ -430047,7 +430010,7 @@
     "provincia": "León",
     "telefono": "670711021",
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "localidades_atendidas": [
       "Trobajo Del Camino"
     ],
@@ -430177,7 +430140,7 @@
     "provincia": "León",
     "telefono": "987247487",
     "guardia": false,
-    "fecha_guardia": "2026-11-25",
+    "fecha_guardia": "2026-12-11",
     "localidades_atendidas": [
       "Leon"
     ],
@@ -430284,23 +430247,24 @@
     "provincia": "León",
     "telefono": "987239372",
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "localidades_atendidas": [
       "Leon"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T22:00:00+01:00",
+        "inicio": "2026-12-11T00:00:00+01:00",
         "fin": "2026-12-11T09:30:00+01:00"
       }
     ],
     "guardia_franjas": [
-      "Guardia nocturna COF León · 22:00–09:30"
+      "Madrugada de guardia nocturna anterior · 00:00–09:30"
     ],
     "lat": null,
     "lng": null,
     "fuente": "https://www.cofleon.es/index.php/farmacias-de-guardia/",
     "ubicacion_requiere_verificacion": true,
+    "guardia_desde_ayer": true,
     "guardia_franja": null
   },
   {
@@ -430372,19 +430336,23 @@
     "provincia": "León",
     "telefono": "987255263",
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "localidades_atendidas": [
       "Leon"
     ],
-    "guardia_intervalos": [],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-11T22:00:00+01:00",
+        "fin": "2026-12-12T09:30:00+01:00"
+      }
+    ],
     "guardia_franjas": [
-      "Guardia diurna COF León; horario exacto pendiente, confirmar por teléfono."
+      "Guardia nocturna COF León · 22:00–09:30"
     ],
     "lat": null,
     "lng": null,
     "fuente": "https://www.cofleon.es/index.php/farmacias-de-guardia/",
     "ubicacion_requiere_verificacion": true,
-    "guardia_apertura": "desconocida",
     "guardia_franja": null
   },
   {
@@ -430665,7 +430633,7 @@
     "provincia": "León",
     "telefono": "987664120",
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "localidades_atendidas": [
       "Baña (La)"
     ],
@@ -431124,32 +431092,25 @@
     "provincia": "León",
     "telefono": "987701021",
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "localidades_atendidas": [
       "Cistierna"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T00:00:00+01:00",
-        "fin": "2026-12-10T09:30:00+01:00"
-      },
-      {
-        "inicio": "2026-12-10T22:00:00+01:00",
+        "inicio": "2026-12-11T00:00:00+01:00",
         "fin": "2026-12-11T09:30:00+01:00"
       }
     ],
     "guardia_franjas": [
-      "Madrugada de guardia nocturna anterior · 00:00–09:30",
-      "Guardia diurna COF León; horario exacto pendiente, confirmar por teléfono.",
-      "Guardia nocturna COF León · 22:00–09:30"
+      "Madrugada de guardia nocturna anterior · 00:00–09:30"
     ],
     "lat": null,
     "lng": null,
     "fuente": "https://www.cofleon.es/index.php/farmacias-de-guardia/",
     "ubicacion_requiere_verificacion": true,
     "guardia_desde_ayer": true,
-    "guardia_franja": null,
-    "guardia_apertura": "desconocida"
+    "guardia_franja": null
   },
   {
     "id": "jcyl-24-e1-00060",
@@ -431159,32 +431120,25 @@
     "provincia": "León",
     "telefono": "987584003",
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "localidades_atendidas": [
       "Ciñera"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T00:00:00+01:00",
-        "fin": "2026-12-10T09:30:00+01:00"
-      },
-      {
-        "inicio": "2026-12-10T22:00:00+01:00",
+        "inicio": "2026-12-11T00:00:00+01:00",
         "fin": "2026-12-11T09:30:00+01:00"
       }
     ],
     "guardia_franjas": [
-      "Madrugada de guardia nocturna anterior · 00:00–09:30",
-      "Guardia diurna COF León; horario exacto pendiente, confirmar por teléfono.",
-      "Guardia nocturna COF León · 22:00–09:30"
+      "Madrugada de guardia nocturna anterior · 00:00–09:30"
     ],
     "lat": null,
     "lng": null,
     "fuente": "https://www.cofleon.es/index.php/farmacias-de-guardia/",
     "ubicacion_requiere_verificacion": true,
     "guardia_desde_ayer": true,
-    "guardia_franja": null,
-    "guardia_apertura": "desconocida"
+    "guardia_franja": null
   },
   {
     "id": "cof-leon-86303ad22b503153",
@@ -431194,32 +431148,25 @@
     "provincia": "León",
     "telefono": "660536009",
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "localidades_atendidas": [
       "Llamas De La Ribera"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T00:00:00+01:00",
-        "fin": "2026-12-10T09:30:00+01:00"
-      },
-      {
-        "inicio": "2026-12-10T22:00:00+01:00",
+        "inicio": "2026-12-11T00:00:00+01:00",
         "fin": "2026-12-11T09:30:00+01:00"
       }
     ],
     "guardia_franjas": [
-      "Madrugada de guardia nocturna anterior · 00:00–09:30",
-      "Guardia diurna COF León; horario exacto pendiente, confirmar por teléfono.",
-      "Guardia nocturna COF León · 22:00–09:30"
+      "Madrugada de guardia nocturna anterior · 00:00–09:30"
     ],
     "lat": null,
     "lng": null,
     "fuente": "https://www.cofleon.es/index.php/farmacias-de-guardia/",
     "ubicacion_requiere_verificacion": true,
     "guardia_desde_ayer": true,
-    "guardia_franja": null,
-    "guardia_apertura": "desconocida"
+    "guardia_franja": null
   },
   {
     "id": "jcyl-24-e1-00247",
@@ -431229,32 +431176,25 @@
     "provincia": "León",
     "telefono": "987590203",
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "localidades_atendidas": [
       "Santa Maria De Ordas"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T00:00:00+01:00",
-        "fin": "2026-12-10T09:30:00+01:00"
-      },
-      {
-        "inicio": "2026-12-10T22:00:00+01:00",
+        "inicio": "2026-12-11T00:00:00+01:00",
         "fin": "2026-12-11T09:30:00+01:00"
       }
     ],
     "guardia_franjas": [
-      "Madrugada de guardia nocturna anterior · 00:00–09:30",
-      "Guardia diurna COF León; horario exacto pendiente, confirmar por teléfono.",
-      "Guardia nocturna COF León · 22:00–09:30"
+      "Madrugada de guardia nocturna anterior · 00:00–09:30"
     ],
     "lat": null,
     "lng": null,
     "fuente": "https://www.cofleon.es/index.php/farmacias-de-guardia/",
     "ubicacion_requiere_verificacion": true,
     "guardia_desde_ayer": true,
-    "guardia_franja": null,
-    "guardia_apertura": "desconocida"
+    "guardia_franja": null
   },
   {
     "id": "cof-leon-4c64bcba628d6f14",
@@ -431292,18 +431232,18 @@
     "provincia": "León",
     "telefono": "987470297",
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "localidades_atendidas": [
       "Villablino"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T00:00:00+01:00",
-        "fin": "2026-12-10T09:30:00+01:00"
+        "inicio": "2026-12-11T00:00:00+01:00",
+        "fin": "2026-12-11T09:30:00+01:00"
       },
       {
-        "inicio": "2026-12-10T22:00:00+01:00",
-        "fin": "2026-12-11T09:30:00+01:00"
+        "inicio": "2026-12-11T22:00:00+01:00",
+        "fin": "2026-12-12T09:30:00+01:00"
       }
     ],
     "guardia_franjas": [
@@ -431350,7 +431290,7 @@
     "provincia": "León",
     "telefono": "987310917",
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "localidades_atendidas": [
       "Mansilla De Las Mulas"
     ],
@@ -431392,6 +431332,66 @@
     "ubicacion_requiere_verificacion": true,
     "guardia_desde_ayer": true,
     "guardia_franja": null
+  },
+  {
+    "id": "cof-leon-a574c11779026844",
+    "nombre": "",
+    "direccion": "JUAN FERRERO, 60",
+    "localidad": "Puente Almuhey",
+    "provincia": "León",
+    "telefono": "987716029",
+    "guardia": false,
+    "fecha_guardia": "2026-12-11",
+    "localidades_atendidas": [
+      "Puente Almuhey"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-11T22:00:00+01:00",
+        "fin": "2026-12-12T09:30:00+01:00"
+      }
+    ],
+    "guardia_franjas": [
+      "Guardia diurna COF León; horario exacto pendiente, confirmar por teléfono.",
+      "Guardia nocturna COF León · 22:00–09:30"
+    ],
+    "lat": null,
+    "lng": null,
+    "fuente": "https://www.cofleon.es/index.php/farmacias-de-guardia/",
+    "ubicacion_requiere_verificacion": true,
+    "guardia_apertura": "desconocida",
+    "guardia_franja": null,
+    "guardia_desde_ayer": false
+  },
+  {
+    "id": "cof-leon-7c6cb4e048263e1a",
+    "nombre": "",
+    "direccion": "PIO CELA, 17",
+    "localidad": "Veguellina De Orbigo",
+    "provincia": "León",
+    "telefono": "987374054",
+    "guardia": false,
+    "fecha_guardia": "2026-12-11",
+    "localidades_atendidas": [
+      "Veguellina De Orbigo"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-11T22:00:00+01:00",
+        "fin": "2026-12-12T09:30:00+01:00"
+      }
+    ],
+    "guardia_franjas": [
+      "Guardia diurna COF León; horario exacto pendiente, confirmar por teléfono.",
+      "Guardia nocturna COF León · 22:00–09:30"
+    ],
+    "lat": null,
+    "lng": null,
+    "fuente": "https://www.cofleon.es/index.php/farmacias-de-guardia/",
+    "ubicacion_requiere_verificacion": true,
+    "guardia_apertura": "desconocida",
+    "guardia_franja": null,
+    "guardia_desde_ayer": false
   },
   {
     "id": "cof-lleida-17",
@@ -579283,22 +579283,6 @@
     "guardia_franja": null
   },
   {
-    "id": "cof-valladolid-catalogo-119",
-    "nombre": "FERNÁNDEZ-MELLADO LÓPEZ, JULIÁN",
-    "localidad": "Medina del Campo",
-    "sector": "MEDINA DEL CAMPO URBANO",
-    "direccion": "Calle Gamazo , 8",
-    "telefono": "34983800039",
-    "provincia": "Valladolid",
-    "guardia": false,
-    "lat": 41.3077,
-    "lng": -4.9162,
-    "fuente": "https://ciudadanos.farmaceuticosdevalladolid.es/FarmaciasProvincia.aspx",
-    "precision_ubicacion": "farmacia",
-    "fuente_coordenadas": "https://ciudadanos.farmaceuticosdevalladolid.es/FarmaciasGuardia.aspx",
-    "guardia_franja": null
-  },
-  {
     "id": "cof-valladolid-catalogo-55",
     "nombre": "VICENTE-FRANQUEIRA RODRÍGUEZ, RAMÓN Mª",
     "localidad": "Medina del Campo",
@@ -580166,7 +580150,7 @@
     "provincia": "Valladolid",
     "telefono": "653019355",
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_franjas": [
       "Diurna provincial: hasta las 22:00; confirmar hora de inicio. Guardia localizada/no presencial; llamar antes de acudir."
     ],
@@ -580189,7 +580173,7 @@
     "provincia": "Valladolid",
     "telefono": "623946099",
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_franjas": [
       "Día y noche: 24 horas según el cuadro provincial. Guardia localizada/no presencial; llamar antes de acudir."
     ],
@@ -580235,7 +580219,7 @@
     "provincia": "Valladolid",
     "telefono": "608749133",
     "guardia": false,
-    "fecha_guardia": "2026-11-29",
+    "fecha_guardia": "2026-12-11",
     "guardia_franjas": [
       "Día y noche: 24 horas según el cuadro provincial. Guardia localizada/no presencial; llamar antes de acudir."
     ],
@@ -580281,7 +580265,7 @@
     "provincia": "Valladolid",
     "telefono": "682692483",
     "guardia": false,
-    "fecha_guardia": "2026-11-26",
+    "fecha_guardia": "2026-12-11",
     "guardia_franjas": [
       "Día y noche: 24 horas según el cuadro provincial. Guardia localizada/no presencial; llamar antes de acudir."
     ],
@@ -580829,7 +580813,7 @@
     "provincia": "Valladolid",
     "telefono": "696191476",
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_franjas": [
       "Diurna provincial: hasta las 22:00; confirmar hora de inicio. Guardia localizada/no presencial; llamar antes de acudir."
     ],
@@ -580850,7 +580834,7 @@
     "provincia": "Valladolid",
     "telefono": "645925764",
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_franjas": [
       "Diurna provincial: hasta las 22:00; confirmar hora de inicio. Guardia localizada/no presencial; llamar antes de acudir."
     ],
@@ -580896,7 +580880,7 @@
     "provincia": "Valladolid",
     "telefono": "983551024",
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_franjas": [
       "Diurna provincial: hasta las 22:00; confirmar hora de inicio. Guardia localizada/no presencial; llamar antes de acudir."
     ],
@@ -581124,7 +581108,7 @@
     "provincia": "Valladolid",
     "telefono": "983373010",
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_franjas": [
       "Diurna capital: laborables 09:30–22:00; sábados, domingos y festivos 10:00–22:00"
     ],
@@ -581812,9 +581796,9 @@
     "provincia": "Valladolid",
     "telefono": null,
     "guardia": false,
-    "fecha_guardia": "2026-11-22",
+    "fecha_guardia": "2026-12-11",
     "guardia_franjas": [
-      "Nocturna capital: 22:00–09:30; sábados, domingos y festivos hasta 10:00 del día siguiente"
+      "Diurna capital: laborables 09:30–22:00; sábados, domingos y festivos 10:00–22:00"
     ],
     "localidades_atendidas": [
       "Valladolid"
@@ -581833,7 +581817,7 @@
     "provincia": "Valladolid",
     "telefono": "983665111",
     "guardia": false,
-    "fecha_guardia": "2026-11-14",
+    "fecha_guardia": "2026-12-11",
     "guardia_franjas": [
       "Diurna capital: laborables 09:30–22:00; sábados, domingos y festivos 10:00–22:00"
     ],
@@ -581856,7 +581840,7 @@
     "provincia": "Valladolid",
     "telefono": "983379807",
     "guardia": false,
-    "fecha_guardia": "2026-11-14",
+    "fecha_guardia": "2026-12-11",
     "guardia_franjas": [
       "Diurna capital: laborables 09:30–22:00; sábados, domingos y festivos 10:00–22:00"
     ],
@@ -581879,7 +581863,7 @@
     "provincia": "Valladolid",
     "telefono": "983270486",
     "guardia": false,
-    "fecha_guardia": "2026-11-14",
+    "fecha_guardia": "2026-12-11",
     "guardia_franjas": [
       "Diurna capital: laborables 09:30–22:00; sábados, domingos y festivos 10:00–22:00"
     ],
@@ -581902,7 +581886,7 @@
     "provincia": "Valladolid",
     "telefono": "983202263",
     "guardia": false,
-    "fecha_guardia": "2026-11-14",
+    "fecha_guardia": "2026-12-11",
     "guardia_franjas": [
       "Diurna capital: laborables 09:30–22:00; sábados, domingos y festivos 10:00–22:00"
     ],
@@ -582084,7 +582068,7 @@
     "provincia": "Valladolid",
     "telefono": "670990964",
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_franjas": [
       "Día y noche: 24 horas según el cuadro provincial. Guardia localizada/no presencial; llamar antes de acudir."
     ],
@@ -582107,7 +582091,7 @@
     "provincia": "Valladolid",
     "telefono": "663175037",
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_franjas": [
       "Día y noche: 24 horas según el cuadro provincial. Guardia localizada/no presencial; llamar antes de acudir."
     ],
@@ -582291,7 +582275,7 @@
     "provincia": "Valladolid",
     "telefono": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_franjas": [
       "Nocturna capital: 22:00–09:30; sábados, domingos y festivos hasta 10:00 del día siguiente"
     ],
@@ -582383,7 +582367,7 @@
     "provincia": "Valladolid",
     "telefono": "663086585",
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_franjas": [
       "Diurna provincial: hasta las 22:00; confirmar hora de inicio. Guardia localizada/no presencial; llamar antes de acudir."
     ],
@@ -582452,7 +582436,7 @@
     "provincia": "Valladolid",
     "telefono": "983751213",
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_franjas": [
       "Diurna provincial: hasta las 22:00; confirmar hora de inicio. Guardia localizada/no presencial; llamar antes de acudir."
     ],
@@ -582498,7 +582482,7 @@
     "provincia": "Valladolid",
     "telefono": "983600889",
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_franjas": [
       "Diurna provincial: hasta las 22:00; confirmar hora de inicio. Guardia localizada/no presencial; llamar antes de acudir."
     ],
@@ -582521,7 +582505,7 @@
     "provincia": "Valladolid",
     "telefono": "625066078",
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_franjas": [
       "Diurna provincial: hasta las 22:00; confirmar hora de inicio. Guardia localizada/no presencial; llamar antes de acudir."
     ],
@@ -582634,7 +582618,7 @@
     "provincia": "Valladolid",
     "telefono": "653632765",
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_franjas": [
       "Diurna provincial: hasta las 22:00; confirmar hora de inicio. Guardia localizada/no presencial; llamar antes de acudir."
     ],
@@ -582887,7 +582871,7 @@
     "provincia": "Valladolid",
     "telefono": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_franjas": [
       "Nocturna capital: 22:00–09:30; sábados, domingos y festivos hasta 10:00 del día siguiente"
     ],
@@ -583711,7 +583695,7 @@
     "provincia": "Valladolid",
     "telefono": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_franjas": [
       "Nocturna capital: 22:00–09:30; sábados, domingos y festivos hasta 10:00 del día siguiente"
     ],
@@ -584424,7 +584408,7 @@
     "provincia": "Valladolid",
     "telefono": "983541908",
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_franjas": [
       "Día y noche: 24 horas según el cuadro provincial."
     ],
@@ -584608,7 +584592,7 @@
     "provincia": "Valladolid",
     "telefono": "611785814",
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_franjas": [
       "Diurna provincial: hasta las 22:00; confirmar hora de inicio. Guardia localizada/no presencial; llamar antes de acudir."
     ],
@@ -584631,7 +584615,7 @@
     "provincia": "Valladolid",
     "telefono": "983716046",
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-11",
     "guardia_franjas": [
       "Diurna provincial: hasta las 22:00; confirmar hora de inicio. Guardia localizada/no presencial; llamar antes de acudir."
     ],
@@ -584686,6 +584670,29 @@
     ],
     "lat": 41.6467,
     "lng": -4.7254,
+    "fuente": "https://ciudadanos.farmaceuticosdevalladolid.es/FarmaciasGuardia.aspx",
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://ciudadanos.farmaceuticosdevalladolid.es/FarmaciasGuardia.aspx",
+    "guardia_franja": null
+  },
+  {
+    "id": "cof-valladolid-guardia-134",
+    "nombre": "",
+    "direccion": "Calle Gamazo , 8",
+    "localidad": "Medina del Campo",
+    "sector": "MEDINA DEL CAMPO URBANO",
+    "provincia": "Valladolid",
+    "telefono": "983800039",
+    "guardia": false,
+    "fecha_guardia": "2026-12-11",
+    "guardia_franjas": [
+      "Día y noche: 24 horas según el cuadro provincial."
+    ],
+    "localidades_atendidas": [
+      "Medina del Campo"
+    ],
+    "lat": 41.3077,
+    "lng": -4.9162,
     "fuente": "https://ciudadanos.farmaceuticosdevalladolid.es/FarmaciasGuardia.aspx",
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://ciudadanos.farmaceuticosdevalladolid.es/FarmaciasGuardia.aspx",
