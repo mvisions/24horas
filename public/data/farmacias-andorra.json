@@ -79,7 +79,7 @@
     "provincia": "Andorra",
     "telefono": "819219",
     "guardia": false,
-    "fecha_guardia": "2026-12-07",
+    "fecha_guardia": "2026-12-11",
     "fuente": "https://www.govern.ad/ca/tematiques/salut/assistencia-sanitaria/farmacies-de-guardia",
     "localidades_atendidas": [
       "Andorra"
@@ -89,19 +89,35 @@
     "ubicacion_pendiente_verificacion": true,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-07T00:00:00",
-        "fin": "2026-12-07T09:30:00",
-        "inicio_original": "2026-12-06T22:00:00",
-        "fin_original": "2026-12-07T09:30:00",
-        "tipo": "NIT/ NIGHT 22→9’30 · madrugada iniciada el 2026-12-06"
+        "inicio": "2026-12-11T00:00:00",
+        "fin": "2026-12-11T09:30:00",
+        "inicio_original": "2026-12-10T22:00:00",
+        "fin_original": "2026-12-11T09:30:00",
+        "tipo": "NIT/ NIGHT 22→9’30 · madrugada iniciada el 2026-12-10"
+      },
+      {
+        "inicio": "2026-12-11T09:30:00",
+        "fin": "2026-12-11T22:00:00",
+        "inicio_original": "2026-12-11T09:30:00",
+        "fin_original": "2026-12-11T22:00:00",
+        "tipo": "DIA/ DAY 9’30→22"
+      },
+      {
+        "inicio": "2026-12-11T22:00:00",
+        "fin": "2026-12-12T00:00:00",
+        "inicio_original": "2026-12-11T22:00:00",
+        "fin_original": "2026-12-12T09:30:00",
+        "tipo": "NIT/ NIGHT 22→9’30"
       }
     ],
     "guardia_franjas": [
-      "NIT/ NIGHT 22→9’30 · madrugada iniciada el 2026-12-06"
+      "NIT/ NIGHT 22→9’30 · madrugada iniciada el 2026-12-10",
+      "DIA/ DAY 9’30→22",
+      "NIT/ NIGHT 22→9’30"
     ],
     "fuente_documento": "https://www.govern.ad/documents/d/guest/farmacies_guardia_desembre_2026?download=true",
     "guardia_desde_ayer": true,
-    "guardia_franja": "NIT/ NIGHT 22→9’30 · madrugada iniciada el 2026-12-06"
+    "guardia_franja": "NIT/ NIGHT 22→9’30 · madrugada iniciada el 2026-12-10 · DIA/ DAY 9’30→22 · NIT/ NIGHT 22→9’30"
   },
   {
     "id": "govern-andorra-c11c21bc30f00b52",

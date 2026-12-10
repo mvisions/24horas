@@ -1842,13 +1842,14 @@
     "cofm_id": "29010034",
     "direccion": "CTRA. ALMERIA NUM. 20 (EL PALO)",
     "localidad": "Málaga",
+    "sector": "SECTOR EL PALO",
     "zona": "Málaga capital",
     "provincia": "Málaga",
     "guardia": false,
+    "fuente": "https://farmaciasguardia.farmaceuticos.com/web_guardias",
     "lat": 36.7131935,
     "lng": -4.3267643,
-    "precision_ubicacion": "aproximada",
-    "sector": "SECTOR EL PALO"
+    "precision_ubicacion": "aproximada"
   },
   {
     "id": "29-29010213",
@@ -3579,26 +3580,28 @@
     "cofm_id": "29000573",
     "direccion": "AVDA DE LA AXARQUIA, 19 (CRUCE DE AÑORETA)",
     "localidad": "Rincon de la Victoria",
+    "sector": "",
     "zona": "Ricon de la Victoria",
     "provincia": "Málaga",
     "guardia": false,
+    "fuente": "https://farmaciasguardia.farmaceuticos.com/web_guardias",
     "lat": 36.7124894,
     "lng": -4.2450622,
     "precision_ubicacion": "farmacia",
-    "fuente_coordenadas": "https://www.openstreetmap.org",
-    "sector": ""
+    "fuente_coordenadas": "https://www.openstreetmap.org"
   },
   {
     "id": "29-29000150",
     "cofm_id": "29000150",
     "direccion": "SEVILLA, 34-36",
     "localidad": "Ronda",
+    "sector": "",
     "zona": "Ronda",
     "provincia": "Málaga",
     "guardia": false,
+    "fuente": "https://farmaciasguardia.farmaceuticos.com/web_guardias",
     "lat": null,
-    "lng": null,
-    "sector": ""
+    "lng": null
   },
   {
     "id": "29-29000578",
@@ -3972,13 +3975,14 @@
     "cofm_id": "29010164",
     "direccion": "PLAZA PÍO XII S/N (CARRANQUE)",
     "localidad": "Málaga",
+    "sector": "SECTOR CARRANQUE",
     "zona": "Málaga capital",
     "provincia": "Málaga",
     "guardia": false,
+    "fuente": "https://farmaciasguardia.farmaceuticos.com/web_guardias",
     "lat": 36.7175015,
     "lng": -4.4432249,
-    "precision_ubicacion": "aproximada",
-    "sector": "SECTOR CARRANQUE"
+    "precision_ubicacion": "aproximada"
   },
   {
     "id": "29-29010009",
@@ -4309,12 +4313,13 @@
     "cofm_id": "29010016",
     "direccion": "C/ FCO. JIMENEZ LOMAS (PARQUE MEDITERRANEO JUNTO AL PARQUE DEL OESTE)",
     "localidad": "Málaga",
+    "sector": "SECTOR CARRETERA DE CADIZ",
     "zona": "Málaga capital",
     "provincia": "Málaga",
     "guardia": false,
+    "fuente": "https://farmaciasguardia.farmaceuticos.com/web_guardias",
     "lat": null,
-    "lng": null,
-    "sector": "SECTOR CARRETERA DE CADIZ"
+    "lng": null
   },
   {
     "id": "29-29000458",
@@ -4769,14 +4774,15 @@
     "cofm_id": "29000350",
     "direccion": "C/ FERIA S/N",
     "localidad": "Alora",
+    "sector": "",
     "zona": "Alora",
     "provincia": "Málaga",
     "guardia": false,
+    "fuente": "https://farmaciasguardia.farmaceuticos.com/web_guardias",
     "lat": 36.8305546,
     "lng": -4.7035497,
     "precision_ubicacion": "aproximada",
-    "fuente_coordenadas": "https://www.openstreetmap.org",
-    "sector": ""
+    "fuente_coordenadas": "https://www.openstreetmap.org"
   },
   {
     "id": "29-29010035",
@@ -5191,5 +5197,18 @@
     "lng": -4.3738549,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://www.openstreetmap.org/node/6033621455"
+  },
+  {
+    "id": "29-29010125",
+    "cofm_id": "29010125",
+    "direccion": "AVDA. ORTEGA Y GASSET NUM. 38",
+    "localidad": "Málaga",
+    "sector": "SECTOR CARRETERA DE CARTAMA",
+    "zona": "Málaga capital",
+    "provincia": "Málaga",
+    "guardia": false,
+    "fuente": "https://farmaciasguardia.farmaceuticos.com/web_guardias",
+    "lat": null,
+    "lng": null
   }
 ]

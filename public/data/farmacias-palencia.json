@@ -61,27 +61,17 @@
   },
   {
     "id": "cof-palencia-13af108029d828d5",
-    "nombre": "Rafael Becerril Ramos",
-    "direccion": "C/ Colón, nº 20",
+    "nombre": "BECERRIL RAMOS, RAFAEL",
+    "direccion": "C/ COLON, 20",
     "localidad": "Palencia",
     "provincia": "Palencia",
-    "fuente": "https://www.cofpalencia.org/PUBLICO/CALENDARIOS%20DE%20GUARDIA/calendarios%20de%20guardias%2023.pdf",
-    "lat": null,
-    "lng": null,
+    "fuente": "https://www.cofpalencia.org/PUBLICO/FARMACIA/capital.htm",
+    "lat": 42.0074447,
+    "lng": -4.531163,
     "guardia": false,
-    "fecha_guardia": "2026-12-09",
-    "localidades_atendidas": [
-      "Palencia"
-    ],
-    "provincias_atendidas": [
-      "Palencia"
-    ],
-    "guardia_intervalos": [],
-    "guardia_franjas": [
-      "Guardia diurna · Palencia · Horario exacto pendiente; confirmar por teléfono"
-    ],
-    "guardia_franja": "Guardia diurna · Palencia · Horario exacto pendiente; confirmar por teléfono",
-    "telefono": "979706277"
+    "telefono": "979706277",
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.openstreetmap.org"
   },
   {
     "id": "cof-palencia-ca3224e529118bc3",
@@ -100,14 +90,31 @@
   },
   {
     "id": "cof-palencia-802740223c13fb46",
-    "nombre": "CALVO GARCIA, CARMEN",
-    "direccion": "C/ DON PELAYO, 18",
+    "nombre": "Carmen Calvo Garcia",
+    "direccion": "C/Don Pelayo nº18",
     "localidad": "Palencia",
     "provincia": "Palencia",
-    "fuente": "https://www.cofpalencia.org/PUBLICO/FARMACIA/capital.htm",
+    "fuente": "https://www.cofpalencia.org/PUBLICO/CALENDARIOS%20DE%20GUARDIA/calendarios%20de%20guardias%2023.pdf",
     "lat": 42.0184185,
     "lng": -4.533055,
     "guardia": false,
+    "fecha_guardia": "2026-12-11",
+    "localidades_atendidas": [
+      "Palencia"
+    ],
+    "provincias_atendidas": [
+      "Palencia"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-11T22:00:00+01:00",
+        "fin": "2026-12-12T10:00:00+01:00"
+      }
+    ],
+    "guardia_franjas": [
+      "Guardia nocturna · Palencia · 22:00–10:00"
+    ],
+    "guardia_franja": "Guardia nocturna · Palencia · 22:00–10:00",
     "telefono": "979741410",
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://www.openstreetmap.org"
@@ -348,15 +355,29 @@
   },
   {
     "id": "cof-palencia-dab995d72da7471e",
-    "nombre": "Ramón Martínez Rubio",
-    "direccion": "Avda. Manuel Rivera nº 19",
+    "nombre": "MARTINEZ RUBIO, RAMON",
+    "direccion": "AVDA. MANUEL RIVERA, 19",
     "localidad": "Palencia",
     "provincia": "Palencia",
-    "fuente": "https://www.cofpalencia.org/PUBLICO/CALENDARIOS%20DE%20GUARDIA/calendarios%20de%20guardias%2023.pdf",
+    "fuente": "https://www.cofpalencia.org/PUBLICO/FARMACIA/capital.htm",
     "lat": 42.0079184,
     "lng": -4.5260357,
     "guardia": false,
-    "fecha_guardia": "2026-12-09",
+    "telefono": "979722626",
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.openstreetmap.org"
+  },
+  {
+    "id": "cof-palencia-7203fa00bd05cd5e",
+    "nombre": "Patricia Melendre Aragón",
+    "direccion": "C/ Barrio y Mier nº 8",
+    "localidad": "Palencia",
+    "provincia": "Palencia",
+    "fuente": "https://www.cofpalencia.org/PUBLICO/CALENDARIOS%20DE%20GUARDIA/calendarios%20de%20guardias%2023.pdf",
+    "lat": 42.0117409,
+    "lng": -4.5343294,
+    "guardia": false,
+    "fecha_guardia": "2026-12-11",
     "localidades_atendidas": [
       "Palencia"
     ],
@@ -365,32 +386,17 @@
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-09T22:00:00+01:00",
-        "fin": "2026-12-10T10:00:00+01:00"
+        "inicio": "2026-12-11T00:00:00+01:00",
+        "fin": "2026-12-11T10:00:00+01:00"
       }
     ],
     "guardia_franjas": [
-      "Guardia nocturna · Palencia · 22:00–10:00"
+      "Madrugada del día anterior · Palencia · 00:00–10:00"
     ],
-    "guardia_franja": "Guardia nocturna · Palencia · 22:00–10:00",
-    "telefono": "979722626",
-    "precision_ubicacion": "farmacia",
-    "fuente_coordenadas": "https://www.openstreetmap.org"
-  },
-  {
-    "id": "cof-palencia-7203fa00bd05cd5e",
-    "nombre": "MELENDRE ARAGON, PATRICIA",
-    "direccion": "C/ BARRIO Y MIER, 8",
-    "localidad": "Palencia",
-    "provincia": "Palencia",
-    "fuente": "https://www.cofpalencia.org/PUBLICO/FARMACIA/capital.htm",
-    "lat": 42.0117409,
-    "lng": -4.5343294,
-    "guardia": false,
+    "guardia_franja": "Madrugada del día anterior · Palencia · 00:00–10:00",
     "telefono": "979742114",
     "precision_ubicacion": "farmacia",
-    "fuente_coordenadas": "https://www.openstreetmap.org",
-    "nota_ubicacion": null
+    "fuente_coordenadas": "https://www.openstreetmap.org"
   },
   {
     "id": "cof-palencia-1677d79cd71df957",
@@ -464,7 +470,8 @@
     "guardia": false,
     "telefono": "979160433",
     "precision_ubicacion": "farmacia",
-    "fuente_coordenadas": "https://www.openstreetmap.org"
+    "fuente_coordenadas": "https://www.openstreetmap.org",
+    "nota_ubicacion": null
   },
   {
     "id": "cof-palencia-ce9d748f6b35f0b8",
@@ -788,19 +795,7 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "telefono": "683364986",
-    "fecha_guardia": "2026-12-09",
-    "localidades_atendidas": [
-      "Aguilar De Campoo"
-    ],
-    "provincias_atendidas": [
-      "Palencia"
-    ],
-    "guardia_intervalos": [],
-    "guardia_franjas": [
-      "Madrugada del día anterior · Aguilar De Campoo · Horario exacto pendiente; confirmar por teléfono"
-    ],
-    "guardia_franja": "Madrugada del día anterior · Aguilar De Campoo · Horario exacto pendiente; confirmar por teléfono"
+    "telefono": "683364986"
   },
   {
     "id": "cof-palencia-58b357ce60e77729",
@@ -813,7 +808,7 @@
     "lng": null,
     "guardia": false,
     "telefono": "666577327",
-    "fecha_guardia": "2026-12-09",
+    "fecha_guardia": "2026-12-11",
     "localidades_atendidas": [
       "Aguilar De Campoo"
     ],
@@ -822,9 +817,10 @@
     ],
     "guardia_intervalos": [],
     "guardia_franjas": [
-      "Guardia 24 horas · Aguilar De Campoo · Horario exacto pendiente; confirmar por teléfono"
+      "Guardia 24 horas · Aguilar De Campoo · Horario exacto pendiente; confirmar por teléfono",
+      "Madrugada del día anterior · Aguilar De Campoo · Horario exacto pendiente; confirmar por teléfono"
     ],
-    "guardia_franja": "Guardia 24 horas · Aguilar De Campoo · Horario exacto pendiente; confirmar por teléfono"
+    "guardia_franja": "Guardia 24 horas · Aguilar De Campoo · Horario exacto pendiente; confirmar por teléfono · Madrugada del día anterior · Aguilar De Campoo · Horario exacto pendiente; confirmar por teléfono"
   },
   {
     "id": "cof-palencia-4ea5d9ab8e764351",
@@ -861,7 +857,7 @@
     "lng": null,
     "guardia": false,
     "telefono": "979606048",
-    "fecha_guardia": "2026-12-09",
+    "fecha_guardia": "2026-12-11",
     "localidades_atendidas": [
       "Aguilar De Campoo"
     ],
@@ -870,9 +866,10 @@
     ],
     "guardia_intervalos": [],
     "guardia_franjas": [
-      "Guardia 24 horas · Aguilar De Campoo · Horario exacto pendiente; confirmar por teléfono"
+      "Guardia 24 horas · Aguilar De Campoo · Horario exacto pendiente; confirmar por teléfono",
+      "Madrugada del día anterior · Aguilar De Campoo · Horario exacto pendiente; confirmar por teléfono"
     ],
-    "guardia_franja": "Guardia 24 horas · Aguilar De Campoo · Horario exacto pendiente; confirmar por teléfono"
+    "guardia_franja": "Guardia 24 horas · Aguilar De Campoo · Horario exacto pendiente; confirmar por teléfono · Madrugada del día anterior · Aguilar De Campoo · Horario exacto pendiente; confirmar por teléfono"
   },
   {
     "id": "cof-palencia-57f57ffbed6c1cbc",
@@ -885,7 +882,7 @@
     "lng": null,
     "guardia": false,
     "telefono": "979879015",
-    "fecha_guardia": "2026-12-09",
+    "fecha_guardia": "2026-12-11",
     "localidades_atendidas": [
       "Cervera De Pisuerga"
     ],
@@ -961,7 +958,7 @@
     "lng": null,
     "guardia": false,
     "telefono": "979850442",
-    "fecha_guardia": "2026-12-09",
+    "fecha_guardia": "2026-12-11",
     "localidades_atendidas": [
       "Guardo"
     ],
@@ -1084,7 +1081,7 @@
   },
   {
     "id": "cof-palencia-810249a959587526",
-    "nombre": "Garcia-Malvar Gutiérrez",
+    "nombre": "Francisco Garcia-Malvar Gutiérrez",
     "direccion": "Avda. de Madrid nº37",
     "localidad": "Palencia",
     "provincia": "Palencia",
@@ -1092,7 +1089,7 @@
     "lat": 41.9918109,
     "lng": -4.5175543,
     "guardia": false,
-    "fecha_guardia": "2026-12-09",
+    "fecha_guardia": "2026-12-11",
     "localidades_atendidas": [
       "Palencia"
     ],
@@ -1114,11 +1111,11 @@
     "direccion": "Mayor Principal nº 26 Francisco",
     "localidad": "Palencia",
     "provincia": "Palencia",
-    "fuente": "https://www.cofpalencia.org/PUBLICO/CALENDARIOS%20DE%20GUARDIA/calendarios%20de%20guardias%2026.pdf",
+    "fuente": "https://www.cofpalencia.org/PUBLICO/CALENDARIOS%20DE%20GUARDIA/calendarios%20de%20guardias%2023.pdf",
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-04",
+    "fecha_guardia": "2026-12-11",
     "localidades_atendidas": [
       "Palencia"
     ],
