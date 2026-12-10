@@ -337,8 +337,8 @@
     {
       "codigo": "96",
       "nombre": "OBEJO",
-      "estado": "disponible",
-      "farmacias": 2
+      "estado": "error",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "codigo": "88",
@@ -492,8 +492,8 @@
     }
   ],
   "farmacias": 13,
-  "farmacias_confirmadas": 13,
+  "farmacias_confirmadas": 11,
   "con_coordenadas": 1,
   "calendario_actualizado": true,
-  "guardias_conservadas_no_reconfirmadas": 0
+  "guardias_conservadas_no_reconfirmadas": 2
 }

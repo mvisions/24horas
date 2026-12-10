@@ -255,13 +255,15 @@
     "telefono": "957369079",
     "guardia": true,
     "guardia_franjas": [
-      "FARMACIA DE GUARDIA HASTA LAS 22:00 HORAS"
+      "FARMACIA DE GUARDIA HASTA LAS 22:00 HORAS",
+      "Guardia anterior no reconfirmada; confirmar por teléfono"
     ],
     "fecha_guardia": "2026-12-11",
     "lat": null,
     "lng": null,
     "fuente": "https://www.cofco.org/aplicaciones/guardias/farmacias2026.php",
-    "guardia_franja": "FARMACIA DE GUARDIA HASTA LAS 22:00 HORAS"
+    "guardia_franja": "FARMACIA DE GUARDIA HASTA LAS 22:00 HORAS · Guardia anterior no reconfirmada; confirmar por teléfono",
+    "guardia_reconfirmada": false
   },
   {
     "id": "cof-cordoba-170",
@@ -276,12 +278,14 @@
     "telefono": "957589221",
     "guardia": true,
     "guardia_franjas": [
-      "FARMACIA DE GUARDIA TODA LA NOCHE"
+      "FARMACIA DE GUARDIA TODA LA NOCHE",
+      "Guardia anterior no reconfirmada; confirmar por teléfono"
     ],
     "fecha_guardia": "2026-12-11",
     "lat": null,
     "lng": null,
     "fuente": "https://www.cofco.org/aplicaciones/guardias/farmacias2026.php",
-    "guardia_franja": "FARMACIA DE GUARDIA TODA LA NOCHE"
+    "guardia_franja": "FARMACIA DE GUARDIA TODA LA NOCHE · Guardia anterior no reconfirmada; confirmar por teléfono",
+    "guardia_reconfirmada": false
   }
 ]

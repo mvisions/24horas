@@ -265814,8 +265814,8 @@
     "localidades_atendidas": [
       "Cabana de Bergantiños"
     ],
-    "lat": 43.218956,
-    "lng": -8.928543,
+    "lat": 43.2189595,
+    "lng": -8.9285481,
     "guardia_intervalos": [
       {
         "inicio": "2026-12-11T08:30:00",
@@ -265830,10 +265830,8 @@
     ],
     "guardia_franja": null,
     "precision_ubicacion": "farmacia",
-    "fuente_coordenadas": "https://www.cofc.es/farmacia/index",
-    "ajuste_ubicacion_m": 0.6,
-    "referencia_ubicacion": "https://www.openstreetmap.org/node/4101920318",
-    "nota_ubicacion": "Coordenada del Colegio contrastada con farmacia OSM a 0.6 m."
+    "fuente_coordenadas": "https://www.openstreetmap.org",
+    "osm_id": "osm-4101920318"
   },
   {
     "id": "cof-a-coruna-C-537-F",
@@ -266022,8 +266020,8 @@
     "localidades_atendidas": [
       "Arteixo"
     ],
-    "lat": 43.317754,
-    "lng": -8.489574,
+    "lat": 43.3177396,
+    "lng": -8.4894539,
     "guardia_intervalos": [
       {
         "inicio": "2026-12-11T09:30:00",
@@ -266038,10 +266036,8 @@
     ],
     "guardia_franja": null,
     "precision_ubicacion": "farmacia",
-    "fuente_coordenadas": "https://www.cofc.es/farmacia/index",
-    "ajuste_ubicacion_m": 9.8,
-    "referencia_ubicacion": "https://www.openstreetmap.org/node/4101924875",
-    "nota_ubicacion": "Coordenada del Colegio contrastada con farmacia OSM a 9.8 m."
+    "fuente_coordenadas": "https://www.openstreetmap.org",
+    "osm_id": "osm-4101924875"
   },
   {
     "id": "cof-a-coruna-C-500-F",
@@ -509880,6 +509876,7 @@
     "telefono": "979706277",
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://www.openstreetmap.org",
+    "nota_ubicacion": null,
     "guardia_franja": null
   },
   {
@@ -510176,6 +510173,7 @@
     "telefono": "979722626",
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://www.openstreetmap.org",
+    "nota_ubicacion": null,
     "guardia_franja": null
   },
   {
@@ -516031,7 +516029,8 @@
     "nombre": "FARMACIA RAMIRO RODRIGO CB",
     "telefono": "923481387",
     "precision_ubicacion": "farmacia",
-    "fuente_coordenadas": "https://www.openstreetmap.org"
+    "fuente_coordenadas": "https://www.openstreetmap.org",
+    "nota_ubicacion": null
   },
   {
     "id": "37-37000039",
@@ -516056,7 +516055,8 @@
     "nombre": "RODRIGUEZ TORRES MARIA JOSE",
     "telefono": "923271717",
     "precision_ubicacion": "farmacia",
-    "fuente_coordenadas": "https://www.openstreetmap.org"
+    "fuente_coordenadas": "https://www.openstreetmap.org",
+    "nota_ubicacion": null
   },
   {
     "id": "37-37000096",
@@ -594198,7 +594198,8 @@
     ],
     "nombre": "CARCAR MARTINEZ, MARIA PILAR",
     "precision_ubicacion": "farmacia",
-    "fuente_coordenadas": "https://www.openstreetmap.org/node/5779648932"
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/5779648932",
+    "nota_ubicacion": null
   },
   {
     "id": "50-50000341",
@@ -595455,6 +595456,7 @@
     ],
     "nombre": "LAGUNA BLAS, LUIS",
     "precision_ubicacion": "farmacia",
-    "fuente_coordenadas": "https://www.openstreetmap.org/node/1792300564"
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/1792300564",
+    "nota_ubicacion": null
   }
 ]

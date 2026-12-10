@@ -868,8 +868,8 @@
     "localidades_atendidas": [
       "Cabana de Bergantiños"
     ],
-    "lat": 43.218956,
-    "lng": -8.928543,
+    "lat": null,
+    "lng": null,
     "guardia_intervalos": [
       {
         "inicio": "2026-12-11T08:30:00",
@@ -882,12 +882,7 @@
     "guardia_franjas": [
       "Diurno y Nocturno: 08:30 - 09:30 (día posterior)"
     ],
-    "guardia_franja": "Diurno y Nocturno: 08:30 - 09:30 (día posterior)",
-    "precision_ubicacion": "farmacia",
-    "fuente_coordenadas": "https://www.cofc.es/farmacia/index",
-    "ajuste_ubicacion_m": 0.6,
-    "referencia_ubicacion": "https://www.openstreetmap.org/node/4101920318",
-    "nota_ubicacion": "Coordenada del Colegio contrastada con farmacia OSM a 0.6 m."
+    "guardia_franja": "Diurno y Nocturno: 08:30 - 09:30 (día posterior)"
   },
   {
     "id": "cof-a-coruna-C-281-F",
@@ -2299,8 +2294,8 @@
     "localidades_atendidas": [
       "Arteixo"
     ],
-    "lat": 43.317754,
-    "lng": -8.489574,
+    "lat": null,
+    "lng": null,
     "guardia_intervalos": [
       {
         "inicio": "2026-12-11T09:30:00",
@@ -2313,12 +2308,7 @@
     "guardia_franjas": [
       "Diurno y Nocturno: 09:30 - 09:30 (día posterior)"
     ],
-    "guardia_franja": "Diurno y Nocturno: 09:30 - 09:30 (día posterior)",
-    "precision_ubicacion": "farmacia",
-    "fuente_coordenadas": "https://www.cofc.es/farmacia/index",
-    "ajuste_ubicacion_m": 9.8,
-    "referencia_ubicacion": "https://www.openstreetmap.org/node/4101924875",
-    "nota_ubicacion": "Coordenada del Colegio contrastada con farmacia OSM a 9.8 m."
+    "guardia_franja": "Diurno y Nocturno: 09:30 - 09:30 (día posterior)"
   },
   {
     "id": "cof-a-coruna-C-197-F",
