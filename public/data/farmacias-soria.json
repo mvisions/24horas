@@ -85,7 +85,7 @@
     "telefono": "976647411",
     "fuente": "https://www.cofsoria.es/ciudadanos/farmacias-de-guardia/",
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-12",
     "localidades_atendidas": [
       "Ágreda"
     ],
@@ -361,7 +361,7 @@
     "telefono": "600561739",
     "fuente": "https://www.cofsoria.es/ciudadanos/farmacias-de-guardia/",
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-12",
     "localidades_atendidas": [
       "Duruelo de la Sierra"
     ],
@@ -598,7 +598,7 @@
     "telefono": "975380032",
     "fuente": "https://www.cofsoria.es/ciudadanos/farmacias-de-guardia/",
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-12",
     "localidades_atendidas": [
       "Gómara"
     ],
@@ -727,18 +727,18 @@
     "telefono": "975103051",
     "fuente": "https://www.cofsoria.es/ciudadanos/farmacias-de-guardia/",
     "guardia": false,
-    "fecha_guardia": "2026-12-11",
+    "fecha_guardia": "2026-12-12",
     "localidades_atendidas": [
       "Soria"
     ],
-    "guardia_franja": "Guardia 24 horas COF Soria · 09:00–09:00 del día siguiente · Puede ser guardia localizada (Orden de 2/3/1998, BOCYL 10/3/1998): si está cerrada, llamar al teléfono expuesto en la fachada.",
+    "guardia_franja": "Madrugada: guardia 24 horas de Soria Capital del día anterior · 00:00–09:00 · Puede ser guardia localizada (Orden de 2/3/1998, BOCYL 10/3/1998): si está cerrada, llamar al teléfono expuesto en la fachada.",
     "guardia_franjas": [
-      "Guardia 24 horas COF Soria · 09:00–09:00 del día siguiente",
+      "Madrugada: guardia 24 horas de Soria Capital del día anterior · 00:00–09:00",
       "Puede ser guardia localizada (Orden de 2/3/1998, BOCYL 10/3/1998): si está cerrada, llamar al teléfono expuesto en la fachada."
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-11T09:00:00+01:00",
+        "inicio": "2026-12-12T00:00:00+01:00",
         "fin": "2026-12-12T09:00:00+01:00"
       }
     ],
@@ -749,7 +749,8 @@
       "lat": 41.7579,
       "lng": -2.47247,
       "fuente": "https://www.cofsoria.es/ciudadanos/farmacias-de-guardia/?farmacia=87"
-    }
+    },
+    "guardia_desde_ayer": true
   },
   {
     "id": "jcyl-42-e1-00005",
@@ -760,7 +761,7 @@
     "telefono": "975310064",
     "fuente": "https://www.cofsoria.es/ciudadanos/farmacias-de-guardia/",
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-12",
     "localidades_atendidas": [
       "Almazán"
     ],
@@ -789,7 +790,7 @@
     "telefono": "975340052",
     "fuente": "https://www.cofsoria.es/ciudadanos/farmacias-de-guardia/",
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-12",
     "localidades_atendidas": [
       "Burgo de Osma (El)"
     ],
@@ -807,6 +808,39 @@
       "lat": 41.589,
       "lng": -3.0648,
       "fuente": "https://www.cofsoria.es/ciudadanos/farmacias-de-guardia/?farmacia=14"
+    }
+  },
+  {
+    "id": "jcyl-42-e1-00058",
+    "nombre": "Farmacia Carlos Lacarcel Huetos",
+    "direccion": "Paseo Santa Barabara Esq Calle Merineros",
+    "localidad": "Soria",
+    "provincia": "Soria",
+    "telefono": "975229741",
+    "fuente": "https://www.cofsoria.es/ciudadanos/farmacias-de-guardia/",
+    "guardia": false,
+    "fecha_guardia": "2026-12-12",
+    "localidades_atendidas": [
+      "Soria"
+    ],
+    "guardia_franja": "Guardia 24 horas COF Soria · 09:00–09:00 del día siguiente · Puede ser guardia localizada (Orden de 2/3/1998, BOCYL 10/3/1998): si está cerrada, llamar al teléfono expuesto en la fachada.",
+    "guardia_franjas": [
+      "Guardia 24 horas COF Soria · 09:00–09:00 del día siguiente",
+      "Puede ser guardia localizada (Orden de 2/3/1998, BOCYL 10/3/1998): si está cerrada, llamar al teléfono expuesto en la fachada."
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-12T09:00:00+01:00",
+        "fin": "2026-12-13T09:00:00+01:00"
+      }
+    ],
+    "lat": null,
+    "lng": null,
+    "ubicacion_requiere_verificacion": true,
+    "referencia_ubicacion": {
+      "lat": 41.7689,
+      "lng": -2.47039,
+      "fuente": "https://www.cofsoria.es/ciudadanos/farmacias-de-guardia/?farmacia=97"
     }
   }
 ]
