@@ -7,18 +7,18 @@
     "provincia": "León",
     "telefono": "987261531",
     "guardia": false,
-    "fecha_guardia": "2026-12-11",
+    "fecha_guardia": "2026-12-12",
     "localidades_atendidas": [
       "Leon"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-11T00:00:00+01:00",
-        "fin": "2026-12-11T09:30:00+01:00"
+        "inicio": "2026-12-12T00:00:00+01:00",
+        "fin": "2026-12-12T09:30:00+01:00"
       },
       {
-        "inicio": "2026-12-11T22:00:00+01:00",
-        "fin": "2026-12-12T09:30:00+01:00"
+        "inicio": "2026-12-12T22:00:00+01:00",
+        "fin": "2026-12-13T09:30:00+01:00"
       }
     ],
     "guardia_franjas": [
@@ -44,14 +44,41 @@
     "provincia": "León",
     "telefono": "987258324",
     "guardia": false,
-    "fecha_guardia": "2026-12-08",
+    "fecha_guardia": "2026-12-12",
     "localidades_atendidas": [
       "Leon"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-08T00:00:00+01:00",
-        "fin": "2026-12-08T09:30:00+01:00"
+        "inicio": "2026-12-12T22:00:00+01:00",
+        "fin": "2026-12-13T09:30:00+01:00"
+      }
+    ],
+    "guardia_franjas": [
+      "Guardia nocturna COF León · 22:00–09:30"
+    ],
+    "lat": null,
+    "lng": null,
+    "fuente": "https://www.cofleon.es/index.php/farmacias-de-guardia/",
+    "ubicacion_requiere_verificacion": true,
+    "guardia_franja": "Guardia nocturna COF León · 22:00–09:30"
+  },
+  {
+    "id": "jcyl-24-e1-00015",
+    "nombre": "",
+    "direccion": "CALLE PIO GULLON, 11",
+    "localidad": "Astorga",
+    "provincia": "León",
+    "telefono": "987616400",
+    "guardia": false,
+    "fecha_guardia": "2026-12-12",
+    "localidades_atendidas": [
+      "Astorga"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-12T00:00:00+01:00",
+        "fin": "2026-12-12T09:30:00+01:00"
       }
     ],
     "guardia_franjas": [
@@ -63,36 +90,6 @@
     "ubicacion_requiere_verificacion": true,
     "guardia_desde_ayer": true,
     "guardia_franja": "Madrugada de guardia nocturna anterior · 00:00–09:30"
-  },
-  {
-    "id": "jcyl-24-e1-00015",
-    "nombre": "",
-    "direccion": "CALLE PIO GULLON, 11",
-    "localidad": "Astorga",
-    "provincia": "León",
-    "telefono": "987616400",
-    "guardia": false,
-    "fecha_guardia": "2026-12-11",
-    "localidades_atendidas": [
-      "Astorga"
-    ],
-    "guardia_intervalos": [
-      {
-        "inicio": "2026-12-11T22:00:00+01:00",
-        "fin": "2026-12-12T09:30:00+01:00"
-      }
-    ],
-    "guardia_franjas": [
-      "Guardia diurna COF León; horario exacto pendiente, confirmar por teléfono.",
-      "Guardia nocturna COF León · 22:00–09:30"
-    ],
-    "lat": null,
-    "lng": null,
-    "fuente": "https://www.cofleon.es/index.php/farmacias-de-guardia/",
-    "ubicacion_requiere_verificacion": true,
-    "guardia_apertura": "desconocida",
-    "guardia_franja": "Guardia diurna COF León; horario exacto pendiente, confirmar por teléfono. · Guardia nocturna COF León · 22:00–09:30",
-    "guardia_desde_ayer": false
   },
   {
     "id": "cof-leon-a1fc955f1a07343a",
@@ -130,20 +127,27 @@
     "provincia": "León",
     "telefono": "987410070",
     "guardia": false,
-    "fecha_guardia": "2026-12-11",
+    "fecha_guardia": "2026-12-12",
     "localidades_atendidas": [
       "Ponferrada"
     ],
-    "guardia_intervalos": [],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-12T22:00:00+01:00",
+        "fin": "2026-12-13T09:30:00+01:00"
+      }
+    ],
     "guardia_franjas": [
-      "Guardia diurna COF León; horario exacto pendiente, confirmar por teléfono."
+      "Guardia diurna COF León; horario exacto pendiente, confirmar por teléfono.",
+      "Guardia nocturna COF León · 22:00–09:30"
     ],
     "lat": 42.5472152,
     "lng": -6.5935918,
     "fuente": "https://www.cofleon.es/index.php/farmacias-de-guardia/",
     "ubicacion_requiere_verificacion": true,
     "guardia_apertura": "desconocida",
-    "guardia_franja": "Guardia diurna COF León; horario exacto pendiente, confirmar por teléfono.",
+    "guardia_franja": "Guardia diurna COF León; horario exacto pendiente, confirmar por teléfono. · Guardia nocturna COF León · 22:00–09:30",
+    "guardia_desde_ayer": false,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://www.openstreetmap.org/node/633686701",
     "nota_ubicacion": "Ubicación contrastada: la dirección y una farmacia de OpenStreetMap coinciden a 5 m.",
@@ -193,18 +197,18 @@
     "provincia": "León",
     "telefono": "987750072",
     "guardia": false,
-    "fecha_guardia": "2026-12-11",
+    "fecha_guardia": "2026-12-12",
     "localidades_atendidas": [
       "Valencia De Don Juan"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-11T00:00:00+01:00",
-        "fin": "2026-12-11T09:30:00+01:00"
+        "inicio": "2026-12-12T00:00:00+01:00",
+        "fin": "2026-12-12T09:30:00+01:00"
       },
       {
-        "inicio": "2026-12-11T22:00:00+01:00",
-        "fin": "2026-12-12T09:30:00+01:00"
+        "inicio": "2026-12-12T22:00:00+01:00",
+        "fin": "2026-12-13T09:30:00+01:00"
       }
     ],
     "guardia_franjas": [
@@ -291,18 +295,18 @@
     "provincia": "León",
     "telefono": "987780349",
     "guardia": false,
-    "fecha_guardia": "2026-12-11",
+    "fecha_guardia": "2026-12-12",
     "localidades_atendidas": [
       "Sahagun"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-11T00:00:00+01:00",
-        "fin": "2026-12-11T09:30:00+01:00"
+        "inicio": "2026-12-12T00:00:00+01:00",
+        "fin": "2026-12-12T09:30:00+01:00"
       },
       {
-        "inicio": "2026-12-11T22:00:00+01:00",
-        "fin": "2026-12-12T09:30:00+01:00"
+        "inicio": "2026-12-12T22:00:00+01:00",
+        "fin": "2026-12-13T09:30:00+01:00"
       }
     ],
     "guardia_franjas": [
@@ -326,27 +330,25 @@
     "provincia": "León",
     "telefono": "987644446",
     "guardia": false,
-    "fecha_guardia": "2026-12-11",
+    "fecha_guardia": "2026-12-12",
     "localidades_atendidas": [
       "Bañeza (La)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-11T22:00:00+01:00",
+        "inicio": "2026-12-12T00:00:00+01:00",
         "fin": "2026-12-12T09:30:00+01:00"
       }
     ],
     "guardia_franjas": [
-      "Guardia diurna COF León; horario exacto pendiente, confirmar por teléfono.",
-      "Guardia nocturna COF León · 22:00–09:30"
+      "Madrugada de guardia nocturna anterior · 00:00–09:30"
     ],
     "lat": null,
     "lng": null,
     "fuente": "https://www.cofleon.es/index.php/farmacias-de-guardia/",
     "ubicacion_requiere_verificacion": true,
-    "guardia_apertura": "desconocida",
-    "guardia_franja": "Guardia diurna COF León; horario exacto pendiente, confirmar por teléfono. · Guardia nocturna COF León · 22:00–09:30",
-    "guardia_desde_ayer": false
+    "guardia_desde_ayer": true,
+    "guardia_franja": "Madrugada de guardia nocturna anterior · 00:00–09:30"
   },
   {
     "id": "cof-leon-f63192efbac8513c",
@@ -473,18 +475,18 @@
     "provincia": "León",
     "telefono": "987551435",
     "guardia": false,
-    "fecha_guardia": "2026-12-11",
+    "fecha_guardia": "2026-12-12",
     "localidades_atendidas": [
       "Fabero"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-11T00:00:00+01:00",
-        "fin": "2026-12-11T09:30:00+01:00"
+        "inicio": "2026-12-12T00:00:00+01:00",
+        "fin": "2026-12-12T09:30:00+01:00"
       },
       {
-        "inicio": "2026-12-11T22:00:00+01:00",
-        "fin": "2026-12-12T09:30:00+01:00"
+        "inicio": "2026-12-12T22:00:00+01:00",
+        "fin": "2026-12-13T09:30:00+01:00"
       }
     ],
     "guardia_franjas": [
@@ -650,18 +652,18 @@
     "provincia": "León",
     "telefono": "987510027",
     "guardia": false,
-    "fecha_guardia": "2026-12-11",
+    "fecha_guardia": "2026-12-12",
     "localidades_atendidas": [
       "Bembibre"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-11T00:00:00+01:00",
-        "fin": "2026-12-11T09:30:00+01:00"
+        "inicio": "2026-12-12T00:00:00+01:00",
+        "fin": "2026-12-12T09:30:00+01:00"
       },
       {
-        "inicio": "2026-12-11T22:00:00+01:00",
-        "fin": "2026-12-12T09:30:00+01:00"
+        "inicio": "2026-12-12T22:00:00+01:00",
+        "fin": "2026-12-13T09:30:00+01:00"
       }
     ],
     "guardia_franjas": [
@@ -685,7 +687,7 @@
     "provincia": "León",
     "telefono": "987546977",
     "guardia": false,
-    "fecha_guardia": "2026-12-11",
+    "fecha_guardia": "2026-12-12",
     "localidades_atendidas": [
       "Cacabelos"
     ],
@@ -713,7 +715,7 @@
     "provincia": "León",
     "telefono": "987542156",
     "guardia": false,
-    "fecha_guardia": "2026-12-11",
+    "fecha_guardia": "2026-12-12",
     "localidades_atendidas": [
       "Villafranca Del Bierzo"
     ],
@@ -850,18 +852,18 @@
     "provincia": "León",
     "telefono": "987735350",
     "guardia": false,
-    "fecha_guardia": "2026-12-11",
+    "fecha_guardia": "2026-12-12",
     "localidades_atendidas": [
       "Boñar"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-11T00:00:00+01:00",
-        "fin": "2026-12-11T09:30:00+01:00"
+        "inicio": "2026-12-12T00:00:00+01:00",
+        "fin": "2026-12-12T09:30:00+01:00"
       },
       {
-        "inicio": "2026-12-11T22:00:00+01:00",
-        "fin": "2026-12-12T09:30:00+01:00"
+        "inicio": "2026-12-12T22:00:00+01:00",
+        "fin": "2026-12-13T09:30:00+01:00"
       }
     ],
     "guardia_franjas": [
@@ -885,25 +887,27 @@
     "provincia": "León",
     "telefono": "987640176",
     "guardia": false,
-    "fecha_guardia": "2026-12-08",
+    "fecha_guardia": "2026-12-12",
     "localidades_atendidas": [
       "Bañeza (La)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-08T00:00:00+01:00",
-        "fin": "2026-12-08T09:30:00+01:00"
+        "inicio": "2026-12-12T22:00:00+01:00",
+        "fin": "2026-12-13T09:30:00+01:00"
       }
     ],
     "guardia_franjas": [
-      "Madrugada de guardia nocturna anterior · 00:00–09:30"
+      "Guardia diurna COF León; horario exacto pendiente, confirmar por teléfono.",
+      "Guardia nocturna COF León · 22:00–09:30"
     ],
     "lat": null,
     "lng": null,
     "fuente": "https://www.cofleon.es/index.php/farmacias-de-guardia/",
     "ubicacion_requiere_verificacion": true,
-    "guardia_desde_ayer": true,
-    "guardia_franja": "Madrugada de guardia nocturna anterior · 00:00–09:30"
+    "guardia_apertura": "desconocida",
+    "guardia_franja": "Guardia diurna COF León; horario exacto pendiente, confirmar por teléfono. · Guardia nocturna COF León · 22:00–09:30",
+    "guardia_desde_ayer": false
   },
   {
     "id": "cof-leon-c3533713473368c2",
@@ -913,47 +917,14 @@
     "provincia": "León",
     "telefono": "987420809",
     "guardia": false,
-    "fecha_guardia": "2026-12-11",
+    "fecha_guardia": "2026-12-12",
     "localidades_atendidas": [
       "Ponferrada"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-11T00:00:00+01:00",
-        "fin": "2026-12-11T09:30:00+01:00"
-      },
-      {
-        "inicio": "2026-12-11T22:00:00+01:00",
+        "inicio": "2026-12-12T00:00:00+01:00",
         "fin": "2026-12-12T09:30:00+01:00"
-      }
-    ],
-    "guardia_franjas": [
-      "Madrugada de guardia nocturna anterior · 00:00–09:30",
-      "Guardia nocturna COF León · 22:00–09:30"
-    ],
-    "lat": null,
-    "lng": null,
-    "fuente": "https://www.cofleon.es/index.php/farmacias-de-guardia/",
-    "ubicacion_requiere_verificacion": true,
-    "guardia_desde_ayer": true,
-    "guardia_franja": "Madrugada de guardia nocturna anterior · 00:00–09:30 · Guardia nocturna COF León · 22:00–09:30"
-  },
-  {
-    "id": "cof-leon-5cb09a7aafc07faf",
-    "nombre": "",
-    "direccion": "AV PONFERRADA, 45",
-    "localidad": "Astorga",
-    "provincia": "León",
-    "telefono": "987616212",
-    "guardia": false,
-    "fecha_guardia": "2026-12-05",
-    "localidades_atendidas": [
-      "Astorga"
-    ],
-    "guardia_intervalos": [
-      {
-        "inicio": "2026-12-05T00:00:00+01:00",
-        "fin": "2026-12-05T09:30:00+01:00"
       }
     ],
     "guardia_franjas": [
@@ -965,6 +936,36 @@
     "ubicacion_requiere_verificacion": true,
     "guardia_desde_ayer": true,
     "guardia_franja": "Madrugada de guardia nocturna anterior · 00:00–09:30"
+  },
+  {
+    "id": "cof-leon-5cb09a7aafc07faf",
+    "nombre": "",
+    "direccion": "AV PONFERRADA, 45",
+    "localidad": "Astorga",
+    "provincia": "León",
+    "telefono": "987616212",
+    "guardia": false,
+    "fecha_guardia": "2026-12-12",
+    "localidades_atendidas": [
+      "Astorga"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-12T22:00:00+01:00",
+        "fin": "2026-12-13T09:30:00+01:00"
+      }
+    ],
+    "guardia_franjas": [
+      "Guardia diurna COF León; horario exacto pendiente, confirmar por teléfono.",
+      "Guardia nocturna COF León · 22:00–09:30"
+    ],
+    "lat": null,
+    "lng": null,
+    "fuente": "https://www.cofleon.es/index.php/farmacias-de-guardia/",
+    "ubicacion_requiere_verificacion": true,
+    "guardia_apertura": "desconocida",
+    "guardia_franja": "Guardia diurna COF León; horario exacto pendiente, confirmar por teléfono. · Guardia nocturna COF León · 22:00–09:30",
+    "guardia_desde_ayer": false
   },
   {
     "id": "cof-leon-82a54dd4233edc98",
@@ -1002,7 +1003,7 @@
     "provincia": "León",
     "telefono": "987333532",
     "guardia": false,
-    "fecha_guardia": "2026-12-11",
+    "fecha_guardia": "2026-12-12",
     "localidades_atendidas": [
       "Cubillas De Rueda"
     ],
@@ -1298,7 +1299,7 @@
     "provincia": "León",
     "telefono": "987420565",
     "guardia": false,
-    "fecha_guardia": "2026-12-08",
+    "fecha_guardia": "2026-12-12",
     "localidades_atendidas": [
       "Borrenes"
     ],
@@ -1372,7 +1373,7 @@
     "provincia": "León",
     "telefono": "987279091",
     "guardia": false,
-    "fecha_guardia": "2026-12-07",
+    "fecha_guardia": "2026-12-12",
     "localidades_atendidas": [
       "Leon"
     ],
@@ -1474,7 +1475,7 @@
     "provincia": "León",
     "telefono": "987424076",
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-12",
     "localidades_atendidas": [
       "Ponferrada"
     ],
@@ -1747,17 +1748,22 @@
     "provincia": "León",
     "telefono": "987570013",
     "guardia": false,
-    "fecha_guardia": "2026-12-11",
+    "fecha_guardia": "2026-12-12",
     "localidades_atendidas": [
       "Robla (La)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-11T22:00:00+01:00",
+        "inicio": "2026-12-12T00:00:00+01:00",
         "fin": "2026-12-12T09:30:00+01:00"
+      },
+      {
+        "inicio": "2026-12-12T22:00:00+01:00",
+        "fin": "2026-12-13T09:30:00+01:00"
       }
     ],
     "guardia_franjas": [
+      "Madrugada de guardia nocturna anterior · 00:00–09:30",
       "Guardia diurna COF León; horario exacto pendiente, confirmar por teléfono.",
       "Guardia nocturna COF León · 22:00–09:30"
     ],
@@ -1765,9 +1771,9 @@
     "lng": null,
     "fuente": "https://www.cofleon.es/index.php/farmacias-de-guardia/",
     "ubicacion_requiere_verificacion": true,
-    "guardia_apertura": "desconocida",
-    "guardia_franja": "Guardia diurna COF León; horario exacto pendiente, confirmar por teléfono. · Guardia nocturna COF León · 22:00–09:30",
-    "guardia_desde_ayer": false
+    "guardia_desde_ayer": true,
+    "guardia_franja": "Madrugada de guardia nocturna anterior · 00:00–09:30 · Guardia diurna COF León; horario exacto pendiente, confirmar por teléfono. · Guardia nocturna COF León · 22:00–09:30",
+    "guardia_apertura": "desconocida"
   },
   {
     "id": "cof-leon-bc2cb8bfe1ae8845",
@@ -1917,25 +1923,27 @@
     "provincia": "León",
     "telefono": "987350017",
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-12",
     "localidades_atendidas": [
       "Santa Maria Del Paramo"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T00:00:00+01:00",
-        "fin": "2026-12-10T09:30:00+01:00"
+        "inicio": "2026-12-12T22:00:00+01:00",
+        "fin": "2026-12-13T09:30:00+01:00"
       }
     ],
     "guardia_franjas": [
-      "Madrugada de guardia nocturna anterior · 00:00–09:30"
+      "Guardia diurna COF León; horario exacto pendiente, confirmar por teléfono.",
+      "Guardia nocturna COF León · 22:00–09:30"
     ],
     "lat": null,
     "lng": null,
     "fuente": "https://www.cofleon.es/index.php/farmacias-de-guardia/",
     "ubicacion_requiere_verificacion": true,
-    "guardia_desde_ayer": true,
-    "guardia_franja": "Madrugada de guardia nocturna anterior · 00:00–09:30"
+    "guardia_apertura": "desconocida",
+    "guardia_franja": "Guardia diurna COF León; horario exacto pendiente, confirmar por teléfono. · Guardia nocturna COF León · 22:00–09:30",
+    "guardia_desde_ayer": false
   },
   {
     "id": "cof-leon-903259d59de2f29f",
@@ -1996,18 +2004,18 @@
     "provincia": "León",
     "telefono": "987740045",
     "guardia": false,
-    "fecha_guardia": "2026-12-11",
+    "fecha_guardia": "2026-12-12",
     "localidades_atendidas": [
       "Lario"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-11T00:00:00+01:00",
-        "fin": "2026-12-11T09:30:00+01:00"
+        "inicio": "2026-12-12T00:00:00+01:00",
+        "fin": "2026-12-12T09:30:00+01:00"
       },
       {
-        "inicio": "2026-12-11T22:00:00+01:00",
-        "fin": "2026-12-12T09:30:00+01:00"
+        "inicio": "2026-12-12T22:00:00+01:00",
+        "fin": "2026-12-13T09:30:00+01:00"
       }
     ],
     "guardia_franjas": [
@@ -2110,7 +2118,7 @@
     "provincia": "León",
     "telefono": "987527223",
     "guardia": false,
-    "fecha_guardia": "2026-12-11",
+    "fecha_guardia": "2026-12-12",
     "localidades_atendidas": [
       "Toreno"
     ],
@@ -2161,7 +2169,7 @@
     "provincia": "León",
     "telefono": "987488839",
     "guardia": false,
-    "fecha_guardia": "2026-12-11",
+    "fecha_guardia": "2026-12-12",
     "localidades_atendidas": [
       "Cabrillanes"
     ],
@@ -2258,7 +2266,7 @@
     "provincia": "León",
     "telefono": "987252255",
     "guardia": false,
-    "fecha_guardia": "2026-12-06",
+    "fecha_guardia": "2026-12-12",
     "localidades_atendidas": [
       "Leon"
     ],
@@ -2281,27 +2289,25 @@
     "provincia": "León",
     "telefono": "987351056",
     "guardia": false,
-    "fecha_guardia": "2026-12-11",
+    "fecha_guardia": "2026-12-12",
     "localidades_atendidas": [
       "Laguna Dalga"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-11T22:00:00+01:00",
+        "inicio": "2026-12-12T00:00:00+01:00",
         "fin": "2026-12-12T09:30:00+01:00"
       }
     ],
     "guardia_franjas": [
-      "Guardia diurna COF León; horario exacto pendiente, confirmar por teléfono.",
-      "Guardia nocturna COF León · 22:00–09:30"
+      "Madrugada de guardia nocturna anterior · 00:00–09:30"
     ],
     "lat": null,
     "lng": null,
     "fuente": "https://www.cofleon.es/index.php/farmacias-de-guardia/",
     "ubicacion_requiere_verificacion": true,
-    "guardia_apertura": "desconocida",
-    "guardia_franja": "Guardia diurna COF León; horario exacto pendiente, confirmar por teléfono. · Guardia nocturna COF León · 22:00–09:30",
-    "guardia_desde_ayer": false
+    "guardia_desde_ayer": true,
+    "guardia_franja": "Madrugada de guardia nocturna anterior · 00:00–09:30"
   },
   {
     "id": "cof-leon-c654f7b9e624e829",
@@ -2790,24 +2796,27 @@
     "provincia": "León",
     "telefono": "987255263",
     "guardia": false,
-    "fecha_guardia": "2026-12-11",
+    "fecha_guardia": "2026-12-12",
     "localidades_atendidas": [
       "Leon"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-11T22:00:00+01:00",
+        "inicio": "2026-12-12T00:00:00+01:00",
         "fin": "2026-12-12T09:30:00+01:00"
       }
     ],
     "guardia_franjas": [
-      "Guardia nocturna COF León · 22:00–09:30"
+      "Madrugada de guardia nocturna anterior · 00:00–09:30",
+      "Guardia diurna COF León; horario exacto pendiente, confirmar por teléfono."
     ],
     "lat": null,
     "lng": null,
     "fuente": "https://www.cofleon.es/index.php/farmacias-de-guardia/",
     "ubicacion_requiere_verificacion": true,
-    "guardia_franja": "Guardia nocturna COF León · 22:00–09:30"
+    "guardia_desde_ayer": true,
+    "guardia_franja": "Madrugada de guardia nocturna anterior · 00:00–09:30 · Guardia diurna COF León; horario exacto pendiente, confirmar por teléfono.",
+    "guardia_apertura": "desconocida"
   },
   {
     "id": "cof-leon-469724ff107e83ff",
@@ -3686,18 +3695,18 @@
     "provincia": "León",
     "telefono": "987470297",
     "guardia": false,
-    "fecha_guardia": "2026-12-11",
+    "fecha_guardia": "2026-12-12",
     "localidades_atendidas": [
       "Villablino"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-11T00:00:00+01:00",
-        "fin": "2026-12-11T09:30:00+01:00"
+        "inicio": "2026-12-12T00:00:00+01:00",
+        "fin": "2026-12-12T09:30:00+01:00"
       },
       {
-        "inicio": "2026-12-11T22:00:00+01:00",
-        "fin": "2026-12-12T09:30:00+01:00"
+        "inicio": "2026-12-12T22:00:00+01:00",
+        "fin": "2026-12-13T09:30:00+01:00"
       }
     ],
     "guardia_franjas": [
@@ -3795,17 +3804,22 @@
     "provincia": "León",
     "telefono": "987716029",
     "guardia": false,
-    "fecha_guardia": "2026-12-11",
+    "fecha_guardia": "2026-12-12",
     "localidades_atendidas": [
       "Puente Almuhey"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-11T22:00:00+01:00",
+        "inicio": "2026-12-12T00:00:00+01:00",
         "fin": "2026-12-12T09:30:00+01:00"
+      },
+      {
+        "inicio": "2026-12-12T22:00:00+01:00",
+        "fin": "2026-12-13T09:30:00+01:00"
       }
     ],
     "guardia_franjas": [
+      "Madrugada de guardia nocturna anterior · 00:00–09:30",
       "Guardia diurna COF León; horario exacto pendiente, confirmar por teléfono.",
       "Guardia nocturna COF León · 22:00–09:30"
     ],
@@ -3813,9 +3827,9 @@
     "lng": null,
     "fuente": "https://www.cofleon.es/index.php/farmacias-de-guardia/",
     "ubicacion_requiere_verificacion": true,
-    "guardia_apertura": "desconocida",
-    "guardia_franja": "Guardia diurna COF León; horario exacto pendiente, confirmar por teléfono. · Guardia nocturna COF León · 22:00–09:30",
-    "guardia_desde_ayer": false
+    "guardia_desde_ayer": true,
+    "guardia_franja": "Madrugada de guardia nocturna anterior · 00:00–09:30 · Guardia diurna COF León; horario exacto pendiente, confirmar por teléfono. · Guardia nocturna COF León · 22:00–09:30",
+    "guardia_apertura": "desconocida"
   },
   {
     "id": "cof-leon-7c6cb4e048263e1a",
@@ -3825,17 +3839,22 @@
     "provincia": "León",
     "telefono": "987374054",
     "guardia": false,
-    "fecha_guardia": "2026-12-11",
+    "fecha_guardia": "2026-12-12",
     "localidades_atendidas": [
       "Veguellina De Orbigo"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-11T22:00:00+01:00",
+        "inicio": "2026-12-12T00:00:00+01:00",
         "fin": "2026-12-12T09:30:00+01:00"
+      },
+      {
+        "inicio": "2026-12-12T22:00:00+01:00",
+        "fin": "2026-12-13T09:30:00+01:00"
       }
     ],
     "guardia_franjas": [
+      "Madrugada de guardia nocturna anterior · 00:00–09:30",
       "Guardia diurna COF León; horario exacto pendiente, confirmar por teléfono.",
       "Guardia nocturna COF León · 22:00–09:30"
     ],
@@ -3843,8 +3862,8 @@
     "lng": null,
     "fuente": "https://www.cofleon.es/index.php/farmacias-de-guardia/",
     "ubicacion_requiere_verificacion": true,
-    "guardia_apertura": "desconocida",
-    "guardia_franja": "Guardia diurna COF León; horario exacto pendiente, confirmar por teléfono. · Guardia nocturna COF León · 22:00–09:30",
-    "guardia_desde_ayer": false
+    "guardia_desde_ayer": true,
+    "guardia_franja": "Madrugada de guardia nocturna anterior · 00:00–09:30 · Guardia diurna COF León; horario exacto pendiente, confirmar por teléfono. · Guardia nocturna COF León · 22:00–09:30",
+    "guardia_apertura": "desconocida"
   }
 ]
