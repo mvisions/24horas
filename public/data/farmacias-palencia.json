@@ -66,24 +66,28 @@
     "localidad": "Palencia",
     "provincia": "Palencia",
     "fuente": "https://www.cofpalencia.org/PUBLICO/CALENDARIOS%20DE%20GUARDIA/calendarios%20de%20guardias%2023.pdf",
-    "lat": 42.0074447,
-    "lng": -4.531163,
+    "lat": null,
+    "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-12",
+    "fecha_guardia": "2026-12-13",
     "localidades_atendidas": [
       "Palencia"
     ],
     "provincias_atendidas": [
       "Palencia"
     ],
-    "guardia_intervalos": [],
-    "guardia_franjas": [
-      "Guardia diurna · Palencia · Horario exacto pendiente; confirmar por teléfono"
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-13T22:00:00+01:00",
+        "fin": "2026-12-14T10:00:00+01:00"
+      }
     ],
-    "guardia_franja": "Guardia diurna · Palencia · Horario exacto pendiente; confirmar por teléfono",
-    "telefono": "979706277",
-    "precision_ubicacion": "farmacia",
-    "fuente_coordenadas": "https://www.openstreetmap.org"
+    "guardia_franjas": [
+      "Guardia diurna · Palencia · Horario exacto pendiente; confirmar por teléfono",
+      "Guardia nocturna · Palencia · 22:00–10:00"
+    ],
+    "guardia_franja": "Guardia diurna · Palencia · Horario exacto pendiente; confirmar por teléfono · Guardia nocturna · Palencia · 22:00–10:00",
+    "telefono": "979706277"
   },
   {
     "id": "cof-palencia-ca3224e529118bc3",
@@ -110,7 +114,7 @@
     "lat": 42.0184185,
     "lng": -4.533055,
     "guardia": false,
-    "fecha_guardia": "2026-12-12",
+    "fecha_guardia": "2026-12-13",
     "localidades_atendidas": [
       "Palencia"
     ],
@@ -119,19 +123,14 @@
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-12T00:00:00+01:00",
-        "fin": "2026-12-12T10:00:00+01:00"
-      },
-      {
-        "inicio": "2026-12-12T22:00:00+01:00",
+        "inicio": "2026-12-13T00:00:00+01:00",
         "fin": "2026-12-13T10:00:00+01:00"
       }
     ],
     "guardia_franjas": [
-      "Madrugada del día anterior · Palencia · 00:00–10:00",
-      "Guardia nocturna · Palencia · 22:00–10:00"
+      "Madrugada del día anterior · Palencia · 00:00–10:00"
     ],
-    "guardia_franja": "Madrugada del día anterior · Palencia · 00:00–10:00 · Guardia nocturna · Palencia · 22:00–10:00",
+    "guardia_franja": "Madrugada del día anterior · Palencia · 00:00–10:00",
     "telefono": "979741410",
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://www.openstreetmap.org"
@@ -382,7 +381,8 @@
     "guardia": false,
     "telefono": "979722626",
     "precision_ubicacion": "farmacia",
-    "fuente_coordenadas": "https://www.openstreetmap.org"
+    "fuente_coordenadas": "https://www.openstreetmap.org",
+    "nota_ubicacion": null
   },
   {
     "id": "cof-palencia-7203fa00bd05cd5e",
@@ -396,7 +396,8 @@
     "guardia": false,
     "telefono": "979742114",
     "precision_ubicacion": "farmacia",
-    "fuente_coordenadas": "https://www.openstreetmap.org"
+    "fuente_coordenadas": "https://www.openstreetmap.org",
+    "nota_ubicacion": null
   },
   {
     "id": "cof-palencia-1677d79cd71df957",
@@ -693,27 +694,22 @@
     "direccion": "Plaza San Pablo, nº 6",
     "localidad": "Palencia",
     "provincia": "Palencia",
-    "fuente": "https://www.cofpalencia.org/PUBLICO/CALENDARIOS%20DE%20GUARDIA/calendarios%20de%20guardias%2027.pdf",
+    "fuente": "https://www.cofpalencia.org/PUBLICO/CALENDARIOS%20DE%20GUARDIA/calendarios%20de%20guardias%2023.pdf",
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-11-01",
+    "fecha_guardia": "2026-12-13",
     "localidades_atendidas": [
       "Palencia"
     ],
     "provincias_atendidas": [
       "Palencia"
     ],
-    "guardia_intervalos": [
-      {
-        "inicio": "2026-11-01T00:00:00+01:00",
-        "fin": "2026-11-01T10:00:00+01:00"
-      }
-    ],
+    "guardia_intervalos": [],
     "guardia_franjas": [
-      "Madrugada del día anterior · Palencia · 00:00–10:00"
+      "Guardia diurna · Palencia · Horario exacto pendiente; confirmar por teléfono"
     ],
-    "guardia_franja": "Madrugada del día anterior · Palencia · 00:00–10:00"
+    "guardia_franja": "Guardia diurna · Palencia · Horario exacto pendiente; confirmar por teléfono"
   },
   {
     "id": "cof-palencia-a876a149e7c272b8",
@@ -808,7 +804,7 @@
     "lng": null,
     "guardia": false,
     "telefono": "666577327",
-    "fecha_guardia": "2026-12-12",
+    "fecha_guardia": "2026-12-13",
     "localidades_atendidas": [
       "Aguilar De Campoo"
     ],
@@ -857,7 +853,7 @@
     "lng": null,
     "guardia": false,
     "telefono": "979606048",
-    "fecha_guardia": "2026-12-12",
+    "fecha_guardia": "2026-12-13",
     "localidades_atendidas": [
       "Aguilar De Campoo"
     ],
@@ -882,7 +878,7 @@
     "lng": null,
     "guardia": false,
     "telefono": "979879015",
-    "fecha_guardia": "2026-12-12",
+    "fecha_guardia": "2026-12-13",
     "localidades_atendidas": [
       "Cervera De Pisuerga"
     ],
@@ -958,7 +954,7 @@
     "lng": null,
     "guardia": false,
     "telefono": "979850442",
-    "fecha_guardia": "2026-12-12",
+    "fecha_guardia": "2026-12-13",
     "localidades_atendidas": [
       "Guardo"
     ],

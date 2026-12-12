@@ -1606,6 +1606,19 @@
     "ajuste_ubicacion_m": 6.2
   },
   {
+    "id": "cof-jaen-78",
+    "provincia": "Jaén",
+    "localidad": "Jaén",
+    "direccion": "JUAN MONTILLA,30",
+    "lat": 37.7608573,
+    "lng": -3.7943242,
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/2283233273",
+    "nota_ubicacion": "Ubicación contrastada: una farmacia de OpenStreetMap y una fuente independiente coinciden a 10.4 m.",
+    "ajuste_ubicacion_m": 10.4,
+    "osm_id": "osm-2283233273"
+  },
+  {
     "id": "cof-leon-07faea11b1b7bd94",
     "provincia": "León",
     "localidad": "Leon",
@@ -2540,6 +2553,19 @@
   },
   {
     "id": "cof-tenerife-santa-cruz-de-la-palma-lcda-da-carmen-yelitza-hernandez-perez-2026-12-12",
+    "provincia": "Santa Cruz de Tenerife",
+    "localidad": "SANTA CRUZ DE LA PALMA",
+    "direccion": "C/ O`Daly, 42",
+    "lat": 28.6814462,
+    "lng": -17.76663,
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/583228368",
+    "nota_ubicacion": "Ubicación contrastada: la dirección y una farmacia de OpenStreetMap coinciden a 13 m.",
+    "osm_id": "osm-583228368",
+    "ajuste_ubicacion_m": 13.2
+  },
+  {
+    "id": "cof-tenerife-santa-cruz-de-la-palma-lcda-da-carmen-yelitza-hernandez-perez-2026-12-13",
     "provincia": "Santa Cruz de Tenerife",
     "localidad": "SANTA CRUZ DE LA PALMA",
     "direccion": "C/ O`Daly, 42",

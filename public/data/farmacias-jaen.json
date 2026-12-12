@@ -915,10 +915,15 @@
     "localidad": "Jaén",
     "provincia": "Jaén",
     "telefono": "953230906",
-    "lat": null,
-    "lng": null,
+    "lat": 37.7608573,
+    "lng": -3.7943242,
     "guardia": false,
-    "fuente": "https://www.farmaceuticosdejaen.es/Paginas/Farmacias.asp"
+    "fuente": "https://www.farmaceuticosdejaen.es/Paginas/Farmacias.asp",
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/2283233273",
+    "nota_ubicacion": "Ubicación contrastada: una farmacia de OpenStreetMap y una fuente independiente coinciden a 10.4 m.",
+    "osm_id": "osm-2283233273",
+    "ajuste_ubicacion_m": 10.4
   },
   {
     "id": "cof-jaen-79",

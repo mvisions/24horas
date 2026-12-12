@@ -1,0 +1,19 @@
+{
+  "fecha": "2026-12-13",
+  "provincia": "Girona",
+  "fuente": "https://www.cofgi.org/farmacies/farmacies-de-guardia",
+  "completa": false,
+  "consultas": [
+    {
+      "nombre": "Provincia de Girona",
+      "estado": "parcial",
+      "farmacias": 45,
+      "error": "La tabla no acredita cobertura de todos los municipios; confirmar por teléfono."
+    }
+  ],
+  "farmacias": 45,
+  "farmacias_confirmadas": 45,
+  "con_coordenadas": 18,
+  "calendario_actualizado": true,
+  "guardias_conservadas_no_reconfirmadas": 0
+}
