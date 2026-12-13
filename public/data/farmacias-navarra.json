@@ -36,7 +36,7 @@
     "provincia": "Navarra",
     "telefono": "948245030",
     "guardia": false,
-    "fecha_guardia": "2026-12-13",
+    "fecha_guardia": "2026-12-14",
     "fuente": "https://datosabiertos.navarra.es/es/dataset/farmacias-de-guardia",
     "fuente_licencia": "https://creativecommons.org/licenses/by/4.0/",
     "localidades_atendidas": [
@@ -70,7 +70,7 @@
     "provincia": "Navarra",
     "telefono": "948198191",
     "guardia": false,
-    "fecha_guardia": "2026-12-13",
+    "fecha_guardia": "2026-12-14",
     "fuente": "https://datosabiertos.navarra.es/es/dataset/farmacias-de-guardia",
     "fuente_licencia": "https://creativecommons.org/licenses/by/4.0/",
     "localidades_atendidas": [
@@ -380,7 +380,7 @@
     "provincia": "Navarra",
     "telefono": "948415298",
     "guardia": false,
-    "fecha_guardia": "2026-12-13",
+    "fecha_guardia": "2026-12-14",
     "fuente": "https://datosabiertos.navarra.es/es/dataset/farmacias-de-guardia",
     "fuente_licencia": "https://creativecommons.org/licenses/by/4.0/",
     "localidades_atendidas": [
@@ -389,20 +389,15 @@
     "lat": null,
     "lng": null,
     "guardia_franjas": [
-      "Fuente: desde 9, hasta 21; horario y cambio de fecha pendientes de confirmar.",
-      "Fuente: desde 21, hasta 9; horario y cambio de fecha pendientes de confirmar."
+      "Fuente: desde 9, hasta 21; horario y cambio de fecha pendientes de confirmar."
     ],
     "horarios_fuente": [
       {
         "desde": "9",
         "hasta": "21"
-      },
-      {
-        "desde": "21",
-        "hasta": "9"
       }
     ],
-    "guardia_franja": "Fuente: desde 9, hasta 21; horario y cambio de fecha pendientes de confirmar. · Fuente: desde 21, hasta 9; horario y cambio de fecha pendientes de confirmar."
+    "guardia_franja": "Fuente: desde 9, hasta 21; horario y cambio de fecha pendientes de confirmar."
   },
   {
     "id": "navarra-f00692",
@@ -568,7 +563,7 @@
     "provincia": "Navarra",
     "telefono": "948303099",
     "guardia": false,
-    "fecha_guardia": "2026-12-09",
+    "fecha_guardia": "2026-12-14",
     "fuente": "https://datosabiertos.navarra.es/es/dataset/farmacias-de-guardia",
     "fuente_licencia": "https://creativecommons.org/licenses/by/4.0/",
     "localidades_atendidas": [
@@ -1081,7 +1076,7 @@
     "provincia": "Navarra",
     "telefono": "948551891",
     "guardia": false,
-    "fecha_guardia": "2026-11-10",
+    "fecha_guardia": "2026-12-14",
     "fuente": "https://datosabiertos.navarra.es/es/dataset/farmacias-de-guardia",
     "fuente_licencia": "https://creativecommons.org/licenses/by/4.0/",
     "localidades_atendidas": [
@@ -1269,7 +1264,7 @@
     "provincia": "Navarra",
     "telefono": "948110503",
     "guardia": false,
-    "fecha_guardia": "2026-11-13",
+    "fecha_guardia": "2026-12-14",
     "fuente": "https://datosabiertos.navarra.es/es/dataset/farmacias-de-guardia",
     "fuente_licencia": "https://creativecommons.org/licenses/by/4.0/",
     "localidades_atendidas": [
@@ -2048,6 +2043,34 @@
     "telefono": "948266891",
     "guardia": false,
     "fecha_guardia": "2026-12-13",
+    "fuente": "https://datosabiertos.navarra.es/es/dataset/farmacias-de-guardia",
+    "fuente_licencia": "https://creativecommons.org/licenses/by/4.0/",
+    "localidades_atendidas": [
+      "Pamplona / Iruña"
+    ],
+    "lat": null,
+    "lng": null,
+    "guardia_franjas": [
+      "Fuente: desde 10, hasta 21; horario y cambio de fecha pendientes de confirmar."
+    ],
+    "horarios_fuente": [
+      {
+        "desde": "10",
+        "hasta": "21"
+      }
+    ],
+    "guardia_franja": "Fuente: desde 10, hasta 21; horario y cambio de fecha pendientes de confirmar."
+  },
+  {
+    "id": "navarra-f00828",
+    "cofm_id": null,
+    "nombre": "Arz Burgaleta, Pilar",
+    "direccion": "C/ Jose Alonso, 2",
+    "localidad": "Pamplona / Iruña",
+    "provincia": "Navarra",
+    "telefono": "948595323",
+    "guardia": false,
+    "fecha_guardia": "2026-12-14",
     "fuente": "https://datosabiertos.navarra.es/es/dataset/farmacias-de-guardia",
     "fuente_licencia": "https://creativecommons.org/licenses/by/4.0/",
     "localidades_atendidas": [

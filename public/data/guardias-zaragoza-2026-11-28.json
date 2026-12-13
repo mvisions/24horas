@@ -1236,14 +1236,16 @@
     "guardia_franja": "Guardia fechada según CGCOF; consultar horas del cartel y confirmar por teléfono.",
     "fecha_guardia": "2026-11-28",
     "fuente": "https://farmaciasguardia.farmaceuticos.com/web_guardias",
-    "lat": null,
-    "lng": null,
+    "lat": 41.654252,
+    "lng": -0.8813386,
     "localidades_atendidas": [
       "ZARAGOZA"
     ],
     "guardia_franjas": [
       "Guardia fechada según CGCOF; consultar horas del cartel y confirmar por teléfono."
-    ]
+    ],
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/1792487169"
   },
   {
     "id": "50-50000226",

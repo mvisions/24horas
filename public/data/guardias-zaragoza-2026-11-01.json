@@ -872,15 +872,17 @@
     "guardia_franja": "Madrugada: guardia nocturna/24h del día anterior; confirmar hora de cierre.",
     "fecha_guardia": "2026-11-01",
     "fuente": "https://farmaciasguardia.farmaceuticos.com/web_guardias",
-    "lat": null,
-    "lng": null,
+    "lat": 41.654252,
+    "lng": -0.8813386,
     "localidades_atendidas": [
       "ZARAGOZA"
     ],
     "guardia_franjas": [
       "Madrugada: guardia nocturna/24h del día anterior; confirmar hora de cierre."
     ],
-    "nombre": "HORMIGOS PÉREZ, INMACULADA"
+    "nombre": "HORMIGOS PÉREZ, INMACULADA",
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/1792487169"
   },
   {
     "id": "50-50000293",

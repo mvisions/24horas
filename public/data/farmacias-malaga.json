@@ -1555,12 +1555,13 @@
     "cofm_id": "29000378",
     "direccion": "BARTOLOME. ABELENDA, 57",
     "localidad": "Coin",
+    "sector": "",
     "zona": "Coin",
     "provincia": "Málaga",
     "guardia": false,
-    "lat": null,
-    "lng": null,
-    "sector": ""
+    "fuente": "https://farmaciasguardia.farmaceuticos.com/web_guardias",
+    "lat": 36.6585927,
+    "lng": -4.7545948
   },
   {
     "id": "29-29000602",
@@ -4239,12 +4240,13 @@
     "cofm_id": "29000533",
     "direccion": "DARSENA DE LEVANTE, LOCAL B-27-B (PUERTO MARINA)",
     "localidad": "Benalmadena",
+    "sector": "",
     "zona": "Benalmadena",
     "provincia": "Málaga",
     "guardia": false,
+    "fuente": "https://farmaciasguardia.farmaceuticos.com/web_guardias",
     "lat": null,
-    "lng": null,
-    "sector": ""
+    "lng": null
   },
   {
     "id": "29-29000431",
@@ -4276,15 +4278,16 @@
   {
     "id": "29-29010176",
     "cofm_id": "29010176",
-    "direccion": "C/ MONTES DE OCA NÚM. 18",
+    "direccion": "C/ MONTES DE OCA NÚM. 18 - SECTOR CORTE INGLES",
     "localidad": "Málaga",
+    "sector": "CENTRO",
     "zona": "Málaga capital",
     "provincia": "Málaga",
     "guardia": false,
+    "fuente": "https://farmaciasguardia.farmaceuticos.com/web_guardias",
     "lat": 36.7200612,
     "lng": -4.430142,
-    "precision_ubicacion": "aproximada",
-    "sector": "SECTOR CORTE INGLES - CENTRO"
+    "precision_ubicacion": "aproximada"
   },
   {
     "id": "29-29010013",

@@ -13,6 +13,19 @@
     "ajuste_ubicacion_m": 12.8
   },
   {
+    "id": "09-9000030",
+    "provincia": "Burgos",
+    "localidad": "Burgos",
+    "direccion": "Aranda de Duero, 6",
+    "lat": 42.337607,
+    "lng": -3.7007781,
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/529927301",
+    "nota_ubicacion": "Ubicación contrastada: la dirección y una farmacia de OpenStreetMap coinciden a 7 m.",
+    "osm_id": "osm-529927301",
+    "ajuste_ubicacion_m": 6.6
+  },
+  {
     "id": "09-9000047",
     "provincia": "Burgos",
     "localidad": "Burgos",
@@ -282,6 +295,19 @@
     "fuente_coordenadas": "https://www.openstreetmap.org/node/6514279239",
     "nota_ubicacion": "OpenStreetMap y CartoCiudad (IGN) sitúan esta dirección a menos de 15 m entre sí.",
     "ajuste_ubicacion_m": 5.3
+  },
+  {
+    "id": "37-37000168",
+    "provincia": "Salamanca",
+    "localidad": "Salamanca",
+    "direccion": "PASEO ROLLO, 29",
+    "lat": 40.9659261,
+    "lng": -5.6521203,
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/2898582080",
+    "nota_ubicacion": "Ubicación contrastada: la dirección y una farmacia de OpenStreetMap coinciden a 8 m.",
+    "osm_id": "osm-2898582080",
+    "ajuste_ubicacion_m": 7.5
   },
   {
     "id": "50-50000020",
