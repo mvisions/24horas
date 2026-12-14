@@ -221,7 +221,7 @@
     "lng": null,
     "ubicacion_pendiente_verificacion": true,
     "guardia": false,
-    "fecha_guardia": "2026-12-04",
+    "fecha_guardia": "2026-12-15",
     "guardia_franja": "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior) · Servei d'Urgències Diürn (9:00h a 22:00h) · Servei d'Urgències Nocturn (22:00h a 9:00h)",
     "guardia_franjas": [
       "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)",
@@ -230,24 +230,24 @@
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-04T00:00:00",
-        "fin": "2026-12-04T09:00:00",
-        "inicio_original": "2026-12-03T22:00:00",
-        "fin_original": "2026-12-04T09:00:00",
+        "inicio": "2026-12-15T00:00:00",
+        "fin": "2026-12-15T09:00:00",
+        "inicio_original": "2026-12-14T22:00:00",
+        "fin_original": "2026-12-15T09:00:00",
         "tipo": "Nocturn"
       },
       {
-        "inicio": "2026-12-04T09:00:00",
-        "fin": "2026-12-04T22:00:00",
-        "inicio_original": "2026-12-04T09:00:00",
-        "fin_original": "2026-12-04T22:00:00",
+        "inicio": "2026-12-15T09:00:00",
+        "fin": "2026-12-15T22:00:00",
+        "inicio_original": "2026-12-15T09:00:00",
+        "fin_original": "2026-12-15T22:00:00",
         "tipo": "Diürn"
       },
       {
-        "inicio": "2026-12-04T22:00:00",
-        "fin": "2026-12-05T00:00:00",
-        "inicio_original": "2026-12-04T22:00:00",
-        "fin_original": "2026-12-05T09:00:00",
+        "inicio": "2026-12-15T22:00:00",
+        "fin": "2026-12-16T00:00:00",
+        "inicio_original": "2026-12-15T22:00:00",
+        "fin_original": "2026-12-16T09:00:00",
         "tipo": "Nocturn"
       }
     ],
@@ -395,7 +395,7 @@
     "lng": null,
     "ubicacion_pendiente_verificacion": true,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-15",
     "guardia_franja": "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior) · Servei d'Urgències Diürn (9:00h a 22:00h) · Servei d'Urgències Nocturn (22:00h a 9:00h)",
     "guardia_franjas": [
       "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)",
@@ -404,24 +404,24 @@
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T00:00:00",
-        "fin": "2026-12-10T09:00:00",
-        "inicio_original": "2026-12-09T22:00:00",
-        "fin_original": "2026-12-10T09:00:00",
+        "inicio": "2026-12-15T00:00:00",
+        "fin": "2026-12-15T09:00:00",
+        "inicio_original": "2026-12-14T22:00:00",
+        "fin_original": "2026-12-15T09:00:00",
         "tipo": "Nocturn"
       },
       {
-        "inicio": "2026-12-10T09:00:00",
-        "fin": "2026-12-10T22:00:00",
-        "inicio_original": "2026-12-10T09:00:00",
-        "fin_original": "2026-12-10T22:00:00",
+        "inicio": "2026-12-15T09:00:00",
+        "fin": "2026-12-15T22:00:00",
+        "inicio_original": "2026-12-15T09:00:00",
+        "fin_original": "2026-12-15T22:00:00",
         "tipo": "Diürn"
       },
       {
-        "inicio": "2026-12-10T22:00:00",
-        "fin": "2026-12-11T00:00:00",
-        "inicio_original": "2026-12-10T22:00:00",
-        "fin_original": "2026-12-11T09:00:00",
+        "inicio": "2026-12-15T22:00:00",
+        "fin": "2026-12-16T00:00:00",
+        "inicio_original": "2026-12-15T22:00:00",
+        "fin_original": "2026-12-16T09:00:00",
         "tipo": "Nocturn"
       }
     ],
@@ -630,17 +630,25 @@
     "lng": null,
     "ubicacion_pendiente_verificacion": true,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
-    "guardia_franja": "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)",
+    "fecha_guardia": "2026-12-15",
+    "guardia_franja": "Servei d'Urgències Diürn (9:00h a 22:00h) · Servei d'Urgències Nocturn (22:00h a 9:00h)",
     "guardia_franjas": [
-      "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)"
+      "Servei d'Urgències Diürn (9:00h a 22:00h)",
+      "Servei d'Urgències Nocturn (22:00h a 9:00h)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T00:00:00",
-        "fin": "2026-12-10T09:00:00",
-        "inicio_original": "2026-12-09T22:00:00",
-        "fin_original": "2026-12-10T09:00:00",
+        "inicio": "2026-12-15T09:00:00",
+        "fin": "2026-12-15T22:00:00",
+        "inicio_original": "2026-12-15T09:00:00",
+        "fin_original": "2026-12-15T22:00:00",
+        "tipo": "Diürn"
+      },
+      {
+        "inicio": "2026-12-15T22:00:00",
+        "fin": "2026-12-16T00:00:00",
+        "inicio_original": "2026-12-15T22:00:00",
+        "fin_original": "2026-12-16T09:00:00",
         "tipo": "Nocturn"
       }
     ],
@@ -846,17 +854,17 @@
     "lng": 1.603982,
     "ubicacion_pendiente_verificacion": false,
     "guardia": false,
-    "fecha_guardia": "2026-12-04",
+    "fecha_guardia": "2026-12-15",
     "guardia_franja": "Servei d'Urgències Diürn (9:00h a 22:00h)",
     "guardia_franjas": [
       "Servei d'Urgències Diürn (9:00h a 22:00h)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-04T09:00:00",
-        "fin": "2026-12-04T22:00:00",
-        "inicio_original": "2026-12-04T09:00:00",
-        "fin_original": "2026-12-04T22:00:00",
+        "inicio": "2026-12-15T09:00:00",
+        "fin": "2026-12-15T22:00:00",
+        "inicio_original": "2026-12-15T09:00:00",
+        "fin_original": "2026-12-15T22:00:00",
         "tipo": "Diürn"
       }
     ],
@@ -894,7 +902,7 @@
     "lng": null,
     "ubicacion_pendiente_verificacion": true,
     "guardia": false,
-    "fecha_guardia": "2026-12-04",
+    "fecha_guardia": "2026-12-15",
     "guardia_franja": "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior) · Servei d'Urgències Diürn (9:00h a 22:00h) · Servei d'Urgències Nocturn (22:00h a 9:00h)",
     "guardia_franjas": [
       "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)",
@@ -903,24 +911,24 @@
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-04T00:00:00",
-        "fin": "2026-12-04T09:00:00",
-        "inicio_original": "2026-12-03T22:00:00",
-        "fin_original": "2026-12-04T09:00:00",
+        "inicio": "2026-12-15T00:00:00",
+        "fin": "2026-12-15T09:00:00",
+        "inicio_original": "2026-12-14T22:00:00",
+        "fin_original": "2026-12-15T09:00:00",
         "tipo": "Nocturn"
       },
       {
-        "inicio": "2026-12-04T09:00:00",
-        "fin": "2026-12-04T22:00:00",
-        "inicio_original": "2026-12-04T09:00:00",
-        "fin_original": "2026-12-04T22:00:00",
+        "inicio": "2026-12-15T09:00:00",
+        "fin": "2026-12-15T22:00:00",
+        "inicio_original": "2026-12-15T09:00:00",
+        "fin_original": "2026-12-15T22:00:00",
         "tipo": "Diürn"
       },
       {
-        "inicio": "2026-12-04T22:00:00",
-        "fin": "2026-12-05T00:00:00",
-        "inicio_original": "2026-12-04T22:00:00",
-        "fin_original": "2026-12-05T09:00:00",
+        "inicio": "2026-12-15T22:00:00",
+        "fin": "2026-12-16T00:00:00",
+        "inicio_original": "2026-12-15T22:00:00",
+        "fin_original": "2026-12-16T09:00:00",
         "tipo": "Nocturn"
       }
     ],
@@ -969,7 +977,7 @@
     "lng": null,
     "ubicacion_pendiente_verificacion": true,
     "guardia": false,
-    "fecha_guardia": "2026-11-27",
+    "fecha_guardia": "2026-12-15",
     "guardia_franja": "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior) · Servei d'Urgències Diürn (9:00h a 22:00h) · Servei d'Urgències Nocturn (22:00h a 9:00h)",
     "guardia_franjas": [
       "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)",
@@ -978,24 +986,24 @@
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-11-27T00:00:00",
-        "fin": "2026-11-27T09:00:00",
-        "inicio_original": "2026-11-26T22:00:00",
-        "fin_original": "2026-11-27T09:00:00",
+        "inicio": "2026-12-15T00:00:00",
+        "fin": "2026-12-15T09:00:00",
+        "inicio_original": "2026-12-14T22:00:00",
+        "fin_original": "2026-12-15T09:00:00",
         "tipo": "Nocturn"
       },
       {
-        "inicio": "2026-11-27T09:00:00",
-        "fin": "2026-11-27T22:00:00",
-        "inicio_original": "2026-11-27T09:00:00",
-        "fin_original": "2026-11-27T22:00:00",
+        "inicio": "2026-12-15T09:00:00",
+        "fin": "2026-12-15T22:00:00",
+        "inicio_original": "2026-12-15T09:00:00",
+        "fin_original": "2026-12-15T22:00:00",
         "tipo": "Diürn"
       },
       {
-        "inicio": "2026-11-27T22:00:00",
-        "fin": "2026-11-28T00:00:00",
-        "inicio_original": "2026-11-27T22:00:00",
-        "fin_original": "2026-11-28T09:00:00",
+        "inicio": "2026-12-15T22:00:00",
+        "fin": "2026-12-16T00:00:00",
+        "inicio_original": "2026-12-15T22:00:00",
+        "fin_original": "2026-12-16T09:00:00",
         "tipo": "Nocturn"
       }
     ],
@@ -1158,17 +1166,17 @@
     "lng": 0.623571,
     "ubicacion_pendiente_verificacion": false,
     "guardia": false,
-    "fecha_guardia": "2026-11-06",
+    "fecha_guardia": "2026-12-15",
     "guardia_franja": "Servei d'Urgències Diürn (9:00h a 22:00h)",
     "guardia_franjas": [
       "Servei d'Urgències Diürn (9:00h a 22:00h)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-11-06T09:00:00",
-        "fin": "2026-11-06T22:00:00",
-        "inicio_original": "2026-11-06T09:00:00",
-        "fin_original": "2026-11-06T22:00:00",
+        "inicio": "2026-12-15T09:00:00",
+        "fin": "2026-12-15T22:00:00",
+        "inicio_original": "2026-12-15T09:00:00",
+        "fin_original": "2026-12-15T22:00:00",
         "tipo": "Diürn"
       }
     ],
@@ -1387,17 +1395,17 @@
     "lng": null,
     "ubicacion_pendiente_verificacion": true,
     "guardia": false,
-    "fecha_guardia": "2026-12-02",
+    "fecha_guardia": "2026-12-15",
     "guardia_franja": "Servei d'Urgències Diürn (9:00h a 22:00h)",
     "guardia_franjas": [
       "Servei d'Urgències Diürn (9:00h a 22:00h)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-02T09:00:00",
-        "fin": "2026-12-02T22:00:00",
-        "inicio_original": "2026-12-02T09:00:00",
-        "fin_original": "2026-12-02T22:00:00",
+        "inicio": "2026-12-15T09:00:00",
+        "fin": "2026-12-15T22:00:00",
+        "inicio_original": "2026-12-15T09:00:00",
+        "fin_original": "2026-12-15T22:00:00",
         "tipo": "Diürn"
       }
     ],
@@ -1516,17 +1524,33 @@
     "lng": 0.281235,
     "ubicacion_pendiente_verificacion": false,
     "guardia": false,
-    "fecha_guardia": "2026-12-11",
-    "guardia_franja": "Servei d'Urgències Nocturn (22:00h a 9:00h)",
+    "fecha_guardia": "2026-12-15",
+    "guardia_franja": "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior) · Servei d'Urgències Diürn (9:00h a 22:00h) · Servei d'Urgències Nocturn (22:00h a 9:00h)",
     "guardia_franjas": [
+      "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)",
+      "Servei d'Urgències Diürn (9:00h a 22:00h)",
       "Servei d'Urgències Nocturn (22:00h a 9:00h)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-11T22:00:00",
-        "fin": "2026-12-12T00:00:00",
-        "inicio_original": "2026-12-11T22:00:00",
-        "fin_original": "2026-12-12T09:00:00",
+        "inicio": "2026-12-15T00:00:00",
+        "fin": "2026-12-15T09:00:00",
+        "inicio_original": "2026-12-14T22:00:00",
+        "fin_original": "2026-12-15T09:00:00",
+        "tipo": "Nocturn"
+      },
+      {
+        "inicio": "2026-12-15T09:00:00",
+        "fin": "2026-12-15T22:00:00",
+        "inicio_original": "2026-12-15T09:00:00",
+        "fin_original": "2026-12-15T22:00:00",
+        "tipo": "Diürn"
+      },
+      {
+        "inicio": "2026-12-15T22:00:00",
+        "fin": "2026-12-16T00:00:00",
+        "inicio_original": "2026-12-15T22:00:00",
+        "fin_original": "2026-12-16T09:00:00",
         "tipo": "Nocturn"
       }
     ],
@@ -1616,17 +1640,17 @@
     "lng": null,
     "ubicacion_pendiente_verificacion": true,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-15",
     "guardia_franja": "Servei d'Urgències Diürn (9:00h a 22:00h)",
     "guardia_franjas": [
       "Servei d'Urgències Diürn (9:00h a 22:00h)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T09:00:00",
-        "fin": "2026-12-10T22:00:00",
-        "inicio_original": "2026-12-10T09:00:00",
-        "fin_original": "2026-12-10T22:00:00",
+        "inicio": "2026-12-15T09:00:00",
+        "fin": "2026-12-15T22:00:00",
+        "inicio_original": "2026-12-15T09:00:00",
+        "fin_original": "2026-12-15T22:00:00",
         "tipo": "Diürn"
       }
     ],
@@ -1688,7 +1712,7 @@
     "lng": null,
     "ubicacion_pendiente_verificacion": true,
     "guardia": false,
-    "fecha_guardia": "2026-12-04",
+    "fecha_guardia": "2026-12-15",
     "guardia_franja": "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior) · Servei d'Urgències Diürn (9:00h a 22:00h) · Servei d'Urgències Nocturn (22:00h a 9:00h)",
     "guardia_franjas": [
       "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)",
@@ -1697,24 +1721,24 @@
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-04T00:00:00",
-        "fin": "2026-12-04T09:00:00",
-        "inicio_original": "2026-12-03T22:00:00",
-        "fin_original": "2026-12-04T09:00:00",
+        "inicio": "2026-12-15T00:00:00",
+        "fin": "2026-12-15T09:00:00",
+        "inicio_original": "2026-12-14T22:00:00",
+        "fin_original": "2026-12-15T09:00:00",
         "tipo": "Nocturn"
       },
       {
-        "inicio": "2026-12-04T09:00:00",
-        "fin": "2026-12-04T22:00:00",
-        "inicio_original": "2026-12-04T09:00:00",
-        "fin_original": "2026-12-04T22:00:00",
+        "inicio": "2026-12-15T09:00:00",
+        "fin": "2026-12-15T22:00:00",
+        "inicio_original": "2026-12-15T09:00:00",
+        "fin_original": "2026-12-15T22:00:00",
         "tipo": "Diürn"
       },
       {
-        "inicio": "2026-12-04T22:00:00",
-        "fin": "2026-12-05T00:00:00",
-        "inicio_original": "2026-12-04T22:00:00",
-        "fin_original": "2026-12-05T09:00:00",
+        "inicio": "2026-12-15T22:00:00",
+        "fin": "2026-12-16T00:00:00",
+        "inicio_original": "2026-12-15T22:00:00",
+        "fin_original": "2026-12-16T09:00:00",
         "tipo": "Nocturn"
       }
     ],
@@ -1740,7 +1764,7 @@
     "lng": 0.446223,
     "ubicacion_pendiente_verificacion": false,
     "guardia": false,
-    "fecha_guardia": "2026-11-27",
+    "fecha_guardia": "2026-12-15",
     "guardia_franja": "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior) · Servei d'Urgències Diürn (9:00h a 22:00h) · Servei d'Urgències Nocturn (22:00h a 9:00h)",
     "guardia_franjas": [
       "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)",
@@ -1749,24 +1773,24 @@
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-11-27T00:00:00",
-        "fin": "2026-11-27T09:00:00",
-        "inicio_original": "2026-11-26T22:00:00",
-        "fin_original": "2026-11-27T09:00:00",
+        "inicio": "2026-12-15T00:00:00",
+        "fin": "2026-12-15T09:00:00",
+        "inicio_original": "2026-12-14T22:00:00",
+        "fin_original": "2026-12-15T09:00:00",
         "tipo": "Nocturn"
       },
       {
-        "inicio": "2026-11-27T09:00:00",
-        "fin": "2026-11-27T22:00:00",
-        "inicio_original": "2026-11-27T09:00:00",
-        "fin_original": "2026-11-27T22:00:00",
+        "inicio": "2026-12-15T09:00:00",
+        "fin": "2026-12-15T22:00:00",
+        "inicio_original": "2026-12-15T09:00:00",
+        "fin_original": "2026-12-15T22:00:00",
         "tipo": "Diürn"
       },
       {
-        "inicio": "2026-11-27T22:00:00",
-        "fin": "2026-11-28T00:00:00",
-        "inicio_original": "2026-11-27T22:00:00",
-        "fin_original": "2026-11-28T09:00:00",
+        "inicio": "2026-12-15T22:00:00",
+        "fin": "2026-12-16T00:00:00",
+        "inicio_original": "2026-12-15T22:00:00",
+        "fin_original": "2026-12-16T09:00:00",
         "tipo": "Nocturn"
       }
     ],
@@ -1798,7 +1822,7 @@
     "lng": 1.14584,
     "ubicacion_pendiente_verificacion": false,
     "guardia": false,
-    "fecha_guardia": "2026-11-06",
+    "fecha_guardia": "2026-12-15",
     "guardia_franja": "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior) · Servei d'Urgències Diürn (9:00h a 22:00h) · Servei d'Urgències Nocturn (22:00h a 9:00h)",
     "guardia_franjas": [
       "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)",
@@ -1807,24 +1831,24 @@
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-11-06T00:00:00",
-        "fin": "2026-11-06T09:00:00",
-        "inicio_original": "2026-11-05T22:00:00",
-        "fin_original": "2026-11-06T09:00:00",
+        "inicio": "2026-12-15T00:00:00",
+        "fin": "2026-12-15T09:00:00",
+        "inicio_original": "2026-12-14T22:00:00",
+        "fin_original": "2026-12-15T09:00:00",
         "tipo": "Nocturn"
       },
       {
-        "inicio": "2026-11-06T09:00:00",
-        "fin": "2026-11-06T22:00:00",
-        "inicio_original": "2026-11-06T09:00:00",
-        "fin_original": "2026-11-06T22:00:00",
+        "inicio": "2026-12-15T09:00:00",
+        "fin": "2026-12-15T22:00:00",
+        "inicio_original": "2026-12-15T09:00:00",
+        "fin_original": "2026-12-15T22:00:00",
         "tipo": "Diürn"
       },
       {
-        "inicio": "2026-11-06T22:00:00",
-        "fin": "2026-11-07T00:00:00",
-        "inicio_original": "2026-11-06T22:00:00",
-        "fin_original": "2026-11-07T09:00:00",
+        "inicio": "2026-12-15T22:00:00",
+        "fin": "2026-12-16T00:00:00",
+        "inicio_original": "2026-12-15T22:00:00",
+        "fin_original": "2026-12-16T09:00:00",
         "tipo": "Nocturn"
       }
     ],
@@ -1921,17 +1945,17 @@
     "lng": null,
     "ubicacion_pendiente_verificacion": true,
     "guardia": false,
-    "fecha_guardia": "2026-12-01",
-    "guardia_franja": "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)",
+    "fecha_guardia": "2026-12-15",
+    "guardia_franja": "Servei d'Urgències Nocturn (22:00h a 9:00h)",
     "guardia_franjas": [
-      "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)"
+      "Servei d'Urgències Nocturn (22:00h a 9:00h)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-01T00:00:00",
-        "fin": "2026-12-01T09:00:00",
-        "inicio_original": "2026-11-30T22:00:00",
-        "fin_original": "2026-12-01T09:00:00",
+        "inicio": "2026-12-15T22:00:00",
+        "fin": "2026-12-16T00:00:00",
+        "inicio_original": "2026-12-15T22:00:00",
+        "fin_original": "2026-12-16T09:00:00",
         "tipo": "Nocturn"
       }
     ],
@@ -2126,17 +2150,17 @@
     "lng": 1.4047832,
     "ubicacion_pendiente_verificacion": false,
     "guardia": false,
-    "fecha_guardia": "2026-12-03",
+    "fecha_guardia": "2026-12-15",
     "guardia_franja": "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)",
     "guardia_franjas": [
       "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-03T00:00:00",
-        "fin": "2026-12-03T09:00:00",
-        "inicio_original": "2026-12-02T22:00:00",
-        "fin_original": "2026-12-03T09:00:00",
+        "inicio": "2026-12-15T00:00:00",
+        "fin": "2026-12-15T09:00:00",
+        "inicio_original": "2026-12-14T22:00:00",
+        "fin_original": "2026-12-15T09:00:00",
         "tipo": "Nocturn"
       }
     ],
@@ -2273,17 +2297,25 @@
     "lng": 1.133256,
     "ubicacion_pendiente_verificacion": false,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
-    "guardia_franja": "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)",
+    "fecha_guardia": "2026-12-15",
+    "guardia_franja": "Servei d'Urgències Diürn (9:00h a 22:00h) · Servei d'Urgències Nocturn (22:00h a 9:00h)",
     "guardia_franjas": [
-      "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)"
+      "Servei d'Urgències Diürn (9:00h a 22:00h)",
+      "Servei d'Urgències Nocturn (22:00h a 9:00h)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T00:00:00",
-        "fin": "2026-12-10T09:00:00",
-        "inicio_original": "2026-12-09T22:00:00",
-        "fin_original": "2026-12-10T09:00:00",
+        "inicio": "2026-12-15T09:00:00",
+        "fin": "2026-12-15T22:00:00",
+        "inicio_original": "2026-12-15T09:00:00",
+        "fin_original": "2026-12-15T22:00:00",
+        "tipo": "Diürn"
+      },
+      {
+        "inicio": "2026-12-15T22:00:00",
+        "fin": "2026-12-16T00:00:00",
+        "inicio_original": "2026-12-15T22:00:00",
+        "fin_original": "2026-12-16T09:00:00",
         "tipo": "Nocturn"
       }
     ],
@@ -2315,25 +2347,17 @@
     "lng": 1.2530841,
     "ubicacion_pendiente_verificacion": false,
     "guardia": false,
-    "fecha_guardia": "2026-12-04",
-    "guardia_franja": "Servei d'Urgències Diürn (9:00h a 22:00h) · Servei d'Urgències Nocturn (22:00h a 9:00h)",
+    "fecha_guardia": "2026-12-15",
+    "guardia_franja": "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)",
     "guardia_franjas": [
-      "Servei d'Urgències Diürn (9:00h a 22:00h)",
-      "Servei d'Urgències Nocturn (22:00h a 9:00h)"
+      "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-04T09:00:00",
-        "fin": "2026-12-04T22:00:00",
-        "inicio_original": "2026-12-04T09:00:00",
-        "fin_original": "2026-12-04T22:00:00",
-        "tipo": "Diürn"
-      },
-      {
-        "inicio": "2026-12-04T22:00:00",
-        "fin": "2026-12-05T00:00:00",
-        "inicio_original": "2026-12-04T22:00:00",
-        "fin_original": "2026-12-05T09:00:00",
+        "inicio": "2026-12-15T00:00:00",
+        "fin": "2026-12-15T09:00:00",
+        "inicio_original": "2026-12-14T22:00:00",
+        "fin_original": "2026-12-15T09:00:00",
         "tipo": "Nocturn"
       }
     ],
@@ -2833,17 +2857,17 @@
     "lng": 0.5795874,
     "ubicacion_pendiente_verificacion": false,
     "guardia": false,
-    "fecha_guardia": "2026-12-04",
+    "fecha_guardia": "2026-12-15",
     "guardia_franja": "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)",
     "guardia_franjas": [
       "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-04T00:00:00",
-        "fin": "2026-12-04T09:00:00",
-        "inicio_original": "2026-12-03T22:00:00",
-        "fin_original": "2026-12-04T09:00:00",
+        "inicio": "2026-12-15T00:00:00",
+        "fin": "2026-12-15T09:00:00",
+        "inicio_original": "2026-12-14T22:00:00",
+        "fin_original": "2026-12-15T09:00:00",
         "tipo": "Nocturn"
       }
     ],
@@ -3047,17 +3071,17 @@
     "lng": null,
     "ubicacion_pendiente_verificacion": true,
     "guardia": false,
-    "fecha_guardia": "2026-12-01",
+    "fecha_guardia": "2026-12-15",
     "guardia_franja": "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)",
     "guardia_franjas": [
       "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-01T00:00:00",
-        "fin": "2026-12-01T09:00:00",
-        "inicio_original": "2026-11-30T22:00:00",
-        "fin_original": "2026-12-01T09:00:00",
+        "inicio": "2026-12-15T00:00:00",
+        "fin": "2026-12-15T09:00:00",
+        "inicio_original": "2026-12-14T22:00:00",
+        "fin_original": "2026-12-15T09:00:00",
         "tipo": "Nocturn"
       }
     ],
@@ -3084,17 +3108,25 @@
     "lng": 1.2493763,
     "ubicacion_pendiente_verificacion": false,
     "guardia": false,
-    "fecha_guardia": "2026-11-26",
-    "guardia_franja": "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)",
+    "fecha_guardia": "2026-12-15",
+    "guardia_franja": "Servei d'Urgències Diürn (9:00h a 22:00h) · Servei d'Urgències Nocturn (22:00h a 9:00h)",
     "guardia_franjas": [
-      "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)"
+      "Servei d'Urgències Diürn (9:00h a 22:00h)",
+      "Servei d'Urgències Nocturn (22:00h a 9:00h)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-11-26T00:00:00",
-        "fin": "2026-11-26T09:00:00",
-        "inicio_original": "2026-11-25T22:00:00",
-        "fin_original": "2026-11-26T09:00:00",
+        "inicio": "2026-12-15T09:00:00",
+        "fin": "2026-12-15T22:00:00",
+        "inicio_original": "2026-12-15T09:00:00",
+        "fin_original": "2026-12-15T22:00:00",
+        "tipo": "Diürn"
+      },
+      {
+        "inicio": "2026-12-15T22:00:00",
+        "fin": "2026-12-16T00:00:00",
+        "inicio_original": "2026-12-15T22:00:00",
+        "fin_original": "2026-12-16T09:00:00",
         "tipo": "Nocturn"
       }
     ],
@@ -3370,17 +3402,17 @@
     "lng": null,
     "ubicacion_pendiente_verificacion": true,
     "guardia": false,
-    "fecha_guardia": "2026-12-02",
+    "fecha_guardia": "2026-12-15",
     "guardia_franja": "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)",
     "guardia_franjas": [
       "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-02T00:00:00",
-        "fin": "2026-12-02T09:00:00",
-        "inicio_original": "2026-12-01T22:00:00",
-        "fin_original": "2026-12-02T09:00:00",
+        "inicio": "2026-12-15T00:00:00",
+        "fin": "2026-12-15T09:00:00",
+        "inicio_original": "2026-12-14T22:00:00",
+        "fin_original": "2026-12-15T09:00:00",
         "tipo": "Nocturn"
       }
     ],
@@ -3525,7 +3557,7 @@
     "lng": 0.5754889,
     "ubicacion_pendiente_verificacion": false,
     "guardia": false,
-    "fecha_guardia": "2026-12-04",
+    "fecha_guardia": "2026-12-15",
     "guardia_franja": "Servei d'Urgències Diürn (9:00h a 22:00h) · Servei d'Urgències Nocturn (22:00h a 9:00h)",
     "guardia_franjas": [
       "Servei d'Urgències Diürn (9:00h a 22:00h)",
@@ -3533,17 +3565,17 @@
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-04T09:00:00",
-        "fin": "2026-12-04T22:00:00",
-        "inicio_original": "2026-12-04T09:00:00",
-        "fin_original": "2026-12-04T22:00:00",
+        "inicio": "2026-12-15T09:00:00",
+        "fin": "2026-12-15T22:00:00",
+        "inicio_original": "2026-12-15T09:00:00",
+        "fin_original": "2026-12-15T22:00:00",
         "tipo": "Diürn"
       },
       {
-        "inicio": "2026-12-04T22:00:00",
-        "fin": "2026-12-05T00:00:00",
-        "inicio_original": "2026-12-04T22:00:00",
-        "fin_original": "2026-12-05T09:00:00",
+        "inicio": "2026-12-15T22:00:00",
+        "fin": "2026-12-16T00:00:00",
+        "inicio_original": "2026-12-15T22:00:00",
+        "fin_original": "2026-12-16T09:00:00",
         "tipo": "Nocturn"
       }
     ],
@@ -3669,18 +3701,18 @@
     "lng": 0.520169,
     "ubicacion_pendiente_verificacion": false,
     "guardia": false,
-    "fecha_guardia": "2026-11-10",
-    "guardia_franja": "Servei d'Urgències Diürn (9:00h a 22:00h)",
+    "fecha_guardia": "2026-12-15",
+    "guardia_franja": "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)",
     "guardia_franjas": [
-      "Servei d'Urgències Diürn (9:00h a 22:00h)"
+      "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-11-10T09:00:00",
-        "fin": "2026-11-10T22:00:00",
-        "inicio_original": "2026-11-10T09:00:00",
-        "fin_original": "2026-11-10T22:00:00",
-        "tipo": "Diürn"
+        "inicio": "2026-12-15T00:00:00",
+        "fin": "2026-12-15T09:00:00",
+        "inicio_original": "2026-12-14T22:00:00",
+        "fin_original": "2026-12-15T09:00:00",
+        "tipo": "Nocturn"
       }
     ],
     "localidades_atendidas": [
@@ -4049,17 +4081,25 @@
     "lng": 0.522087,
     "ubicacion_pendiente_verificacion": false,
     "guardia": false,
-    "fecha_guardia": "2026-12-03",
-    "guardia_franja": "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)",
+    "fecha_guardia": "2026-12-15",
+    "guardia_franja": "Servei d'Urgències Diürn (9:00h a 22:00h) · Servei d'Urgències Nocturn (22:00h a 9:00h)",
     "guardia_franjas": [
-      "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)"
+      "Servei d'Urgències Diürn (9:00h a 22:00h)",
+      "Servei d'Urgències Nocturn (22:00h a 9:00h)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-03T00:00:00",
-        "fin": "2026-12-03T09:00:00",
-        "inicio_original": "2026-12-02T22:00:00",
-        "fin_original": "2026-12-03T09:00:00",
+        "inicio": "2026-12-15T09:00:00",
+        "fin": "2026-12-15T22:00:00",
+        "inicio_original": "2026-12-15T09:00:00",
+        "fin_original": "2026-12-15T22:00:00",
+        "tipo": "Diürn"
+      },
+      {
+        "inicio": "2026-12-15T22:00:00",
+        "fin": "2026-12-16T00:00:00",
+        "inicio_original": "2026-12-15T22:00:00",
+        "fin_original": "2026-12-16T09:00:00",
         "tipo": "Nocturn"
       }
     ],
@@ -4100,17 +4140,17 @@
     "lng": 1.0524281,
     "ubicacion_pendiente_verificacion": false,
     "guardia": false,
-    "fecha_guardia": "2026-11-06",
+    "fecha_guardia": "2026-12-15",
     "guardia_franja": "Servei d'Urgències Diürn (9:00h a 22:00h)",
     "guardia_franjas": [
       "Servei d'Urgències Diürn (9:00h a 22:00h)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-11-06T09:00:00",
-        "fin": "2026-11-06T22:00:00",
-        "inicio_original": "2026-11-06T09:00:00",
-        "fin_original": "2026-11-06T22:00:00",
+        "inicio": "2026-12-15T09:00:00",
+        "fin": "2026-12-15T22:00:00",
+        "inicio_original": "2026-12-15T09:00:00",
+        "fin_original": "2026-12-15T22:00:00",
         "tipo": "Diürn"
       }
     ],
@@ -4408,17 +4448,17 @@
     "lng": null,
     "ubicacion_pendiente_verificacion": true,
     "guardia": false,
-    "fecha_guardia": "2026-12-04",
+    "fecha_guardia": "2026-12-15",
     "guardia_franja": "Servei d'Urgències Diürn (9:00h a 22:00h)",
     "guardia_franjas": [
       "Servei d'Urgències Diürn (9:00h a 22:00h)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-04T09:00:00",
-        "fin": "2026-12-04T22:00:00",
-        "inicio_original": "2026-12-04T09:00:00",
-        "fin_original": "2026-12-04T22:00:00",
+        "inicio": "2026-12-15T09:00:00",
+        "fin": "2026-12-15T22:00:00",
+        "inicio_original": "2026-12-15T09:00:00",
+        "fin_original": "2026-12-15T22:00:00",
         "tipo": "Diürn"
       }
     ],
@@ -5467,7 +5507,7 @@
     "lng": null,
     "ubicacion_pendiente_verificacion": true,
     "guardia": false,
-    "fecha_guardia": "2026-11-13",
+    "fecha_guardia": "2026-12-15",
     "guardia_franja": "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior) · Servei d'Urgències Diürn (9:00h a 22:00h) · Servei d'Urgències Nocturn (22:00h a 9:00h)",
     "guardia_franjas": [
       "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)",
@@ -5476,24 +5516,24 @@
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-11-13T00:00:00",
-        "fin": "2026-11-13T09:00:00",
-        "inicio_original": "2026-11-12T22:00:00",
-        "fin_original": "2026-11-13T09:00:00",
+        "inicio": "2026-12-15T00:00:00",
+        "fin": "2026-12-15T09:00:00",
+        "inicio_original": "2026-12-14T22:00:00",
+        "fin_original": "2026-12-15T09:00:00",
         "tipo": "Nocturn"
       },
       {
-        "inicio": "2026-11-13T09:00:00",
-        "fin": "2026-11-13T22:00:00",
-        "inicio_original": "2026-11-13T09:00:00",
-        "fin_original": "2026-11-13T22:00:00",
+        "inicio": "2026-12-15T09:00:00",
+        "fin": "2026-12-15T22:00:00",
+        "inicio_original": "2026-12-15T09:00:00",
+        "fin_original": "2026-12-15T22:00:00",
         "tipo": "Diürn"
       },
       {
-        "inicio": "2026-11-13T22:00:00",
-        "fin": "2026-11-14T00:00:00",
-        "inicio_original": "2026-11-13T22:00:00",
-        "fin_original": "2026-11-14T09:00:00",
+        "inicio": "2026-12-15T22:00:00",
+        "fin": "2026-12-16T00:00:00",
+        "inicio_original": "2026-12-15T22:00:00",
+        "fin_original": "2026-12-16T09:00:00",
         "tipo": "Nocturn"
       }
     ],
@@ -5631,17 +5671,17 @@
     "lng": null,
     "ubicacion_pendiente_verificacion": true,
     "guardia": false,
-    "fecha_guardia": "2026-11-13",
+    "fecha_guardia": "2026-12-15",
     "guardia_franja": "Servei d'Urgències Diürn (9:00h a 22:00h)",
     "guardia_franjas": [
       "Servei d'Urgències Diürn (9:00h a 22:00h)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-11-13T09:00:00",
-        "fin": "2026-11-13T22:00:00",
-        "inicio_original": "2026-11-13T09:00:00",
-        "fin_original": "2026-11-13T22:00:00",
+        "inicio": "2026-12-15T09:00:00",
+        "fin": "2026-12-15T22:00:00",
+        "inicio_original": "2026-12-15T09:00:00",
+        "fin_original": "2026-12-15T22:00:00",
         "tipo": "Diürn"
       }
     ],
@@ -5715,17 +5755,17 @@
     "lng": null,
     "ubicacion_pendiente_verificacion": true,
     "guardia": false,
-    "fecha_guardia": "2026-11-13",
+    "fecha_guardia": "2026-12-15",
     "guardia_franja": "Servei d'Urgències Diürn (9:00h a 22:00h)",
     "guardia_franjas": [
       "Servei d'Urgències Diürn (9:00h a 22:00h)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-11-13T09:00:00",
-        "fin": "2026-11-13T22:00:00",
-        "inicio_original": "2026-11-13T09:00:00",
-        "fin_original": "2026-11-13T22:00:00",
+        "inicio": "2026-12-15T09:00:00",
+        "fin": "2026-12-15T22:00:00",
+        "inicio_original": "2026-12-15T09:00:00",
+        "fin_original": "2026-12-15T22:00:00",
         "tipo": "Diürn"
       }
     ],
@@ -6162,17 +6202,17 @@
     "lng": 1.2616436,
     "ubicacion_pendiente_verificacion": false,
     "guardia": false,
-    "fecha_guardia": "2026-11-10",
-    "guardia_franja": "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)",
+    "fecha_guardia": "2026-12-15",
+    "guardia_franja": "Servei d'Urgències Nocturn (22:00h a 9:00h)",
     "guardia_franjas": [
-      "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)"
+      "Servei d'Urgències Nocturn (22:00h a 9:00h)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-11-10T00:00:00",
-        "fin": "2026-11-10T09:00:00",
-        "inicio_original": "2026-11-09T22:00:00",
-        "fin_original": "2026-11-10T09:00:00",
+        "inicio": "2026-12-15T22:00:00",
+        "fin": "2026-12-16T00:00:00",
+        "inicio_original": "2026-12-15T22:00:00",
+        "fin_original": "2026-12-16T09:00:00",
         "tipo": "Nocturn"
       }
     ],
@@ -6611,17 +6651,17 @@
     "lng": null,
     "ubicacion_pendiente_verificacion": true,
     "guardia": false,
-    "fecha_guardia": "2026-11-27",
+    "fecha_guardia": "2026-12-15",
     "guardia_franja": "Servei d'Urgències Diürn (9:00h a 22:00h)",
     "guardia_franjas": [
       "Servei d'Urgències Diürn (9:00h a 22:00h)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-11-27T09:00:00",
-        "fin": "2026-11-27T22:00:00",
-        "inicio_original": "2026-11-27T09:00:00",
-        "fin_original": "2026-11-27T22:00:00",
+        "inicio": "2026-12-15T09:00:00",
+        "fin": "2026-12-15T22:00:00",
+        "inicio_original": "2026-12-15T09:00:00",
+        "fin_original": "2026-12-15T22:00:00",
         "tipo": "Diürn"
       }
     ],
@@ -6831,17 +6871,17 @@
     "lng": 1.330048,
     "ubicacion_pendiente_verificacion": false,
     "guardia": false,
-    "fecha_guardia": "2026-11-27",
-    "guardia_franja": "Servei d'Urgències Nocturn (22:00h a 9:00h)",
+    "fecha_guardia": "2026-12-15",
+    "guardia_franja": "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)",
     "guardia_franjas": [
-      "Servei d'Urgències Nocturn (22:00h a 9:00h)"
+      "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-11-27T22:00:00",
-        "fin": "2026-11-28T00:00:00",
-        "inicio_original": "2026-11-27T22:00:00",
-        "fin_original": "2026-11-28T09:00:00",
+        "inicio": "2026-12-15T00:00:00",
+        "fin": "2026-12-15T09:00:00",
+        "inicio_original": "2026-12-14T22:00:00",
+        "fin_original": "2026-12-15T09:00:00",
         "tipo": "Nocturn"
       }
     ],
@@ -7147,17 +7187,33 @@
     "lng": 0.6966667,
     "ubicacion_pendiente_verificacion": false,
     "guardia": false,
-    "fecha_guardia": "2026-12-11",
-    "guardia_franja": "Servei d'Urgències Nocturn (22:00h a 9:00h)",
+    "fecha_guardia": "2026-12-15",
+    "guardia_franja": "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior) · Servei d'Urgències Diürn (9:00h a 22:00h) · Servei d'Urgències Nocturn (22:00h a 9:00h)",
     "guardia_franjas": [
+      "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)",
+      "Servei d'Urgències Diürn (9:00h a 22:00h)",
       "Servei d'Urgències Nocturn (22:00h a 9:00h)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-11T22:00:00",
-        "fin": "2026-12-12T00:00:00",
-        "inicio_original": "2026-12-11T22:00:00",
-        "fin_original": "2026-12-12T09:00:00",
+        "inicio": "2026-12-15T00:00:00",
+        "fin": "2026-12-15T09:00:00",
+        "inicio_original": "2026-12-14T22:00:00",
+        "fin_original": "2026-12-15T09:00:00",
+        "tipo": "Nocturn"
+      },
+      {
+        "inicio": "2026-12-15T09:00:00",
+        "fin": "2026-12-15T22:00:00",
+        "inicio_original": "2026-12-15T09:00:00",
+        "fin_original": "2026-12-15T22:00:00",
+        "tipo": "Diürn"
+      },
+      {
+        "inicio": "2026-12-15T22:00:00",
+        "fin": "2026-12-16T00:00:00",
+        "inicio_original": "2026-12-15T22:00:00",
+        "fin_original": "2026-12-16T09:00:00",
         "tipo": "Nocturn"
       }
     ],
@@ -7279,17 +7335,33 @@
     "lng": null,
     "ubicacion_pendiente_verificacion": true,
     "guardia": false,
-    "fecha_guardia": "2026-12-11",
-    "guardia_franja": "Servei d'Urgències Nocturn (22:00h a 9:00h)",
+    "fecha_guardia": "2026-12-15",
+    "guardia_franja": "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior) · Servei d'Urgències Diürn (9:00h a 22:00h) · Servei d'Urgències Nocturn (22:00h a 9:00h)",
     "guardia_franjas": [
+      "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)",
+      "Servei d'Urgències Diürn (9:00h a 22:00h)",
       "Servei d'Urgències Nocturn (22:00h a 9:00h)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-11T22:00:00",
-        "fin": "2026-12-12T00:00:00",
-        "inicio_original": "2026-12-11T22:00:00",
-        "fin_original": "2026-12-12T09:00:00",
+        "inicio": "2026-12-15T00:00:00",
+        "fin": "2026-12-15T09:00:00",
+        "inicio_original": "2026-12-14T22:00:00",
+        "fin_original": "2026-12-15T09:00:00",
+        "tipo": "Nocturn"
+      },
+      {
+        "inicio": "2026-12-15T09:00:00",
+        "fin": "2026-12-15T22:00:00",
+        "inicio_original": "2026-12-15T09:00:00",
+        "fin_original": "2026-12-15T22:00:00",
+        "tipo": "Diürn"
+      },
+      {
+        "inicio": "2026-12-15T22:00:00",
+        "fin": "2026-12-16T00:00:00",
+        "inicio_original": "2026-12-15T22:00:00",
+        "fin_original": "2026-12-16T09:00:00",
         "tipo": "Nocturn"
       }
     ],
@@ -7490,17 +7562,17 @@
     "lng": null,
     "ubicacion_pendiente_verificacion": true,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-15",
     "guardia_franja": "Servei d'Urgències Diürn (9:00h a 22:00h)",
     "guardia_franjas": [
       "Servei d'Urgències Diürn (9:00h a 22:00h)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T09:00:00",
-        "fin": "2026-12-10T22:00:00",
-        "inicio_original": "2026-12-10T09:00:00",
-        "fin_original": "2026-12-10T22:00:00",
+        "inicio": "2026-12-15T09:00:00",
+        "fin": "2026-12-15T22:00:00",
+        "inicio_original": "2026-12-15T09:00:00",
+        "fin_original": "2026-12-15T22:00:00",
         "tipo": "Diürn"
       }
     ],
@@ -7771,7 +7843,7 @@
     "lng": 0.6262066,
     "ubicacion_pendiente_verificacion": false,
     "guardia": false,
-    "fecha_guardia": "2026-11-20",
+    "fecha_guardia": "2026-12-15",
     "guardia_franja": "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior) · Servei d'Urgències Diürn (9:00h a 22:00h) · Servei d'Urgències Nocturn (22:00h a 9:00h)",
     "guardia_franjas": [
       "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)",
@@ -7780,24 +7852,24 @@
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-11-20T00:00:00",
-        "fin": "2026-11-20T09:00:00",
-        "inicio_original": "2026-11-19T22:00:00",
-        "fin_original": "2026-11-20T09:00:00",
+        "inicio": "2026-12-15T00:00:00",
+        "fin": "2026-12-15T09:00:00",
+        "inicio_original": "2026-12-14T22:00:00",
+        "fin_original": "2026-12-15T09:00:00",
         "tipo": "Nocturn"
       },
       {
-        "inicio": "2026-11-20T09:00:00",
-        "fin": "2026-11-20T22:00:00",
-        "inicio_original": "2026-11-20T09:00:00",
-        "fin_original": "2026-11-20T22:00:00",
+        "inicio": "2026-12-15T09:00:00",
+        "fin": "2026-12-15T22:00:00",
+        "inicio_original": "2026-12-15T09:00:00",
+        "fin_original": "2026-12-15T22:00:00",
         "tipo": "Diürn"
       },
       {
-        "inicio": "2026-11-20T22:00:00",
-        "fin": "2026-11-21T00:00:00",
-        "inicio_original": "2026-11-20T22:00:00",
-        "fin_original": "2026-11-21T09:00:00",
+        "inicio": "2026-12-15T22:00:00",
+        "fin": "2026-12-16T00:00:00",
+        "inicio_original": "2026-12-15T22:00:00",
+        "fin_original": "2026-12-16T09:00:00",
         "tipo": "Nocturn"
       }
     ],
@@ -8151,7 +8223,7 @@
     "lng": null,
     "ubicacion_pendiente_verificacion": true,
     "guardia": false,
-    "fecha_guardia": "2026-11-20",
+    "fecha_guardia": "2026-12-15",
     "guardia_franja": "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior) · Servei d'Urgències Diürn (9:00h a 22:00h) · Servei d'Urgències Nocturn (22:00h a 9:00h)",
     "guardia_franjas": [
       "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)",
@@ -8160,24 +8232,24 @@
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-11-20T00:00:00",
-        "fin": "2026-11-20T09:00:00",
-        "inicio_original": "2026-11-19T22:00:00",
-        "fin_original": "2026-11-20T09:00:00",
+        "inicio": "2026-12-15T00:00:00",
+        "fin": "2026-12-15T09:00:00",
+        "inicio_original": "2026-12-14T22:00:00",
+        "fin_original": "2026-12-15T09:00:00",
         "tipo": "Nocturn"
       },
       {
-        "inicio": "2026-11-20T09:00:00",
-        "fin": "2026-11-20T22:00:00",
-        "inicio_original": "2026-11-20T09:00:00",
-        "fin_original": "2026-11-20T22:00:00",
+        "inicio": "2026-12-15T09:00:00",
+        "fin": "2026-12-15T22:00:00",
+        "inicio_original": "2026-12-15T09:00:00",
+        "fin_original": "2026-12-15T22:00:00",
         "tipo": "Diürn"
       },
       {
-        "inicio": "2026-11-20T22:00:00",
-        "fin": "2026-11-21T00:00:00",
-        "inicio_original": "2026-11-20T22:00:00",
-        "fin_original": "2026-11-21T09:00:00",
+        "inicio": "2026-12-15T22:00:00",
+        "fin": "2026-12-16T00:00:00",
+        "inicio_original": "2026-12-15T22:00:00",
+        "fin_original": "2026-12-16T09:00:00",
         "tipo": "Nocturn"
       }
     ],
@@ -8660,17 +8732,17 @@
     "lng": null,
     "ubicacion_pendiente_verificacion": true,
     "guardia": false,
-    "fecha_guardia": "2026-11-19",
+    "fecha_guardia": "2026-12-15",
     "guardia_franja": "Servei d'Urgències Diürn (9:00h a 22:00h)",
     "guardia_franjas": [
       "Servei d'Urgències Diürn (9:00h a 22:00h)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-11-19T09:00:00",
-        "fin": "2026-11-19T22:00:00",
-        "inicio_original": "2026-11-19T09:00:00",
-        "fin_original": "2026-11-19T22:00:00",
+        "inicio": "2026-12-15T09:00:00",
+        "fin": "2026-12-15T22:00:00",
+        "inicio_original": "2026-12-15T09:00:00",
+        "fin_original": "2026-12-15T22:00:00",
         "tipo": "Diürn"
       }
     ],
@@ -8744,17 +8816,17 @@
     "lng": 1.535962,
     "ubicacion_pendiente_verificacion": false,
     "guardia": false,
-    "fecha_guardia": "2026-12-03",
+    "fecha_guardia": "2026-12-15",
     "guardia_franja": "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)",
     "guardia_franjas": [
       "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-03T00:00:00",
-        "fin": "2026-12-03T09:00:00",
-        "inicio_original": "2026-12-02T22:00:00",
-        "fin_original": "2026-12-03T09:00:00",
+        "inicio": "2026-12-15T00:00:00",
+        "fin": "2026-12-15T09:00:00",
+        "inicio_original": "2026-12-14T22:00:00",
+        "fin_original": "2026-12-15T09:00:00",
         "tipo": "Nocturn"
       }
     ],
@@ -8847,17 +8919,17 @@
     "lng": null,
     "ubicacion_pendiente_verificacion": true,
     "guardia": false,
-    "fecha_guardia": "2026-12-03",
+    "fecha_guardia": "2026-12-15",
     "guardia_franja": "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)",
     "guardia_franjas": [
       "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-03T00:00:00",
-        "fin": "2026-12-03T09:00:00",
-        "inicio_original": "2026-12-02T22:00:00",
-        "fin_original": "2026-12-03T09:00:00",
+        "inicio": "2026-12-15T00:00:00",
+        "fin": "2026-12-15T09:00:00",
+        "inicio_original": "2026-12-14T22:00:00",
+        "fin_original": "2026-12-15T09:00:00",
         "tipo": "Nocturn"
       }
     ],
@@ -9048,17 +9120,17 @@
     "lng": null,
     "ubicacion_pendiente_verificacion": true,
     "guardia": false,
-    "fecha_guardia": "2026-12-03",
+    "fecha_guardia": "2026-12-15",
     "guardia_franja": "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)",
     "guardia_franjas": [
       "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-03T00:00:00",
-        "fin": "2026-12-03T09:00:00",
-        "inicio_original": "2026-12-02T22:00:00",
-        "fin_original": "2026-12-03T09:00:00",
+        "inicio": "2026-12-15T00:00:00",
+        "fin": "2026-12-15T09:00:00",
+        "inicio_original": "2026-12-14T22:00:00",
+        "fin_original": "2026-12-15T09:00:00",
         "tipo": "Nocturn"
       }
     ],
@@ -10104,17 +10176,25 @@
     "lng": null,
     "ubicacion_pendiente_verificacion": true,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
-    "guardia_franja": "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)",
+    "fecha_guardia": "2026-12-15",
+    "guardia_franja": "Servei d'Urgències Diürn (9:00h a 22:00h) · Servei d'Urgències Nocturn (22:00h a 9:00h)",
     "guardia_franjas": [
-      "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)"
+      "Servei d'Urgències Diürn (9:00h a 22:00h)",
+      "Servei d'Urgències Nocturn (22:00h a 9:00h)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T00:00:00",
-        "fin": "2026-12-10T09:00:00",
-        "inicio_original": "2026-12-09T22:00:00",
-        "fin_original": "2026-12-10T09:00:00",
+        "inicio": "2026-12-15T09:00:00",
+        "fin": "2026-12-15T22:00:00",
+        "inicio_original": "2026-12-15T09:00:00",
+        "fin_original": "2026-12-15T22:00:00",
+        "tipo": "Diürn"
+      },
+      {
+        "inicio": "2026-12-15T22:00:00",
+        "fin": "2026-12-16T00:00:00",
+        "inicio_original": "2026-12-15T22:00:00",
+        "fin_original": "2026-12-16T09:00:00",
         "tipo": "Nocturn"
       }
     ],
@@ -10203,17 +10283,25 @@
     "lng": null,
     "ubicacion_pendiente_verificacion": true,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
-    "guardia_franja": "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)",
+    "fecha_guardia": "2026-12-15",
+    "guardia_franja": "Servei d'Urgències Diürn (9:00h a 22:00h) · Servei d'Urgències Nocturn (22:00h a 9:00h)",
     "guardia_franjas": [
-      "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)"
+      "Servei d'Urgències Diürn (9:00h a 22:00h)",
+      "Servei d'Urgències Nocturn (22:00h a 9:00h)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T00:00:00",
-        "fin": "2026-12-10T09:00:00",
-        "inicio_original": "2026-12-09T22:00:00",
-        "fin_original": "2026-12-10T09:00:00",
+        "inicio": "2026-12-15T09:00:00",
+        "fin": "2026-12-15T22:00:00",
+        "inicio_original": "2026-12-15T09:00:00",
+        "fin_original": "2026-12-15T22:00:00",
+        "tipo": "Diürn"
+      },
+      {
+        "inicio": "2026-12-15T22:00:00",
+        "fin": "2026-12-16T00:00:00",
+        "inicio_original": "2026-12-15T22:00:00",
+        "fin_original": "2026-12-16T09:00:00",
         "tipo": "Nocturn"
       }
     ],
@@ -12105,5 +12193,287 @@
     "osm_id": "osm-7320124669",
     "referencia_ubicacion": "https://www.openstreetmap.org/node/7320124669",
     "nota_ubicacion": "Marcador del Colegio contrastado con una farmacia OSM a 6.8 m."
+  },
+  {
+    "id": "cof-tarragona-252",
+    "nombre": ", Antoni Brufau, Teresa Brufau",
+    "direccion": "Passeig Mas de l´Abelló,24",
+    "localidad": "Reus",
+    "provincia": "Tarragona",
+    "cp": "43204",
+    "telefono": "977771089",
+    "observaciones": "horari estiu: 9'00 a 13'30 h i 17'00 a 20'30 h",
+    "lat": null,
+    "lng": null,
+    "ubicacion_pendiente_verificacion": true,
+    "guardia": false,
+    "fecha_guardia": "2026-12-15",
+    "guardia_franja": "Servei d'Urgències Diürn (9:00h a 22:00h)",
+    "guardia_franjas": [
+      "Servei d'Urgències Diürn (9:00h a 22:00h)"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-15T09:00:00",
+        "fin": "2026-12-15T22:00:00",
+        "inicio_original": "2026-12-15T09:00:00",
+        "fin_original": "2026-12-15T22:00:00",
+        "tipo": "Diürn"
+      }
+    ],
+    "localidades_atendidas": [
+      "Alcover",
+      "Alforja",
+      "Almoster",
+      "Arbolí",
+      "Botarell",
+      "Capafonts",
+      "Castellvell del Camp",
+      "Colldejou",
+      "Constantí",
+      "Cornudella de Montsant",
+      "Duesaigües",
+      "El Morell",
+      "L'Albiol",
+      "L'Aleixar",
+      "L'Argentera",
+      "La Febró",
+      "La Pobla de Mafumet",
+      "La Riba",
+      "La Selva del Camp",
+      "Les Borges del Camp",
+      "Maspujols",
+      "Montbrió del Camp",
+      "Poboleda",
+      "Prades",
+      "Renau",
+      "Reus",
+      "Riudecanyes",
+      "Riudecols",
+      "Riudoms",
+      "Ulldemolins",
+      "Vespella de Gaià",
+      "Vilallonga del camp",
+      "Vilanova de Prades",
+      "Vilaplana",
+      "Vinyols i Els Arcs"
+    ],
+    "fuente": "https://www.coft.cat/font/guardies.php",
+    "fuentes": [
+      "https://www.coft.cat/font/guardies.php",
+      "https://www.coft.cat/font/fitxafarma.php?cfci=252"
+    ]
+  },
+  {
+    "id": "cof-tarragona-262",
+    "nombre": "Galcerà Adell, Inmaculada",
+    "direccion": "Caseres, 3",
+    "localidad": "Bot",
+    "provincia": "Tarragona",
+    "cp": "43785",
+    "telefono": "977428200",
+    "observaciones": "Guardias Localitzades TELEFONONO URGENCIES 977428200-621415561",
+    "lat": 41.009148,
+    "lng": 0.3842968,
+    "ubicacion_pendiente_verificacion": false,
+    "guardia": false,
+    "fecha_guardia": "2026-12-15",
+    "guardia_franja": "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior) · Servei d'Urgències Diürn (9:00h a 22:00h) · Servei d'Urgències Nocturn (22:00h a 9:00h)",
+    "guardia_franjas": [
+      "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)",
+      "Servei d'Urgències Diürn (9:00h a 22:00h)",
+      "Servei d'Urgències Nocturn (22:00h a 9:00h)"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-15T00:00:00",
+        "fin": "2026-12-15T09:00:00",
+        "inicio_original": "2026-12-14T22:00:00",
+        "fin_original": "2026-12-15T09:00:00",
+        "tipo": "Nocturn"
+      },
+      {
+        "inicio": "2026-12-15T09:00:00",
+        "fin": "2026-12-15T22:00:00",
+        "inicio_original": "2026-12-15T09:00:00",
+        "fin_original": "2026-12-15T22:00:00",
+        "tipo": "Diürn"
+      },
+      {
+        "inicio": "2026-12-15T22:00:00",
+        "fin": "2026-12-16T00:00:00",
+        "inicio_original": "2026-12-15T22:00:00",
+        "fin_original": "2026-12-16T09:00:00",
+        "tipo": "Nocturn"
+      }
+    ],
+    "localidades_atendidas": [
+      "Arnes",
+      "Batea",
+      "Bot",
+      "Caseres",
+      "Corbera d'Ebre",
+      "El Pinell de Brai",
+      "Gandesa",
+      "Ginestar",
+      "Horta de Sant Joan",
+      "La Fatarella",
+      "La Pobla de Massaluca",
+      "Prat de Comte",
+      "Vilalba dels Arcs"
+    ],
+    "fuente": "https://www.coft.cat/font/guardies.php",
+    "fuentes": [
+      "https://www.coft.cat/font/guardies.php",
+      "https://www.coft.cat/font/fitxafarma.php?cfci=262"
+    ],
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.coft.cat/font/fitxafarma.php?cfci=262",
+    "ajuste_ubicacion_m": 7.7,
+    "osm_id": "osm-10289371637",
+    "referencia_ubicacion": "https://www.openstreetmap.org/node/10289371637",
+    "nota_ubicacion": "Marcador del Colegio contrastado con una farmacia OSM a 7.7 m."
+  },
+  {
+    "id": "cof-tarragona-150",
+    "nombre": "Pujol Cid, Josep Mª",
+    "direccion": "Av. Sant Joan de Déu,79",
+    "localidad": "Calafell",
+    "provincia": "Tarragona",
+    "cp": "43820",
+    "telefono": "977692738",
+    "observaciones": "",
+    "lat": null,
+    "lng": null,
+    "ubicacion_pendiente_verificacion": true,
+    "guardia": false,
+    "fecha_guardia": "2026-12-15",
+    "guardia_franja": "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior) · Servei d'Urgències Diürn (9:00h a 22:00h) · Servei d'Urgències Nocturn (22:00h a 9:00h)",
+    "guardia_franjas": [
+      "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)",
+      "Servei d'Urgències Diürn (9:00h a 22:00h)",
+      "Servei d'Urgències Nocturn (22:00h a 9:00h)"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-15T00:00:00",
+        "fin": "2026-12-15T09:00:00",
+        "inicio_original": "2026-12-14T22:00:00",
+        "fin_original": "2026-12-15T09:00:00",
+        "tipo": "Nocturn"
+      },
+      {
+        "inicio": "2026-12-15T09:00:00",
+        "fin": "2026-12-15T22:00:00",
+        "inicio_original": "2026-12-15T09:00:00",
+        "fin_original": "2026-12-15T22:00:00",
+        "tipo": "Diürn"
+      },
+      {
+        "inicio": "2026-12-15T22:00:00",
+        "fin": "2026-12-16T00:00:00",
+        "inicio_original": "2026-12-15T22:00:00",
+        "fin_original": "2026-12-16T09:00:00",
+        "tipo": "Nocturn"
+      }
+    ],
+    "localidades_atendidas": [
+      "Calafell",
+      "Cubelles",
+      "Cunit"
+    ],
+    "fuente": "https://www.coft.cat/font/guardies.php",
+    "fuentes": [
+      "https://www.coft.cat/font/guardies.php",
+      "https://www.coft.cat/font/fitxafarma.php?cfci=150"
+    ]
+  },
+  {
+    "id": "cof-tarragona-35",
+    "nombre": "Peset Bosch, Tomàs",
+    "direccion": "Sant Llorenç, 47",
+    "localidad": "La Galera",
+    "provincia": "Tarragona",
+    "cp": "43515",
+    "telefono": "977718419",
+    "observaciones": "Guardies Nocturnes,caps de setmana i dies festius dirigir-se a Amposta.",
+    "lat": 40.682594,
+    "lng": 0.4639201,
+    "ubicacion_pendiente_verificacion": false,
+    "guardia": false,
+    "fecha_guardia": "2026-12-15",
+    "guardia_franja": "Servei d'Urgències Diürn (9:00h a 22:00h)",
+    "guardia_franjas": [
+      "Servei d'Urgències Diürn (9:00h a 22:00h)"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-15T09:00:00",
+        "fin": "2026-12-15T22:00:00",
+        "inicio_original": "2026-12-15T09:00:00",
+        "fin_original": "2026-12-15T22:00:00",
+        "tipo": "Diürn"
+      }
+    ],
+    "localidades_atendidas": [
+      "Freginals",
+      "Godall",
+      "La Galera",
+      "Masdenverge",
+      "Santa Bàrbara"
+    ],
+    "fuente": "https://www.coft.cat/font/guardies.php",
+    "fuentes": [
+      "https://www.coft.cat/font/guardies.php",
+      "https://www.coft.cat/font/fitxafarma.php?cfci=35"
+    ],
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.coft.cat/font/fitxafarma.php?cfci=35",
+    "ajuste_ubicacion_m": 9.0,
+    "osm_id": "osm-7295554106",
+    "referencia_ubicacion": "https://www.openstreetmap.org/node/7295554106",
+    "nota_ubicacion": "Marcador del Colegio contrastado con una farmacia OSM a 9.0 m."
+  },
+  {
+    "id": "cof-tarragona-216",
+    "nombre": "Salvat Felip, Albert",
+    "direccion": "Dr. Mallafre Guasch, 2 ( al costat del Hospital Joan XIII )",
+    "localidad": "Tarragona",
+    "provincia": "Tarragona",
+    "cp": "43007",
+    "telefono": "977223255",
+    "observaciones": "Dilluns a divendres de 8 a 20:30. Dissabtes de 9 a 13:30.",
+    "lat": null,
+    "lng": null,
+    "ubicacion_pendiente_verificacion": true,
+    "guardia": false,
+    "fecha_guardia": "2026-12-15",
+    "guardia_franja": "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)",
+    "guardia_franjas": [
+      "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-15T00:00:00",
+        "fin": "2026-12-15T09:00:00",
+        "inicio_original": "2026-12-14T22:00:00",
+        "fin_original": "2026-12-15T09:00:00",
+        "tipo": "Nocturn"
+      }
+    ],
+    "localidades_atendidas": [
+      "Constantí",
+      "El Catllar",
+      "Els Pallaresos",
+      "La Canonja",
+      "Renau",
+      "Tarragona",
+      "Vespella de Gaià"
+    ],
+    "fuente": "https://www.coft.cat/font/guardies.php",
+    "fuentes": [
+      "https://www.coft.cat/font/guardies.php",
+      "https://www.coft.cat/font/fitxafarma.php?cfci=216"
+    ]
   }
 ]
