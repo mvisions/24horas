@@ -6,13 +6,14 @@
   "consultas": [
     {
       "nombre": "Calendario COF León",
-      "estado": "error",
-      "error": "La página oficial no contiene la tabla farmaciasList."
+      "estado": "parcial",
+      "farmacias": 33,
+      "error": "Turnos publicados por el Colegio para la fecha; el horario diurno exacto y la cobertura de todas las derivaciones no están acreditados. Confirmar por teléfono."
     }
   ],
-  "farmacias": 0,
-  "farmacias_confirmadas": 0,
-  "con_coordenadas": 0,
-  "calendario_actualizado": false,
+  "farmacias": 33,
+  "farmacias_confirmadas": 33,
+  "con_coordenadas": 4,
+  "calendario_actualizado": true,
   "guardias_conservadas_no_reconfirmadas": 0
 }
