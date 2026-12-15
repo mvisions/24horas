@@ -36,7 +36,7 @@
     "provincia": "Navarra",
     "telefono": "948245030",
     "guardia": false,
-    "fecha_guardia": "2026-12-15",
+    "fecha_guardia": "2026-12-16",
     "fuente": "https://datosabiertos.navarra.es/es/dataset/farmacias-de-guardia",
     "fuente_licencia": "https://creativecommons.org/licenses/by/4.0/",
     "localidades_atendidas": [
@@ -45,20 +45,15 @@
     "lat": 42.8121504,
     "lng": -1.6449965,
     "guardia_franjas": [
-      "Fuente: desde 10, hasta 21; horario y cambio de fecha pendientes de confirmar.",
       "Fuente: desde 21, hasta 10; horario y cambio de fecha pendientes de confirmar."
     ],
     "horarios_fuente": [
-      {
-        "desde": "10",
-        "hasta": "21"
-      },
       {
         "desde": "21",
         "hasta": "10"
       }
     ],
-    "guardia_franja": "Fuente: desde 10, hasta 21; horario y cambio de fecha pendientes de confirmar. · Fuente: desde 21, hasta 10; horario y cambio de fecha pendientes de confirmar.",
+    "guardia_franja": "Fuente: desde 21, hasta 10; horario y cambio de fecha pendientes de confirmar.",
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://www.openstreetmap.org/node/2585013618",
     "nota_ubicacion": "Ubicación contrastada: la dirección y una farmacia de OpenStreetMap coinciden a 6 m.",
@@ -75,7 +70,7 @@
     "provincia": "Navarra",
     "telefono": "948198191",
     "guardia": false,
-    "fecha_guardia": "2026-12-15",
+    "fecha_guardia": "2026-12-16",
     "fuente": "https://datosabiertos.navarra.es/es/dataset/farmacias-de-guardia",
     "fuente_licencia": "https://creativecommons.org/licenses/by/4.0/",
     "localidades_atendidas": [
@@ -296,7 +291,7 @@
     "provincia": "Navarra",
     "telefono": "948252895",
     "guardia": false,
-    "fecha_guardia": "2026-12-07",
+    "fecha_guardia": "2026-12-16",
     "fuente": "https://datosabiertos.navarra.es/es/dataset/farmacias-de-guardia",
     "fuente_licencia": "https://creativecommons.org/licenses/by/4.0/",
     "localidades_atendidas": [
@@ -352,7 +347,7 @@
     "provincia": "Navarra",
     "telefono": "948789204",
     "guardia": false,
-    "fecha_guardia": "2026-12-15",
+    "fecha_guardia": "2026-12-16",
     "fuente": "https://datosabiertos.navarra.es/es/dataset/farmacias-de-guardia",
     "fuente_licencia": "https://creativecommons.org/licenses/by/4.0/",
     "localidades_atendidas": [
@@ -361,20 +356,15 @@
     "lat": null,
     "lng": null,
     "guardia_franjas": [
-      "Fuente: desde 9, hasta 21; horario y cambio de fecha pendientes de confirmar.",
-      "Fuente: desde 21, hasta 9; horario y cambio de fecha pendientes de confirmar."
+      "Fuente: desde 9, hasta 21; horario y cambio de fecha pendientes de confirmar."
     ],
     "horarios_fuente": [
       {
         "desde": "9",
         "hasta": "21"
-      },
-      {
-        "desde": "21",
-        "hasta": "9"
       }
     ],
-    "guardia_franja": "Fuente: desde 9, hasta 21; horario y cambio de fecha pendientes de confirmar. · Fuente: desde 21, hasta 9; horario y cambio de fecha pendientes de confirmar."
+    "guardia_franja": "Fuente: desde 9, hasta 21; horario y cambio de fecha pendientes de confirmar."
   },
   {
     "id": "navarra-f00761",
@@ -568,7 +558,7 @@
     "provincia": "Navarra",
     "telefono": "948303099",
     "guardia": false,
-    "fecha_guardia": "2026-12-14",
+    "fecha_guardia": "2026-12-16",
     "fuente": "https://datosabiertos.navarra.es/es/dataset/farmacias-de-guardia",
     "fuente_licencia": "https://creativecommons.org/licenses/by/4.0/",
     "localidades_atendidas": [
@@ -667,7 +657,7 @@
     "provincia": "Navarra",
     "telefono": "948199896",
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-16",
     "fuente": "https://datosabiertos.navarra.es/es/dataset/farmacias-de-guardia",
     "fuente_licencia": "https://creativecommons.org/licenses/by/4.0/",
     "localidades_atendidas": [
@@ -1208,7 +1198,7 @@
     "provincia": "Navarra",
     "telefono": "948556944",
     "guardia": false,
-    "fecha_guardia": "2026-11-29",
+    "fecha_guardia": "2026-12-16",
     "fuente": "https://datosabiertos.navarra.es/es/dataset/farmacias-de-guardia",
     "fuente_licencia": "https://creativecommons.org/licenses/by/4.0/",
     "localidades_atendidas": [
@@ -1391,7 +1381,7 @@
     "provincia": "Navarra",
     "telefono": "948000333",
     "guardia": false,
-    "fecha_guardia": "2026-11-15",
+    "fecha_guardia": "2026-12-16",
     "fuente": "https://datosabiertos.navarra.es/es/dataset/farmacias-de-guardia",
     "fuente_licencia": "https://creativecommons.org/licenses/by/4.0/",
     "localidades_atendidas": [
@@ -1400,20 +1390,15 @@
     "lat": null,
     "lng": null,
     "guardia_franjas": [
-      "Fuente: desde 9, hasta 21; horario y cambio de fecha pendientes de confirmar.",
       "Fuente: desde 21, hasta 9; horario y cambio de fecha pendientes de confirmar."
     ],
     "horarios_fuente": [
-      {
-        "desde": "9",
-        "hasta": "21"
-      },
       {
         "desde": "21",
         "hasta": "9"
       }
     ],
-    "guardia_franja": "Fuente: desde 9, hasta 21; horario y cambio de fecha pendientes de confirmar. · Fuente: desde 21, hasta 9; horario y cambio de fecha pendientes de confirmar."
+    "guardia_franja": "Fuente: desde 21, hasta 9; horario y cambio de fecha pendientes de confirmar."
   },
   {
     "id": "navarra-f00771",

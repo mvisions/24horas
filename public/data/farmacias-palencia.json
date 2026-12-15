@@ -61,15 +61,29 @@
   },
   {
     "id": "cof-palencia-13af108029d828d5",
-    "nombre": "BECERRIL RAMOS, RAFAEL",
-    "direccion": "C/ COLON, 20",
+    "nombre": "Rafael Becerril Ramos",
+    "direccion": "C/ Colón, nº 20",
     "localidad": "Palencia",
     "provincia": "Palencia",
-    "fuente": "https://www.cofpalencia.org/PUBLICO/FARMACIA/capital.htm",
-    "lat": null,
-    "lng": null,
+    "fuente": "https://www.cofpalencia.org/PUBLICO/CALENDARIOS%20DE%20GUARDIA/calendarios%20de%20guardias%2024.pdf",
+    "lat": 42.0074447,
+    "lng": -4.531163,
     "guardia": false,
-    "telefono": "979706277"
+    "fecha_guardia": "2026-12-16",
+    "localidades_atendidas": [
+      "Palencia"
+    ],
+    "provincias_atendidas": [
+      "Palencia"
+    ],
+    "guardia_intervalos": [],
+    "guardia_franjas": [
+      "Guardia diurna · Palencia · Horario exacto pendiente; confirmar por teléfono"
+    ],
+    "guardia_franja": "Guardia diurna · Palencia · Horario exacto pendiente; confirmar por teléfono",
+    "telefono": "979706277",
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.openstreetmap.org"
   },
   {
     "id": "cof-palencia-ca3224e529118bc3",
@@ -96,7 +110,7 @@
     "lat": 42.0184185,
     "lng": -4.533055,
     "guardia": false,
-    "fecha_guardia": "2026-12-15",
+    "fecha_guardia": "2026-12-16",
     "localidades_atendidas": [
       "Palencia"
     ],
@@ -105,14 +119,19 @@
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-15T22:00:00+01:00",
+        "inicio": "2026-12-16T00:00:00+01:00",
         "fin": "2026-12-16T10:00:00+01:00"
+      },
+      {
+        "inicio": "2026-12-16T22:00:00+01:00",
+        "fin": "2026-12-17T10:00:00+01:00"
       }
     ],
     "guardia_franjas": [
+      "Madrugada del día anterior · Palencia · 00:00–10:00",
       "Guardia nocturna · Palencia · 22:00–10:00"
     ],
-    "guardia_franja": "Guardia nocturna · Palencia · 22:00–10:00",
+    "guardia_franja": "Madrugada del día anterior · Palencia · 00:00–10:00 · Guardia nocturna · Palencia · 22:00–10:00",
     "telefono": "979741410",
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://www.openstreetmap.org"
@@ -786,7 +805,7 @@
     "lng": null,
     "guardia": false,
     "telefono": "666577327",
-    "fecha_guardia": "2026-12-15",
+    "fecha_guardia": "2026-12-16",
     "localidades_atendidas": [
       "Aguilar De Campoo"
     ],
@@ -795,10 +814,9 @@
     ],
     "guardia_intervalos": [],
     "guardia_franjas": [
-      "Guardia 24 horas · Aguilar De Campoo · Horario exacto pendiente; confirmar por teléfono",
       "Madrugada del día anterior · Aguilar De Campoo · Horario exacto pendiente; confirmar por teléfono"
     ],
-    "guardia_franja": "Guardia 24 horas · Aguilar De Campoo · Horario exacto pendiente; confirmar por teléfono · Madrugada del día anterior · Aguilar De Campoo · Horario exacto pendiente; confirmar por teléfono"
+    "guardia_franja": "Madrugada del día anterior · Aguilar De Campoo · Horario exacto pendiente; confirmar por teléfono"
   },
   {
     "id": "cof-palencia-4ea5d9ab8e764351",
@@ -810,7 +828,19 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "telefono": "678857050"
+    "telefono": "678857050",
+    "fecha_guardia": "2026-12-16",
+    "localidades_atendidas": [
+      "Aguilar De Campoo"
+    ],
+    "provincias_atendidas": [
+      "Palencia"
+    ],
+    "guardia_intervalos": [],
+    "guardia_franjas": [
+      "Guardia 24 horas · Aguilar De Campoo · Horario exacto pendiente; confirmar por teléfono"
+    ],
+    "guardia_franja": "Guardia 24 horas · Aguilar De Campoo · Horario exacto pendiente; confirmar por teléfono"
   },
   {
     "id": "cof-palencia-a47592cef99414dc",
@@ -835,7 +865,7 @@
     "lng": null,
     "guardia": false,
     "telefono": "979606048",
-    "fecha_guardia": "2026-12-15",
+    "fecha_guardia": "2026-12-16",
     "localidades_atendidas": [
       "Aguilar De Campoo"
     ],
@@ -844,10 +874,9 @@
     ],
     "guardia_intervalos": [],
     "guardia_franjas": [
-      "Guardia 24 horas · Aguilar De Campoo · Horario exacto pendiente; confirmar por teléfono",
       "Madrugada del día anterior · Aguilar De Campoo · Horario exacto pendiente; confirmar por teléfono"
     ],
-    "guardia_franja": "Guardia 24 horas · Aguilar De Campoo · Horario exacto pendiente; confirmar por teléfono · Madrugada del día anterior · Aguilar De Campoo · Horario exacto pendiente; confirmar por teléfono"
+    "guardia_franja": "Madrugada del día anterior · Aguilar De Campoo · Horario exacto pendiente; confirmar por teléfono"
   },
   {
     "id": "cof-palencia-57f57ffbed6c1cbc",
@@ -872,7 +901,7 @@
     "lng": -4.4980314,
     "guardia": false,
     "telefono": "979870093",
-    "fecha_guardia": "2026-12-15",
+    "fecha_guardia": "2026-12-16",
     "localidades_atendidas": [
       "Cervera De Pisuerga"
     ],
@@ -948,7 +977,7 @@
     "lng": null,
     "guardia": false,
     "telefono": "600595710",
-    "fecha_guardia": "2026-12-15",
+    "fecha_guardia": "2026-12-16",
     "localidades_atendidas": [
       "Guardo"
     ],
@@ -1059,7 +1088,7 @@
   },
   {
     "id": "cof-palencia-810249a959587526",
-    "nombre": "Francisco Garcia-Malvar Gutiérrez",
+    "nombre": "Garcia-Malvar Gutiérrez",
     "direccion": "Avda. de Madrid nº37",
     "localidad": "Palencia",
     "provincia": "Palencia",
@@ -1067,7 +1096,7 @@
     "lat": 41.9918109,
     "lng": -4.5175543,
     "guardia": false,
-    "fecha_guardia": "2026-12-15",
+    "fecha_guardia": "2026-12-16",
     "localidades_atendidas": [
       "Palencia"
     ],

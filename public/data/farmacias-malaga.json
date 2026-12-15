@@ -4402,13 +4402,14 @@
     "cofm_id": "29010178",
     "direccion": "C/ MARTÍNEZ DE LA ROSA NÚM. 163",
     "localidad": "Málaga",
+    "sector": "SECTOR SUAREZ",
     "zona": "Málaga capital",
     "provincia": "Málaga",
     "guardia": false,
+    "fuente": "https://farmaciasguardia.farmaceuticos.com/web_guardias",
     "lat": 36.7275765,
     "lng": -4.4422514,
-    "precision_ubicacion": "aproximada",
-    "sector": "SECTOR SUAREZ"
+    "precision_ubicacion": "aproximada"
   },
   {
     "id": "29-29000170",
@@ -4703,10 +4704,7 @@
     "lat": 36.7016118,
     "lng": -4.4374609,
     "precision_ubicacion": "farmacia",
-    "fuente_coordenadas": "https://www.openstreetmap.org/node/10576585210",
-    "nota_ubicacion": "Ubicación contrastada: una farmacia de OpenStreetMap y una fuente independiente coinciden a 1.9 m.",
-    "osm_id": "osm-10576585210",
-    "ajuste_ubicacion_m": 1.9
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/10576585210"
   },
   {
     "id": "29-29010060",
@@ -5230,6 +5228,19 @@
     "direccion": "CORREGIDOR PAZ Y GUZMAN, 9",
     "localidad": "Málaga",
     "sector": "SECTOR BARBARELA",
+    "zona": "Málaga capital",
+    "provincia": "Málaga",
+    "guardia": false,
+    "fuente": "https://farmaciasguardia.farmaceuticos.com/web_guardias",
+    "lat": null,
+    "lng": null
+  },
+  {
+    "id": "29-29010128",
+    "cofm_id": "29010128",
+    "direccion": "AVDA. ORTEGA Y GASSET NUM. 109",
+    "localidad": "Málaga",
+    "sector": "SECTOR CARRETERA DE CARTAMA",
     "zona": "Málaga capital",
     "provincia": "Málaga",
     "guardia": false,
