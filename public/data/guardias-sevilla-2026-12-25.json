@@ -620,33 +620,6 @@
     "fuente_coordenadas": "https://www.openstreetmap.org"
   },
   {
-    "id": "cof-sevilla-8cb2cb9debe0c6e4",
-    "cofm_id": null,
-    "nombre": "",
-    "direccion": "Ntra. Sra. de Fátima, 17",
-    "localidad": "Pilas",
-    "provincia": "Sevilla",
-    "sector": "",
-    "telefono": "954750067",
-    "telefonos": [
-      "954750067"
-    ],
-    "guardia": true,
-    "guardia_franja": "Día (de 9:30 a 22:00)",
-    "guardia_franjas": [
-      "Día (de 9:30 a 22:00)"
-    ],
-    "fecha_guardia": "2026-12-25",
-    "fuente": "https://servicios.farmaceuticosdesevilla.es/images/farmaciasguardia/T4/Aljarafe.pdf",
-    "lat": 37.3021703,
-    "lng": -6.2973984,
-    "fuentes": [
-      "https://servicios.farmaceuticosdesevilla.es/images/farmaciasguardia/T4/Aljarafe.pdf"
-    ],
-    "precision_ubicacion": "farmacia",
-    "fuente_coordenadas": "https://www.openstreetmap.org"
-  },
-  {
     "id": "cof-sevilla-f9804d96f3a9103c",
     "cofm_id": null,
     "nombre": "",
@@ -702,33 +675,6 @@
     "fuente_coordenadas": "https://www.openstreetmap.org/node/11011843249",
     "direccion_coordenadas": "Avda. Isla Mayor, 15",
     "nota_ubicacion": ""
-  },
-  {
-    "id": "cof-sevilla-9b6273675c1978b4",
-    "cofm_id": null,
-    "nombre": "",
-    "direccion": "Ntra. Sra. de la Granada, 1",
-    "localidad": "Puebla del Río",
-    "provincia": "Sevilla",
-    "sector": "",
-    "telefono": "955771022",
-    "telefonos": [
-      "955771022"
-    ],
-    "guardia": true,
-    "guardia_franja": "Día (de 9:30 a 22:00)",
-    "guardia_franjas": [
-      "Día (de 9:30 a 22:00)"
-    ],
-    "fecha_guardia": "2026-12-25",
-    "fuente": "https://servicios.farmaceuticosdesevilla.es/images/farmaciasguardia/T4/Aljarafe.pdf",
-    "lat": 37.2662043,
-    "lng": -6.0645452,
-    "fuentes": [
-      "https://servicios.farmaceuticosdesevilla.es/images/farmaciasguardia/T4/Aljarafe.pdf"
-    ],
-    "precision_ubicacion": "farmacia",
-    "fuente_coordenadas": "https://www.openstreetmap.org"
   },
   {
     "id": "cof-sevilla-b9240bf444acc92a",
@@ -885,11 +831,13 @@
     ],
     "fecha_guardia": "2026-12-25",
     "fuente": "https://servicios.farmaceuticosdesevilla.es/images/farmaciasguardia/T4/Aljarafe.pdf",
-    "lat": null,
-    "lng": null,
+    "lat": 37.3738835,
+    "lng": -6.0393741,
     "fuentes": [
       "https://servicios.farmaceuticosdesevilla.es/images/farmaciasguardia/T4/Aljarafe.pdf"
-    ]
+    ],
+    "precision_ubicacion": "aproximada",
+    "fuente_coordenadas": "https://www.openstreetmap.org"
   },
   {
     "id": "cof-sevilla-30bbc7c32b444bf2",
@@ -2590,7 +2538,7 @@
   {
     "id": "cof-sevilla-dcf4505e5fdfbe97",
     "cofm_id": null,
-    "nombre": "Excepto Jueves",
+    "nombre": "Excepto Viernes",
     "direccion": "AVD. RAMON Y CAJAL, 9. Entre Resid. Condes de Bustillo y Av. Marqués de Nervión",
     "localidad": "Sevilla",
     "provincia": "Sevilla",

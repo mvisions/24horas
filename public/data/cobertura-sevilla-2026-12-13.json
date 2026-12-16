@@ -2,7 +2,7 @@
   "fecha": "2026-12-13",
   "provincia": "Sevilla",
   "fuente": "https://www.farmaceuticosdesevilla.es/ciudadanos/utilidades/localizador-de-farmacias/",
-  "consultado": "2026-12-15T10:10:23.825077+00:00",
+  "consultado": "2026-12-16T10:13:02.206316+00:00",
   "completa": false,
   "municipios": [
     {
@@ -1635,8 +1635,8 @@
   "consultas": [
     {
       "url": "https://servicios.farmaceuticosdesevilla.es/images/farmaciasguardia/T4/Aljarafe.pdf",
-      "estado": "disponible",
-      "farmacias": 33,
+      "estado": "sin_fecha",
+      "farmacias": 0,
       "revision_visual": false
     },
     {
@@ -1647,8 +1647,8 @@
     },
     {
       "url": "https://servicios.farmaceuticosdesevilla.es/images/farmaciasguardia/T4/Sevilla.pdf",
-      "estado": "disponible",
-      "farmacias": 52,
+      "estado": "sin_fecha",
+      "farmacias": 0,
       "revision_visual": false
     },
     {
@@ -1790,7 +1790,7 @@
       "revision_visual": false
     }
   ],
-  "farmacias": 156,
-  "con_coordenadas": 148,
+  "farmacias": 71,
+  "con_coordenadas": 64,
   "calendario_actualizado": false
 }

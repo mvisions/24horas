@@ -1902,7 +1902,7 @@
   {
     "id": "cof-sevilla-dcf4505e5fdfbe97",
     "cofm_id": null,
-    "nombre": "Excepto Jueves",
+    "nombre": "Excepto Viernes",
     "direccion": "AVD. RAMON Y CAJAL, 9. Entre Resid. Condes de Bustillo y Av. Marqués de Nervión",
     "localidad": "Sevilla",
     "provincia": "Sevilla",
@@ -10220,11 +10220,11 @@
       "955771022"
     ],
     "guardia": false,
-    "guardia_franja": "Día (de 9:30 a 22:00)",
+    "guardia_franja": "Noche (de 22:00 a 09:30)",
     "guardia_franjas": [
-      "Día (de 9:30 a 22:00)"
+      "Noche (de 22:00 a 09:30)"
     ],
-    "fecha_guardia": "2026-12-25",
+    "fecha_guardia": "2026-12-22",
     "fuente": "https://servicios.farmaceuticosdesevilla.es/images/farmaciasguardia/T4/Aljarafe.pdf",
     "lat": 37.2662043,
     "lng": -6.0645452,
@@ -15378,11 +15378,13 @@
     ],
     "fecha_guardia": "2026-12-25",
     "fuente": "https://servicios.farmaceuticosdesevilla.es/images/farmaciasguardia/T4/Aljarafe.pdf",
-    "lat": null,
-    "lng": null,
+    "lat": 37.3738835,
+    "lng": -6.0393741,
     "fuentes": [
       "https://servicios.farmaceuticosdesevilla.es/images/farmaciasguardia/T4/Aljarafe.pdf"
-    ]
+    ],
+    "precision_ubicacion": "aproximada",
+    "fuente_coordenadas": "https://www.openstreetmap.org"
   },
   {
     "id": "cof-sevilla-ea6fed4efaf80447",
@@ -15828,7 +15830,7 @@
     "id": "cof-sevilla-dc9ed98e19a584d2",
     "cofm_id": null,
     "nombre": "",
-    "direccion": "BDA. LAS HUERTAS. AVD. KANSAS CITY, FRENTE PALACIO MUNICIPAL",
+    "direccion": "BDA. LAS HUERTAS. AVDA. 28 DE FEBRERO, 25",
     "localidad": "Sevilla",
     "provincia": "Sevilla",
     "sector": "ZONA SEVILLA ESTE - ROCHELAMBERT",

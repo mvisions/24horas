@@ -493,33 +493,6 @@
     "fuente_coordenadas": "https://www.openstreetmap.org"
   },
   {
-    "id": "cof-sevilla-f9804d96f3a9103c",
-    "cofm_id": null,
-    "nombre": "",
-    "direccion": "Zorrilla, 1, esq. C/ Santillán",
-    "localidad": "Pilas",
-    "provincia": "Sevilla",
-    "sector": "",
-    "telefono": "620284909",
-    "telefonos": [
-      "620284909"
-    ],
-    "guardia": true,
-    "guardia_franja": "Día (de 9:30 a 22:00)",
-    "guardia_franjas": [
-      "Día (de 9:30 a 22:00)"
-    ],
-    "fecha_guardia": "2026-12-20",
-    "fuente": "https://servicios.farmaceuticosdesevilla.es/images/farmaciasguardia/T4/Aljarafe.pdf",
-    "lat": 37.305762,
-    "lng": -6.3087555,
-    "fuentes": [
-      "https://servicios.farmaceuticosdesevilla.es/images/farmaciasguardia/T4/Aljarafe.pdf"
-    ],
-    "precision_ubicacion": "farmacia",
-    "fuente_coordenadas": "https://www.openstreetmap.org"
-  },
-  {
     "id": "cof-sevilla-686f0cd113dfe70f",
     "cofm_id": null,
     "nombre": "",
@@ -633,7 +606,7 @@
     "id": "cof-sevilla-67289c43730a0797",
     "cofm_id": null,
     "nombre": "",
-    "direccion": "Pz. Sant. Cristo de la Humildad, 4",
+    "direccion": "(De 8:00 a 9:30 h) - Pz. Sant. Cristo de la Humildad, 4",
     "localidad": "Sanlúcar la Mayor",
     "provincia": "Sevilla",
     "sector": "",
@@ -642,9 +615,11 @@
       "955701215"
     ],
     "guardia": true,
-    "guardia_franja": "Día (de 9:30 a 22:00)",
+    "guardia_franja": "Día (de 9:30 a 22:00); (De 8:00 a 9:30 h) · Día (de 9:30 a 22:00) · Noche (de 22:00 a 09:30); (De 22:00 a 23:59 h)",
     "guardia_franjas": [
-      "Día (de 9:30 a 22:00)"
+      "Día (de 9:30 a 22:00); (De 8:00 a 9:30 h)",
+      "Día (de 9:30 a 22:00)",
+      "Noche (de 22:00 a 09:30); (De 22:00 a 23:59 h)"
     ],
     "fecha_guardia": "2026-12-20",
     "fuente": "https://servicios.farmaceuticosdesevilla.es/images/farmaciasguardia/T4/Aljarafe.pdf",
@@ -653,34 +628,6 @@
     "fuentes": [
       "https://servicios.farmaceuticosdesevilla.es/images/farmaciasguardia/T4/Aljarafe.pdf"
     ]
-  },
-  {
-    "id": "cof-sevilla-94459e3bfc163c82",
-    "cofm_id": null,
-    "nombre": "",
-    "direccion": "(De 8:00 a 9:30 h) - Av. Príncipe de España, 19",
-    "localidad": "Sanlúcar la Mayor",
-    "provincia": "Sevilla",
-    "sector": "",
-    "telefono": "955701325",
-    "telefonos": [
-      "955701325"
-    ],
-    "guardia": true,
-    "guardia_franja": "Día (de 9:30 a 22:00); (De 8:00 a 9:30 h) · Noche (de 22:00 a 09:30); (De 22:00 a 23:59 h)",
-    "guardia_franjas": [
-      "Día (de 9:30 a 22:00); (De 8:00 a 9:30 h)",
-      "Noche (de 22:00 a 09:30); (De 22:00 a 23:59 h)"
-    ],
-    "fecha_guardia": "2026-12-20",
-    "fuente": "https://servicios.farmaceuticosdesevilla.es/images/farmaciasguardia/T4/Aljarafe.pdf",
-    "lat": 37.3895962,
-    "lng": -6.209053,
-    "fuentes": [
-      "https://servicios.farmaceuticosdesevilla.es/images/farmaciasguardia/T4/Aljarafe.pdf"
-    ],
-    "precision_ubicacion": "farmacia",
-    "fuente_coordenadas": "https://www.openstreetmap.org"
   },
   {
     "id": "cof-sevilla-6b562bbd790385d6",
@@ -707,33 +654,6 @@
       "https://servicios.farmaceuticosdesevilla.es/images/farmaciasguardia/T4/Aljarafe.pdf"
     ],
     "precision_ubicacion": "farmacia",
-    "fuente_coordenadas": "https://www.openstreetmap.org"
-  },
-  {
-    "id": "cof-sevilla-20bc9395894a4f12",
-    "cofm_id": null,
-    "nombre": "",
-    "direccion": "Rotonda de la Era,L.45-Sta.Eufemia",
-    "localidad": "Tomares",
-    "provincia": "Sevilla",
-    "sector": "",
-    "telefono": "681949792",
-    "telefonos": [
-      "681949792"
-    ],
-    "guardia": true,
-    "guardia_franja": "Día (de 9:30 a 22:00)",
-    "guardia_franjas": [
-      "Día (de 9:30 a 22:00)"
-    ],
-    "fecha_guardia": "2026-12-20",
-    "fuente": "https://servicios.farmaceuticosdesevilla.es/images/farmaciasguardia/T4/Aljarafe.pdf",
-    "lat": 37.3781967,
-    "lng": -6.0427369,
-    "fuentes": [
-      "https://servicios.farmaceuticosdesevilla.es/images/farmaciasguardia/T4/Aljarafe.pdf"
-    ],
-    "precision_ubicacion": "aproximada",
     "fuente_coordenadas": "https://www.openstreetmap.org"
   },
   {

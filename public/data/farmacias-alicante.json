@@ -22,23 +22,23 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Elche/Elx"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 00:00–16/12 09:00 · Guardia COFA · 16/12 09:00–17/12 09:00",
+    "guardia_franja": "Guardia COFA · 17/12 00:00–17/12 09:00 · Guardia COFA · 17/12 09:00–18/12 09:00",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 00:00–16/12 09:00",
-      "Guardia COFA · 16/12 09:00–17/12 09:00"
+      "Guardia COFA · 17/12 00:00–17/12 09:00",
+      "Guardia COFA · 17/12 09:00–18/12 09:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T09:00:00+01:00"
+        "inicio": "2026-12-17T00:00:00+01:00",
+        "fin": "2026-12-17T09:00:00+01:00"
       },
       {
-        "inicio": "2026-12-16T09:00:00+01:00",
-        "fin": "2026-12-17T09:00:00+01:00"
+        "inicio": "2026-12-17T09:00:00+01:00",
+        "fin": "2026-12-18T09:00:00+01:00"
       }
     ]
   },
@@ -80,23 +80,23 @@
     "lat": 38.6285376,
     "lng": -0.7631218,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Biar"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 00:00–16/12 09:00 · Guardia COFA · 16/12 09:00–17/12 09:00",
+    "guardia_franja": "Guardia COFA · 17/12 00:00–17/12 09:00 · Guardia COFA · 17/12 09:00–18/12 09:00",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 00:00–16/12 09:00",
-      "Guardia COFA · 16/12 09:00–17/12 09:00"
+      "Guardia COFA · 17/12 00:00–17/12 09:00",
+      "Guardia COFA · 17/12 09:00–18/12 09:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T09:00:00+01:00"
+        "inicio": "2026-12-17T00:00:00+01:00",
+        "fin": "2026-12-17T09:00:00+01:00"
       },
       {
-        "inicio": "2026-12-16T09:00:00+01:00",
-        "fin": "2026-12-17T09:00:00+01:00"
+        "inicio": "2026-12-17T09:00:00+01:00",
+        "fin": "2026-12-18T09:00:00+01:00"
       }
     ],
     "precision_ubicacion": "farmacia",
@@ -113,21 +113,7 @@
     "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
     "lat": null,
     "lng": null,
-    "guardia": false,
-    "fecha_guardia": "2026-12-16",
-    "localidades_atendidas": [
-      "Monóvar/Monòver"
-    ],
-    "guardia_franja": "Guardia COFA · 16/12 00:00–16/12 09:30",
-    "guardia_franjas": [
-      "Guardia COFA · 16/12 00:00–16/12 09:30"
-    ],
-    "guardia_intervalos": [
-      {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T09:30:00+01:00"
-      }
-    ]
+    "guardia": false
   },
   {
     "id": "cof-alicante-100136",
@@ -140,18 +126,18 @@
     "lat": 38.2653531,
     "lng": -0.7029615,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Elche/Elx"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 09:00–16/12 20:00",
+    "guardia_franja": "Guardia COFA · 17/12 09:00–17/12 20:00",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 09:00–16/12 20:00"
+      "Guardia COFA · 17/12 09:00–17/12 20:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T09:00:00+01:00",
-        "fin": "2026-12-16T20:00:00+01:00"
+        "inicio": "2026-12-17T09:00:00+01:00",
+        "fin": "2026-12-17T20:00:00+01:00"
       }
     ],
     "precision_ubicacion": "direccion",
@@ -180,21 +166,7 @@
     "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
     "lat": null,
     "lng": null,
-    "guardia": false,
-    "fecha_guardia": "2026-12-16",
-    "localidades_atendidas": [
-      "Callosa de Segura"
-    ],
-    "guardia_franja": "Guardia COFA · 16/12 00:00–16/12 09:00",
-    "guardia_franjas": [
-      "Guardia COFA · 16/12 00:00–16/12 09:00"
-    ],
-    "guardia_intervalos": [
-      {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T09:00:00+01:00"
-      }
-    ]
+    "guardia": false
   },
   {
     "id": "cof-alicante-100199",
@@ -207,23 +179,23 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Elche/Elx"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 00:00–16/12 09:00 · Guardia COFA · 16/12 09:00–17/12 09:00",
+    "guardia_franja": "Guardia COFA · 17/12 00:00–17/12 09:00 · Guardia COFA · 17/12 09:00–18/12 09:00",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 00:00–16/12 09:00",
-      "Guardia COFA · 16/12 09:00–17/12 09:00"
+      "Guardia COFA · 17/12 00:00–17/12 09:00",
+      "Guardia COFA · 17/12 09:00–18/12 09:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T09:00:00+01:00"
+        "inicio": "2026-12-17T00:00:00+01:00",
+        "fin": "2026-12-17T09:00:00+01:00"
       },
       {
-        "inicio": "2026-12-16T09:00:00+01:00",
-        "fin": "2026-12-17T09:00:00+01:00"
+        "inicio": "2026-12-17T09:00:00+01:00",
+        "fin": "2026-12-18T09:00:00+01:00"
       }
     ]
   },
@@ -250,18 +222,18 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Elche/Elx"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 09:00–16/12 20:00",
+    "guardia_franja": "Guardia COFA · 17/12 09:00–17/12 20:00",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 09:00–16/12 20:00"
+      "Guardia COFA · 17/12 09:00–17/12 20:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T09:00:00+01:00",
-        "fin": "2026-12-16T20:00:00+01:00"
+        "inicio": "2026-12-17T09:00:00+01:00",
+        "fin": "2026-12-17T20:00:00+01:00"
       }
     ]
   },
@@ -299,21 +271,7 @@
     "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
     "lat": null,
     "lng": null,
-    "guardia": false,
-    "fecha_guardia": "2026-12-16",
-    "localidades_atendidas": [
-      "Albatera"
-    ],
-    "guardia_franja": "Guardia COFA · 16/12 00:00–16/12 09:30",
-    "guardia_franjas": [
-      "Guardia COFA · 16/12 00:00–16/12 09:30"
-    ],
-    "guardia_intervalos": [
-      {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T09:30:00+01:00"
-      }
-    ]
+    "guardia": false
   },
   {
     "id": "cof-alicante-100478",
@@ -337,7 +295,21 @@
     "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
     "lat": null,
     "lng": null,
-    "guardia": false
+    "guardia": false,
+    "fecha_guardia": "2026-12-17",
+    "localidades_atendidas": [
+      "Denia"
+    ],
+    "guardia_franja": "Guardia COFA · 17/12 09:30–18/12 09:30",
+    "guardia_franjas": [
+      "Guardia COFA · 17/12 09:30–18/12 09:30"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-17T09:30:00+01:00",
+        "fin": "2026-12-18T09:30:00+01:00"
+      }
+    ]
   },
   {
     "id": "cof-alicante-100497",
@@ -350,23 +322,23 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Orihuela"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 00:00–16/12 09:00 · Guardia COFA · 16/12 09:00–17/12 09:00",
+    "guardia_franja": "Guardia COFA · 17/12 00:00–17/12 09:00 · Guardia COFA · 17/12 09:00–18/12 09:00",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 00:00–16/12 09:00",
-      "Guardia COFA · 16/12 09:00–17/12 09:00"
+      "Guardia COFA · 17/12 00:00–17/12 09:00",
+      "Guardia COFA · 17/12 09:00–18/12 09:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T09:00:00+01:00"
+        "inicio": "2026-12-17T00:00:00+01:00",
+        "fin": "2026-12-17T09:00:00+01:00"
       },
       {
-        "inicio": "2026-12-16T09:00:00+01:00",
-        "fin": "2026-12-17T09:00:00+01:00"
+        "inicio": "2026-12-17T09:00:00+01:00",
+        "fin": "2026-12-18T09:00:00+01:00"
       }
     ]
   },
@@ -380,21 +352,7 @@
     "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
     "lat": null,
     "lng": null,
-    "guardia": false,
-    "fecha_guardia": "2026-12-16",
-    "localidades_atendidas": [
-      "Petrer"
-    ],
-    "guardia_franja": "Guardia COFA · 16/12 00:00–16/12 09:00",
-    "guardia_franjas": [
-      "Guardia COFA · 16/12 00:00–16/12 09:00"
-    ],
-    "guardia_intervalos": [
-      {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T09:00:00+01:00"
-      }
-    ]
+    "guardia": false
   },
   {
     "id": "cof-alicante-100631",
@@ -407,17 +365,17 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Altea"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 09:00–17/12 09:00",
+    "guardia_franja": "Guardia COFA · 17/12 00:00–17/12 09:00",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 09:00–17/12 09:00"
+      "Guardia COFA · 17/12 00:00–17/12 09:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T09:00:00+01:00",
+        "inicio": "2026-12-17T00:00:00+01:00",
         "fin": "2026-12-17T09:00:00+01:00"
       }
     ]
@@ -433,23 +391,23 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Benidorm"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 00:00–16/12 09:30 · Guardia COFA · 16/12 09:30–17/12 09:30",
+    "guardia_franja": "Guardia COFA · 17/12 00:00–17/12 09:30 · Guardia COFA · 17/12 09:30–18/12 09:30",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 00:00–16/12 09:30",
-      "Guardia COFA · 16/12 09:30–17/12 09:30"
+      "Guardia COFA · 17/12 00:00–17/12 09:30",
+      "Guardia COFA · 17/12 09:30–18/12 09:30"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T09:30:00+01:00"
+        "inicio": "2026-12-17T00:00:00+01:00",
+        "fin": "2026-12-17T09:30:00+01:00"
       },
       {
-        "inicio": "2026-12-16T09:30:00+01:00",
-        "fin": "2026-12-17T09:30:00+01:00"
+        "inicio": "2026-12-17T09:30:00+01:00",
+        "fin": "2026-12-18T09:30:00+01:00"
       }
     ]
   },
@@ -476,23 +434,23 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Torrevieja"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 00:00–16/12 09:00 · Guardia COFA · 16/12 09:00–17/12 09:00",
+    "guardia_franja": "Guardia COFA · 17/12 00:00–17/12 09:00 · Guardia COFA · 17/12 09:00–18/12 09:00",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 00:00–16/12 09:00",
-      "Guardia COFA · 16/12 09:00–17/12 09:00"
+      "Guardia COFA · 17/12 00:00–17/12 09:00",
+      "Guardia COFA · 17/12 09:00–18/12 09:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T09:00:00+01:00"
+        "inicio": "2026-12-17T00:00:00+01:00",
+        "fin": "2026-12-17T09:00:00+01:00"
       },
       {
-        "inicio": "2026-12-16T09:00:00+01:00",
-        "fin": "2026-12-17T09:00:00+01:00"
+        "inicio": "2026-12-17T09:00:00+01:00",
+        "fin": "2026-12-18T09:00:00+01:00"
       }
     ]
   },
@@ -507,17 +465,17 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Cocentaina"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 09:00–17/12 09:00",
+    "guardia_franja": "Guardia COFA · 17/12 00:00–17/12 09:00",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 09:00–17/12 09:00"
+      "Guardia COFA · 17/12 00:00–17/12 09:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T09:00:00+01:00",
+        "inicio": "2026-12-17T00:00:00+01:00",
         "fin": "2026-12-17T09:00:00+01:00"
       }
     ]
@@ -596,23 +554,23 @@
     "lat": 38.1594644,
     "lng": -0.8037251,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Catral"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 00:00–16/12 09:00 · Guardia COFA · 16/12 09:00–17/12 09:00",
+    "guardia_franja": "Guardia COFA · 17/12 00:00–17/12 09:00 · Guardia COFA · 17/12 09:00–18/12 09:00",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 00:00–16/12 09:00",
-      "Guardia COFA · 16/12 09:00–17/12 09:00"
+      "Guardia COFA · 17/12 00:00–17/12 09:00",
+      "Guardia COFA · 17/12 09:00–18/12 09:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T09:00:00+01:00"
+        "inicio": "2026-12-17T00:00:00+01:00",
+        "fin": "2026-12-17T09:00:00+01:00"
       },
       {
-        "inicio": "2026-12-16T09:00:00+01:00",
-        "fin": "2026-12-17T09:00:00+01:00"
+        "inicio": "2026-12-17T09:00:00+01:00",
+        "fin": "2026-12-18T09:00:00+01:00"
       }
     ],
     "precision_ubicacion": "farmacia",
@@ -630,18 +588,18 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Elche/Elx"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 09:00–16/12 20:00",
+    "guardia_franja": "Guardia COFA · 17/12 09:00–17/12 20:00",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 09:00–16/12 20:00"
+      "Guardia COFA · 17/12 09:00–17/12 20:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T09:00:00+01:00",
-        "fin": "2026-12-16T20:00:00+01:00"
+        "inicio": "2026-12-17T09:00:00+01:00",
+        "fin": "2026-12-17T20:00:00+01:00"
       }
     ]
   },
@@ -656,23 +614,23 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Banyeres de Mariola"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 00:00–16/12 09:00 · Guardia COFA · 16/12 09:00–17/12 09:00",
+    "guardia_franja": "Guardia COFA · 17/12 00:00–17/12 09:00 · Guardia COFA · 17/12 09:00–18/12 09:00",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 00:00–16/12 09:00",
-      "Guardia COFA · 16/12 09:00–17/12 09:00"
+      "Guardia COFA · 17/12 00:00–17/12 09:00",
+      "Guardia COFA · 17/12 09:00–18/12 09:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T09:00:00+01:00"
+        "inicio": "2026-12-17T00:00:00+01:00",
+        "fin": "2026-12-17T09:00:00+01:00"
       },
       {
-        "inicio": "2026-12-16T09:00:00+01:00",
-        "fin": "2026-12-17T09:00:00+01:00"
+        "inicio": "2026-12-17T09:00:00+01:00",
+        "fin": "2026-12-18T09:00:00+01:00"
       }
     ]
   },
@@ -686,21 +644,7 @@
     "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
     "lat": null,
     "lng": null,
-    "guardia": false,
-    "fecha_guardia": "2026-12-16",
-    "localidades_atendidas": [
-      "Pego"
-    ],
-    "guardia_franja": "Guardia COFA · 16/12 00:00–16/12 09:00",
-    "guardia_franjas": [
-      "Guardia COFA · 16/12 00:00–16/12 09:00"
-    ],
-    "guardia_intervalos": [
-      {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T09:00:00+01:00"
-      }
-    ]
+    "guardia": false
   },
   {
     "id": "cof-alicante-110282",
@@ -713,23 +657,23 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Agost"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 00:00–16/12 09:00 · Guardia COFA · 16/12 09:00–17/12 09:00",
+    "guardia_franja": "Guardia COFA · 17/12 00:00–17/12 09:00 · Guardia COFA · 17/12 09:00–18/12 09:00",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 00:00–16/12 09:00",
-      "Guardia COFA · 16/12 09:00–17/12 09:00"
+      "Guardia COFA · 17/12 00:00–17/12 09:00",
+      "Guardia COFA · 17/12 09:00–18/12 09:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T09:00:00+01:00"
+        "inicio": "2026-12-17T00:00:00+01:00",
+        "fin": "2026-12-17T09:00:00+01:00"
       },
       {
-        "inicio": "2026-12-16T09:00:00+01:00",
-        "fin": "2026-12-17T09:00:00+01:00"
+        "inicio": "2026-12-17T09:00:00+01:00",
+        "fin": "2026-12-18T09:00:00+01:00"
       }
     ]
   },
@@ -744,18 +688,18 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Elche/Elx"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 09:00–16/12 20:00",
+    "guardia_franja": "Guardia COFA · 17/12 09:00–17/12 20:00",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 09:00–16/12 20:00"
+      "Guardia COFA · 17/12 09:00–17/12 20:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T09:00:00+01:00",
-        "fin": "2026-12-16T20:00:00+01:00"
+        "inicio": "2026-12-17T09:00:00+01:00",
+        "fin": "2026-12-17T20:00:00+01:00"
       }
     ]
   },
@@ -805,7 +749,21 @@
     "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
     "lat": null,
     "lng": null,
-    "guardia": false
+    "guardia": false,
+    "fecha_guardia": "2026-12-17",
+    "localidades_atendidas": [
+      "Ibi"
+    ],
+    "guardia_franja": "Guardia COFA · 17/12 09:00–18/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 17/12 09:00–18/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-17T09:00:00+01:00",
+        "fin": "2026-12-18T09:00:00+01:00"
+      }
+    ]
   },
   {
     "id": "cof-alicante-110411",
@@ -842,23 +800,23 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Alicante/Alacant"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 00:00–16/12 09:30 · Guardia COFA · 16/12 09:30–17/12 09:30",
+    "guardia_franja": "Guardia COFA · 17/12 00:00–17/12 09:30 · Guardia COFA · 17/12 09:30–18/12 09:30",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 00:00–16/12 09:30",
-      "Guardia COFA · 16/12 09:30–17/12 09:30"
+      "Guardia COFA · 17/12 00:00–17/12 09:30",
+      "Guardia COFA · 17/12 09:30–18/12 09:30"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T09:30:00+01:00"
+        "inicio": "2026-12-17T00:00:00+01:00",
+        "fin": "2026-12-17T09:30:00+01:00"
       },
       {
-        "inicio": "2026-12-16T09:30:00+01:00",
-        "fin": "2026-12-17T09:30:00+01:00"
+        "inicio": "2026-12-17T09:30:00+01:00",
+        "fin": "2026-12-18T09:30:00+01:00"
       }
     ]
   },
@@ -911,7 +869,21 @@
     "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
     "lat": null,
     "lng": null,
-    "guardia": false
+    "guardia": false,
+    "fecha_guardia": "2026-12-17",
+    "localidades_atendidas": [
+      "Campello (el)"
+    ],
+    "guardia_franja": "Guardia COFA · 17/12 09:00–18/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 17/12 09:00–18/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-17T09:00:00+01:00",
+        "fin": "2026-12-18T09:00:00+01:00"
+      }
+    ]
   },
   {
     "id": "cof-alicante-110657",
@@ -924,23 +896,23 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Torrevieja"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 00:00–16/12 09:00 · Guardia COFA · 16/12 09:00–17/12 09:00",
+    "guardia_franja": "Guardia COFA · 17/12 00:00–17/12 09:00 · Guardia COFA · 17/12 09:00–18/12 09:00",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 00:00–16/12 09:00",
-      "Guardia COFA · 16/12 09:00–17/12 09:00"
+      "Guardia COFA · 17/12 00:00–17/12 09:00",
+      "Guardia COFA · 17/12 09:00–18/12 09:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T09:00:00+01:00"
+        "inicio": "2026-12-17T00:00:00+01:00",
+        "fin": "2026-12-17T09:00:00+01:00"
       },
       {
-        "inicio": "2026-12-16T09:00:00+01:00",
-        "fin": "2026-12-17T09:00:00+01:00"
+        "inicio": "2026-12-17T09:00:00+01:00",
+        "fin": "2026-12-18T09:00:00+01:00"
       }
     ]
   },
@@ -954,7 +926,21 @@
     "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
     "lat": null,
     "lng": null,
-    "guardia": false
+    "guardia": false,
+    "fecha_guardia": "2026-12-17",
+    "localidades_atendidas": [
+      "Calpe/Calp"
+    ],
+    "guardia_franja": "Guardia COFA · 17/12 09:00–18/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 17/12 09:00–18/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-17T09:00:00+01:00",
+        "fin": "2026-12-18T09:00:00+01:00"
+      }
+    ]
   },
   {
     "id": "cof-alicante-110691",
@@ -967,23 +953,23 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Torrevieja"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 00:00–16/12 09:00 · Guardia COFA · 16/12 09:00–17/12 09:00",
+    "guardia_franja": "Guardia COFA · 17/12 00:00–17/12 09:00 · Guardia COFA · 17/12 09:00–18/12 09:00",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 00:00–16/12 09:00",
-      "Guardia COFA · 16/12 09:00–17/12 09:00"
+      "Guardia COFA · 17/12 00:00–17/12 09:00",
+      "Guardia COFA · 17/12 09:00–18/12 09:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T09:00:00+01:00"
+        "inicio": "2026-12-17T00:00:00+01:00",
+        "fin": "2026-12-17T09:00:00+01:00"
       },
       {
-        "inicio": "2026-12-16T09:00:00+01:00",
-        "fin": "2026-12-17T09:00:00+01:00"
+        "inicio": "2026-12-17T09:00:00+01:00",
+        "fin": "2026-12-18T09:00:00+01:00"
       }
     ]
   },
@@ -998,17 +984,17 @@
     "lat": 38.1116011,
     "lng": -0.791752,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Almoradí"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 09:00–17/12 09:00",
+    "guardia_franja": "Guardia COFA · 17/12 00:00–17/12 09:00",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 09:00–17/12 09:00"
+      "Guardia COFA · 17/12 00:00–17/12 09:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T09:00:00+01:00",
+        "inicio": "2026-12-17T00:00:00+01:00",
         "fin": "2026-12-17T09:00:00+01:00"
       }
     ],
@@ -1087,6 +1073,20 @@
     "lat": 38.1382065,
     "lng": -0.6752966,
     "guardia": false,
+    "fecha_guardia": "2026-12-17",
+    "localidades_atendidas": [
+      "San Fulgencio"
+    ],
+    "guardia_franja": "Guardia COFA · 17/12 09:00–18/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 17/12 09:00–18/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-17T09:00:00+01:00",
+        "fin": "2026-12-18T09:00:00+01:00"
+      }
+    ],
     "precision_ubicacion": "direccion",
     "fuente_coordenadas": "https://www.openstreetmap.org/way/167619098",
     "nota_ubicacion": "Ubicación por dirección exacta; pendiente de verificar como farmacia."
@@ -1101,7 +1101,21 @@
     "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
     "lat": null,
     "lng": null,
-    "guardia": false
+    "guardia": false,
+    "fecha_guardia": "2026-12-17",
+    "localidades_atendidas": [
+      "Crevillent"
+    ],
+    "guardia_franja": "Guardia COFA · 17/12 09:00–18/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 17/12 09:00–18/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-17T09:00:00+01:00",
+        "fin": "2026-12-18T09:00:00+01:00"
+      }
+    ]
   },
   {
     "id": "cof-alicante-110795",
@@ -1113,21 +1127,7 @@
     "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
     "lat": null,
     "lng": null,
-    "guardia": false,
-    "fecha_guardia": "2026-12-16",
-    "localidades_atendidas": [
-      "Nucia (la)"
-    ],
-    "guardia_franja": "Guardia COFA · 16/12 00:00–16/12 09:30",
-    "guardia_franjas": [
-      "Guardia COFA · 16/12 00:00–16/12 09:30"
-    ],
-    "guardia_intervalos": [
-      {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T09:30:00+01:00"
-      }
-    ]
+    "guardia": false
   },
   {
     "id": "cof-alicante-120058",
@@ -1139,7 +1139,21 @@
     "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
     "lat": null,
     "lng": null,
-    "guardia": false
+    "guardia": false,
+    "fecha_guardia": "2026-12-17",
+    "localidades_atendidas": [
+      "Pedreguer"
+    ],
+    "guardia_franja": "Guardia COFA · 17/12 09:00–18/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 17/12 09:00–18/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-17T09:00:00+01:00",
+        "fin": "2026-12-18T09:00:00+01:00"
+      }
+    ]
   },
   {
     "id": "cof-alicante-120102",
@@ -1164,23 +1178,23 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "San Miguel de Salinas"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 00:00–16/12 09:30 · Guardia COFA · 16/12 09:30–17/12 09:30",
+    "guardia_franja": "Guardia COFA · 17/12 00:00–17/12 09:30 · Guardia COFA · 17/12 09:30–18/12 09:30",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 00:00–16/12 09:30",
-      "Guardia COFA · 16/12 09:30–17/12 09:30"
+      "Guardia COFA · 17/12 00:00–17/12 09:30",
+      "Guardia COFA · 17/12 09:30–18/12 09:30"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T09:30:00+01:00"
+        "inicio": "2026-12-17T00:00:00+01:00",
+        "fin": "2026-12-17T09:30:00+01:00"
       },
       {
-        "inicio": "2026-12-16T09:30:00+01:00",
-        "fin": "2026-12-17T09:30:00+01:00"
+        "inicio": "2026-12-17T09:30:00+01:00",
+        "fin": "2026-12-18T09:30:00+01:00"
       }
     ]
   },
@@ -1210,23 +1224,23 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Alicante/Alacant"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 00:00–16/12 09:30 · Guardia COFA · 16/12 09:30–17/12 09:30",
+    "guardia_franja": "Guardia COFA · 17/12 00:00–17/12 09:30 · Guardia COFA · 17/12 09:30–18/12 09:30",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 00:00–16/12 09:30",
-      "Guardia COFA · 16/12 09:30–17/12 09:30"
+      "Guardia COFA · 17/12 00:00–17/12 09:30",
+      "Guardia COFA · 17/12 09:30–18/12 09:30"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T09:30:00+01:00"
+        "inicio": "2026-12-17T00:00:00+01:00",
+        "fin": "2026-12-17T09:30:00+01:00"
       },
       {
-        "inicio": "2026-12-16T09:30:00+01:00",
-        "fin": "2026-12-17T09:30:00+01:00"
+        "inicio": "2026-12-17T09:30:00+01:00",
+        "fin": "2026-12-18T09:30:00+01:00"
       }
     ]
   },
@@ -1241,23 +1255,23 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Alicante/Alacant"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 00:00–16/12 09:30 · Guardia COFA · 16/12 09:30–17/12 09:30",
+    "guardia_franja": "Guardia COFA · 17/12 00:00–17/12 09:30 · Guardia COFA · 17/12 09:30–18/12 09:30",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 00:00–16/12 09:30",
-      "Guardia COFA · 16/12 09:30–17/12 09:30"
+      "Guardia COFA · 17/12 00:00–17/12 09:30",
+      "Guardia COFA · 17/12 09:30–18/12 09:30"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T09:30:00+01:00"
+        "inicio": "2026-12-17T00:00:00+01:00",
+        "fin": "2026-12-17T09:30:00+01:00"
       },
       {
-        "inicio": "2026-12-16T09:30:00+01:00",
-        "fin": "2026-12-17T09:30:00+01:00"
+        "inicio": "2026-12-17T09:30:00+01:00",
+        "fin": "2026-12-18T09:30:00+01:00"
       }
     ]
   },
@@ -1271,7 +1285,21 @@
     "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
     "lat": null,
     "lng": null,
-    "guardia": false
+    "guardia": false,
+    "fecha_guardia": "2026-12-17",
+    "localidades_atendidas": [
+      "Villajoyosa/Vila Joiosa (la)"
+    ],
+    "guardia_franja": "Guardia COFA · 17/12 09:00–18/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 17/12 09:00–18/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-17T09:00:00+01:00",
+        "fin": "2026-12-18T09:00:00+01:00"
+      }
+    ]
   },
   {
     "id": "cof-alicante-130221",
@@ -1284,23 +1312,23 @@
     "lat": 38.47316,
     "lng": -0.7881806,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Elda"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 00:00–16/12 09:00 · Guardia COFA · 16/12 09:00–17/12 09:00",
+    "guardia_franja": "Guardia COFA · 17/12 00:00–17/12 09:00 · Guardia COFA · 17/12 09:00–18/12 09:00",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 00:00–16/12 09:00",
-      "Guardia COFA · 16/12 09:00–17/12 09:00"
+      "Guardia COFA · 17/12 00:00–17/12 09:00",
+      "Guardia COFA · 17/12 09:00–18/12 09:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T09:00:00+01:00"
+        "inicio": "2026-12-17T00:00:00+01:00",
+        "fin": "2026-12-17T09:00:00+01:00"
       },
       {
-        "inicio": "2026-12-16T09:00:00+01:00",
-        "fin": "2026-12-17T09:00:00+01:00"
+        "inicio": "2026-12-17T09:00:00+01:00",
+        "fin": "2026-12-18T09:00:00+01:00"
       }
     ],
     "precision_ubicacion": "farmacia",
@@ -1333,23 +1361,23 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Jijona/Xixona"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 00:00–16/12 09:30 · Guardia COFA · 16/12 09:30–17/12 09:30",
+    "guardia_franja": "Guardia COFA · 17/12 00:00–17/12 09:30 · Guardia COFA · 17/12 09:30–18/12 09:30",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 00:00–16/12 09:30",
-      "Guardia COFA · 16/12 09:30–17/12 09:30"
+      "Guardia COFA · 17/12 00:00–17/12 09:30",
+      "Guardia COFA · 17/12 09:30–18/12 09:30"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T09:30:00+01:00"
+        "inicio": "2026-12-17T00:00:00+01:00",
+        "fin": "2026-12-17T09:30:00+01:00"
       },
       {
-        "inicio": "2026-12-16T09:30:00+01:00",
-        "fin": "2026-12-17T09:30:00+01:00"
+        "inicio": "2026-12-17T09:30:00+01:00",
+        "fin": "2026-12-18T09:30:00+01:00"
       }
     ]
   },
@@ -1388,18 +1416,18 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Pego"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 14:00–16/12 17:00",
+    "guardia_franja": "Guardia COFA · 17/12 09:00–18/12 09:00",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 14:00–16/12 17:00"
+      "Guardia COFA · 17/12 09:00–18/12 09:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T14:00:00+01:00",
-        "fin": "2026-12-16T17:00:00+01:00"
+        "inicio": "2026-12-17T09:00:00+01:00",
+        "fin": "2026-12-18T09:00:00+01:00"
       }
     ]
   },
@@ -1414,17 +1442,17 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Monóvar/Monòver"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 09:30–17/12 09:30",
+    "guardia_franja": "Guardia COFA · 17/12 00:00–17/12 09:30",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 09:30–17/12 09:30"
+      "Guardia COFA · 17/12 00:00–17/12 09:30"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T09:30:00+01:00",
+        "inicio": "2026-12-17T00:00:00+01:00",
         "fin": "2026-12-17T09:30:00+01:00"
       }
     ]
@@ -1464,17 +1492,17 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Pego"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 09:00–17/12 09:00",
+    "guardia_franja": "Guardia COFA · 17/12 00:00–17/12 09:00",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 09:00–17/12 09:00"
+      "Guardia COFA · 17/12 00:00–17/12 09:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T09:00:00+01:00",
+        "inicio": "2026-12-17T00:00:00+01:00",
         "fin": "2026-12-17T09:00:00+01:00"
       }
     ]
@@ -1553,18 +1581,18 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Santa Pola"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 09:00–16/12 17:00",
+    "guardia_franja": "Guardia COFA · 17/12 09:00–17/12 17:00",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 09:00–16/12 17:00"
+      "Guardia COFA · 17/12 09:00–17/12 17:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T09:00:00+01:00",
-        "fin": "2026-12-16T17:00:00+01:00"
+        "inicio": "2026-12-17T09:00:00+01:00",
+        "fin": "2026-12-17T17:00:00+01:00"
       }
     ]
   },
@@ -1591,17 +1619,17 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Santa Pola"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 09:00–17/12 09:00",
+    "guardia_franja": "Guardia COFA · 17/12 00:00–17/12 09:00",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 09:00–17/12 09:00"
+      "Guardia COFA · 17/12 00:00–17/12 09:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T09:00:00+01:00",
+        "inicio": "2026-12-17T00:00:00+01:00",
         "fin": "2026-12-17T09:00:00+01:00"
       }
     ]
@@ -1641,23 +1669,23 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Monforte del Cid"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 00:00–16/12 09:00 · Guardia COFA · 16/12 09:00–17/12 09:00",
+    "guardia_franja": "Guardia COFA · 17/12 00:00–17/12 09:00 · Guardia COFA · 17/12 09:00–18/12 09:00",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 00:00–16/12 09:00",
-      "Guardia COFA · 16/12 09:00–17/12 09:00"
+      "Guardia COFA · 17/12 00:00–17/12 09:00",
+      "Guardia COFA · 17/12 09:00–18/12 09:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T09:00:00+01:00"
+        "inicio": "2026-12-17T00:00:00+01:00",
+        "fin": "2026-12-17T09:00:00+01:00"
       },
       {
-        "inicio": "2026-12-16T09:00:00+01:00",
-        "fin": "2026-12-17T09:00:00+01:00"
+        "inicio": "2026-12-17T09:00:00+01:00",
+        "fin": "2026-12-18T09:00:00+01:00"
       }
     ]
   },
@@ -1672,17 +1700,17 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Petrer"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 09:00–17/12 09:00",
+    "guardia_franja": "Guardia COFA · 17/12 00:00–17/12 09:00",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 09:00–17/12 09:00"
+      "Guardia COFA · 17/12 00:00–17/12 09:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T09:00:00+01:00",
+        "inicio": "2026-12-17T00:00:00+01:00",
         "fin": "2026-12-17T09:00:00+01:00"
       }
     ]
@@ -1698,18 +1726,18 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Santa Pola"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 09:00–16/12 17:00",
+    "guardia_franja": "Guardia COFA · 17/12 09:00–17/12 17:00",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 09:00–16/12 17:00"
+      "Guardia COFA · 17/12 09:00–17/12 17:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T09:00:00+01:00",
-        "fin": "2026-12-16T17:00:00+01:00"
+        "inicio": "2026-12-17T09:00:00+01:00",
+        "fin": "2026-12-17T17:00:00+01:00"
       }
     ]
   },
@@ -1736,20 +1764,6 @@
     "lat": 38.7431591,
     "lng": -0.4405619,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
-    "localidades_atendidas": [
-      "Cocentaina"
-    ],
-    "guardia_franja": "Guardia COFA · 16/12 00:00–16/12 09:00",
-    "guardia_franjas": [
-      "Guardia COFA · 16/12 00:00–16/12 09:00"
-    ],
-    "guardia_intervalos": [
-      {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T09:00:00+01:00"
-      }
-    ],
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://www.openstreetmap.org/node/12852003362",
     "nota_ubicacion": "Ubicación contrastada: la dirección y una farmacia de OpenStreetMap coinciden a 1 m."
@@ -1843,17 +1857,17 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Orihuela"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 09:00–17/12 09:00",
+    "guardia_franja": "Guardia COFA · 17/12 00:00–17/12 09:00",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 09:00–17/12 09:00"
+      "Guardia COFA · 17/12 00:00–17/12 09:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T09:00:00+01:00",
+        "inicio": "2026-12-17T00:00:00+01:00",
         "fin": "2026-12-17T09:00:00+01:00"
       }
     ]
@@ -1892,21 +1906,7 @@
     "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
     "lat": null,
     "lng": null,
-    "guardia": false,
-    "fecha_guardia": "2026-12-16",
-    "localidades_atendidas": [
-      "Castell de Castells"
-    ],
-    "guardia_franja": "Guardia COFA · 16/12 00:00–16/12 10:00",
-    "guardia_franjas": [
-      "Guardia COFA · 16/12 00:00–16/12 10:00"
-    ],
-    "guardia_intervalos": [
-      {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T10:00:00+01:00"
-      }
-    ]
+    "guardia": false
   },
   {
     "id": "cof-alicante-110559",
@@ -1919,17 +1919,17 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Albatera"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 09:30–17/12 09:30",
+    "guardia_franja": "Guardia COFA · 17/12 00:00–17/12 09:30",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 09:30–17/12 09:30"
+      "Guardia COFA · 17/12 00:00–17/12 09:30"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T09:30:00+01:00",
+        "inicio": "2026-12-17T00:00:00+01:00",
         "fin": "2026-12-17T09:30:00+01:00"
       }
     ]
@@ -1945,18 +1945,18 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Santa Pola"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 09:00–16/12 17:00",
+    "guardia_franja": "Guardia COFA · 17/12 09:00–17/12 17:00",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 09:00–16/12 17:00"
+      "Guardia COFA · 17/12 09:00–17/12 17:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T09:00:00+01:00",
-        "fin": "2026-12-16T17:00:00+01:00"
+        "inicio": "2026-12-17T09:00:00+01:00",
+        "fin": "2026-12-17T17:00:00+01:00"
       }
     ]
   },
@@ -1983,17 +1983,17 @@
     "lat": 38.0637065,
     "lng": -0.8957598,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Bigastro"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 09:00–17/12 09:00",
+    "guardia_franja": "Guardia COFA · 17/12 00:00–17/12 09:00",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 09:00–17/12 09:00"
+      "Guardia COFA · 17/12 00:00–17/12 09:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T09:00:00+01:00",
+        "inicio": "2026-12-17T00:00:00+01:00",
         "fin": "2026-12-17T09:00:00+01:00"
       }
     ],
@@ -2024,6 +2024,20 @@
     "lat": 38.1071816,
     "lng": -0.7880725,
     "guardia": false,
+    "fecha_guardia": "2026-12-17",
+    "localidades_atendidas": [
+      "Almoradí"
+    ],
+    "guardia_franja": "Guardia COFA · 17/12 09:00–18/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 17/12 09:00–18/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-17T09:00:00+01:00",
+        "fin": "2026-12-18T09:00:00+01:00"
+      }
+    ],
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://www.openstreetmap.org/node/1965477653",
     "nota_ubicacion": null
@@ -2039,17 +2053,17 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Nucia (la)"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 09:30–17/12 09:30",
+    "guardia_franja": "Guardia COFA · 17/12 00:00–17/12 09:30",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 09:30–17/12 09:30"
+      "Guardia COFA · 17/12 00:00–17/12 09:30"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T09:30:00+01:00",
+        "inicio": "2026-12-17T00:00:00+01:00",
         "fin": "2026-12-17T09:30:00+01:00"
       }
     ]
@@ -2064,21 +2078,7 @@
     "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
     "lat": null,
     "lng": null,
-    "guardia": false,
-    "fecha_guardia": "2026-12-16",
-    "localidades_atendidas": [
-      "San Vicente del Raspeig/Sant V"
-    ],
-    "guardia_franja": "Guardia COFA · 16/12 00:00–16/12 09:00",
-    "guardia_franjas": [
-      "Guardia COFA · 16/12 00:00–16/12 09:00"
-    ],
-    "guardia_intervalos": [
-      {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T09:00:00+01:00"
-      }
-    ]
+    "guardia": false
   },
   {
     "id": "cof-alicante-120461",
@@ -2103,18 +2103,18 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Santa Pola"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 09:00–16/12 17:00",
+    "guardia_franja": "Guardia COFA · 17/12 09:00–17/12 17:00",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 09:00–16/12 17:00"
+      "Guardia COFA · 17/12 09:00–17/12 17:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T09:00:00+01:00",
-        "fin": "2026-12-16T17:00:00+01:00"
+        "inicio": "2026-12-17T09:00:00+01:00",
+        "fin": "2026-12-17T17:00:00+01:00"
       }
     ]
   },
@@ -2140,21 +2140,7 @@
     "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
     "lat": null,
     "lng": null,
-    "guardia": false,
-    "fecha_guardia": "2026-12-16",
-    "localidades_atendidas": [
-      "Pilar de la Horadada"
-    ],
-    "guardia_franja": "Guardia COFA · 16/12 00:00–16/12 09:00",
-    "guardia_franjas": [
-      "Guardia COFA · 16/12 00:00–16/12 09:00"
-    ],
-    "guardia_intervalos": [
-      {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T09:00:00+01:00"
-      }
-    ]
+    "guardia": false
   },
   {
     "id": "cof-alicante-130178",
@@ -2214,7 +2200,21 @@
     "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
     "lat": null,
     "lng": null,
-    "guardia": false
+    "guardia": false,
+    "fecha_guardia": "2026-12-17",
+    "localidades_atendidas": [
+      "Monóvar/Monòver"
+    ],
+    "guardia_franja": "Guardia COFA · 17/12 09:30–18/12 09:30",
+    "guardia_franjas": [
+      "Guardia COFA · 17/12 09:30–18/12 09:30"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-17T09:30:00+01:00",
+        "fin": "2026-12-18T09:30:00+01:00"
+      }
+    ]
   },
   {
     "id": "cof-alicante-100114",
@@ -2302,17 +2302,17 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Callosa de Segura"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 09:00–17/12 09:00",
+    "guardia_franja": "Guardia COFA · 17/12 00:00–17/12 09:00",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 09:00–17/12 09:00"
+      "Guardia COFA · 17/12 00:00–17/12 09:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T09:00:00+01:00",
+        "inicio": "2026-12-17T00:00:00+01:00",
         "fin": "2026-12-17T09:00:00+01:00"
       }
     ]
@@ -2402,21 +2402,7 @@
     "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
     "lat": null,
     "lng": null,
-    "guardia": false,
-    "fecha_guardia": "2026-12-16",
-    "localidades_atendidas": [
-      "Pedreguer"
-    ],
-    "guardia_franja": "Guardia COFA · 16/12 00:00–16/12 09:00",
-    "guardia_franjas": [
-      "Guardia COFA · 16/12 00:00–16/12 09:00"
-    ],
-    "guardia_intervalos": [
-      {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T09:00:00+01:00"
-      }
-    ]
+    "guardia": false
   },
   {
     "id": "cof-alicante-110279",
@@ -2429,6 +2415,20 @@
     "lat": 38.061731,
     "lng": -0.8678595,
     "guardia": false,
+    "fecha_guardia": "2026-12-17",
+    "localidades_atendidas": [
+      "Jacarilla"
+    ],
+    "guardia_franja": "Guardia COFA · 17/12 09:00–18/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 17/12 09:00–18/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-17T09:00:00+01:00",
+        "fin": "2026-12-18T09:00:00+01:00"
+      }
+    ],
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://www.openstreetmap.org/node/6430907132",
     "nota_ubicacion": null
@@ -2443,7 +2443,21 @@
     "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
     "lat": null,
     "lng": null,
-    "guardia": false
+    "guardia": false,
+    "fecha_guardia": "2026-12-17",
+    "localidades_atendidas": [
+      "Petrer"
+    ],
+    "guardia_franja": "Guardia COFA · 17/12 09:00–18/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 17/12 09:00–18/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-17T09:00:00+01:00",
+        "fin": "2026-12-18T09:00:00+01:00"
+      }
+    ]
   },
   {
     "id": "cof-alicante-110377",
@@ -2479,7 +2493,21 @@
     "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
     "lat": null,
     "lng": null,
-    "guardia": false
+    "guardia": false,
+    "fecha_guardia": "2026-12-17",
+    "localidades_atendidas": [
+      "Santa Pola"
+    ],
+    "guardia_franja": "Guardia COFA · 17/12 09:00–18/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 17/12 09:00–18/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-17T09:00:00+01:00",
+        "fin": "2026-12-18T09:00:00+01:00"
+      }
+    ]
   },
   {
     "id": "cof-alicante-110462",
@@ -2504,17 +2532,17 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Murla"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 10:00–17/12 10:00",
+    "guardia_franja": "Guardia COFA · 17/12 00:00–17/12 10:00",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 10:00–17/12 10:00"
+      "Guardia COFA · 17/12 00:00–17/12 10:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T10:00:00+01:00",
+        "inicio": "2026-12-17T00:00:00+01:00",
         "fin": "2026-12-17T10:00:00+01:00"
       }
     ]
@@ -2614,17 +2642,17 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "San Vicente del Raspeig/Sant V"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 09:00–17/12 09:00",
+    "guardia_franja": "Guardia COFA · 17/12 00:00–17/12 09:00",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 09:00–17/12 09:00"
+      "Guardia COFA · 17/12 00:00–17/12 09:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T09:00:00+01:00",
+        "inicio": "2026-12-17T00:00:00+01:00",
         "fin": "2026-12-17T09:00:00+01:00"
       }
     ]
@@ -2687,7 +2715,21 @@
     "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
     "lat": null,
     "lng": null,
-    "guardia": false
+    "guardia": false,
+    "fecha_guardia": "2026-12-17",
+    "localidades_atendidas": [
+      "Orba"
+    ],
+    "guardia_franja": "Guardia COFA · 17/12 10:00–18/12 10:00",
+    "guardia_franjas": [
+      "Guardia COFA · 17/12 10:00–18/12 10:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-17T10:00:00+01:00",
+        "fin": "2026-12-18T10:00:00+01:00"
+      }
+    ]
   },
   {
     "id": "cof-alicante-100172",
@@ -2762,21 +2804,7 @@
     "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
     "lat": null,
     "lng": null,
-    "guardia": false,
-    "fecha_guardia": "2026-12-16",
-    "localidades_atendidas": [
-      "Santa Pola"
-    ],
-    "guardia_franja": "Guardia COFA · 16/12 00:00–16/12 09:00",
-    "guardia_franjas": [
-      "Guardia COFA · 16/12 00:00–16/12 09:00"
-    ],
-    "guardia_intervalos": [
-      {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T09:00:00+01:00"
-      }
-    ]
+    "guardia": false
   },
   {
     "id": "cof-alicante-100721",
@@ -2852,17 +2880,17 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Aspe"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 09:00–17/12 09:00",
+    "guardia_franja": "Guardia COFA · 17/12 00:00–17/12 09:00",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 09:00–17/12 09:00"
+      "Guardia COFA · 17/12 00:00–17/12 09:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T09:00:00+01:00",
+        "inicio": "2026-12-17T00:00:00+01:00",
         "fin": "2026-12-17T09:00:00+01:00"
       }
     ]
@@ -2916,7 +2944,21 @@
     "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
     "lat": null,
     "lng": null,
-    "guardia": false
+    "guardia": false,
+    "fecha_guardia": "2026-12-17",
+    "localidades_atendidas": [
+      "San Vicente del Raspeig/Sant V"
+    ],
+    "guardia_franja": "Guardia COFA · 17/12 09:00–18/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 17/12 09:00–18/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-17T09:00:00+01:00",
+        "fin": "2026-12-18T09:00:00+01:00"
+      }
+    ]
   },
   {
     "id": "cof-alicante-120576",
@@ -2940,7 +2982,21 @@
     "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
     "lat": null,
     "lng": null,
-    "guardia": false
+    "guardia": false,
+    "fecha_guardia": "2026-12-17",
+    "localidades_atendidas": [
+      "Aspe"
+    ],
+    "guardia_franja": "Guardia COFA · 17/12 09:00–18/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 17/12 09:00–18/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-17T09:00:00+01:00",
+        "fin": "2026-12-18T09:00:00+01:00"
+      }
+    ]
   },
   {
     "id": "cof-alicante-100097",
@@ -2965,6 +3021,20 @@
     "lat": 38.1782508,
     "lng": -0.8695863,
     "guardia": false,
+    "fecha_guardia": "2026-12-17",
+    "localidades_atendidas": [
+      "Albatera"
+    ],
+    "guardia_franja": "Guardia COFA · 17/12 09:30–18/12 09:30",
+    "guardia_franjas": [
+      "Guardia COFA · 17/12 09:30–18/12 09:30"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-17T09:30:00+01:00",
+        "fin": "2026-12-18T09:30:00+01:00"
+      }
+    ],
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://www.openstreetmap.org/node/7295343518",
     "nota_ubicacion": null
@@ -3084,21 +3154,7 @@
     "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
     "lat": null,
     "lng": null,
-    "guardia": false,
-    "fecha_guardia": "2026-12-16",
-    "localidades_atendidas": [
-      "Llíber"
-    ],
-    "guardia_franja": "Guardia COFA · 16/12 00:00–16/12 09:00",
-    "guardia_franjas": [
-      "Guardia COFA · 16/12 00:00–16/12 09:00"
-    ],
-    "guardia_intervalos": [
-      {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T09:00:00+01:00"
-      }
-    ]
+    "guardia": false
   },
   {
     "id": "cof-alicante-100554",
@@ -3111,20 +3167,6 @@
     "lat": 38.5984357,
     "lng": -0.0551587,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
-    "localidades_atendidas": [
-      "Altea"
-    ],
-    "guardia_franja": "Guardia COFA · 16/12 00:00–16/12 09:00",
-    "guardia_franjas": [
-      "Guardia COFA · 16/12 00:00–16/12 09:00"
-    ],
-    "guardia_intervalos": [
-      {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T09:00:00+01:00"
-      }
-    ],
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://www.openstreetmap.org/node/6130698088",
     "nota_ubicacion": null
@@ -3154,21 +3196,7 @@
     "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
     "lat": null,
     "lng": null,
-    "guardia": false,
-    "fecha_guardia": "2026-12-16",
-    "localidades_atendidas": [
-      "Alfàs del Pi (l')"
-    ],
-    "guardia_franja": "Guardia COFA · 16/12 00:00–16/12 09:30",
-    "guardia_franjas": [
-      "Guardia COFA · 16/12 00:00–16/12 09:30"
-    ],
-    "guardia_intervalos": [
-      {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T09:30:00+01:00"
-      }
-    ]
+    "guardia": false
   },
   {
     "id": "cof-alicante-100726",
@@ -3411,21 +3439,7 @@
     "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
     "lat": null,
     "lng": null,
-    "guardia": false,
-    "fecha_guardia": "2026-12-16",
-    "localidades_atendidas": [
-      "Teulada"
-    ],
-    "guardia_franja": "Guardia COFA · 16/12 00:00–16/12 09:00",
-    "guardia_franjas": [
-      "Guardia COFA · 16/12 00:00–16/12 09:00"
-    ],
-    "guardia_intervalos": [
-      {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T09:00:00+01:00"
-      }
-    ]
+    "guardia": false
   },
   {
     "id": "cof-alicante-110793",
@@ -3554,7 +3568,21 @@
     "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
     "lat": null,
     "lng": null,
-    "guardia": false
+    "guardia": false,
+    "fecha_guardia": "2026-12-17",
+    "localidades_atendidas": [
+      "Callosa de Segura"
+    ],
+    "guardia_franja": "Guardia COFA · 17/12 09:00–18/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 17/12 09:00–18/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-17T09:00:00+01:00",
+        "fin": "2026-12-18T09:00:00+01:00"
+      }
+    ]
   },
   {
     "id": "cof-alicante-100083",
@@ -3617,7 +3645,21 @@
     "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
     "lat": null,
     "lng": null,
-    "guardia": false
+    "guardia": false,
+    "fecha_guardia": "2026-12-17",
+    "localidades_atendidas": [
+      "Orihuela"
+    ],
+    "guardia_franja": "Guardia COFA · 17/12 09:00–18/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 17/12 09:00–18/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-17T09:00:00+01:00",
+        "fin": "2026-12-18T09:00:00+01:00"
+      }
+    ]
   },
   {
     "id": "cof-alicante-100262",
@@ -3630,17 +3672,17 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Benitachell/Poble Nou de Benit"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 09:00–17/12 09:00",
+    "guardia_franja": "Guardia COFA · 17/12 00:00–17/12 09:00",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 09:00–17/12 09:00"
+      "Guardia COFA · 17/12 00:00–17/12 09:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T09:00:00+01:00",
+        "inicio": "2026-12-17T00:00:00+01:00",
         "fin": "2026-12-17T09:00:00+01:00"
       }
     ]
@@ -3668,17 +3710,17 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Alfàs del Pi (l')"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 09:30–17/12 09:30",
+    "guardia_franja": "Guardia COFA · 17/12 00:00–17/12 09:30",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 09:30–17/12 09:30"
+      "Guardia COFA · 17/12 00:00–17/12 09:30"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T09:30:00+01:00",
+        "inicio": "2026-12-17T00:00:00+01:00",
         "fin": "2026-12-17T09:30:00+01:00"
       }
     ]
@@ -3796,20 +3838,6 @@
     "lat": 38.1060892,
     "lng": -0.7967455,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
-    "localidades_atendidas": [
-      "Almoradí"
-    ],
-    "guardia_franja": "Guardia COFA · 16/12 00:00–16/12 09:00",
-    "guardia_franjas": [
-      "Guardia COFA · 16/12 00:00–16/12 09:00"
-    ],
-    "guardia_intervalos": [
-      {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T09:00:00+01:00"
-      }
-    ],
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://www.openstreetmap.org/node/7296365399",
     "nota_ubicacion": null
@@ -3938,7 +3966,21 @@
     "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
     "lat": null,
     "lng": null,
-    "guardia": false
+    "guardia": false,
+    "fecha_guardia": "2026-12-17",
+    "localidades_atendidas": [
+      "Altea"
+    ],
+    "guardia_franja": "Guardia COFA · 17/12 09:00–18/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 17/12 09:00–18/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-17T09:00:00+01:00",
+        "fin": "2026-12-18T09:00:00+01:00"
+      }
+    ]
   },
   {
     "id": "cof-alicante-110790",
@@ -4076,21 +4118,7 @@
     "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
     "lat": null,
     "lng": null,
-    "guardia": false,
-    "fecha_guardia": "2026-12-16",
-    "localidades_atendidas": [
-      "Ibi"
-    ],
-    "guardia_franja": "Guardia COFA · 16/12 00:00–16/12 09:00",
-    "guardia_franjas": [
-      "Guardia COFA · 16/12 00:00–16/12 09:00"
-    ],
-    "guardia_intervalos": [
-      {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T09:00:00+01:00"
-      }
-    ]
+    "guardia": false
   },
   {
     "id": "cof-alicante-100243",
@@ -4114,21 +4142,7 @@
     "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
     "lat": null,
     "lng": null,
-    "guardia": false,
-    "fecha_guardia": "2026-12-16",
-    "localidades_atendidas": [
-      "Novelda"
-    ],
-    "guardia_franja": "Guardia COFA · 16/12 00:00–16/12 09:30",
-    "guardia_franjas": [
-      "Guardia COFA · 16/12 00:00–16/12 09:30"
-    ],
-    "guardia_intervalos": [
-      {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T09:30:00+01:00"
-      }
-    ]
+    "guardia": false
   },
   {
     "id": "cof-alicante-100507",
@@ -4164,7 +4178,21 @@
     "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
     "lat": null,
     "lng": null,
-    "guardia": false
+    "guardia": false,
+    "fecha_guardia": "2026-12-17",
+    "localidades_atendidas": [
+      "Moraira"
+    ],
+    "guardia_franja": "Guardia COFA · 17/12 09:00–18/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 17/12 09:00–18/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-17T09:00:00+01:00",
+        "fin": "2026-12-18T09:00:00+01:00"
+      }
+    ]
   },
   {
     "id": "cof-alicante-100770",
@@ -4176,21 +4204,7 @@
     "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
     "lat": null,
     "lng": null,
-    "guardia": false,
-    "fecha_guardia": "2026-12-16",
-    "localidades_atendidas": [
-      "Villajoyosa/Vila Joiosa (la)"
-    ],
-    "guardia_franja": "Guardia COFA · 16/12 00:00–16/12 09:00",
-    "guardia_franjas": [
-      "Guardia COFA · 16/12 00:00–16/12 09:00"
-    ],
-    "guardia_intervalos": [
-      {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T09:00:00+01:00"
-      }
-    ]
+    "guardia": false
   },
   {
     "id": "cof-alicante-100791",
@@ -4214,7 +4228,21 @@
     "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
     "lat": null,
     "lng": null,
-    "guardia": false
+    "guardia": false,
+    "fecha_guardia": "2026-12-17",
+    "localidades_atendidas": [
+      "Benissa"
+    ],
+    "guardia_franja": "Guardia COFA · 17/12 09:00–18/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 17/12 09:00–18/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-17T09:00:00+01:00",
+        "fin": "2026-12-18T09:00:00+01:00"
+      }
+    ]
   },
   {
     "id": "cof-alicante-110017",
@@ -4322,21 +4350,7 @@
     "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
     "lat": null,
     "lng": null,
-    "guardia": false,
-    "fecha_guardia": "2026-12-16",
-    "localidades_atendidas": [
-      "Calpe/Calp"
-    ],
-    "guardia_franja": "Guardia COFA · 16/12 00:00–16/12 09:00",
-    "guardia_franjas": [
-      "Guardia COFA · 16/12 00:00–16/12 09:00"
-    ],
-    "guardia_intervalos": [
-      {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T09:00:00+01:00"
-      }
-    ]
+    "guardia": false
   },
   {
     "id": "cof-alicante-110722",
@@ -4400,17 +4414,17 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Novelda"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 09:30–17/12 09:30",
+    "guardia_franja": "Guardia COFA · 17/12 00:00–17/12 09:30",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 09:30–17/12 09:30"
+      "Guardia COFA · 17/12 00:00–17/12 09:30"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T09:30:00+01:00",
+        "inicio": "2026-12-17T00:00:00+01:00",
         "fin": "2026-12-17T09:30:00+01:00"
       }
     ]
@@ -4461,21 +4475,7 @@
     "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
     "lat": null,
     "lng": null,
-    "guardia": false,
-    "fecha_guardia": "2026-12-16",
-    "localidades_atendidas": [
-      "Orihuela"
-    ],
-    "guardia_franja": "Guardia COFA · 16/12 00:00–16/12 09:00",
-    "guardia_franjas": [
-      "Guardia COFA · 16/12 00:00–16/12 09:00"
-    ],
-    "guardia_intervalos": [
-      {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T09:00:00+01:00"
-      }
-    ]
+    "guardia": false
   },
   {
     "id": "cof-alicante-100254",
@@ -4559,21 +4559,7 @@
     "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
     "lat": null,
     "lng": null,
-    "guardia": false,
-    "fecha_guardia": "2026-12-16",
-    "localidades_atendidas": [
-      "Benimassot"
-    ],
-    "guardia_franja": "Guardia COFA · 16/12 00:00–16/12 09:00",
-    "guardia_franjas": [
-      "Guardia COFA · 16/12 00:00–16/12 09:00"
-    ],
-    "guardia_intervalos": [
-      {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T09:00:00+01:00"
-      }
-    ]
+    "guardia": false
   },
   {
     "id": "cof-alicante-100810",
@@ -4598,17 +4584,17 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Villajoyosa/Vila Joiosa (la)"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 09:00–17/12 09:00",
+    "guardia_franja": "Guardia COFA · 17/12 00:00–17/12 09:00",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 09:00–17/12 09:00"
+      "Guardia COFA · 17/12 00:00–17/12 09:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T09:00:00+01:00",
+        "inicio": "2026-12-17T00:00:00+01:00",
         "fin": "2026-12-17T09:00:00+01:00"
       }
     ]
@@ -4660,17 +4646,17 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Ibi"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 09:00–17/12 09:00",
+    "guardia_franja": "Guardia COFA · 17/12 00:00–17/12 09:00",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 09:00–17/12 09:00"
+      "Guardia COFA · 17/12 00:00–17/12 09:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T09:00:00+01:00",
+        "inicio": "2026-12-17T00:00:00+01:00",
         "fin": "2026-12-17T09:00:00+01:00"
       }
     ]
@@ -4749,17 +4735,17 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Gata de Gorgos"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 09:00–17/12 09:00",
+    "guardia_franja": "Guardia COFA · 17/12 00:00–17/12 09:00",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 09:00–17/12 09:00"
+      "Guardia COFA · 17/12 00:00–17/12 09:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T09:00:00+01:00",
+        "inicio": "2026-12-17T00:00:00+01:00",
         "fin": "2026-12-17T09:00:00+01:00"
       }
     ]
@@ -4787,17 +4773,17 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Calpe/Calp"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 09:00–17/12 09:00",
+    "guardia_franja": "Guardia COFA · 17/12 00:00–17/12 09:00",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 09:00–17/12 09:00"
+      "Guardia COFA · 17/12 00:00–17/12 09:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T09:00:00+01:00",
+        "inicio": "2026-12-17T00:00:00+01:00",
         "fin": "2026-12-17T09:00:00+01:00"
       }
     ]
@@ -4813,23 +4799,23 @@
     "lat": 38.6515146,
     "lng": -0.1225374,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Callosa d'En Sarrià"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 00:00–16/12 09:00 · Guardia COFA · 16/12 09:00–17/12 09:00",
+    "guardia_franja": "Guardia COFA · 17/12 00:00–17/12 09:00 · Guardia COFA · 17/12 09:00–18/12 09:00",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 00:00–16/12 09:00",
-      "Guardia COFA · 16/12 09:00–17/12 09:00"
+      "Guardia COFA · 17/12 00:00–17/12 09:00",
+      "Guardia COFA · 17/12 09:00–18/12 09:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T09:00:00+01:00"
+        "inicio": "2026-12-17T00:00:00+01:00",
+        "fin": "2026-12-17T09:00:00+01:00"
       },
       {
-        "inicio": "2026-12-16T09:00:00+01:00",
-        "fin": "2026-12-17T09:00:00+01:00"
+        "inicio": "2026-12-17T09:00:00+01:00",
+        "fin": "2026-12-18T09:00:00+01:00"
       }
     ],
     "precision_ubicacion": "farmacia",
@@ -4870,21 +4856,7 @@
     "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
     "lat": null,
     "lng": null,
-    "guardia": false,
-    "fecha_guardia": "2026-12-16",
-    "localidades_atendidas": [
-      "Elda"
-    ],
-    "guardia_franja": "Guardia COFA · 16/12 00:00–16/12 09:00",
-    "guardia_franjas": [
-      "Guardia COFA · 16/12 00:00–16/12 09:00"
-    ],
-    "guardia_intervalos": [
-      {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T09:00:00+01:00"
-      }
-    ]
+    "guardia": false
   },
   {
     "id": "cof-alicante-100516",
@@ -4933,6 +4905,20 @@
     "lat": 38.3826619,
     "lng": -0.7638582,
     "guardia": false,
+    "fecha_guardia": "2026-12-17",
+    "localidades_atendidas": [
+      "Novelda"
+    ],
+    "guardia_franja": "Guardia COFA · 17/12 09:30–18/12 09:30",
+    "guardia_franjas": [
+      "Guardia COFA · 17/12 09:30–18/12 09:30"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-17T09:30:00+01:00",
+        "fin": "2026-12-18T09:30:00+01:00"
+      }
+    ],
     "precision_ubicacion": "direccion",
     "fuente_coordenadas": "https://www.openstreetmap.org/way/445937581",
     "nota_ubicacion": "Ubicación por dirección exacta; pendiente de verificar como farmacia."
@@ -4959,21 +4945,7 @@
     "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
     "lat": null,
     "lng": null,
-    "guardia": false,
-    "fecha_guardia": "2026-12-16",
-    "localidades_atendidas": [
-      "San Fulgencio"
-    ],
-    "guardia_franja": "Guardia COFA · 16/12 00:00–16/12 09:00",
-    "guardia_franjas": [
-      "Guardia COFA · 16/12 00:00–16/12 09:00"
-    ],
-    "guardia_intervalos": [
-      {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T09:00:00+01:00"
-      }
-    ]
+    "guardia": false
   },
   {
     "id": "cof-alicante-110053",
@@ -4997,21 +4969,7 @@
     "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
     "lat": null,
     "lng": null,
-    "guardia": false,
-    "fecha_guardia": "2026-12-16",
-    "localidades_atendidas": [
-      "Crevillent"
-    ],
-    "guardia_franja": "Guardia COFA · 16/12 00:00–16/12 09:00",
-    "guardia_franjas": [
-      "Guardia COFA · 16/12 00:00–16/12 09:00"
-    ],
-    "guardia_intervalos": [
-      {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T09:00:00+01:00"
-      }
-    ]
+    "guardia": false
   },
   {
     "id": "cof-alicante-110204",
@@ -5024,18 +4982,23 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Pilar de la Horadada"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 09:00–17/12 09:00",
+    "guardia_franja": "Guardia COFA · 17/12 00:00–17/12 09:00 · Guardia COFA · 17/12 09:00–18/12 09:00",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 09:00–17/12 09:00"
+      "Guardia COFA · 17/12 00:00–17/12 09:00",
+      "Guardia COFA · 17/12 09:00–18/12 09:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T09:00:00+01:00",
+        "inicio": "2026-12-17T00:00:00+01:00",
         "fin": "2026-12-17T09:00:00+01:00"
+      },
+      {
+        "inicio": "2026-12-17T09:00:00+01:00",
+        "fin": "2026-12-18T09:00:00+01:00"
       }
     ]
   },
@@ -5049,7 +5012,21 @@
     "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
     "lat": null,
     "lng": null,
-    "guardia": false
+    "guardia": false,
+    "fecha_guardia": "2026-12-17",
+    "localidades_atendidas": [
+      "Polop"
+    ],
+    "guardia_franja": "Guardia COFA · 17/12 09:30–18/12 09:30",
+    "guardia_franjas": [
+      "Guardia COFA · 17/12 09:30–18/12 09:30"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-17T09:30:00+01:00",
+        "fin": "2026-12-18T09:30:00+01:00"
+      }
+    ]
   },
   {
     "id": "cof-alicante-110322",
@@ -5110,17 +5087,17 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Villena"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 09:00–17/12 09:00",
+    "guardia_franja": "Guardia COFA · 17/12 00:00–17/12 09:00",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 09:00–17/12 09:00"
+      "Guardia COFA · 17/12 00:00–17/12 09:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T09:00:00+01:00",
+        "inicio": "2026-12-17T00:00:00+01:00",
         "fin": "2026-12-17T09:00:00+01:00"
       }
     ]
@@ -5136,20 +5113,6 @@
     "lat": 38.8413268,
     "lng": 0.1119989,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
-    "localidades_atendidas": [
-      "Denia"
-    ],
-    "guardia_franja": "Guardia COFA · 16/12 00:00–16/12 09:30",
-    "guardia_franjas": [
-      "Guardia COFA · 16/12 00:00–16/12 09:30"
-    ],
-    "guardia_intervalos": [
-      {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T09:30:00+01:00"
-      }
-    ],
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://www.openstreetmap.org/node/1989925710",
     "nota_ubicacion": "Ubicación contrastada: la dirección y una farmacia de OpenStreetMap coinciden a 6 m."
@@ -5189,17 +5152,17 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Crevillent"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 09:00–17/12 09:00",
+    "guardia_franja": "Guardia COFA · 17/12 00:00–17/12 09:00",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 09:00–17/12 09:00"
+      "Guardia COFA · 17/12 00:00–17/12 09:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T09:00:00+01:00",
+        "inicio": "2026-12-17T00:00:00+01:00",
         "fin": "2026-12-17T09:00:00+01:00"
       }
     ]
@@ -5215,17 +5178,17 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Elda"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 09:00–17/12 09:00",
+    "guardia_franja": "Guardia COFA · 17/12 00:00–17/12 09:00",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 09:00–17/12 09:00"
+      "Guardia COFA · 17/12 00:00–17/12 09:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T09:00:00+01:00",
+        "inicio": "2026-12-17T00:00:00+01:00",
         "fin": "2026-12-17T09:00:00+01:00"
       }
     ]
@@ -5255,21 +5218,7 @@
     "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
     "lat": null,
     "lng": null,
-    "guardia": false,
-    "fecha_guardia": "2026-12-16",
-    "localidades_atendidas": [
-      "Jávea/Xàbia"
-    ],
-    "guardia_franja": "Guardia COFA · 16/12 00:00–16/12 09:00",
-    "guardia_franjas": [
-      "Guardia COFA · 16/12 00:00–16/12 09:00"
-    ],
-    "guardia_intervalos": [
-      {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T09:00:00+01:00"
-      }
-    ]
+    "guardia": false
   },
   {
     "id": "cof-alicante-100678",
@@ -5308,7 +5257,21 @@
     "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
     "lat": null,
     "lng": null,
-    "guardia": false
+    "guardia": false,
+    "fecha_guardia": "2026-12-17",
+    "localidades_atendidas": [
+      "Villena"
+    ],
+    "guardia_franja": "Guardia COFA · 17/12 09:00–18/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 17/12 09:00–18/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-17T09:00:00+01:00",
+        "fin": "2026-12-18T09:00:00+01:00"
+      }
+    ]
   },
   {
     "id": "cof-alicante-110144",
@@ -5320,21 +5283,7 @@
     "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
     "lat": null,
     "lng": null,
-    "guardia": false,
-    "fecha_guardia": "2026-12-16",
-    "localidades_atendidas": [
-      "Aspe"
-    ],
-    "guardia_franja": "Guardia COFA · 16/12 00:00–16/12 09:00",
-    "guardia_franjas": [
-      "Guardia COFA · 16/12 00:00–16/12 09:00"
-    ],
-    "guardia_intervalos": [
-      {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T09:00:00+01:00"
-      }
-    ]
+    "guardia": false
   },
   {
     "id": "cof-alicante-110173",
@@ -5395,17 +5344,17 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Denia"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 09:30–17/12 09:30",
+    "guardia_franja": "Guardia COFA · 17/12 00:00–17/12 09:30",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 09:30–17/12 09:30"
+      "Guardia COFA · 17/12 00:00–17/12 09:30"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T09:30:00+01:00",
+        "inicio": "2026-12-17T00:00:00+01:00",
         "fin": "2026-12-17T09:30:00+01:00"
       }
     ]
@@ -5481,18 +5430,23 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Guardamar del Segura"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 09:00–17/12 09:00",
+    "guardia_franja": "Guardia COFA · 17/12 00:00–17/12 09:00 · Guardia COFA · 17/12 09:00–17/12 22:00",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 09:00–17/12 09:00"
+      "Guardia COFA · 17/12 00:00–17/12 09:00",
+      "Guardia COFA · 17/12 09:00–17/12 22:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T09:00:00+01:00",
+        "inicio": "2026-12-17T00:00:00+01:00",
         "fin": "2026-12-17T09:00:00+01:00"
+      },
+      {
+        "inicio": "2026-12-17T09:00:00+01:00",
+        "fin": "2026-12-17T22:00:00+01:00"
       }
     ]
   },
@@ -5542,7 +5496,21 @@
     "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
     "lat": null,
     "lng": null,
-    "guardia": false
+    "guardia": false,
+    "fecha_guardia": "2026-12-17",
+    "localidades_atendidas": [
+      "Jávea/Xàbia"
+    ],
+    "guardia_franja": "Guardia COFA · 17/12 09:00–18/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 17/12 09:00–18/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-17T09:00:00+01:00",
+        "fin": "2026-12-18T09:00:00+01:00"
+      }
+    ]
   },
   {
     "id": "cof-alicante-110076",
@@ -5651,23 +5619,23 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Pinoso"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 00:00–16/12 09:00 · Guardia COFA · 16/12 09:00–17/12 09:00",
+    "guardia_franja": "Guardia COFA · 17/12 00:00–17/12 09:00 · Guardia COFA · 17/12 09:00–18/12 09:00",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 00:00–16/12 09:00",
-      "Guardia COFA · 16/12 09:00–17/12 09:00"
+      "Guardia COFA · 17/12 00:00–17/12 09:00",
+      "Guardia COFA · 17/12 09:00–18/12 09:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T09:00:00+01:00"
+        "inicio": "2026-12-17T00:00:00+01:00",
+        "fin": "2026-12-17T09:00:00+01:00"
       },
       {
-        "inicio": "2026-12-16T09:00:00+01:00",
-        "fin": "2026-12-17T09:00:00+01:00"
+        "inicio": "2026-12-17T09:00:00+01:00",
+        "fin": "2026-12-18T09:00:00+01:00"
       }
     ]
   },
@@ -5681,7 +5649,21 @@
     "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
     "lat": null,
     "lng": null,
-    "guardia": false
+    "guardia": false,
+    "fecha_guardia": "2026-12-17",
+    "localidades_atendidas": [
+      "Alcoleja"
+    ],
+    "guardia_franja": "Guardia COFA · 17/12 09:00–18/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 17/12 09:00–18/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-17T09:00:00+01:00",
+        "fin": "2026-12-18T09:00:00+01:00"
+      }
+    ]
   },
   {
     "id": "cof-alicante-100566",
@@ -5742,23 +5724,23 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Onil"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 00:00–16/12 09:00 · Guardia COFA · 16/12 09:00–17/12 09:00",
+    "guardia_franja": "Guardia COFA · 17/12 00:00–17/12 09:00 · Guardia COFA · 17/12 09:00–18/12 09:00",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 00:00–16/12 09:00",
-      "Guardia COFA · 16/12 09:00–17/12 09:00"
+      "Guardia COFA · 17/12 00:00–17/12 09:00",
+      "Guardia COFA · 17/12 09:00–18/12 09:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T09:00:00+01:00"
+        "inicio": "2026-12-17T00:00:00+01:00",
+        "fin": "2026-12-17T09:00:00+01:00"
       },
       {
-        "inicio": "2026-12-16T09:00:00+01:00",
-        "fin": "2026-12-17T09:00:00+01:00"
+        "inicio": "2026-12-17T09:00:00+01:00",
+        "fin": "2026-12-18T09:00:00+01:00"
       }
     ]
   },
@@ -5800,17 +5782,17 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Benissa"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 09:00–17/12 09:00",
+    "guardia_franja": "Guardia COFA · 17/12 00:00–17/12 09:00",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 09:00–17/12 09:00"
+      "Guardia COFA · 17/12 00:00–17/12 09:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T09:00:00+01:00",
+        "inicio": "2026-12-17T00:00:00+01:00",
         "fin": "2026-12-17T09:00:00+01:00"
       }
     ]
@@ -5838,23 +5820,23 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Sax"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 00:00–16/12 09:00 · Guardia COFA · 16/12 09:00–17/12 09:00",
+    "guardia_franja": "Guardia COFA · 17/12 00:00–17/12 09:00 · Guardia COFA · 17/12 09:00–18/12 09:00",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 00:00–16/12 09:00",
-      "Guardia COFA · 16/12 09:00–17/12 09:00"
+      "Guardia COFA · 17/12 00:00–17/12 09:00",
+      "Guardia COFA · 17/12 09:00–18/12 09:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T09:00:00+01:00"
+        "inicio": "2026-12-17T00:00:00+01:00",
+        "fin": "2026-12-17T09:00:00+01:00"
       },
       {
-        "inicio": "2026-12-16T09:00:00+01:00",
-        "fin": "2026-12-17T09:00:00+01:00"
+        "inicio": "2026-12-17T09:00:00+01:00",
+        "fin": "2026-12-18T09:00:00+01:00"
       }
     ]
   },
@@ -5953,20 +5935,6 @@
     "lat": 38.144142,
     "lng": -0.8910686,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
-    "localidades_atendidas": [
-      "Cox"
-    ],
-    "guardia_franja": "Guardia COFA · 16/12 00:00–16/12 09:00",
-    "guardia_franjas": [
-      "Guardia COFA · 16/12 00:00–16/12 09:00"
-    ],
-    "guardia_intervalos": [
-      {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T09:00:00+01:00"
-      }
-    ],
     "precision_ubicacion": "direccion",
     "fuente_coordenadas": "https://www.openstreetmap.org/node/7301521594",
     "nota_ubicacion": "Ubicación por dirección exacta; pendiente de verificar como farmacia."
@@ -5982,23 +5950,23 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Castalla"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 00:00–16/12 09:00 · Guardia COFA · 16/12 09:00–17/12 09:00",
+    "guardia_franja": "Guardia COFA · 17/12 00:00–17/12 09:00 · Guardia COFA · 17/12 09:00–18/12 09:00",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 00:00–16/12 09:00",
-      "Guardia COFA · 16/12 09:00–17/12 09:00"
+      "Guardia COFA · 17/12 00:00–17/12 09:00",
+      "Guardia COFA · 17/12 09:00–18/12 09:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T09:00:00+01:00"
+        "inicio": "2026-12-17T00:00:00+01:00",
+        "fin": "2026-12-17T09:00:00+01:00"
       },
       {
-        "inicio": "2026-12-16T09:00:00+01:00",
-        "fin": "2026-12-17T09:00:00+01:00"
+        "inicio": "2026-12-17T09:00:00+01:00",
+        "fin": "2026-12-18T09:00:00+01:00"
       }
     ]
   },
@@ -6013,23 +5981,23 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Elche/Elx"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 00:00–16/12 09:00 · Guardia COFA · 16/12 09:00–17/12 09:00",
+    "guardia_franja": "Guardia COFA · 17/12 00:00–17/12 09:00 · Guardia COFA · 17/12 09:00–18/12 09:00",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 00:00–16/12 09:00",
-      "Guardia COFA · 16/12 09:00–17/12 09:00"
+      "Guardia COFA · 17/12 00:00–17/12 09:00",
+      "Guardia COFA · 17/12 09:00–18/12 09:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T09:00:00+01:00"
+        "inicio": "2026-12-17T00:00:00+01:00",
+        "fin": "2026-12-17T09:00:00+01:00"
       },
       {
-        "inicio": "2026-12-16T09:00:00+01:00",
-        "fin": "2026-12-17T09:00:00+01:00"
+        "inicio": "2026-12-17T09:00:00+01:00",
+        "fin": "2026-12-18T09:00:00+01:00"
       }
     ]
   },
@@ -6068,23 +6036,23 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Mutxamel"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 00:00–16/12 09:30 · Guardia COFA · 16/12 09:30–17/12 09:30",
+    "guardia_franja": "Guardia COFA · 17/12 00:00–17/12 09:30 · Guardia COFA · 17/12 09:30–18/12 09:30",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 00:00–16/12 09:30",
-      "Guardia COFA · 16/12 09:30–17/12 09:30"
+      "Guardia COFA · 17/12 00:00–17/12 09:30",
+      "Guardia COFA · 17/12 09:30–18/12 09:30"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T09:30:00+01:00"
+        "inicio": "2026-12-17T00:00:00+01:00",
+        "fin": "2026-12-17T09:30:00+01:00"
       },
       {
-        "inicio": "2026-12-16T09:30:00+01:00",
-        "fin": "2026-12-17T09:30:00+01:00"
+        "inicio": "2026-12-17T09:30:00+01:00",
+        "fin": "2026-12-18T09:30:00+01:00"
       }
     ]
   },
@@ -6134,21 +6102,7 @@
     "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
     "lat": null,
     "lng": null,
-    "guardia": false,
-    "fecha_guardia": "2026-12-16",
-    "localidades_atendidas": [
-      "Sant Joan d'Alacant"
-    ],
-    "guardia_franja": "Guardia COFA · 16/12 00:00–16/12 09:30",
-    "guardia_franjas": [
-      "Guardia COFA · 16/12 00:00–16/12 09:30"
-    ],
-    "guardia_intervalos": [
-      {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T09:30:00+01:00"
-      }
-    ]
+    "guardia": false
   },
   {
     "id": "cof-alicante-100735",
@@ -6185,17 +6139,17 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Balones"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 09:00–17/12 09:00",
+    "guardia_franja": "Guardia COFA · 17/12 00:00–17/12 09:00",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 09:00–17/12 09:00"
+      "Guardia COFA · 17/12 00:00–17/12 09:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T09:00:00+01:00",
+        "inicio": "2026-12-17T00:00:00+01:00",
         "fin": "2026-12-17T09:00:00+01:00"
       }
     ]
@@ -6307,22 +6261,17 @@
     "lat": 38.1127493,
     "lng": -0.908409,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Redován"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 00:00–16/12 09:00 · Guardia COFA · 16/12 09:00–17/12 09:00",
+    "guardia_franja": "Guardia COFA · 17/12 00:00–17/12 09:00",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 00:00–16/12 09:00",
-      "Guardia COFA · 16/12 09:00–17/12 09:00"
+      "Guardia COFA · 17/12 00:00–17/12 09:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T09:00:00+01:00"
-      },
-      {
-        "inicio": "2026-12-16T09:00:00+01:00",
+        "inicio": "2026-12-17T00:00:00+01:00",
         "fin": "2026-12-17T09:00:00+01:00"
       }
     ],
@@ -6484,7 +6433,21 @@
     "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
     "lat": null,
     "lng": null,
-    "guardia": false
+    "guardia": false,
+    "fecha_guardia": "2026-12-17",
+    "localidades_atendidas": [
+      "Sant Joan d'Alacant"
+    ],
+    "guardia_franja": "Guardia COFA · 17/12 09:30–18/12 09:30",
+    "guardia_franjas": [
+      "Guardia COFA · 17/12 09:30–18/12 09:30"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-17T09:30:00+01:00",
+        "fin": "2026-12-18T09:30:00+01:00"
+      }
+    ]
   },
   {
     "id": "cof-alicante-110701",
@@ -6862,21 +6825,7 @@
     "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
     "lat": null,
     "lng": null,
-    "guardia": false,
-    "fecha_guardia": "2026-12-16",
-    "localidades_atendidas": [
-      "Alcoy/Alcoi"
-    ],
-    "guardia_franja": "Guardia COFA · 16/12 00:00–16/12 09:30",
-    "guardia_franjas": [
-      "Guardia COFA · 16/12 00:00–16/12 09:30"
-    ],
-    "guardia_intervalos": [
-      {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T09:30:00+01:00"
-      }
-    ]
+    "guardia": false
   },
   {
     "id": "cof-alicante-110368",
@@ -6937,17 +6886,17 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Rojales"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 09:00–17/12 09:00",
+    "guardia_franja": "Guardia COFA · 17/12 00:00–17/12 09:00",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 09:00–17/12 09:00"
+      "Guardia COFA · 17/12 00:00–17/12 09:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T09:00:00+01:00",
+        "inicio": "2026-12-17T00:00:00+01:00",
         "fin": "2026-12-17T09:00:00+01:00"
       }
     ]
@@ -6975,17 +6924,17 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Alcoy/Alcoi"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 09:30–17/12 09:30",
+    "guardia_franja": "Guardia COFA · 17/12 00:00–17/12 09:30",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 09:30–17/12 09:30"
+      "Guardia COFA · 17/12 00:00–17/12 09:30"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T09:30:00+01:00",
+        "inicio": "2026-12-17T00:00:00+01:00",
         "fin": "2026-12-17T09:30:00+01:00"
       }
     ]
@@ -7633,7 +7582,21 @@
     "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
     "lat": null,
     "lng": null,
-    "guardia": false
+    "guardia": false,
+    "fecha_guardia": "2026-12-17",
+    "localidades_atendidas": [
+      "Elda"
+    ],
+    "guardia_franja": "Guardia COFA · 17/12 09:00–17/12 22:00",
+    "guardia_franjas": [
+      "Guardia COFA · 17/12 09:00–17/12 22:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-17T09:00:00+01:00",
+        "fin": "2026-12-17T22:00:00+01:00"
+      }
+    ]
   },
   {
     "id": "cof-alicante-110016",
@@ -7765,21 +7728,7 @@
     "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
     "lat": null,
     "lng": null,
-    "guardia": false,
-    "fecha_guardia": "2026-12-16",
-    "localidades_atendidas": [
-      "Campello (el)"
-    ],
-    "guardia_franja": "Guardia COFA · 16/12 00:00–16/12 09:00",
-    "guardia_franjas": [
-      "Guardia COFA · 16/12 00:00–16/12 09:00"
-    ],
-    "guardia_intervalos": [
-      {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T09:00:00+01:00"
-      }
-    ]
+    "guardia": false
   },
   {
     "id": "cof-alicante-110712",
@@ -8220,21 +8169,7 @@
     "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
     "lat": null,
     "lng": null,
-    "guardia": false,
-    "fecha_guardia": "2026-12-16",
-    "localidades_atendidas": [
-      "Elche/Elx"
-    ],
-    "guardia_franja": "Guardia COFA · 16/12 00:00–16/12 09:00",
-    "guardia_franjas": [
-      "Guardia COFA · 16/12 00:00–16/12 09:00"
-    ],
-    "guardia_intervalos": [
-      {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T09:00:00+01:00"
-      }
-    ]
+    "guardia": false
   },
   {
     "id": "cof-alicante-120143",
@@ -8283,17 +8218,17 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Elche/Elx"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 20:00–17/12 09:00",
+    "guardia_franja": "Guardia COFA · 17/12 00:00–17/12 09:00",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 20:00–17/12 09:00"
+      "Guardia COFA · 17/12 00:00–17/12 09:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T20:00:00+01:00",
+        "inicio": "2026-12-17T00:00:00+01:00",
         "fin": "2026-12-17T09:00:00+01:00"
       }
     ]
@@ -8347,7 +8282,21 @@
     "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
     "lat": null,
     "lng": null,
-    "guardia": false
+    "guardia": false,
+    "fecha_guardia": "2026-12-17",
+    "localidades_atendidas": [
+      "Elche/Elx"
+    ],
+    "guardia_franja": "Guardia COFA · 17/12 20:00–18/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 17/12 20:00–18/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-17T20:00:00+01:00",
+        "fin": "2026-12-18T09:00:00+01:00"
+      }
+    ]
   },
   {
     "id": "cof-alicante-100130",
@@ -8527,21 +8476,7 @@
     "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
     "lat": null,
     "lng": null,
-    "guardia": false,
-    "fecha_guardia": "2026-12-16",
-    "localidades_atendidas": [
-      "Villena"
-    ],
-    "guardia_franja": "Guardia COFA · 16/12 00:00–16/12 09:00",
-    "guardia_franjas": [
-      "Guardia COFA · 16/12 00:00–16/12 09:00"
-    ],
-    "guardia_intervalos": [
-      {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T09:00:00+01:00"
-      }
-    ]
+    "guardia": false
   },
   {
     "id": "cof-alicante-100208",
@@ -8770,17 +8705,17 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Campello (el)"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 09:00–17/12 09:00",
+    "guardia_franja": "Guardia COFA · 17/12 00:00–17/12 09:00",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 09:00–17/12 09:00"
+      "Guardia COFA · 17/12 00:00–17/12 09:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T09:00:00+01:00",
+        "inicio": "2026-12-17T00:00:00+01:00",
         "fin": "2026-12-17T09:00:00+01:00"
       }
     ]
@@ -8891,21 +8826,7 @@
     "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
     "lat": null,
     "lng": null,
-    "guardia": false,
-    "fecha_guardia": "2026-12-16",
-    "localidades_atendidas": [
-      "Alicante/Alacant"
-    ],
-    "guardia_franja": "Guardia COFA · 16/12 00:00–16/12 09:30",
-    "guardia_franjas": [
-      "Guardia COFA · 16/12 00:00–16/12 09:30"
-    ],
-    "guardia_intervalos": [
-      {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T09:30:00+01:00"
-      }
-    ]
+    "guardia": false
   },
   {
     "id": "cof-alicante-110297",
@@ -8917,21 +8838,7 @@
     "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
     "lat": null,
     "lng": null,
-    "guardia": false,
-    "fecha_guardia": "2026-12-16",
-    "localidades_atendidas": [
-      "Alicante/Alacant"
-    ],
-    "guardia_franja": "Guardia COFA · 16/12 00:00–16/12 09:30",
-    "guardia_franjas": [
-      "Guardia COFA · 16/12 00:00–16/12 09:30"
-    ],
-    "guardia_intervalos": [
-      {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T09:30:00+01:00"
-      }
-    ]
+    "guardia": false
   },
   {
     "id": "cof-alicante-100131",
@@ -8944,17 +8851,17 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Alicante/Alacant"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 09:30–17/12 09:30",
+    "guardia_franja": "Guardia COFA · 17/12 00:00–17/12 09:30",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 09:30–17/12 09:30"
+      "Guardia COFA · 17/12 00:00–17/12 09:30"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T09:30:00+01:00",
+        "inicio": "2026-12-17T00:00:00+01:00",
         "fin": "2026-12-17T09:30:00+01:00"
       }
     ]
@@ -8970,17 +8877,17 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Alicante/Alacant"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 09:30–17/12 09:30",
+    "guardia_franja": "Guardia COFA · 17/12 00:00–17/12 09:30",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 09:30–17/12 09:30"
+      "Guardia COFA · 17/12 00:00–17/12 09:30"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T09:30:00+01:00",
+        "inicio": "2026-12-17T00:00:00+01:00",
         "fin": "2026-12-17T09:30:00+01:00"
       }
     ]
@@ -9019,7 +8926,21 @@
     "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
     "lat": null,
     "lng": null,
-    "guardia": false
+    "guardia": false,
+    "fecha_guardia": "2026-12-17",
+    "localidades_atendidas": [
+      "Alicante/Alacant"
+    ],
+    "guardia_franja": "Guardia COFA · 17/12 09:30–18/12 09:30",
+    "guardia_franjas": [
+      "Guardia COFA · 17/12 09:30–18/12 09:30"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-17T09:30:00+01:00",
+        "fin": "2026-12-18T09:30:00+01:00"
+      }
+    ]
   },
   {
     "id": "cof-alicante-120359",
@@ -9031,7 +8952,21 @@
     "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
     "lat": null,
     "lng": null,
-    "guardia": false
+    "guardia": false,
+    "fecha_guardia": "2026-12-17",
+    "localidades_atendidas": [
+      "Alicante/Alacant"
+    ],
+    "guardia_franja": "Guardia COFA · 17/12 09:30–18/12 09:30",
+    "guardia_franjas": [
+      "Guardia COFA · 17/12 09:30–18/12 09:30"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-17T09:30:00+01:00",
+        "fin": "2026-12-18T09:30:00+01:00"
+      }
+    ]
   },
   {
     "id": "cof-alicante-100175",
@@ -9395,23 +9330,23 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Muro de Alcoy"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 00:00–16/12 09:30 · Guardia COFA · 16/12 09:30–17/12 09:30",
+    "guardia_franja": "Guardia COFA · 17/12 00:00–17/12 09:30 · Guardia COFA · 17/12 09:30–18/12 09:30",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 00:00–16/12 09:30",
-      "Guardia COFA · 16/12 09:30–17/12 09:30"
+      "Guardia COFA · 17/12 00:00–17/12 09:30",
+      "Guardia COFA · 17/12 09:30–18/12 09:30"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T09:30:00+01:00"
+        "inicio": "2026-12-17T00:00:00+01:00",
+        "fin": "2026-12-17T09:30:00+01:00"
       },
       {
-        "inicio": "2026-12-16T09:30:00+01:00",
-        "fin": "2026-12-17T09:30:00+01:00"
+        "inicio": "2026-12-17T09:30:00+01:00",
+        "fin": "2026-12-18T09:30:00+01:00"
       }
     ]
   },
@@ -9474,17 +9409,17 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Jávea/Xàbia"
     ],
-    "guardia_franja": "Guardia COFA · 16/12 09:00–17/12 09:00",
+    "guardia_franja": "Guardia COFA · 17/12 00:00–17/12 09:00",
     "guardia_franjas": [
-      "Guardia COFA · 16/12 09:00–17/12 09:00"
+      "Guardia COFA · 17/12 00:00–17/12 09:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T09:00:00+01:00",
+        "inicio": "2026-12-17T00:00:00+01:00",
         "fin": "2026-12-17T09:00:00+01:00"
       }
     ]
@@ -9511,7 +9446,21 @@
     "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
     "lat": null,
     "lng": null,
-    "guardia": false
+    "guardia": false,
+    "fecha_guardia": "2026-12-17",
+    "localidades_atendidas": [
+      "Rojales"
+    ],
+    "guardia_franja": "Guardia COFA · 17/12 09:00–18/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 17/12 09:00–18/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-17T09:00:00+01:00",
+        "fin": "2026-12-18T09:00:00+01:00"
+      }
+    ]
   },
   {
     "id": "cof-alicante-110271",
@@ -9523,7 +9472,21 @@
     "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
     "lat": null,
     "lng": null,
-    "guardia": false
+    "guardia": false,
+    "fecha_guardia": "2026-12-17",
+    "localidades_atendidas": [
+      "Cocentaina"
+    ],
+    "guardia_franja": "Guardia COFA · 17/12 09:00–18/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 17/12 09:00–18/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-17T09:00:00+01:00",
+        "fin": "2026-12-18T09:00:00+01:00"
+      }
+    ]
   },
   {
     "id": "cof-alicante-120393",
@@ -9619,21 +9582,7 @@
     "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
     "lat": null,
     "lng": null,
-    "guardia": false,
-    "fecha_guardia": "2026-12-16",
-    "localidades_atendidas": [
-      "Rojales"
-    ],
-    "guardia_franja": "Guardia COFA · 16/12 00:00–16/12 09:00",
-    "guardia_franjas": [
-      "Guardia COFA · 16/12 00:00–16/12 09:00"
-    ],
-    "guardia_intervalos": [
-      {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T09:00:00+01:00"
-      }
-    ]
+    "guardia": false
   },
   {
     "id": "cof-alicante-120207",
@@ -9741,7 +9690,21 @@
     "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
     "lat": null,
     "lng": null,
-    "guardia": false
+    "guardia": false,
+    "fecha_guardia": "2026-12-17",
+    "localidades_atendidas": [
+      "Alcoy/Alcoi"
+    ],
+    "guardia_franja": "Guardia COFA · 17/12 09:30–18/12 09:30",
+    "guardia_franjas": [
+      "Guardia COFA · 17/12 09:30–18/12 09:30"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-17T09:30:00+01:00",
+        "fin": "2026-12-18T09:30:00+01:00"
+      }
+    ]
   },
   {
     "id": "cof-alicante-110157",
@@ -9777,7 +9740,21 @@
     "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
     "lat": null,
     "lng": null,
-    "guardia": false
+    "guardia": false,
+    "fecha_guardia": "2026-12-17",
+    "localidades_atendidas": [
+      "Alfàs del Pi (l')"
+    ],
+    "guardia_franja": "Guardia COFA · 17/12 09:30–18/12 09:30",
+    "guardia_franjas": [
+      "Guardia COFA · 17/12 09:30–18/12 09:30"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-17T09:30:00+01:00",
+        "fin": "2026-12-18T09:30:00+01:00"
+      }
+    ]
   },
   {
     "id": "cof-alicante-110803",
@@ -9828,21 +9805,7 @@
     "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
     "lat": null,
     "lng": null,
-    "guardia": false,
-    "fecha_guardia": "2026-12-16",
-    "localidades_atendidas": [
-      "Benejúzar"
-    ],
-    "guardia_franja": "Guardia COFA · 16/12 00:00–16/12 09:00",
-    "guardia_franjas": [
-      "Guardia COFA · 16/12 00:00–16/12 09:00"
-    ],
-    "guardia_intervalos": [
-      {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T09:00:00+01:00"
-      }
-    ]
+    "guardia": false
   },
   {
     "id": "cof-alicante-120377",

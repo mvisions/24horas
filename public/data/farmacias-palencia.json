@@ -66,10 +66,10 @@
     "localidad": "Palencia",
     "provincia": "Palencia",
     "fuente": "https://www.cofpalencia.org/PUBLICO/CALENDARIOS%20DE%20GUARDIA/calendarios%20de%20guardias%2024.pdf",
-    "lat": 42.0074447,
-    "lng": -4.531163,
+    "lat": null,
+    "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Palencia"
     ],
@@ -81,9 +81,7 @@
       "Guardia diurna · Palencia · Horario exacto pendiente; confirmar por teléfono"
     ],
     "guardia_franja": "Guardia diurna · Palencia · Horario exacto pendiente; confirmar por teléfono",
-    "telefono": "979706277",
-    "precision_ubicacion": "farmacia",
-    "fuente_coordenadas": "https://www.openstreetmap.org"
+    "telefono": "979706277"
   },
   {
     "id": "cof-palencia-ca3224e529118bc3",
@@ -110,7 +108,7 @@
     "lat": 42.0184185,
     "lng": -4.533055,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Palencia"
     ],
@@ -119,12 +117,12 @@
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T10:00:00+01:00"
+        "inicio": "2026-12-17T00:00:00+01:00",
+        "fin": "2026-12-17T10:00:00+01:00"
       },
       {
-        "inicio": "2026-12-16T22:00:00+01:00",
-        "fin": "2026-12-17T10:00:00+01:00"
+        "inicio": "2026-12-17T22:00:00+01:00",
+        "fin": "2026-12-18T10:00:00+01:00"
       }
     ],
     "guardia_franjas": [
@@ -804,19 +802,7 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "telefono": "666577327",
-    "fecha_guardia": "2026-12-16",
-    "localidades_atendidas": [
-      "Aguilar De Campoo"
-    ],
-    "provincias_atendidas": [
-      "Palencia"
-    ],
-    "guardia_intervalos": [],
-    "guardia_franjas": [
-      "Madrugada del día anterior · Aguilar De Campoo · Horario exacto pendiente; confirmar por teléfono"
-    ],
-    "guardia_franja": "Madrugada del día anterior · Aguilar De Campoo · Horario exacto pendiente; confirmar por teléfono"
+    "telefono": "666577327"
   },
   {
     "id": "cof-palencia-4ea5d9ab8e764351",
@@ -829,7 +815,7 @@
     "lng": null,
     "guardia": false,
     "telefono": "678857050",
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Aguilar De Campoo"
     ],
@@ -838,9 +824,10 @@
     ],
     "guardia_intervalos": [],
     "guardia_franjas": [
-      "Guardia 24 horas · Aguilar De Campoo · Horario exacto pendiente; confirmar por teléfono"
+      "Guardia 24 horas · Aguilar De Campoo · Horario exacto pendiente; confirmar por teléfono",
+      "Madrugada del día anterior · Aguilar De Campoo · Horario exacto pendiente; confirmar por teléfono"
     ],
-    "guardia_franja": "Guardia 24 horas · Aguilar De Campoo · Horario exacto pendiente; confirmar por teléfono"
+    "guardia_franja": "Guardia 24 horas · Aguilar De Campoo · Horario exacto pendiente; confirmar por teléfono · Madrugada del día anterior · Aguilar De Campoo · Horario exacto pendiente; confirmar por teléfono"
   },
   {
     "id": "cof-palencia-a47592cef99414dc",
@@ -864,19 +851,7 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "telefono": "979606048",
-    "fecha_guardia": "2026-12-16",
-    "localidades_atendidas": [
-      "Aguilar De Campoo"
-    ],
-    "provincias_atendidas": [
-      "Palencia"
-    ],
-    "guardia_intervalos": [],
-    "guardia_franjas": [
-      "Madrugada del día anterior · Aguilar De Campoo · Horario exacto pendiente; confirmar por teléfono"
-    ],
-    "guardia_franja": "Madrugada del día anterior · Aguilar De Campoo · Horario exacto pendiente; confirmar por teléfono"
+    "telefono": "979606048"
   },
   {
     "id": "cof-palencia-57f57ffbed6c1cbc",
@@ -901,7 +876,7 @@
     "lng": -4.4980314,
     "guardia": false,
     "telefono": "979870093",
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Cervera De Pisuerga"
     ],
@@ -977,7 +952,7 @@
     "lng": null,
     "guardia": false,
     "telefono": "600595710",
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Guardo"
     ],
@@ -1114,7 +1089,7 @@
   },
   {
     "id": "cof-palencia-ed20c1a507460352",
-    "nombre": "Herrero",
+    "nombre": "Farmacia Bermejo Herrero",
     "direccion": "Mayor Principal nº 26 Francisco",
     "localidad": "Palencia",
     "provincia": "Palencia",
@@ -1122,7 +1097,7 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-15",
+    "fecha_guardia": "2026-12-17",
     "localidades_atendidas": [
       "Palencia"
     ],
