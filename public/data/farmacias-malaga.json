@@ -5262,8 +5262,7 @@
     "lat": 36.7087514,
     "lng": -4.4468385,
     "precision_ubicacion": "farmacia",
-    "fuente_coordenadas": "https://www.openstreetmap.org",
-    "osm_id": "osm-10594107169"
+    "fuente_coordenadas": "https://www.openstreetmap.org"
   },
   {
     "id": "29-29010057",
@@ -5271,6 +5270,19 @@
     "direccion": "C/ JORDAN MARBELLA NUM. 22 BDA. LA PRINCESA",
     "localidad": "Málaga",
     "sector": "SECTOR CARRETERA DE CADIZ",
+    "zona": "Málaga capital",
+    "provincia": "Málaga",
+    "guardia": false,
+    "fuente": "https://farmaciasguardia.farmaceuticos.com/web_guardias",
+    "lat": null,
+    "lng": null
+  },
+  {
+    "id": "29-29010130",
+    "cofm_id": "29010130",
+    "direccion": "CORREGIDOR FCO. MOLINA, BLOQUE MELILLA (BDA. LOS CORAZONES NUM. 19)",
+    "localidad": "Málaga",
+    "sector": "SECTOR CARRETERA DE CARTAMA",
     "zona": "Málaga capital",
     "provincia": "Málaga",
     "guardia": false,
