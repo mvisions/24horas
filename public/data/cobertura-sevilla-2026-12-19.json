@@ -2,8 +2,8 @@
   "fecha": "2026-12-19",
   "provincia": "Sevilla",
   "fuente": "https://www.farmaceuticosdesevilla.es/ciudadanos/utilidades/localizador-de-farmacias/",
-  "consultado": "2026-12-17T10:12:02.095246+00:00",
-  "completa": true,
+  "consultado": "2026-12-18T10:13:03.840480+00:00",
+  "completa": false,
   "municipios": [
     {
       "municipio": "Aguadulce",
@@ -1761,8 +1761,8 @@
     },
     {
       "url": "https://servicios.farmaceuticosdesevilla.es/images/farmaciasguardia/T4/sanjosedelarinconada.pdf",
-      "estado": "disponible",
-      "farmacias": 2,
+      "estado": "sin_fecha",
+      "farmacias": 0,
       "revision_visual": false
     },
     {
@@ -1790,7 +1790,7 @@
       "revision_visual": false
     }
   ],
-  "farmacias": 195,
-  "con_coordenadas": 173,
-  "calendario_actualizado": true
+  "farmacias": 193,
+  "con_coordenadas": 171,
+  "calendario_actualizado": false
 }

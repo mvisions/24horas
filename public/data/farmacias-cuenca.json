@@ -81,25 +81,32 @@
       "Buenache De Alarcon"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-18",
+    "fecha_guardia": "2026-12-19",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-18T10:00:00",
-        "fin": "2026-12-19T00:00:00",
+        "inicio": "2026-12-19T00:00:00",
+        "fin": "2026-12-19T10:00:00",
         "inicio_original": "2026-12-18T10:00:00",
         "fin_original": "2026-12-19T10:00:00"
+      },
+      {
+        "inicio": "2026-12-19T10:00:00",
+        "fin": "2026-12-20T00:00:00",
+        "inicio_original": "2026-12-19T10:00:00",
+        "fin_original": "2026-12-20T10:00:00"
       }
     ],
     "guardia_franjas": [
-      "18/12/2026 10:00–19/12/2026 10:00"
+      "18/12/2026 10:00–19/12/2026 10:00",
+      "19/12/2026 10:00–20/12/2026 10:00"
     ],
     "lat": 39.65614394,
     "lng": -2.15997545,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "18/12/2026 10:00–19/12/2026 10:00"
+    "guardia_franja": "18/12/2026 10:00–19/12/2026 10:00 · 19/12/2026 10:00–20/12/2026 10:00"
   },
   {
     "id": "cof-cuenca-CU-0017-F",
@@ -659,13 +666,13 @@
       "Puente De Vadillos (Cañizares)"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-18",
+    "fecha_guardia": "2026-12-19",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-18T00:00:00",
-        "fin": "2026-12-19T00:00:00",
+        "inicio": "2026-12-19T00:00:00",
+        "fin": "2026-12-20T00:00:00",
         "inicio_original": "2026-12-14T10:00:00",
         "fin_original": "2026-12-21T10:00:00"
       }
@@ -795,25 +802,25 @@
       "Tarancon"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-18",
+    "fecha_guardia": "2026-12-19",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-18T09:30:00",
-        "fin": "2026-12-18T21:30:00",
-        "inicio_original": "2026-12-18T09:30:00",
-        "fin_original": "2026-12-18T21:30:00"
+        "inicio": "2026-12-19T10:00:00",
+        "fin": "2026-12-20T00:00:00",
+        "inicio_original": "2026-12-19T10:00:00",
+        "fin_original": "2026-12-20T09:30:00"
       }
     ],
     "guardia_franjas": [
-      "18/12/2026 09:30–18/12/2026 21:30"
+      "19/12/2026 10:00–20/12/2026 09:30"
     ],
     "lat": 40.00971101,
     "lng": -3.01288135,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "18/12/2026 09:30–18/12/2026 21:30"
+    "guardia_franja": "19/12/2026 10:00–20/12/2026 09:30"
   },
   {
     "id": "cof-cuenca-CU-0074-F",
@@ -931,25 +938,32 @@
       "Canalejas Del Arroyo"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-18",
+    "fecha_guardia": "2026-12-19",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-18T10:00:00",
-        "fin": "2026-12-19T00:00:00",
+        "inicio": "2026-12-19T00:00:00",
+        "fin": "2026-12-19T10:00:00",
         "inicio_original": "2026-12-18T10:00:00",
         "fin_original": "2026-12-19T10:00:00"
+      },
+      {
+        "inicio": "2026-12-19T10:00:00",
+        "fin": "2026-12-20T00:00:00",
+        "inicio_original": "2026-12-19T10:00:00",
+        "fin_original": "2026-12-20T10:00:00"
       }
     ],
     "guardia_franjas": [
-      "18/12/2026 10:00–19/12/2026 10:00"
+      "18/12/2026 10:00–19/12/2026 10:00",
+      "19/12/2026 10:00–20/12/2026 10:00"
     ],
     "lat": 40.37066927,
     "lng": -2.49073377,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "18/12/2026 10:00–19/12/2026 10:00"
+    "guardia_franja": "18/12/2026 10:00–19/12/2026 10:00 · 19/12/2026 10:00–20/12/2026 10:00"
   },
   {
     "id": "cof-cuenca-CU-0020-F",
@@ -999,13 +1013,13 @@
       "Casasimarro"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-18",
+    "fecha_guardia": "2026-12-19",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-18T00:00:00",
-        "fin": "2026-12-19T00:00:00",
+        "inicio": "2026-12-19T00:00:00",
+        "fin": "2026-12-20T00:00:00",
         "inicio_original": "2026-12-14T09:30:00",
         "fin_original": "2026-12-21T09:30:00"
       }
@@ -1067,13 +1081,13 @@
       "Enguidanos"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-18",
+    "fecha_guardia": "2026-12-19",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-18T00:00:00",
-        "fin": "2026-12-19T00:00:00",
+        "inicio": "2026-12-19T00:00:00",
+        "fin": "2026-12-20T00:00:00",
         "inicio_original": "2026-12-14T10:00:00",
         "fin_original": "2026-12-21T10:00:00"
       }
@@ -1135,13 +1149,13 @@
       "Horcajo De Santiago"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-18",
+    "fecha_guardia": "2026-12-19",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-18T00:00:00",
-        "fin": "2026-12-19T00:00:00",
+        "inicio": "2026-12-19T00:00:00",
+        "fin": "2026-12-20T00:00:00",
         "inicio_original": "2026-12-14T10:00:00",
         "fin_original": "2026-12-21T10:00:00"
       }
@@ -1169,13 +1183,13 @@
       "Montalbo"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-18",
+    "fecha_guardia": "2026-12-19",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-18T00:00:00",
-        "fin": "2026-12-19T00:00:00",
+        "inicio": "2026-12-19T00:00:00",
+        "fin": "2026-12-20T00:00:00",
         "inicio_original": "2026-12-14T10:00:00",
         "fin_original": "2026-12-21T10:00:00"
       }
@@ -1203,13 +1217,13 @@
       "Mota Del Cuervo"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-18",
+    "fecha_guardia": "2026-12-19",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-18T00:00:00",
-        "fin": "2026-12-19T00:00:00",
+        "inicio": "2026-12-19T00:00:00",
+        "fin": "2026-12-20T00:00:00",
         "inicio_original": "2026-12-14T09:00:00",
         "fin_original": "2026-12-21T09:00:00"
       }
@@ -1407,13 +1421,13 @@
       "Villarta"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-18",
+    "fecha_guardia": "2026-12-19",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-18T00:00:00",
-        "fin": "2026-12-19T00:00:00",
+        "inicio": "2026-12-19T00:00:00",
+        "fin": "2026-12-20T00:00:00",
         "inicio_original": "2026-12-14T10:00:00",
         "fin_original": "2026-12-21T10:00:00"
       }
@@ -1543,25 +1557,32 @@
       "Cervera Del Llano"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-18",
+    "fecha_guardia": "2026-12-19",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-18T10:00:00",
-        "fin": "2026-12-19T00:00:00",
+        "inicio": "2026-12-19T00:00:00",
+        "fin": "2026-12-19T10:00:00",
         "inicio_original": "2026-12-18T10:00:00",
         "fin_original": "2026-12-19T10:00:00"
+      },
+      {
+        "inicio": "2026-12-19T10:00:00",
+        "fin": "2026-12-20T00:00:00",
+        "inicio_original": "2026-12-19T10:00:00",
+        "fin_original": "2026-12-20T10:00:00"
       }
     ],
     "guardia_franjas": [
-      "18/12/2026 10:00–19/12/2026 10:00"
+      "18/12/2026 10:00–19/12/2026 10:00",
+      "19/12/2026 10:00–20/12/2026 10:00"
     ],
     "lat": 39.78300785,
     "lng": -2.41822,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "18/12/2026 10:00–19/12/2026 10:00"
+    "guardia_franja": "18/12/2026 10:00–19/12/2026 10:00 · 19/12/2026 10:00–20/12/2026 10:00"
   },
   {
     "id": "cof-cuenca-CU-0171-F",
@@ -1645,25 +1666,32 @@
       "Quintanar Del Rey"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-18",
+    "fecha_guardia": "2026-12-19",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-18T09:30:00",
-        "fin": "2026-12-19T00:00:00",
+        "inicio": "2026-12-19T00:00:00",
+        "fin": "2026-12-19T10:00:00",
         "inicio_original": "2026-12-18T09:30:00",
         "fin_original": "2026-12-19T10:00:00"
+      },
+      {
+        "inicio": "2026-12-19T10:00:00",
+        "fin": "2026-12-20T00:00:00",
+        "inicio_original": "2026-12-19T10:00:00",
+        "fin_original": "2026-12-20T09:30:00"
       }
     ],
     "guardia_franjas": [
-      "18/12/2026 09:30–19/12/2026 10:00"
+      "18/12/2026 09:30–19/12/2026 10:00",
+      "19/12/2026 10:00–20/12/2026 09:30"
     ],
     "lat": 39.34868587,
     "lng": -1.93018296,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "18/12/2026 09:30–19/12/2026 10:00"
+    "guardia_franja": "18/12/2026 09:30–19/12/2026 10:00 · 19/12/2026 10:00–20/12/2026 09:30"
   },
   {
     "id": "cof-cuenca-CU-0084-F",
@@ -1747,13 +1775,13 @@
       "Tarancon"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-18",
+    "fecha_guardia": "2026-12-19",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-18T21:30:00",
-        "fin": "2026-12-19T00:00:00",
+        "inicio": "2026-12-19T00:00:00",
+        "fin": "2026-12-19T10:00:00",
         "inicio_original": "2026-12-18T21:30:00",
         "fin_original": "2026-12-19T10:00:00"
       }
@@ -2019,13 +2047,13 @@
       "Salvacañete"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-18",
+    "fecha_guardia": "2026-12-19",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-18T00:00:00",
-        "fin": "2026-12-19T00:00:00",
+        "inicio": "2026-12-19T00:00:00",
+        "fin": "2026-12-20T00:00:00",
         "inicio_original": "2026-12-16T10:00:00",
         "fin_original": "2026-12-23T10:00:00"
       }
@@ -2468,13 +2496,13 @@
       "Aliaguilla"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-18",
+    "fecha_guardia": "2026-12-19",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-18T00:00:00",
-        "fin": "2026-12-19T00:00:00",
+        "inicio": "2026-12-19T00:00:00",
+        "fin": "2026-12-20T00:00:00",
         "inicio_original": "2026-12-15T10:00:00",
         "fin_original": "2026-12-21T22:00:00"
       }
@@ -2774,13 +2802,13 @@
       "Osa De La Vega"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-18",
+    "fecha_guardia": "2026-12-19",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-18T00:00:00",
-        "fin": "2026-12-19T00:00:00",
+        "inicio": "2026-12-19T00:00:00",
+        "fin": "2026-12-20T00:00:00",
         "inicio_original": "2026-12-14T10:00:00",
         "fin_original": "2026-12-21T10:00:00"
       }
@@ -3012,13 +3040,13 @@
       "Tragacete"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-18",
+    "fecha_guardia": "2026-12-19",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-18T00:00:00",
-        "fin": "2026-12-19T00:00:00",
+        "inicio": "2026-12-19T00:00:00",
+        "fin": "2026-12-20T00:00:00",
         "inicio_original": "2026-12-16T10:00:00",
         "fin_original": "2026-12-21T10:00:00"
       }
@@ -3080,13 +3108,13 @@
       "Vara De Rey"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-18",
+    "fecha_guardia": "2026-12-19",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-18T00:00:00",
-        "fin": "2026-12-19T00:00:00",
+        "inicio": "2026-12-19T00:00:00",
+        "fin": "2026-12-20T00:00:00",
         "inicio_original": "2026-12-14T10:00:00",
         "fin_original": "2026-12-21T10:00:00"
       }
@@ -3522,13 +3550,13 @@
       "Almarcha, La"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-18",
+    "fecha_guardia": "2026-12-19",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-18T00:00:00",
-        "fin": "2026-12-19T00:00:00",
+        "inicio": "2026-12-19T00:00:00",
+        "fin": "2026-12-20T00:00:00",
         "inicio_original": "2026-12-14T10:00:00",
         "fin_original": "2026-12-21T10:00:00"
       }
@@ -3556,32 +3584,32 @@
       "Carrascosa Del Campo"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-18",
+    "fecha_guardia": "2026-12-19",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-18T00:00:00",
-        "fin": "2026-12-18T10:00:00",
-        "inicio_original": "2026-12-17T10:00:00",
-        "fin_original": "2026-12-18T10:00:00"
-      },
-      {
-        "inicio": "2026-12-18T10:00:00",
-        "fin": "2026-12-19T00:00:00",
+        "inicio": "2026-12-19T00:00:00",
+        "fin": "2026-12-19T10:00:00",
         "inicio_original": "2026-12-18T10:00:00",
         "fin_original": "2026-12-19T10:00:00"
+      },
+      {
+        "inicio": "2026-12-19T10:00:00",
+        "fin": "2026-12-20T00:00:00",
+        "inicio_original": "2026-12-19T10:00:00",
+        "fin_original": "2026-12-20T10:00:00"
       }
     ],
     "guardia_franjas": [
-      "17/12/2026 10:00–18/12/2026 10:00",
-      "18/12/2026 10:00–19/12/2026 10:00"
+      "18/12/2026 10:00–19/12/2026 10:00",
+      "19/12/2026 10:00–20/12/2026 10:00"
     ],
     "lat": 40.03743223,
     "lng": -2.73891542,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "17/12/2026 10:00–18/12/2026 10:00 · 18/12/2026 10:00–19/12/2026 10:00"
+    "guardia_franja": "18/12/2026 10:00–19/12/2026 10:00 · 19/12/2026 10:00–20/12/2026 10:00"
   },
   {
     "id": "cof-cuenca-CU-0059-F",
@@ -3665,32 +3693,32 @@
       "Pedroñeras, Las"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-18",
+    "fecha_guardia": "2026-12-19",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-18T00:00:00",
-        "fin": "2026-12-18T09:00:00",
-        "inicio_original": "2026-12-14T09:00:00",
-        "fin_original": "2026-12-18T09:00:00"
-      },
-      {
-        "inicio": "2026-12-18T09:00:00",
-        "fin": "2026-12-19T00:00:00",
+        "inicio": "2026-12-19T00:00:00",
+        "fin": "2026-12-19T09:30:00",
         "inicio_original": "2026-12-18T09:00:00",
         "fin_original": "2026-12-19T09:30:00"
+      },
+      {
+        "inicio": "2026-12-19T09:30:00",
+        "fin": "2026-12-20T00:00:00",
+        "inicio_original": "2026-12-19T09:30:00",
+        "fin_original": "2026-12-20T09:00:00"
       }
     ],
     "guardia_franjas": [
-      "14/12/2026 09:00–18/12/2026 09:00",
-      "18/12/2026 09:00–19/12/2026 09:30"
+      "18/12/2026 09:00–19/12/2026 09:30",
+      "19/12/2026 09:30–20/12/2026 09:00"
     ],
     "lat": 39.44800027,
     "lng": -2.6722386,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "14/12/2026 09:00–18/12/2026 09:00 · 18/12/2026 09:00–19/12/2026 09:30"
+    "guardia_franja": "18/12/2026 09:00–19/12/2026 09:30 · 19/12/2026 09:30–20/12/2026 09:00"
   },
   {
     "id": "cof-cuenca-CU-0040-F",
@@ -3876,13 +3904,13 @@
       "Villar Del Humo"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-18",
+    "fecha_guardia": "2026-12-19",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-18T00:00:00",
-        "fin": "2026-12-19T00:00:00",
+        "inicio": "2026-12-19T00:00:00",
+        "fin": "2026-12-20T00:00:00",
         "inicio_original": "2026-12-14T10:00:00",
         "fin_original": "2026-12-21T10:00:00"
       }
@@ -3944,13 +3972,13 @@
       "Motilla Del Palancar"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-18",
+    "fecha_guardia": "2026-12-19",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-18T00:00:00",
-        "fin": "2026-12-19T00:00:00",
+        "inicio": "2026-12-19T00:00:00",
+        "fin": "2026-12-20T00:00:00",
         "inicio_original": "2026-12-16T09:00:00",
         "fin_original": "2026-12-23T09:00:00"
       }
@@ -3978,25 +4006,25 @@
       "Cuenca"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-11-21",
+    "fecha_guardia": "2026-12-19",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-11-21T00:00:00",
-        "fin": "2026-11-21T09:30:00",
-        "inicio_original": "2026-11-20T09:30:00",
-        "fin_original": "2026-11-21T09:30:00"
+        "inicio": "2026-12-19T09:30:00",
+        "fin": "2026-12-20T00:00:00",
+        "inicio_original": "2026-12-19T09:30:00",
+        "fin_original": "2026-12-20T09:30:00"
       }
     ],
     "guardia_franjas": [
-      "20/11/2026 09:30–21/11/2026 09:30"
+      "19/12/2026 09:30–20/12/2026 09:30"
     ],
     "lat": 40.06073461,
     "lng": -2.13859763,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "20/11/2026 09:30–21/11/2026 09:30"
+    "guardia_franja": "19/12/2026 09:30–20/12/2026 09:30"
   },
   {
     "id": "cof-cuenca-CU-0065-F",
@@ -4012,13 +4040,13 @@
       "San Clemente"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-18",
+    "fecha_guardia": "2026-12-19",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-18T09:00:00",
-        "fin": "2026-12-19T00:00:00",
+        "inicio": "2026-12-19T00:00:00",
+        "fin": "2026-12-20T00:00:00",
         "inicio_original": "2026-12-18T09:00:00",
         "fin_original": "2026-12-25T09:00:00"
       }
@@ -4046,25 +4074,25 @@
       "Cuenca"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-11-22",
+    "fecha_guardia": "2026-12-19",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-11-22T00:00:00",
-        "fin": "2026-11-22T09:30:00",
-        "inicio_original": "2026-11-21T09:30:00",
-        "fin_original": "2026-11-22T09:30:00"
+        "inicio": "2026-12-19T09:30:00",
+        "fin": "2026-12-19T21:30:00",
+        "inicio_original": "2026-12-19T09:30:00",
+        "fin_original": "2026-12-19T21:30:00"
       }
     ],
     "guardia_franjas": [
-      "21/11/2026 09:30–22/11/2026 09:30"
+      "19/12/2026 09:30–19/12/2026 21:30"
     ],
     "lat": 40.07436241,
     "lng": -2.1383729,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "21/11/2026 09:30–22/11/2026 09:30"
+    "guardia_franja": "19/12/2026 09:30–19/12/2026 21:30"
   },
   {
     "id": "cof-cuenca-CU-0006-F",
@@ -4080,13 +4108,13 @@
       "Cuenca"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-18",
+    "fecha_guardia": "2026-12-19",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-18T09:30:00",
-        "fin": "2026-12-19T00:00:00",
+        "inicio": "2026-12-19T00:00:00",
+        "fin": "2026-12-19T09:30:00",
         "inicio_original": "2026-12-18T09:30:00",
         "fin_original": "2026-12-19T09:30:00"
       }
@@ -4386,13 +4414,13 @@
       "Minglanilla"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-18",
+    "fecha_guardia": "2026-12-19",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-18T00:00:00",
-        "fin": "2026-12-19T00:00:00",
+        "inicio": "2026-12-19T00:00:00",
+        "fin": "2026-12-20T00:00:00",
         "inicio_original": "2026-12-14T10:00:00",
         "fin_original": "2026-12-21T10:00:00"
       }

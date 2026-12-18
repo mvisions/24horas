@@ -4748,10 +4748,7 @@
     "lat": 36.7024921,
     "lng": -4.450313,
     "precision_ubicacion": "farmacia",
-    "fuente_coordenadas": "https://www.openstreetmap.org/node/10583637250",
-    "nota_ubicacion": "Ubicación contrastada: una farmacia de OpenStreetMap y una fuente independiente coinciden a 13.7 m.",
-    "osm_id": "osm-10583637250",
-    "ajuste_ubicacion_m": 13.7
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/10583637250"
   },
   {
     "id": "29-29010024",
@@ -5283,6 +5280,19 @@
     "direccion": "CORREGIDOR FCO. MOLINA, BLOQUE MELILLA (BDA. LOS CORAZONES NUM. 19)",
     "localidad": "Málaga",
     "sector": "SECTOR CARRETERA DE CARTAMA",
+    "zona": "Málaga capital",
+    "provincia": "Málaga",
+    "guardia": false,
+    "fuente": "https://farmaciasguardia.farmaceuticos.com/web_guardias",
+    "lat": null,
+    "lng": null
+  },
+  {
+    "id": "29-29010131",
+    "cofm_id": "29010131",
+    "direccion": "C/ POETA XIMENEZ MOLINA NUM. 1 BDA. SAN MARTIN (DETRAS DE CARLOS HAYA)",
+    "localidad": "Málaga",
+    "sector": "SECTOR CARLOS HAYA",
     "zona": "Málaga capital",
     "provincia": "Málaga",
     "guardia": false,
