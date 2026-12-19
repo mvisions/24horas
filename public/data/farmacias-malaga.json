@@ -4849,10 +4849,7 @@
     "lat": 36.7140528,
     "lng": -4.4457383,
     "precision_ubicacion": "farmacia",
-    "fuente_coordenadas": "https://www.openstreetmap.org/node/10594013768",
-    "nota_ubicacion": "Ubicación contrastada: una farmacia de OpenStreetMap y una fuente independiente coinciden a 9.1 m.",
-    "osm_id": "osm-10594013768",
-    "ajuste_ubicacion_m": 9.1
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/10594013768"
   },
   {
     "id": "29-29010029",
@@ -5299,5 +5296,21 @@
     "fuente": "https://farmaciasguardia.farmaceuticos.com/web_guardias",
     "lat": null,
     "lng": null
+  },
+  {
+    "id": "29-29010132",
+    "cofm_id": "29010132",
+    "direccion": "C/ CORREGIDOR FRANCISCO LUJAN NUM. 3 (FRENTE INSTITUTO SALVADOR RUEDA)",
+    "localidad": "Málaga",
+    "sector": "SECTOR CARRETERA DE CARTAMA",
+    "zona": "Málaga capital",
+    "provincia": "Málaga",
+    "guardia": false,
+    "fuente": "https://farmaciasguardia.farmaceuticos.com/web_guardias",
+    "lat": 36.7113042,
+    "lng": -4.4495666,
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.openstreetmap.org",
+    "osm_id": "osm-10594010948"
   }
 ]
