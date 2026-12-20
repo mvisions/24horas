@@ -1,0 +1,3217 @@
+[
+  {
+    "id": "cof-alicante-100010",
+    "cofa_id": "100010",
+    "nombre": "QUILES GARCIA, MARIA JOSE",
+    "direccion": "AV. JUAN CARLOS I, Nº18",
+    "localidad": "Elche/Elx",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Elche/Elx"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 00:00–21/12 09:00 · Guardia COFA · 21/12 09:00–22/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 00:00–21/12 09:00",
+      "Guardia COFA · 21/12 09:00–22/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T00:00:00+01:00",
+        "fin": "2026-12-21T09:00:00+01:00"
+      },
+      {
+        "inicio": "2026-12-21T09:00:00+01:00",
+        "fin": "2026-12-22T09:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-100021",
+    "cofa_id": "100021",
+    "nombre": "JORGE-PEREZ, FARMACIA",
+    "direccion": "C/ RAMON Y CAJAL, Nº4",
+    "localidad": "Pinoso",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Pinoso"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 00:00–21/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 00:00–21/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T00:00:00+01:00",
+        "fin": "2026-12-21T09:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-100029",
+    "cofa_id": "100029",
+    "nombre": "SAVALL CERES, JOSE LUIS",
+    "direccion": "C/ PINTOR PICASSO, Nº1",
+    "localidad": "San Vicente del Raspeig/Sant V",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "San Vicente del Raspeig/Sant V"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 00:00–21/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 00:00–21/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T00:00:00+01:00",
+        "fin": "2026-12-21T09:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-100035",
+    "cofa_id": "100035",
+    "nombre": "DE PRADO MAS, FRANCISCO",
+    "direccion": "AV. CONSTITUCION, Nº10",
+    "localidad": "Jijona/Xixona",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": 38.5396243,
+    "lng": -0.507027,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Jijona/Xixona"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 00:00–21/12 09:30 · Guardia COFA · 21/12 09:30–22/12 09:30",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 00:00–21/12 09:30",
+      "Guardia COFA · 21/12 09:30–22/12 09:30"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T00:00:00+01:00",
+        "fin": "2026-12-21T09:30:00+01:00"
+      },
+      {
+        "inicio": "2026-12-21T09:30:00+01:00",
+        "fin": "2026-12-22T09:30:00+01:00"
+      }
+    ],
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/7125646655",
+    "nota_ubicacion": "Ubicación contrastada: la dirección y una farmacia de OpenStreetMap coinciden a 3 m."
+  },
+  {
+    "id": "cof-alicante-100046",
+    "cofa_id": "100046",
+    "nombre": "ANDRES-ESCRIVA, FARMACIA",
+    "direccion": "C/ SAN CRISTOBAL, Nº9",
+    "localidad": "Biar",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": 38.6285376,
+    "lng": -0.7631218,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Biar"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 00:00–21/12 09:00 · Guardia COFA · 21/12 09:00–22/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 00:00–21/12 09:00",
+      "Guardia COFA · 21/12 09:00–22/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T00:00:00+01:00",
+        "fin": "2026-12-21T09:00:00+01:00"
+      },
+      {
+        "inicio": "2026-12-21T09:00:00+01:00",
+        "fin": "2026-12-22T09:00:00+01:00"
+      }
+    ],
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.openstreetmap.org",
+    "nota_ubicacion": null
+  },
+  {
+    "id": "cof-alicante-100050",
+    "cofa_id": "100050",
+    "nombre": "SOLER-LLORET, FARMACIA",
+    "direccion": "AV. JUAN CARLOS I, Nº2",
+    "localidad": "Villajoyosa/Vila Joiosa (la)",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Villajoyosa/Vila Joiosa (la)"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 00:00–21/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 00:00–21/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T00:00:00+01:00",
+        "fin": "2026-12-21T09:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-100151",
+    "cofa_id": "100151",
+    "nombre": "SALORT LLORCA, CESAR",
+    "direccion": "CARRETERA DE ALCOY, Nº6",
+    "localidad": "Callosa d'En Sarrià",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Callosa d'En Sarrià"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 00:00–21/12 09:00 · Guardia COFA · 21/12 09:00–22/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 00:00–21/12 09:00",
+      "Guardia COFA · 21/12 09:00–22/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T00:00:00+01:00",
+        "fin": "2026-12-21T09:00:00+01:00"
+      },
+      {
+        "inicio": "2026-12-21T09:00:00+01:00",
+        "fin": "2026-12-22T09:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-100193",
+    "cofa_id": "100193",
+    "nombre": "FARMACIA LA GOLETJA CB",
+    "direccion": "C/ CARLOS TORTOSA, Nº4",
+    "localidad": "Monóvar/Monòver",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Monóvar/Monòver"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 00:00–21/12 09:30",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 00:00–21/12 09:30"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T00:00:00+01:00",
+        "fin": "2026-12-21T09:30:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-100199",
+    "cofa_id": "100199",
+    "nombre": "GIMENEZ MATEOS, ESPERANZA BLANCA",
+    "direccion": "C/ ANTONIO MACHADO, Nº43",
+    "localidad": "Elche/Elx",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Elche/Elx"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 00:00–21/12 09:00 · Guardia COFA · 21/12 09:00–22/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 00:00–21/12 09:00",
+      "Guardia COFA · 21/12 09:00–22/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T00:00:00+01:00",
+        "fin": "2026-12-21T09:00:00+01:00"
+      },
+      {
+        "inicio": "2026-12-21T09:00:00+01:00",
+        "fin": "2026-12-22T09:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-100248",
+    "cofa_id": "100248",
+    "nombre": "CORCOLES FERRANDIZ, MARIA EDELMIRA",
+    "direccion": "C/ ROGER DE LAURIA, Nº5",
+    "localidad": "Alcoy/Alcoi",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Alcoy/Alcoi"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 00:00–21/12 09:30",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 00:00–21/12 09:30"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T00:00:00+01:00",
+        "fin": "2026-12-21T09:30:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-100255",
+    "cofa_id": "100255",
+    "nombre": "RUIZ LOZANO, FARMACIA",
+    "direccion": "C/ CRISTOBAL SANZ, Nº60",
+    "localidad": "Elche/Elx",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Elche/Elx"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 00:00–21/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 00:00–21/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T00:00:00+01:00",
+        "fin": "2026-12-21T09:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-100286",
+    "cofa_id": "100286",
+    "nombre": "CRIADO FUSTER, MIGUEL ANGEL",
+    "direccion": "C/ DE LA FERRERIA, Nº22",
+    "localidad": "Alfàs del Pi (l')",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Alfàs del Pi (l')"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 00:00–21/12 09:30",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 00:00–21/12 09:30"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T00:00:00+01:00",
+        "fin": "2026-12-21T09:30:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-100333",
+    "cofa_id": "100333",
+    "nombre": "GILABERT-GILABERT, FARMACIA",
+    "direccion": "C/ OBISPO ROCAMORA, Nº20",
+    "localidad": "Orihuela",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": 38.0833345,
+    "lng": -0.9433396,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Orihuela"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 00:00–21/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 00:00–21/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T00:00:00+01:00",
+        "fin": "2026-12-21T09:00:00+01:00"
+      }
+    ],
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/6372054834",
+    "nota_ubicacion": null
+  },
+  {
+    "id": "cof-alicante-100402",
+    "cofa_id": "100402",
+    "nombre": "GARRIDO MIRALLES, VICENTE",
+    "direccion": "C/ LA IGLESIA, Nº6",
+    "localidad": "Moraira",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Moraira"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 00:00–21/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 00:00–21/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T00:00:00+01:00",
+        "fin": "2026-12-21T09:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-100412",
+    "cofa_id": "100412",
+    "nombre": "SALVADOR FELIU, MARIA ELENA",
+    "direccion": "AV. DE LA MARINA ALTA, Nº60",
+    "localidad": "Gata de Gorgos",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Gata de Gorgos"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 00:00–21/12 09:00 · Guardia COFA · 21/12 09:00–22/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 00:00–21/12 09:00",
+      "Guardia COFA · 21/12 09:00–22/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T00:00:00+01:00",
+        "fin": "2026-12-21T09:00:00+01:00"
+      },
+      {
+        "inicio": "2026-12-21T09:00:00+01:00",
+        "fin": "2026-12-22T09:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-100424",
+    "cofa_id": "100424",
+    "nombre": "TEROL VALLS, CARMEN",
+    "direccion": "C/ SAN PABLO, Nº69",
+    "localidad": "Alicante/Alacant",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Alicante/Alacant"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 00:00–21/12 09:30",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 00:00–21/12 09:30"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T00:00:00+01:00",
+        "fin": "2026-12-21T09:30:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-100478",
+    "cofa_id": "100478",
+    "nombre": "MARTINEZ SAEZ, LUCIA",
+    "direccion": "C/ MAYOR, Nº44",
+    "localidad": "Pilar de la Horadada",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Pilar de la Horadada"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 00:00–21/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 00:00–21/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T00:00:00+01:00",
+        "fin": "2026-12-21T09:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-100497",
+    "cofa_id": "100497",
+    "nombre": "GONZALEZ VICENTE, MARGARITA",
+    "direccion": "AV. DE LAS ADELFAS, S/N (DEHESA CAMPOAMOR)",
+    "localidad": "Orihuela",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Orihuela"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 00:00–21/12 09:00 · Guardia COFA · 21/12 09:00–22/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 00:00–21/12 09:00",
+      "Guardia COFA · 21/12 09:00–22/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T00:00:00+01:00",
+        "fin": "2026-12-21T09:00:00+01:00"
+      },
+      {
+        "inicio": "2026-12-21T09:00:00+01:00",
+        "fin": "2026-12-22T09:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-100507",
+    "cofa_id": "100507",
+    "nombre": "RAMIREZ LLORET, ROSANA",
+    "direccion": "AV. DE PEGO, Nº4",
+    "localidad": "Sagra",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Sagra"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 00:00–21/12 10:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 00:00–21/12 10:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T00:00:00+01:00",
+        "fin": "2026-12-21T10:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-100589",
+    "cofa_id": "100589",
+    "nombre": "BONMATI LUCERGA, JUAN JOSE",
+    "direccion": "MONTE DE SANTA POLA, Nº32 URB. GRAN ALACANT",
+    "localidad": "Santa Pola",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Santa Pola"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 00:00–21/12 09:00 · Guardia COFA · 21/12 09:00–21/12 17:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 00:00–21/12 09:00",
+      "Guardia COFA · 21/12 09:00–21/12 17:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T00:00:00+01:00",
+        "fin": "2026-12-21T09:00:00+01:00"
+      },
+      {
+        "inicio": "2026-12-21T09:00:00+01:00",
+        "fin": "2026-12-21T17:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-100644",
+    "cofa_id": "100644",
+    "nombre": "LOPEZ-GASCO GARCIA, CARMEN",
+    "direccion": "AV. EUROPA, Nº12",
+    "localidad": "Benidorm",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Benidorm"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 00:00–21/12 09:30 · Guardia COFA · 21/12 09:30–22/12 09:30",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 00:00–21/12 09:30",
+      "Guardia COFA · 21/12 09:30–22/12 09:30"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T00:00:00+01:00",
+        "fin": "2026-12-21T09:30:00+01:00"
+      },
+      {
+        "inicio": "2026-12-21T09:30:00+01:00",
+        "fin": "2026-12-22T09:30:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-100682",
+    "cofa_id": "100682",
+    "nombre": "CARBAJO BOTELLA, RODRIGO",
+    "direccion": "AV. ANTONIO MACHADO, 115",
+    "localidad": "Torrevieja",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Torrevieja"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 00:00–21/12 09:00 · Guardia COFA · 21/12 09:00–22/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 00:00–21/12 09:00",
+      "Guardia COFA · 21/12 09:00–22/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T00:00:00+01:00",
+        "fin": "2026-12-21T09:00:00+01:00"
+      },
+      {
+        "inicio": "2026-12-21T09:00:00+01:00",
+        "fin": "2026-12-22T09:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-100698",
+    "cofa_id": "100698",
+    "nombre": "FUSTER BONET, BLAS",
+    "direccion": "AV. DEL FERROCARRIL, Nº19",
+    "localidad": "Cocentaina",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Cocentaina"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 00:00–21/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 00:00–21/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T00:00:00+01:00",
+        "fin": "2026-12-21T09:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-100717",
+    "cofa_id": "100717",
+    "nombre": "SORRIBES VIDAL, MIGUEL ANGEL",
+    "direccion": "C/ SANTISIMA TRINIDAD, Nº90",
+    "localidad": "Crevillent",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Crevillent"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 00:00–21/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 00:00–21/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T00:00:00+01:00",
+        "fin": "2026-12-21T09:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-100732",
+    "cofa_id": "100732",
+    "nombre": "CLIMENT ESPINOS, AMPARO",
+    "direccion": "AV. DE LA MARINA BAIXA, Nº35",
+    "localidad": "Nucia (la)",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Nucia (la)"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 00:00–21/12 09:30",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 00:00–21/12 09:30"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T00:00:00+01:00",
+        "fin": "2026-12-21T09:30:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-100797",
+    "cofa_id": "100797",
+    "nombre": "GIMENO SANCHEZ, INMACULADA",
+    "direccion": "AVDA DE LA PAZ,Nº36",
+    "localidad": "Onil",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Onil"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 00:00–21/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 00:00–21/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T00:00:00+01:00",
+        "fin": "2026-12-21T09:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-100806",
+    "cofa_id": "100806",
+    "nombre": "AYELA PASTOR, MARIA ROSARIO",
+    "direccion": "C/ HERMANOS KENNEDY, Nº3",
+    "localidad": "Monforte del Cid",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Monforte del Cid"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 00:00–21/12 09:00 · Guardia COFA · 21/12 13:30–21/12 17:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 00:00–21/12 09:00",
+      "Guardia COFA · 21/12 13:30–21/12 17:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T00:00:00+01:00",
+        "fin": "2026-12-21T09:00:00+01:00"
+      },
+      {
+        "inicio": "2026-12-21T13:30:00+01:00",
+        "fin": "2026-12-21T17:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-110006",
+    "cofa_id": "110006",
+    "nombre": "HEREDEROS DE JUAN JAVIER DEL RIO SALANOVA",
+    "direccion": "C/ EMILIO CASTELAR, Nº37",
+    "localidad": "Novelda",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": 38.3846089,
+    "lng": -0.7677528,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Novelda"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 00:00–21/12 09:30",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 00:00–21/12 09:30"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T00:00:00+01:00",
+        "fin": "2026-12-21T09:30:00+01:00"
+      }
+    ],
+    "precision_ubicacion": "direccion",
+    "fuente_coordenadas": "https://www.openstreetmap.org/way/43994864",
+    "nota_ubicacion": "Ubicación por dirección exacta; pendiente de verificar como farmacia."
+  },
+  {
+    "id": "cof-alicante-110014",
+    "cofa_id": "110014",
+    "nombre": "MARTINEZ REINA, ALICIA",
+    "direccion": "PLAZA CONSTITUCION, Nº11",
+    "localidad": "Almoradí",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": 38.1088235,
+    "lng": -0.791811,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Almoradí"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 00:00–21/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 00:00–21/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T00:00:00+01:00",
+        "fin": "2026-12-21T09:00:00+01:00"
+      }
+    ],
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/1965459201",
+    "nota_ubicacion": null
+  },
+  {
+    "id": "cof-alicante-110020",
+    "cofa_id": "110020",
+    "nombre": "GONZALEZ RUIZ, DOMINGO",
+    "direccion": "C/ FEDERICO GARCIA LORCA, 8",
+    "localidad": "Benejúzar",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": 38.078763,
+    "lng": -0.837416,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Benejúzar"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 00:00–21/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 00:00–21/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T00:00:00+01:00",
+        "fin": "2026-12-21T09:00:00+01:00"
+      }
+    ],
+    "precision_ubicacion": "direccion",
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/6369791304",
+    "nota_ubicacion": "Ubicación por dirección exacta; pendiente de verificar como farmacia."
+  },
+  {
+    "id": "cof-alicante-110043",
+    "cofa_id": "110043",
+    "nombre": "ASENSIO RIPOLL, MARIA GABRIELA",
+    "direccion": "C/ SAN JUAN, Nº2",
+    "localidad": "Catral",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": 38.1594644,
+    "lng": -0.8037251,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Catral"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 00:00–21/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 00:00–21/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T00:00:00+01:00",
+        "fin": "2026-12-21T09:00:00+01:00"
+      }
+    ],
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/1795453315",
+    "nota_ubicacion": null
+  },
+  {
+    "id": "cof-alicante-110084",
+    "cofa_id": "110084",
+    "nombre": "GARCIA CARRION, ENRIQUE",
+    "direccion": "AV. CONSTITUCION, Nº11",
+    "localidad": "Banyeres de Mariola",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Banyeres de Mariola"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 00:00–21/12 09:00 · Guardia COFA · 21/12 09:00–22/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 00:00–21/12 09:00",
+      "Guardia COFA · 21/12 09:00–22/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T00:00:00+01:00",
+        "fin": "2026-12-21T09:00:00+01:00"
+      },
+      {
+        "inicio": "2026-12-21T09:00:00+01:00",
+        "fin": "2026-12-22T09:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-110133",
+    "cofa_id": "110133",
+    "nombre": "GIL PALACIOS, VIRGINIA ASUNCION",
+    "direccion": "C/ LA SEQUIA, Nº17",
+    "localidad": "Altea",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Altea"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 00:00–21/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 00:00–21/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T00:00:00+01:00",
+        "fin": "2026-12-21T09:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-110149",
+    "cofa_id": "110149",
+    "nombre": "FERNANDEZ DE RETANA MATOSSI, NATALIA",
+    "direccion": "RONDA DE LES MURALLES Nº 3",
+    "localidad": "Denia",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": 38.8400574,
+    "lng": 0.1019602,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Denia"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 00:00–21/12 09:30",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 00:00–21/12 09:30"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T00:00:00+01:00",
+        "fin": "2026-12-21T09:30:00+01:00"
+      }
+    ],
+    "precision_ubicacion": "direccion",
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/9022489727",
+    "nota_ubicacion": "Ubicación por dirección exacta; pendiente de verificar como farmacia."
+  },
+  {
+    "id": "cof-alicante-110160",
+    "cofa_id": "110160",
+    "nombre": "FERRER MESTRE, MARAVILLAS",
+    "direccion": "C/ PLA DE LA SEQUIA, Nº 14",
+    "localidad": "Jalón/Xaló",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Jalón/Xaló"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 00:00–21/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 00:00–21/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T00:00:00+01:00",
+        "fin": "2026-12-21T09:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-110167",
+    "cofa_id": "110167",
+    "nombre": "FARMACIA MORA, C.B.",
+    "direccion": "AV. PAIS VALENCIANO, Nº29",
+    "localidad": "Guardamar del Segura",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": 38.0884644,
+    "lng": -0.6541501,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Guardamar del Segura"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 00:00–21/12 09:00 · Guardia COFA · 21/12 09:00–21/12 22:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 00:00–21/12 09:00",
+      "Guardia COFA · 21/12 09:00–21/12 22:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T00:00:00+01:00",
+        "fin": "2026-12-21T09:00:00+01:00"
+      },
+      {
+        "inicio": "2026-12-21T09:00:00+01:00",
+        "fin": "2026-12-21T22:00:00+01:00"
+      }
+    ],
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/686322960",
+    "nota_ubicacion": null
+  },
+  {
+    "id": "cof-alicante-110264",
+    "cofa_id": "110264",
+    "nombre": "ÑIGUEZ PUJOL, JOSE ANTONIO",
+    "direccion": "PLAZA DE ESPAÑA, Nº4",
+    "localidad": "Callosa de Segura",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Callosa de Segura"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 00:00–21/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 00:00–21/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T00:00:00+01:00",
+        "fin": "2026-12-21T09:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-110282",
+    "cofa_id": "110282",
+    "nombre": "AYUSO SOTO, CARLOS",
+    "direccion": "C/ VIRGEN DE LA PAZ, Nº30",
+    "localidad": "Agost",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Agost"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 00:00–21/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 00:00–21/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T00:00:00+01:00",
+        "fin": "2026-12-21T09:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-110320",
+    "cofa_id": "110320",
+    "nombre": "SANCHEZ ALARCON, PEDRO",
+    "direccion": "C/ GRAN VIA, Nº32",
+    "localidad": "Sax",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Sax"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 00:00–21/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 00:00–21/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T00:00:00+01:00",
+        "fin": "2026-12-21T09:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-110450",
+    "cofa_id": "110450",
+    "nombre": "MEDINA GALVEZ, IGNACIO MANUEL",
+    "direccion": "C/ PINTOR PEYRET, Nº38",
+    "localidad": "Alicante/Alacant",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Alicante/Alacant"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 00:00–21/12 09:30 · Guardia COFA · 21/12 09:30–22/12 09:30",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 00:00–21/12 09:30",
+      "Guardia COFA · 21/12 09:30–22/12 09:30"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T00:00:00+01:00",
+        "fin": "2026-12-21T09:30:00+01:00"
+      },
+      {
+        "inicio": "2026-12-21T09:30:00+01:00",
+        "fin": "2026-12-22T09:30:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-110657",
+    "cofa_id": "110657",
+    "nombre": "SOLER-SOLER, FARMACIA",
+    "direccion": "C/ RAMON GALLUD, Nº196 ESQ C/VIRGEN DE LA PALOMA",
+    "localidad": "Torrevieja",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Torrevieja"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 00:00–21/12 09:00 · Guardia COFA · 21/12 09:00–22/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 00:00–21/12 09:00",
+      "Guardia COFA · 21/12 09:00–22/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T00:00:00+01:00",
+        "fin": "2026-12-21T09:00:00+01:00"
+      },
+      {
+        "inicio": "2026-12-21T09:00:00+01:00",
+        "fin": "2026-12-22T09:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-110691",
+    "cofa_id": "110691",
+    "nombre": "REYES CRESPO, MANUEL JAVIER",
+    "direccion": "C/ VILLA DE BARCELONA ESQ. C/SAN LUIS",
+    "localidad": "Torrevieja",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Torrevieja"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 00:00–21/12 09:00 · Guardia COFA · 21/12 09:00–22/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 00:00–21/12 09:00",
+      "Guardia COFA · 21/12 09:00–22/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T00:00:00+01:00",
+        "fin": "2026-12-21T09:00:00+01:00"
+      },
+      {
+        "inicio": "2026-12-21T09:00:00+01:00",
+        "fin": "2026-12-22T09:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-110713",
+    "cofa_id": "110713",
+    "nombre": "ARQUES-TORRES, FARMACIA",
+    "direccion": "C/COMPOSITOR MANUEL CARRASCOSA, Nº2",
+    "localidad": "Villena",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Villena"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 00:00–21/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 00:00–21/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T00:00:00+01:00",
+        "fin": "2026-12-21T09:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-110737",
+    "cofa_id": "110737",
+    "nombre": "ARCE BUENO, LAURA",
+    "direccion": "AVDA. DE ALICANTE, Nº16 BAJO",
+    "localidad": "Pego",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Pego"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 00:00–21/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 00:00–21/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T00:00:00+01:00",
+        "fin": "2026-12-21T09:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-110740",
+    "cofa_id": "110740",
+    "nombre": "TORRES COMES, JUAN DE DIOS",
+    "direccion": "AV. DE LA FONTANA, Nº18, L-3 4A",
+    "localidad": "Jávea/Xàbia",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Jávea/Xàbia"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 00:00–21/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 00:00–21/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T00:00:00+01:00",
+        "fin": "2026-12-21T09:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-110779",
+    "cofa_id": "110779",
+    "nombre": "GARCIA MOLINA, PABLO",
+    "direccion": "C/ MESON, 45",
+    "localidad": "Albatera",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": 38.178061,
+    "lng": -0.8718786,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Albatera"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 00:00–21/12 09:30",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 00:00–21/12 09:30"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T00:00:00+01:00",
+        "fin": "2026-12-21T09:30:00+01:00"
+      }
+    ],
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/7295362978",
+    "nota_ubicacion": null
+  },
+  {
+    "id": "cof-alicante-110788",
+    "cofa_id": "110788",
+    "nombre": "CREMADES ALCARAZ, JAVIER",
+    "direccion": "AV. PADRE ISMAEL, Nº58",
+    "localidad": "Aspe",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Aspe"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 00:00–21/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 00:00–21/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T00:00:00+01:00",
+        "fin": "2026-12-21T09:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-120061",
+    "cofa_id": "120061",
+    "nombre": "ALONSO PÉREZ, EVA",
+    "direccion": "TRAVESIA CUATRO CAMINOS, Nº12",
+    "localidad": "Castalla",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Castalla"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 00:00–21/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 00:00–21/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T00:00:00+01:00",
+        "fin": "2026-12-21T09:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-120145",
+    "cofa_id": "120145",
+    "nombre": "RAMOS GALERA, BORJA MANUEL",
+    "direccion": "C/ DIECINUEVE DE ABRIL, Nº21",
+    "localidad": "San Miguel de Salinas",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "San Miguel de Salinas"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 00:00–21/12 09:30 · Guardia COFA · 21/12 09:30–22/12 09:30",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 00:00–21/12 09:30",
+      "Guardia COFA · 21/12 09:30–22/12 09:30"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T00:00:00+01:00",
+        "fin": "2026-12-21T09:30:00+01:00"
+      },
+      {
+        "inicio": "2026-12-21T09:30:00+01:00",
+        "fin": "2026-12-22T09:30:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-120194",
+    "cofa_id": "120194",
+    "nombre": "BROTONS RODRIGUEZ, CONCEPCION",
+    "direccion": "AVDA. SAN FRANCESC, Nº18 (EL ALTET)",
+    "localidad": "Elche/Elx",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Elche/Elx"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 00:00–21/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 00:00–21/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T00:00:00+01:00",
+        "fin": "2026-12-21T09:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-120239",
+    "cofa_id": "120239",
+    "nombre": "VICENTE SANTAMARIA, EDUARDO",
+    "direccion": "AV. BENITO PEREZ GALDOS, Nº19-21",
+    "localidad": "Alicante/Alacant",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Alicante/Alacant"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 00:00–21/12 09:30 · Guardia COFA · 21/12 09:30–22/12 09:30",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 00:00–21/12 09:30",
+      "Guardia COFA · 21/12 09:30–22/12 09:30"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T00:00:00+01:00",
+        "fin": "2026-12-21T09:30:00+01:00"
+      },
+      {
+        "inicio": "2026-12-21T09:30:00+01:00",
+        "fin": "2026-12-22T09:30:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-120385",
+    "cofa_id": "120385",
+    "nombre": "LOPEZ NAVARRO, JOSE MANUEL",
+    "direccion": "AV. DE SANTANDER, C.C.COSTABLANCA, Nº4",
+    "localidad": "Alicante/Alacant",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Alicante/Alacant"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 00:00–21/12 09:30",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 00:00–21/12 09:30"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T00:00:00+01:00",
+        "fin": "2026-12-21T09:30:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-120576",
+    "cofa_id": "120576",
+    "nombre": "GARCIA-NOBLEJAS JULIA, ALEJANDRO VICENTE",
+    "direccion": "C/ METGE ANTONIO ANGUIZ, Nº2 BAJO",
+    "localidad": "Ibi",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Ibi"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 00:00–21/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 00:00–21/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T00:00:00+01:00",
+        "fin": "2026-12-21T09:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-120586",
+    "cofa_id": "120586",
+    "nombre": "ANDRES CERVERA, CRISTINA",
+    "direccion": "C/ CORTES VALENCIANAS, Nº38",
+    "localidad": "Rojales",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": 38.0858435,
+    "lng": -0.7277284,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Rojales"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 00:00–21/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 00:00–21/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T00:00:00+01:00",
+        "fin": "2026-12-21T09:00:00+01:00"
+      }
+    ],
+    "precision_ubicacion": "direccion",
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/6345573894",
+    "nota_ubicacion": "Ubicación por dirección exacta; pendiente de verificar como farmacia."
+  },
+  {
+    "id": "cof-alicante-120615",
+    "cofa_id": "120615",
+    "nombre": "DE TORRE SOLER, MARTA MARIA",
+    "direccion": "AV. CARLOS SOLER, Nº81",
+    "localidad": "Mutxamel",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Mutxamel"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 00:00–21/12 09:30",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 00:00–21/12 09:30"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T00:00:00+01:00",
+        "fin": "2026-12-21T09:30:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-120634",
+    "cofa_id": "120634",
+    "nombre": "ZAMORA CASTRO, VERONICA",
+    "direccion": "C/ DR. JOSE L. DE LA VEGA, Nº2 LOC-4",
+    "localidad": "Alicante/Alacant",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Alicante/Alacant"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 00:00–21/12 09:30 · Guardia COFA · 21/12 09:30–22/12 09:30",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 00:00–21/12 09:30",
+      "Guardia COFA · 21/12 09:30–22/12 09:30"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T00:00:00+01:00",
+        "fin": "2026-12-21T09:30:00+01:00"
+      },
+      {
+        "inicio": "2026-12-21T09:30:00+01:00",
+        "fin": "2026-12-22T09:30:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-120677",
+    "cofa_id": "120677",
+    "nombre": "GALVAÑ SERRANO, MONICA",
+    "direccion": "CARRER MARE DE DEU DELS DESAMPARATS, 4",
+    "localidad": "Campello (el)",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Campello (el)"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 00:00–21/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 00:00–21/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T00:00:00+01:00",
+        "fin": "2026-12-21T09:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-120734",
+    "cofa_id": "120734",
+    "nombre": "ARNAU ESPERT, IGNACIO",
+    "direccion": "AV. DE EUROPA, Nº6",
+    "localidad": "Calpe/Calp",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Calpe/Calp"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 00:00–21/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 00:00–21/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T00:00:00+01:00",
+        "fin": "2026-12-21T09:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-120739",
+    "cofa_id": "120739",
+    "nombre": "FITOR VILAPLANA, MARIA LUISA",
+    "direccion": "AV. GANDIA, Nº65",
+    "localidad": "Muro de Alcoy",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Muro de Alcoy"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 00:00–21/12 09:30",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 00:00–21/12 09:30"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T00:00:00+01:00",
+        "fin": "2026-12-21T09:30:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-130221",
+    "cofa_id": "130221",
+    "nombre": "GARCIA DE REPARAZ Y YELO, FERNANDO",
+    "direccion": "AV. DE LAS ACACIAS, Nº29",
+    "localidad": "Elda",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": 38.47316,
+    "lng": -0.7881806,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Elda"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 00:00–21/12 09:00 · Guardia COFA · 21/12 09:00–22/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 00:00–21/12 09:00",
+      "Guardia COFA · 21/12 09:00–22/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T00:00:00+01:00",
+        "fin": "2026-12-21T09:00:00+01:00"
+      },
+      {
+        "inicio": "2026-12-21T09:00:00+01:00",
+        "fin": "2026-12-22T09:00:00+01:00"
+      }
+    ],
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/3617008509",
+    "nota_ubicacion": null
+  },
+  {
+    "id": "cof-alicante-130706",
+    "cofa_id": "130706",
+    "nombre": "MARTINEZ-GUINEA CORBÍ, DIEGO",
+    "direccion": "C/ PRINCIPE DE ASTURIAS, Nº12",
+    "localidad": "Petrer",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": 38.4825345,
+    "lng": -0.7787288,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Petrer"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 00:00–21/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 00:00–21/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T00:00:00+01:00",
+        "fin": "2026-12-21T09:00:00+01:00"
+      }
+    ],
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/2612991981",
+    "nota_ubicacion": null
+  },
+  {
+    "id": "cof-alicante-100005",
+    "cofa_id": "100005",
+    "nombre": "MAURICIO HEREDIA , LAURA",
+    "direccion": "PLAZA DE ESPAÑA, Nº10",
+    "localidad": "Pinoso",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Pinoso"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 09:00–22/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 09:00–22/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T09:00:00+01:00",
+        "fin": "2026-12-22T09:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-100105",
+    "cofa_id": "100105",
+    "nombre": "PERIS MARTINEZ, RAFAEL",
+    "direccion": "C/ MAYOR, Nº166",
+    "localidad": "Monóvar/Monòver",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Monóvar/Monòver"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 09:30–22/12 09:30",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 09:30–22/12 09:30"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T09:30:00+01:00",
+        "fin": "2026-12-22T09:30:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-100125",
+    "cofa_id": "100125",
+    "nombre": "FERRANDIZ GOSALBEZ, LORETO",
+    "direccion": "AV. CARLOS SOLER, ESQ. C/DEL MAR",
+    "localidad": "Mutxamel",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Mutxamel"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 09:30–22/12 09:30",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 09:30–22/12 09:30"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T09:30:00+01:00",
+        "fin": "2026-12-22T09:30:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-100129",
+    "cofa_id": "100129",
+    "nombre": "SOLER GARCISANCHEZ, JOSE MARIA",
+    "direccion": "C/ MIGUEL HERNANDEZ, Nº5",
+    "localidad": "Dolores",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Dolores"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 09:00–22/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 09:00–22/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T09:00:00+01:00",
+        "fin": "2026-12-22T09:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-100136",
+    "cofa_id": "100136",
+    "nombre": "AVILA LANZAS, JUAN JOSE",
+    "direccion": "AV. REINA VICTORIA, Nº30",
+    "localidad": "Elche/Elx",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": 38.2653531,
+    "lng": -0.7029615,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Elche/Elx"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 09:00–21/12 20:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 09:00–21/12 20:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T09:00:00+01:00",
+        "fin": "2026-12-21T20:00:00+01:00"
+      }
+    ],
+    "precision_ubicacion": "direccion",
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/410976471",
+    "nota_ubicacion": "Dirección OSM contrastada a 3.2 m con la farmacia enlazada por el plano oficial del COF Alicante (https://www.cofalicante.com/ficheros/planosfarmacias/100136.JPG)."
+  },
+  {
+    "id": "cof-alicante-100181",
+    "cofa_id": "100181",
+    "nombre": "PASCUAL ROVIRA, IGNACIO",
+    "direccion": "C/ RAMON Y CAJAL, Nº20",
+    "localidad": "Pego",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Pego"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 14:00–21/12 17:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 14:00–21/12 17:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T14:00:00+01:00",
+        "fin": "2026-12-21T17:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-100189",
+    "cofa_id": "100189",
+    "nombre": "GIMENEZ ARTES, MERCEDES PALOMA",
+    "direccion": "AV. DEL CARMEN, Nº25",
+    "localidad": "Cox",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": 38.1418018,
+    "lng": -0.8878153,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Cox"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 09:00–22/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 09:00–22/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T09:00:00+01:00",
+        "fin": "2026-12-22T09:00:00+01:00"
+      }
+    ],
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/7301514418",
+    "nota_ubicacion": null
+  },
+  {
+    "id": "cof-alicante-100245",
+    "cofa_id": "100245",
+    "nombre": "GALIANA GILABERT, YOLANDA",
+    "direccion": "PLAZA DEL PONT, Nº2",
+    "localidad": "Elche/Elx",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Elche/Elx"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 09:00–21/12 20:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 09:00–21/12 20:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T09:00:00+01:00",
+        "fin": "2026-12-21T20:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-100254",
+    "cofa_id": "100254",
+    "nombre": "GUTIERREZ SOLANO, CAYETANO LUIS",
+    "direccion": "C/ PELAYO, Nº14",
+    "localidad": "San Vicente del Raspeig/Sant V",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "San Vicente del Raspeig/Sant V"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 09:00–22/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 09:00–22/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T09:00:00+01:00",
+        "fin": "2026-12-22T09:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-100259",
+    "cofa_id": "100259",
+    "nombre": "PEDRAJAS PASTOR, ANA MARIA",
+    "direccion": "AV. ILLICE, Nº60 (TORRELLANO)",
+    "localidad": "Elche/Elx",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Elche/Elx"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 09:00–22/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 09:00–22/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T09:00:00+01:00",
+        "fin": "2026-12-22T09:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-100300",
+    "cofa_id": "100300",
+    "nombre": "BALMASEDA-CORBACHO, FARMACIA",
+    "direccion": "CTRA. HONDON DE LOS FRAILES, Nº9",
+    "localidad": "Albatera",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Albatera"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 09:30–22/12 09:30",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 09:30–22/12 09:30"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T09:30:00+01:00",
+        "fin": "2026-12-22T09:30:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-100502",
+    "cofa_id": "100502",
+    "nombre": "SAPENA NOGUERA, FRANCISCO JOSE",
+    "direccion": "C/ AYUNTAMIENTO, Nº37",
+    "localidad": "Sanet y Negrals",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Sanet y Negrals"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 10:00–22/12 10:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 10:00–22/12 10:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T10:00:00+01:00",
+        "fin": "2026-12-22T10:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-100583",
+    "cofa_id": "100583",
+    "nombre": "PAYNO DE ORIVE, PALOMA",
+    "direccion": "C/ VICENTE HIPOLITO, Nº39 (PLAYA DE SAN JUAN)",
+    "localidad": "Alicante/Alacant",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Alicante/Alacant"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 09:30–22/12 09:30",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 09:30–22/12 09:30"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T09:30:00+01:00",
+        "fin": "2026-12-22T09:30:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-100585",
+    "cofa_id": "100585",
+    "nombre": "RUIZ LOZANO, FRANCISCA",
+    "direccion": "C/ AMSTERDAM, Nº14",
+    "localidad": "San Fulgencio",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": 38.1339172,
+    "lng": -0.684298,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "San Fulgencio"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 09:00–22/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 09:00–22/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T09:00:00+01:00",
+        "fin": "2026-12-22T09:00:00+01:00"
+      }
+    ],
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/1771598443",
+    "nota_ubicacion": null
+  },
+  {
+    "id": "cof-alicante-100692",
+    "cofa_id": "100692",
+    "nombre": "GARCIA MORANT, MARIA TERESA",
+    "direccion": "C/ ALCALDE JUAN HERNANDEZ RIZO, N6-L-2",
+    "localidad": "Elche/Elx",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Elche/Elx"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 20:00–22/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 20:00–22/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T20:00:00+01:00",
+        "fin": "2026-12-22T09:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-100721",
+    "cofa_id": "100721",
+    "nombre": "RODA FONOLLOSA, GLORIA",
+    "direccion": "C/ TIRSO DE MOLINA, Nº52 BJ-ACCESO EN C/VIRIATO",
+    "localidad": "Novelda",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Novelda"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 09:30–22/12 09:30",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 09:30–22/12 09:30"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T09:30:00+01:00",
+        "fin": "2026-12-22T09:30:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-100742",
+    "cofa_id": "100742",
+    "nombre": "LILLO GARCIA, ANA MARIA",
+    "direccion": "AV. DE PALMELA, Nº 16",
+    "localidad": "Jávea/Xàbia",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Jávea/Xàbia"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 09:00–22/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 09:00–22/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T09:00:00+01:00",
+        "fin": "2026-12-22T09:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-110012",
+    "cofa_id": "110012",
+    "nombre": "BRINES ESPJ",
+    "direccion": "AV. JOAN FUSTER, Nº28-B IZQ.",
+    "localidad": "Denia",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Denia"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 09:30–22/12 09:30",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 09:30–22/12 09:30"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T09:30:00+01:00",
+        "fin": "2026-12-22T09:30:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-110027",
+    "cofa_id": "110027",
+    "nombre": "MORENO SELMA, JUAN FRANCISCO",
+    "direccion": "AV. CONSTITUCION, Nº17-21 ESQ. C/ BARBERAN Y COLL",
+    "localidad": "Onil",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Onil"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 09:00–22/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 09:00–22/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T09:00:00+01:00",
+        "fin": "2026-12-22T09:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-110040",
+    "cofa_id": "110040",
+    "nombre": "JUANA GALAN, DIEGO",
+    "direccion": "AV. CASTO RICHART F., Nº12",
+    "localidad": "Monforte del Cid",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Monforte del Cid"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 09:00–21/12 13:30 · Guardia COFA · 21/12 17:00–22/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 09:00–21/12 13:30",
+      "Guardia COFA · 21/12 17:00–22/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T09:00:00+01:00",
+        "fin": "2026-12-21T13:30:00+01:00"
+      },
+      {
+        "inicio": "2026-12-21T17:00:00+01:00",
+        "fin": "2026-12-22T09:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-110069",
+    "cofa_id": "110069",
+    "nombre": "SERNA ZAPLANA, MANUEL",
+    "direccion": "C/ SALVADOR, Nº25",
+    "localidad": "Elche/Elx",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Elche/Elx"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 09:00–21/12 20:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 09:00–21/12 20:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T09:00:00+01:00",
+        "fin": "2026-12-21T20:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-110077",
+    "cofa_id": "110077",
+    "nombre": "FARMACIA GLORIETA CB",
+    "direccion": "C/ GLORIETA, Nº11",
+    "localidad": "Santa Pola",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Santa Pola"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 09:00–21/12 17:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 09:00–21/12 17:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T09:00:00+01:00",
+        "fin": "2026-12-21T17:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-110088",
+    "cofa_id": "110088",
+    "nombre": "KOUIMEN LAMARTI MAARAF, HAYAT",
+    "direccion": "C/ RAMBLA BAJA Nº 91",
+    "localidad": "Callosa de Segura",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Callosa de Segura"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 09:00–22/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 09:00–22/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T09:00:00+01:00",
+        "fin": "2026-12-22T09:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-110098",
+    "cofa_id": "110098",
+    "nombre": "ESCRIVA ALOS, JOSE LUIS",
+    "direccion": "PLAZA DEL PLA, Nº10",
+    "localidad": "Cocentaina",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": 38.7431591,
+    "lng": -0.4405619,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Cocentaina"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 09:00–22/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 09:00–22/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T09:00:00+01:00",
+        "fin": "2026-12-22T09:00:00+01:00"
+      }
+    ],
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/12852003362",
+    "nota_ubicacion": "Ubicación contrastada: la dirección y una farmacia de OpenStreetMap coinciden a 1 m."
+  },
+  {
+    "id": "cof-alicante-110117",
+    "cofa_id": "110117",
+    "nombre": "FARMACIA GARRIDO C.B.",
+    "direccion": "AV. JAIME I, Nº4",
+    "localidad": "Pego",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Pego"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 09:00–21/12 14:00 · Guardia COFA · 21/12 17:00–22/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 09:00–21/12 14:00",
+      "Guardia COFA · 21/12 17:00–22/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T09:00:00+01:00",
+        "fin": "2026-12-21T14:00:00+01:00"
+      },
+      {
+        "inicio": "2026-12-21T17:00:00+01:00",
+        "fin": "2026-12-22T09:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-110144",
+    "cofa_id": "110144",
+    "nombre": "SANTIAS SAMPERIO, JAVIER",
+    "direccion": "AV. CONSTITUCION, Nº4",
+    "localidad": "Aspe",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Aspe"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 09:00–22/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 09:00–22/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T09:00:00+01:00",
+        "fin": "2026-12-22T09:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-110155",
+    "cofa_id": "110155",
+    "nombre": "MORENO SELMA, ABEL",
+    "direccion": "C/ MAYOR, Nº75",
+    "localidad": "Almoradí",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": 38.1060892,
+    "lng": -0.7967455,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Almoradí"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 09:00–22/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 09:00–22/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T09:00:00+01:00",
+        "fin": "2026-12-22T09:00:00+01:00"
+      }
+    ],
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/7296365399",
+    "nota_ubicacion": null
+  },
+  {
+    "id": "cof-alicante-110164",
+    "cofa_id": "110164",
+    "nombre": "ORTEGA PEREZ, JOSE LUIS",
+    "direccion": "AV.CONDES DE SOTO AMENO, Nº9",
+    "localidad": "Alicante/Alacant",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Alicante/Alacant"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 09:30–22/12 09:30",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 09:30–22/12 09:30"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T09:30:00+01:00",
+        "fin": "2026-12-22T09:30:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-110190",
+    "cofa_id": "110190",
+    "nombre": "FARMACIA FERRANDO BUENO",
+    "direccion": "C/ SAN JERONIMO, Nº4",
+    "localidad": "Redován",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": 38.114026,
+    "lng": -0.9070357,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Redován"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 09:00–22/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 09:00–22/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T09:00:00+01:00",
+        "fin": "2026-12-22T09:00:00+01:00"
+      }
+    ],
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/6210161585",
+    "nota_ubicacion": null
+  },
+  {
+    "id": "cof-alicante-110195",
+    "cofa_id": "110195",
+    "nombre": "GISBERT SUAY, MELISA",
+    "direccion": "PLAZA DE ESPAÑA, Nº19",
+    "localidad": "Agost",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Agost"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 09:00–22/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 09:00–22/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T09:00:00+01:00",
+        "fin": "2026-12-22T09:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-110204",
+    "cofa_id": "110204",
+    "nombre": "FARMACIA RAFAEL ESPUCH C.B.",
+    "direccion": "C/ MAYOR, Nº21",
+    "localidad": "Pilar de la Horadada",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Pilar de la Horadada"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 09:00–22/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 09:00–22/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T09:00:00+01:00",
+        "fin": "2026-12-22T09:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-110283",
+    "cofa_id": "110283",
+    "nombre": "DEVESA-SALAS, FARMACIA",
+    "direccion": "C/ POETA MIGUEL HERNANDEZ, Nº72",
+    "localidad": "Elche/Elx",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Elche/Elx"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 09:00–21/12 20:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 09:00–21/12 20:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T09:00:00+01:00",
+        "fin": "2026-12-21T20:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-110360",
+    "cofa_id": "110360",
+    "nombre": "GOZALBEZ CEBRIAN, LEIDE MARIA",
+    "direccion": "PLAZA DE LA ERMITA, Nº7",
+    "localidad": "Muro de Alcoy",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Muro de Alcoy"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 09:30–22/12 09:30",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 09:30–22/12 09:30"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T09:30:00+01:00",
+        "fin": "2026-12-22T09:30:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-110410",
+    "cofa_id": "110410",
+    "nombre": "FERNANDEZ GEISSER, JUAN ANTONIO",
+    "direccion": "C/ ESCULTOR PERESEJO, Nº36",
+    "localidad": "Alcoy/Alcoi",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Alcoy/Alcoi"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 09:30–22/12 09:30",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 09:30–22/12 09:30"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T09:30:00+01:00",
+        "fin": "2026-12-22T09:30:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-110411",
+    "cofa_id": "110411",
+    "nombre": "GEA MONERA, BEATRIZ",
+    "direccion": "AVDA. FEDERICO GARCIA LORCA, Nº21",
+    "localidad": "Benijófar",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Benijófar"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 09:00–22/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 09:00–22/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T09:00:00+01:00",
+        "fin": "2026-12-22T09:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-110446",
+    "cofa_id": "110446",
+    "nombre": "PADIAL-SERRANO, FARMACIA",
+    "direccion": "AV. ALFONSO XIII, Nº48",
+    "localidad": "Elda",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Elda"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 09:00–21/12 22:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 09:00–21/12 22:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T09:00:00+01:00",
+        "fin": "2026-12-21T22:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-110483",
+    "cofa_id": "110483",
+    "nombre": "FARMACIA MULET CHORRO",
+    "direccion": "C/ CTRA. CALLOSA, Nº67, LOCAL 2 (ALTEA LA VELLA)",
+    "localidad": "Altea",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Altea"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 09:00–22/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 09:00–22/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T09:00:00+01:00",
+        "fin": "2026-12-22T09:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-110544",
+    "cofa_id": "110544",
+    "nombre": "RODRIGUEZ-SANDOVAL, FARMACIA",
+    "direccion": "C/ CERVANTES, Nº51",
+    "localidad": "Villajoyosa/Vila Joiosa (la)",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Villajoyosa/Vila Joiosa (la)"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 09:00–22/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 09:00–22/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T09:00:00+01:00",
+        "fin": "2026-12-22T09:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-110604",
+    "cofa_id": "110604",
+    "nombre": "BERBEL-BONILLO, FARMACIA",
+    "direccion": "C/ LES ERES, Nº71",
+    "localidad": "Ibi",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Ibi"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 09:00–22/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 09:00–22/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T09:00:00+01:00",
+        "fin": "2026-12-22T09:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-110605",
+    "cofa_id": "110605",
+    "nombre": "FARMACIA GUARDIOLA VILLANUEVA",
+    "direccion": "C/ BENIDOLEIG, Nº18",
+    "localidad": "Benissa",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Benissa"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 09:00–22/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 09:00–22/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T09:00:00+01:00",
+        "fin": "2026-12-22T09:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-110628",
+    "cofa_id": "110628",
+    "nombre": "GALIANA ROMERO, ANGEL",
+    "direccion": "C/ FINLANDIA, 1 LOCAL UNO-C GRAN ALACANT",
+    "localidad": "Santa Pola",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Santa Pola"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 09:00–21/12 17:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 09:00–21/12 17:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T09:00:00+01:00",
+        "fin": "2026-12-21T17:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-110674",
+    "cofa_id": "110674",
+    "nombre": "PLANELLES MARTINEZ, CRISTINA",
+    "direccion": "C/ SAN ANTONIO, Nº109",
+    "localidad": "Sant Joan d'Alacant",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Sant Joan d'Alacant"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 09:30–22/12 09:30",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 09:30–22/12 09:30"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T09:30:00+01:00",
+        "fin": "2026-12-22T09:30:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-110701",
+    "cofa_id": "110701",
+    "nombre": "RIQUELME PEREZ, MARIA YOLANDA",
+    "direccion": "C/ ABAJO, Nº10",
+    "localidad": "Benifallim",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Benifallim"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 09:00–22/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 09:00–22/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T09:00:00+01:00",
+        "fin": "2026-12-22T09:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-110731",
+    "cofa_id": "110731",
+    "nombre": "ANTON ASENSI, BIBIANA",
+    "direccion": "C/ REYES CATOLICOS, Nº13 ESQ. LA MANCHA Nº50",
+    "localidad": "Petrer",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Petrer"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 09:00–22/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 09:00–22/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T09:00:00+01:00",
+        "fin": "2026-12-22T09:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-110758",
+    "cofa_id": "110758",
+    "nombre": "POMARES MIRALLES, LAURA",
+    "direccion": "AV. JAIME I EL CONQUISTADOR, Nº150",
+    "localidad": "Campello (el)",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Campello (el)"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 09:00–22/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 09:00–22/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T09:00:00+01:00",
+        "fin": "2026-12-22T09:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-110793",
+    "cofa_id": "110793",
+    "nombre": "GEA CABRERA, ALICIA",
+    "direccion": "C/ SOL, Nº15",
+    "localidad": "Orihuela",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": 38.0833534,
+    "lng": -0.9510033,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Orihuela"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 09:00–22/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 09:00–22/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T09:00:00+01:00",
+        "fin": "2026-12-22T09:00:00+01:00"
+      }
+    ],
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/2899301998",
+    "nota_ubicacion": null
+  },
+  {
+    "id": "cof-alicante-110795",
+    "cofa_id": "110795",
+    "nombre": "BRANDARIZ IGLESIAS, CARLOS",
+    "direccion": "AV. COLOMA, Nº1-LOC.9 (ZONA COM. PLAZA DEL SOL)",
+    "localidad": "Nucia (la)",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Nucia (la)"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 09:30–22/12 09:30",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 09:30–22/12 09:30"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T09:30:00+01:00",
+        "fin": "2026-12-22T09:30:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-120319",
+    "cofa_id": "120319",
+    "nombre": "CARRILLO NUÑEZ, CARIDAD",
+    "direccion": "C/ CONVENTO, Nº18",
+    "localidad": "Castalla",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Castalla"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 09:00–22/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 09:00–22/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T09:00:00+01:00",
+        "fin": "2026-12-22T09:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-120513",
+    "cofa_id": "120513",
+    "nombre": "MORENO VICENS, SANDRA",
+    "direccion": "AV. IFACH, Nº10 LOCAL 1 BIS",
+    "localidad": "Calpe/Calp",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Calpe/Calp"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 09:00–22/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 09:00–22/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T09:00:00+01:00",
+        "fin": "2026-12-22T09:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-120532",
+    "cofa_id": "120532",
+    "nombre": "MARES CALATAYUD, MARIA",
+    "direccion": "C/ MADRID, Nº10",
+    "localidad": "Santa Pola",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Santa Pola"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 09:00–22/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 09:00–22/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T09:00:00+01:00",
+        "fin": "2026-12-22T09:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-120599",
+    "cofa_id": "120599",
+    "nombre": "VELILLA MARTINEZ, ELENA",
+    "direccion": "CTRA. DEL MAR, S/N. URB.CUMBRES DEL SOL",
+    "localidad": "Benitachell/Poble Nou de Benit",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Benitachell/Poble Nou de Benit"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 09:00–22/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 09:00–22/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T09:00:00+01:00",
+        "fin": "2026-12-22T09:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-120645",
+    "cofa_id": "120645",
+    "nombre": "FARMACIA CABALLERO AROCAS, OE",
+    "direccion": "C/ FEDERICO GARCIA LORCA, Nº19",
+    "localidad": "Alfàs del Pi (l')",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Alfàs del Pi (l')"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 09:30–22/12 09:30",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 09:30–22/12 09:30"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T09:30:00+01:00",
+        "fin": "2026-12-22T09:30:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-120720",
+    "cofa_id": "120720",
+    "nombre": "GARCIA CASAS, JAVIER",
+    "direccion": "C/ CRISTOBAL AMOROS, Nº24",
+    "localidad": "Villena",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Villena"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 09:00–22/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 09:00–22/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T09:00:00+01:00",
+        "fin": "2026-12-22T09:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-120785",
+    "cofa_id": "120785",
+    "nombre": "GARCIA GREGORIO, YOLANDA",
+    "direccion": "C/ESPAÑA 38 LOC 2,3,4 Y 5 FACH AV JUAN CARLOS I",
+    "localidad": "Benejúzar",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Benejúzar"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 09:00–22/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 09:00–22/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T09:00:00+01:00",
+        "fin": "2026-12-22T09:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-130367",
+    "cofa_id": "130367",
+    "nombre": "PEREZ SOTO, FRANCISCO JAVIER",
+    "direccion": "C/ REY DON JAIME I, Nº9",
+    "localidad": "Crevillent",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": null,
+    "lng": null,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Crevillent"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 09:00–22/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 09:00–22/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T09:00:00+01:00",
+        "fin": "2026-12-22T09:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "cof-alicante-130710",
+    "cofa_id": "130710",
+    "nombre": "ESCOLANO PEREZ, VERONICA",
+    "direccion": "C/ ALICANTE, 28",
+    "localidad": "Sax",
+    "provincia": "Alicante",
+    "fuente": "https://www.cofalicante.com/ficheros/farmaciasguardia/guardias2026.xlsx",
+    "lat": 38.5347264,
+    "lng": -0.8234052,
+    "guardia": true,
+    "fecha_guardia": "2026-12-21",
+    "localidades_atendidas": [
+      "Sax"
+    ],
+    "guardia_franja": "Guardia COFA · 21/12 09:00–22/12 09:00",
+    "guardia_franjas": [
+      "Guardia COFA · 21/12 09:00–22/12 09:00"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-21T09:00:00+01:00",
+        "fin": "2026-12-22T09:00:00+01:00"
+      }
+    ],
+    "precision_ubicacion": "direccion",
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/4206850158",
+    "nota_ubicacion": "Ubicación por dirección exacta; pendiente de verificar como farmacia."
+  }
+]

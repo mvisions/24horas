@@ -1,0 +1,18 @@
+{
+  "fecha": "2026-12-21",
+  "provincia": "Córdoba",
+  "fuente": "https://www.cofco.org/aplicaciones/guardias/farmacias2026.php",
+  "completa": false,
+  "consultas": [
+    {
+      "nombre": "Índice provincial",
+      "estado": "error",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>"
+    }
+  ],
+  "farmacias": 0,
+  "farmacias_confirmadas": 0,
+  "con_coordenadas": 0,
+  "calendario_actualizado": false,
+  "guardias_conservadas_no_reconfirmadas": 0
+}

@@ -1516,12 +1516,13 @@
     "cofm_id": "29010075",
     "direccion": "C/ CIGUEÑA S/N URB. EL ROMERAL",
     "localidad": "Alhaurin de la Torre",
+    "sector": "",
     "zona": "Alhaurin de la Torre",
     "provincia": "Málaga",
     "guardia": false,
+    "fuente": "https://farmaciasguardia.farmaceuticos.com/web_guardias",
     "lat": null,
-    "lng": null,
-    "sector": ""
+    "lng": null
   },
   {
     "id": "29-29000061",
@@ -5310,7 +5311,35 @@
     "lat": 36.7113042,
     "lng": -4.4495666,
     "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.openstreetmap.org"
+  },
+  {
+    "id": "29-29000314",
+    "cofm_id": "29000314",
+    "direccion": "AV. JUAN XXIII, 40",
+    "localidad": "Málaga",
+    "sector": "SECTOR AVDA. JUAN XXIII",
+    "zona": "Málaga capital",
+    "provincia": "Málaga",
+    "guardia": false,
+    "fuente": "https://farmaciasguardia.farmaceuticos.com/web_guardias",
+    "lat": 36.7086879,
+    "lng": -4.4438475,
+    "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://www.openstreetmap.org",
-    "osm_id": "osm-10594010948"
+    "osm_id": "osm-10594043017"
+  },
+  {
+    "id": "29-29010133",
+    "cofm_id": "29010133",
+    "direccion": "AVDA. ORTEGA Y GASSET NUM. 90 (BDA. SANTA CRISTINA)",
+    "localidad": "Málaga",
+    "sector": "SECTOR CARRETERA DE CARTAMA",
+    "zona": "Málaga capital",
+    "provincia": "Málaga",
+    "guardia": false,
+    "fuente": "https://farmaciasguardia.farmaceuticos.com/web_guardias",
+    "lat": null,
+    "lng": null
   }
 ]
