@@ -1544,12 +1544,13 @@
     "cofm_id": "29000625",
     "direccion": "AVDA MARE NOSTRUM,3 URB. BELLAVISTA",
     "localidad": "Benalmádena",
+    "sector": "ARROYO DE LA MIEL",
     "zona": "Benalmadena",
     "provincia": "Málaga",
     "guardia": false,
-    "lat": null,
-    "lng": null,
-    "sector": "ARROYO DE LA MIEL"
+    "fuente": "https://farmaciasguardia.farmaceuticos.com/web_guardias",
+    "lat": 36.5979863,
+    "lng": -4.5411889
   },
   {
     "id": "29-29000378",
@@ -5326,8 +5327,7 @@
     "lat": 36.7086879,
     "lng": -4.4438475,
     "precision_ubicacion": "farmacia",
-    "fuente_coordenadas": "https://www.openstreetmap.org",
-    "osm_id": "osm-10594043017"
+    "fuente_coordenadas": "https://www.openstreetmap.org"
   },
   {
     "id": "29-29010133",
@@ -5335,6 +5335,32 @@
     "direccion": "AVDA. ORTEGA Y GASSET NUM. 90 (BDA. SANTA CRISTINA)",
     "localidad": "Málaga",
     "sector": "SECTOR CARRETERA DE CARTAMA",
+    "zona": "Málaga capital",
+    "provincia": "Málaga",
+    "guardia": false,
+    "fuente": "https://farmaciasguardia.farmaceuticos.com/web_guardias",
+    "lat": null,
+    "lng": null
+  },
+  {
+    "id": "29-29000334",
+    "cofm_id": "29000334",
+    "direccion": "AVDA. LOS GUINDOS (BDA. SANTA PAULA",
+    "localidad": "Málaga",
+    "sector": "SECTOR CARRETERA DE CADIZ",
+    "zona": "Málaga capital",
+    "provincia": "Málaga",
+    "guardia": false,
+    "fuente": "https://farmaciasguardia.farmaceuticos.com/web_guardias",
+    "lat": null,
+    "lng": null
+  },
+  {
+    "id": "29-29010159",
+    "cofm_id": "29010159",
+    "direccion": "C/ COMPOSITOR LEHMBERG RUIZ ED. OCHOA",
+    "localidad": "Málaga",
+    "sector": "SECTOR HILERA",
     "zona": "Málaga capital",
     "provincia": "Málaga",
     "guardia": false,
