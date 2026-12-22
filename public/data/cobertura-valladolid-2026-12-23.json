@@ -1,0 +1,18 @@
+{
+  "fecha": "2026-12-23",
+  "provincia": "Valladolid",
+  "fuente": "https://ciudadanos.farmaceuticosdevalladolid.es/FarmaciasGuardia.aspx",
+  "completa": false,
+  "consultas": [
+    {
+      "nombre": "Fuente provincial",
+      "estado": "error",
+      "error": "'fuente_coordenadas'"
+    }
+  ],
+  "farmacias": 28,
+  "farmacias_confirmadas": 28,
+  "con_coordenadas": 27,
+  "calendario_actualizado": true,
+  "guardias_conservadas_no_reconfirmadas": 0
+}
