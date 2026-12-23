@@ -1,0 +1,75 @@
+[
+  {
+    "id": "govern-andorra-c11c21bc30f00b52",
+    "cofm_id": null,
+    "nombre": "F. Pasteur",
+    "direccion": "Av. Bra. Armengol 5",
+    "localidad": "Andorra",
+    "provincia": "Andorra",
+    "telefono": "800970",
+    "guardia": true,
+    "fecha_guardia": "2026-12-24",
+    "fuente": "https://www.govern.ad/ca/tematiques/salut/assistencia-sanitaria/farmacies-de-guardia",
+    "localidades_atendidas": [
+      "Andorra"
+    ],
+    "lat": null,
+    "lng": null,
+    "ubicacion_pendiente_verificacion": true,
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-24T00:00:00",
+        "fin": "2026-12-24T09:30:00",
+        "inicio_original": "2026-12-23T22:00:00",
+        "fin_original": "2026-12-24T09:30:00",
+        "tipo": "NIT/ NIGHT 22→9’30 · madrugada iniciada el 2026-12-23"
+      }
+    ],
+    "guardia_franjas": [
+      "NIT/ NIGHT 22→9’30 · madrugada iniciada el 2026-12-23"
+    ],
+    "fuente_documento": "https://www.govern.ad/documents/d/guest/farmacies_guardia_desembre_2026?download=true",
+    "guardia_desde_ayer": true,
+    "guardia_franja": "NIT/ NIGHT 22→9’30 · madrugada iniciada el 2026-12-23"
+  },
+  {
+    "id": "govern-andorra-6ee9e030bc745e06",
+    "cofm_id": null,
+    "nombre": "F. Guitart",
+    "direccion": "C/ Prat de la Creu 59-65",
+    "localidad": "Andorra",
+    "provincia": "Andorra",
+    "telefono": "825033",
+    "guardia": true,
+    "fecha_guardia": "2026-12-24",
+    "fuente": "https://www.govern.ad/ca/tematiques/salut/assistencia-sanitaria/farmacies-de-guardia",
+    "localidades_atendidas": [
+      "Andorra"
+    ],
+    "lat": null,
+    "lng": null,
+    "ubicacion_pendiente_verificacion": true,
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-24T09:30:00",
+        "fin": "2026-12-24T22:00:00",
+        "inicio_original": "2026-12-24T09:30:00",
+        "fin_original": "2026-12-24T22:00:00",
+        "tipo": "DIA/ DAY 9’30→22"
+      },
+      {
+        "inicio": "2026-12-24T22:00:00",
+        "fin": "2026-12-25T00:00:00",
+        "inicio_original": "2026-12-24T22:00:00",
+        "fin_original": "2026-12-25T09:30:00",
+        "tipo": "NIT/ NIGHT 22→9’30"
+      }
+    ],
+    "guardia_franjas": [
+      "DIA/ DAY 9’30→22",
+      "NIT/ NIGHT 22→9’30"
+    ],
+    "fuente_documento": "https://www.govern.ad/documents/d/guest/farmacies_guardia_desembre_2026?download=true",
+    "guardia_franja": "DIA/ DAY 9’30→22 · NIT/ NIGHT 22→9’30"
+  }
+]

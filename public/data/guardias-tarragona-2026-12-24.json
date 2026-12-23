@@ -1,0 +1,2338 @@
+[
+  {
+    "id": "cof-tarragona-119",
+    "nombre": "Climent Pons, Lourdes",
+    "direccion": "Anselm Clavé, 35",
+    "localidad": "Valls",
+    "provincia": "Tarragona",
+    "cp": "43800",
+    "telefono": "977600763",
+    "observaciones": "Dilluns a Divendres: De 8:30 a 20:30 Dissabtes: de 9:00 a 13:30",
+    "lat": 41.286667,
+    "lng": 1.2530841,
+    "ubicacion_pendiente_verificacion": false,
+    "guardia": true,
+    "fecha_guardia": "2026-12-24",
+    "guardia_franja": "Servei d'Urgències Diürn (9:00h a 22:00h) · Servei d'Urgències Nocturn (22:00h a 9:00h)",
+    "guardia_franjas": [
+      "Servei d'Urgències Diürn (9:00h a 22:00h)",
+      "Servei d'Urgències Nocturn (22:00h a 9:00h)"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-24T09:00:00",
+        "fin": "2026-12-24T22:00:00",
+        "inicio_original": "2026-12-24T09:00:00",
+        "fin_original": "2026-12-24T22:00:00",
+        "tipo": "Diürn"
+      },
+      {
+        "inicio": "2026-12-24T22:00:00",
+        "fin": "2026-12-25T00:00:00",
+        "inicio_original": "2026-12-24T22:00:00",
+        "fin_original": "2026-12-25T09:00:00",
+        "tipo": "Nocturn"
+      }
+    ],
+    "localidades_atendidas": [
+      "Aiguamúrcia-Santes",
+      "Alcover",
+      "Alió",
+      "Bràfim",
+      "Cabra del Camp",
+      "El Milà",
+      "El Pla de Sta. Maria",
+      "El Pont d'Armentera",
+      "El Rourell",
+      "Els Garidells",
+      "Figuerola del Camp",
+      "La Masó",
+      "La Riba",
+      "La Secuita",
+      "Masllorenç",
+      "Mont-ral",
+      "Montferri",
+      "Nulles",
+      "Perafort",
+      "Puigpelat",
+      "Querol",
+      "Renau",
+      "Rodonyà",
+      "Santes Creus",
+      "Vallmoll",
+      "Valls",
+      "Vespella de Gaià",
+      "Vila-rodona",
+      "Vilabella",
+      "Vilallonga del camp"
+    ],
+    "fuente": "https://www.coft.cat/font/guardies.php",
+    "fuentes": [
+      "https://www.coft.cat/font/guardies.php",
+      "https://www.coft.cat/font/fitxafarma.php?cfci=119"
+    ],
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.coft.cat/font/fitxafarma.php?cfci=119",
+    "ajuste_ubicacion_m": 13.6,
+    "osm_id": "osm-7297534438",
+    "referencia_ubicacion": "https://www.openstreetmap.org/node/7297534438",
+    "nota_ubicacion": "Marcador del Colegio contrastado con una farmacia OSM a 13.6 m."
+  },
+  {
+    "id": "cof-tarragona-254",
+    "nombre": "Jiménez Carrero, Marta",
+    "direccion": "Major, 1",
+    "localidad": "Masllorenç",
+    "provincia": "Tarragona",
+    "cp": "43718",
+    "telefono": "977628351",
+    "observaciones": "Guardies nocturnes a Valls",
+    "lat": null,
+    "lng": null,
+    "ubicacion_pendiente_verificacion": true,
+    "guardia": true,
+    "fecha_guardia": "2026-12-24",
+    "guardia_franja": "Servei d'Urgències Nocturn (22:00h a 9:00h)",
+    "guardia_franjas": [
+      "Servei d'Urgències Nocturn (22:00h a 9:00h)"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-24T22:00:00",
+        "fin": "2026-12-25T00:00:00",
+        "inicio_original": "2026-12-24T22:00:00",
+        "fin_original": "2026-12-25T09:00:00",
+        "tipo": "Nocturn"
+      }
+    ],
+    "localidades_atendidas": [
+      "Aiguamúrcia-Santes",
+      "Alió",
+      "Bràfim",
+      "Cabra del Camp",
+      "El Milà",
+      "El Pla de Sta. Maria",
+      "El Pont d'Armentera",
+      "Masllorenç",
+      "Puigpelat",
+      "Rodonyà",
+      "Santes Creus",
+      "Vila-rodona",
+      "Vilabella"
+    ],
+    "fuente": "https://www.coft.cat/font/guardies.php",
+    "fuentes": [
+      "https://www.coft.cat/font/guardies.php",
+      "https://www.coft.cat/font/fitxafarma.php?cfci=254"
+    ]
+  },
+  {
+    "id": "cof-tarragona-25",
+    "nombre": "Tombas Ribas, Mª Rosa",
+    "direccion": "Major, 20",
+    "localidad": "Cornudella de Montsant",
+    "provincia": "Tarragona",
+    "cp": "43360",
+    "telefono": "977821093",
+    "observaciones": "(Les guàrdies de dissabtes, diumenges i festius serveis només de matins). Farmàcia en servei de guàrdia localitzada. Fora de l'horari ordinari d'atenció al públic -migdia- trucar al telèfon d'urgències 616049623",
+    "lat": null,
+    "lng": null,
+    "ubicacion_pendiente_verificacion": true,
+    "guardia": true,
+    "fecha_guardia": "2026-12-24",
+    "guardia_franja": "Servei d'Urgències Diürn (9:00h a 22:00h)",
+    "guardia_franjas": [
+      "Servei d'Urgències Diürn (9:00h a 22:00h)"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-24T09:00:00",
+        "fin": "2026-12-24T22:00:00",
+        "inicio_original": "2026-12-24T09:00:00",
+        "fin_original": "2026-12-24T22:00:00",
+        "tipo": "Diürn"
+      }
+    ],
+    "localidades_atendidas": [
+      "Albarca",
+      "Cornudella de Montsant",
+      "La Morera de Montsant",
+      "Margalef de Montsant",
+      "Poboleda",
+      "Prades",
+      "Scala-dei",
+      "Siurana",
+      "Ulldemolins"
+    ],
+    "fuente": "https://www.coft.cat/font/guardies.php",
+    "fuentes": [
+      "https://www.coft.cat/font/guardies.php",
+      "https://www.coft.cat/font/fitxafarma.php?cfci=25"
+    ]
+  },
+  {
+    "id": "cof-tarragona-371",
+    "nombre": "Fontestad Crespo, Jose Vicente",
+    "direccion": "C/ Sant Jordi, 1",
+    "localidad": "El Vendrell",
+    "provincia": "Tarragona",
+    "cp": "43700",
+    "telefono": "977177319",
+    "observaciones": "",
+    "lat": null,
+    "lng": null,
+    "ubicacion_pendiente_verificacion": true,
+    "guardia": true,
+    "fecha_guardia": "2026-12-24",
+    "guardia_franja": "Servei d'Urgències Diürn (9:00h a 22:00h) · Servei d'Urgències Nocturn (22:00h a 9:00h)",
+    "guardia_franjas": [
+      "Servei d'Urgències Diürn (9:00h a 22:00h)",
+      "Servei d'Urgències Nocturn (22:00h a 9:00h)"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-24T09:00:00",
+        "fin": "2026-12-24T22:00:00",
+        "inicio_original": "2026-12-24T09:00:00",
+        "fin_original": "2026-12-24T22:00:00",
+        "tipo": "Diürn"
+      },
+      {
+        "inicio": "2026-12-24T22:00:00",
+        "fin": "2026-12-25T00:00:00",
+        "inicio_original": "2026-12-24T22:00:00",
+        "fin_original": "2026-12-25T09:00:00",
+        "tipo": "Nocturn"
+      }
+    ],
+    "localidades_atendidas": [
+      "Albinyana",
+      "Banyeres del Penedès",
+      "Bellvei",
+      "Bonastre",
+      "El Montmell",
+      "El Vendrell",
+      "L'Arboç",
+      "La Bisbal del Penedès",
+      "Llorenç del Penedès",
+      "Sant Jaume dels Domenys",
+      "Santa Oliva"
+    ],
+    "fuente": "https://www.coft.cat/font/guardies.php",
+    "fuentes": [
+      "https://www.coft.cat/font/guardies.php",
+      "https://www.coft.cat/font/fitxafarma.php?cfci=371"
+    ]
+  },
+  {
+    "id": "cof-tarragona-1",
+    "nombre": "Martinez Salvador, Maria Angeles",
+    "direccion": "Felip Pedrell, 1",
+    "localidad": "Alcanar",
+    "provincia": "Tarragona",
+    "cp": "43530",
+    "telefono": "977732291",
+    "observaciones": "Horari de guardies: Dissabte 09'30 - 13'30 16'30 - 20'30 Diumenge 11'00 - 13'30 17'30 - 20'30 resta d'hores, ùrgencies amb recepta mèdica trucar al 680 904 459",
+    "lat": 40.543491,
+    "lng": 0.480748,
+    "ubicacion_pendiente_verificacion": false,
+    "guardia": true,
+    "fecha_guardia": "2026-12-24",
+    "guardia_franja": "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior) · Servei d'Urgències Diürn (9:00h a 22:00h) · Servei d'Urgències Nocturn (22:00h a 9:00h)",
+    "guardia_franjas": [
+      "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)",
+      "Servei d'Urgències Diürn (9:00h a 22:00h)",
+      "Servei d'Urgències Nocturn (22:00h a 9:00h)"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-24T00:00:00",
+        "fin": "2026-12-24T09:00:00",
+        "inicio_original": "2026-12-23T22:00:00",
+        "fin_original": "2026-12-24T09:00:00",
+        "tipo": "Nocturn"
+      },
+      {
+        "inicio": "2026-12-24T09:00:00",
+        "fin": "2026-12-24T22:00:00",
+        "inicio_original": "2026-12-24T09:00:00",
+        "fin_original": "2026-12-24T22:00:00",
+        "tipo": "Diürn"
+      },
+      {
+        "inicio": "2026-12-24T22:00:00",
+        "fin": "2026-12-25T00:00:00",
+        "inicio_original": "2026-12-24T22:00:00",
+        "fin_original": "2026-12-25T09:00:00",
+        "tipo": "Nocturn"
+      }
+    ],
+    "localidades_atendidas": [
+      "Alcanar",
+      "Cases d'Alcanar"
+    ],
+    "fuente": "https://www.coft.cat/font/guardies.php",
+    "fuentes": [
+      "https://www.coft.cat/font/guardies.php",
+      "https://www.coft.cat/font/fitxafarma.php?cfci=1"
+    ],
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.coft.cat/font/fitxafarma.php?cfci=1",
+    "ajuste_ubicacion_m": 7.7,
+    "osm_id": "osm-7295574934",
+    "referencia_ubicacion": "https://www.openstreetmap.org/node/7295574934",
+    "nota_ubicacion": "Marcador del Colegio contrastado con una farmacia OSM a 7.7 m."
+  },
+  {
+    "id": "cof-tarragona-248",
+    "nombre": "De Miguel Gasol, M.Teresa",
+    "direccion": "Major, 2",
+    "localidad": "La Pobla de Mafumet",
+    "provincia": "Tarragona",
+    "cp": "43140",
+    "telefono": "977840525",
+    "observaciones": "festius i guardies nocturnes Tarragona,Reus i/o Valls Dissabtes alterns entre les dues OF de La Pobla de Mafumet de 9:00 a 13:00 hores.",
+    "lat": null,
+    "lng": null,
+    "ubicacion_pendiente_verificacion": true,
+    "guardia": true,
+    "fecha_guardia": "2026-12-24",
+    "guardia_franja": "Servei d'Urgències Diürn (9:00h a 22:00h)",
+    "guardia_franjas": [
+      "Servei d'Urgències Diürn (9:00h a 22:00h)"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-24T09:00:00",
+        "fin": "2026-12-24T22:00:00",
+        "inicio_original": "2026-12-24T09:00:00",
+        "fin_original": "2026-12-24T22:00:00",
+        "tipo": "Diürn"
+      }
+    ],
+    "localidades_atendidas": [
+      "Alcover",
+      "Almoster",
+      "Arbolí",
+      "Capafonts",
+      "Constantí",
+      "El Morell",
+      "El Rourell",
+      "Els Pallaresos",
+      "L'Albiol",
+      "La Pobla de Mafumet",
+      "La Riba",
+      "La Secuita",
+      "La Selva del Camp",
+      "Perafort",
+      "Renau",
+      "Vilallonga del camp"
+    ],
+    "fuente": "https://www.coft.cat/font/guardies.php",
+    "fuentes": [
+      "https://www.coft.cat/font/guardies.php",
+      "https://www.coft.cat/font/fitxafarma.php?cfci=248"
+    ]
+  },
+  {
+    "id": "cof-tarragona-54",
+    "nombre": "Piqué,Joaquim - Piqué,Tania ,",
+    "direccion": "Pça. Mercadal, 8",
+    "localidad": "Reus",
+    "provincia": "Tarragona",
+    "cp": "43201",
+    "telefono": "977127084",
+    "observaciones": "",
+    "lat": 41.154762,
+    "lng": 1.1087983,
+    "ubicacion_pendiente_verificacion": false,
+    "guardia": true,
+    "fecha_guardia": "2026-12-24",
+    "guardia_franja": "Servei d'Urgències Diürn (9:00h a 22:00h)",
+    "guardia_franjas": [
+      "Servei d'Urgències Diürn (9:00h a 22:00h)"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-24T09:00:00",
+        "fin": "2026-12-24T22:00:00",
+        "inicio_original": "2026-12-24T09:00:00",
+        "fin_original": "2026-12-24T22:00:00",
+        "tipo": "Diürn"
+      }
+    ],
+    "localidades_atendidas": [
+      "Alcover",
+      "Alforja",
+      "Almoster",
+      "Arbolí",
+      "Botarell",
+      "Capafonts",
+      "Castellvell del Camp",
+      "Colldejou",
+      "Constantí",
+      "Cornudella de Montsant",
+      "Duesaigües",
+      "El Morell",
+      "L'Albiol",
+      "L'Aleixar",
+      "L'Argentera",
+      "La Febró",
+      "La Pobla de Mafumet",
+      "La Riba",
+      "La Selva del Camp",
+      "Les Borges del Camp",
+      "Maspujols",
+      "Montbrió del Camp",
+      "Poboleda",
+      "Prades",
+      "Renau",
+      "Reus",
+      "Riudecanyes",
+      "Riudecols",
+      "Riudoms",
+      "Ulldemolins",
+      "Vespella de Gaià",
+      "Vilallonga del camp",
+      "Vilanova de Prades",
+      "Vilaplana",
+      "Vinyols i Els Arcs"
+    ],
+    "fuente": "https://www.coft.cat/font/guardies.php",
+    "fuentes": [
+      "https://www.coft.cat/font/guardies.php",
+      "https://www.coft.cat/font/fitxafarma.php?cfci=54"
+    ],
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.coft.cat/font/fitxafarma.php?cfci=54",
+    "ajuste_ubicacion_m": 5.3,
+    "osm_id": "osm-5088309109",
+    "referencia_ubicacion": "https://www.openstreetmap.org/node/5088309109",
+    "nota_ubicacion": "Marcador del Colegio contrastado con una farmacia OSM a 5.3 m."
+  },
+  {
+    "id": "cof-tarragona-312",
+    "nombre": "Guillen-Navàs-Sentis-Villanueva ,",
+    "direccion": "Av. Paisos Catalans,116 dreta",
+    "localidad": "Reus",
+    "provincia": "Tarragona",
+    "cp": "43205",
+    "telefono": "977322751",
+    "observaciones": "Tots els dies del any 24 hores",
+    "lat": null,
+    "lng": null,
+    "ubicacion_pendiente_verificacion": true,
+    "guardia": true,
+    "fecha_guardia": "2026-12-24",
+    "guardia_franja": "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior) · Servei d'Urgències Diürn (9:00h a 22:00h) · Servei d'Urgències Nocturn (22:00h a 9:00h)",
+    "guardia_franjas": [
+      "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)",
+      "Servei d'Urgències Diürn (9:00h a 22:00h)",
+      "Servei d'Urgències Nocturn (22:00h a 9:00h)"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-24T00:00:00",
+        "fin": "2026-12-24T09:00:00",
+        "inicio_original": "2026-12-23T22:00:00",
+        "fin_original": "2026-12-24T09:00:00",
+        "tipo": "Nocturn"
+      },
+      {
+        "inicio": "2026-12-24T09:00:00",
+        "fin": "2026-12-24T22:00:00",
+        "inicio_original": "2026-12-24T09:00:00",
+        "fin_original": "2026-12-24T22:00:00",
+        "tipo": "Diürn"
+      },
+      {
+        "inicio": "2026-12-24T22:00:00",
+        "fin": "2026-12-25T00:00:00",
+        "inicio_original": "2026-12-24T22:00:00",
+        "fin_original": "2026-12-25T09:00:00",
+        "tipo": "Nocturn"
+      }
+    ],
+    "localidades_atendidas": [
+      "Alcover",
+      "Alforja",
+      "Almoster",
+      "Arbolí",
+      "Botarell",
+      "Capafonts",
+      "Castellvell del Camp",
+      "Colldejou",
+      "Constantí",
+      "Cornudella de Montsant",
+      "Duesaigües",
+      "El Morell",
+      "L'Albiol",
+      "L'Aleixar",
+      "L'Argentera",
+      "La Febró",
+      "La Pobla de Mafumet",
+      "La Riba",
+      "La Selva del Camp",
+      "Les Borges del Camp",
+      "Maspujols",
+      "Montbrió del Camp",
+      "Poboleda",
+      "Prades",
+      "Renau",
+      "Reus",
+      "Riudecanyes",
+      "Riudecols",
+      "Riudoms",
+      "Ulldemolins",
+      "Vespella de Gaià",
+      "Vilallonga del camp",
+      "Vilanova de Prades",
+      "Vilaplana",
+      "Vinyols i Els Arcs"
+    ],
+    "fuente": "https://www.coft.cat/font/guardies.php",
+    "fuentes": [
+      "https://www.coft.cat/font/guardies.php",
+      "https://www.coft.cat/font/fitxafarma.php?cfci=312"
+    ]
+  },
+  {
+    "id": "cof-tarragona-96",
+    "nombre": "Gamundi - Miret , cb",
+    "direccion": "Av. Colon, 8 (Ferreries)",
+    "localidad": "Tortosa",
+    "provincia": "Tarragona",
+    "cp": "43500",
+    "telefono": "977501229",
+    "observaciones": "Dilluns a divendres 09:00 a 22:00 Dissabte 09:30 a 13:15 i de 17:00 a 20:00",
+    "lat": null,
+    "lng": null,
+    "ubicacion_pendiente_verificacion": true,
+    "guardia": true,
+    "fecha_guardia": "2026-12-24",
+    "guardia_franja": "Servei d'Urgències Diürn (9:00h a 22:00h) · Servei d'Urgències Nocturn (22:00h a 9:00h)",
+    "guardia_franjas": [
+      "Servei d'Urgències Diürn (9:00h a 22:00h)",
+      "Servei d'Urgències Nocturn (22:00h a 9:00h)"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-24T09:00:00",
+        "fin": "2026-12-24T22:00:00",
+        "inicio_original": "2026-12-24T09:00:00",
+        "fin_original": "2026-12-24T22:00:00",
+        "tipo": "Diürn"
+      },
+      {
+        "inicio": "2026-12-24T22:00:00",
+        "fin": "2026-12-25T00:00:00",
+        "inicio_original": "2026-12-24T22:00:00",
+        "fin_original": "2026-12-25T09:00:00",
+        "tipo": "Nocturn"
+      }
+    ],
+    "localidades_atendidas": [
+      "Aldover",
+      "Alfara de Carles",
+      "Benifallet",
+      "Jesús",
+      "Mas de Barberans",
+      "Paüls",
+      "Roquetes",
+      "Tivenys",
+      "Tortosa",
+      "Xerta"
+    ],
+    "fuente": "https://www.coft.cat/font/guardies.php",
+    "fuentes": [
+      "https://www.coft.cat/font/guardies.php",
+      "https://www.coft.cat/font/fitxafarma.php?cfci=96"
+    ]
+  },
+  {
+    "id": "cof-tarragona-142",
+    "nombre": "Joan Mestres V. - Joan Mestres P. cb ,",
+    "direccion": "Sant Jordi, 25",
+    "localidad": "Montbrió del Camp",
+    "provincia": "Tarragona",
+    "cp": "43340",
+    "telefono": "977826060",
+    "observaciones": "GUARDIES NOCTURNES REUS / CAMBRILS",
+    "lat": null,
+    "lng": null,
+    "ubicacion_pendiente_verificacion": true,
+    "guardia": true,
+    "fecha_guardia": "2026-12-24",
+    "guardia_franja": "Servei d'Urgències Diürn (9:00h a 22:00h)",
+    "guardia_franjas": [
+      "Servei d'Urgències Diürn (9:00h a 22:00h)"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-24T09:00:00",
+        "fin": "2026-12-24T22:00:00",
+        "inicio_original": "2026-12-24T09:00:00",
+        "fin_original": "2026-12-24T22:00:00",
+        "tipo": "Diürn"
+      }
+    ],
+    "localidades_atendidas": [
+      "Alforja",
+      "Botarell",
+      "L'Aleixar",
+      "Les Borges del Camp",
+      "Maspujols",
+      "Montbrió del Camp",
+      "Riudecanyes",
+      "Riudecols",
+      "Riudoms",
+      "Vilaplana",
+      "Vinyols i Els Arcs"
+    ],
+    "fuente": "https://www.coft.cat/font/guardies.php",
+    "fuentes": [
+      "https://www.coft.cat/font/guardies.php",
+      "https://www.coft.cat/font/fitxafarma.php?cfci=142"
+    ]
+  },
+  {
+    "id": "cof-tarragona-20",
+    "nombre": "Barcelona Marti, Frederic",
+    "direccion": "Avda. Independencia, 1",
+    "localidad": "Cambrils",
+    "provincia": "Tarragona",
+    "cp": "43850",
+    "telefono": "977360466",
+    "observaciones": "Dilluns a Dissabte de 08:30 a 21:00 Diumenges i Festius de 09:30 a 13:30",
+    "lat": null,
+    "lng": null,
+    "ubicacion_pendiente_verificacion": true,
+    "guardia": true,
+    "fecha_guardia": "2026-12-24",
+    "guardia_franja": "Servei d'Urgències Diürn (9:00h a 22:00h) · Servei d'Urgències Nocturn (22:00h a 9:00h)",
+    "guardia_franjas": [
+      "Servei d'Urgències Diürn (9:00h a 22:00h)",
+      "Servei d'Urgències Nocturn (22:00h a 9:00h)"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-24T09:00:00",
+        "fin": "2026-12-24T22:00:00",
+        "inicio_original": "2026-12-24T09:00:00",
+        "fin_original": "2026-12-24T22:00:00",
+        "tipo": "Diürn"
+      },
+      {
+        "inicio": "2026-12-24T22:00:00",
+        "fin": "2026-12-25T00:00:00",
+        "inicio_original": "2026-12-24T22:00:00",
+        "fin_original": "2026-12-25T09:00:00",
+        "tipo": "Nocturn"
+      }
+    ],
+    "localidades_atendidas": [
+      "Alforja",
+      "Botarell",
+      "Cambrils",
+      "L'Aleixar",
+      "Les Borges del Camp",
+      "Maspujols",
+      "Miami-platja",
+      "Mont-roig del Camp",
+      "Montbrió del Camp",
+      "Pratdip",
+      "Riudecanyes",
+      "Riudecols",
+      "Riudoms",
+      "Vandellòs i L'Hospitalet de L'Infant",
+      "Vilanova d'Escornalbou",
+      "Vilaplana",
+      "Vinyols i Els Arcs"
+    ],
+    "fuente": "https://www.coft.cat/font/guardies.php",
+    "fuentes": [
+      "https://www.coft.cat/font/guardies.php",
+      "https://www.coft.cat/font/fitxafarma.php?cfci=20"
+    ]
+  },
+  {
+    "id": "cof-tarragona-347",
+    "nombre": "Corredera Sabarich, Beatriu",
+    "direccion": "Avda. Sant Jordi, 19 - 21 (Fcia Sant Jordi)",
+    "localidad": "Torredembarra",
+    "provincia": "Tarragona",
+    "cp": "43830",
+    "telefono": "977642750",
+    "observaciones": "Hivern: Dilluns a divendres, de 9 a 13:30 i de 16:30 a 20:30 Dissabtes de 9 a 13:30 Estiu: Dilluns a dissabte, de 9:00 a 13:30 i de 17:00 a 21:00 Dissabtes de 9 a 13:30",
+    "lat": null,
+    "lng": null,
+    "ubicacion_pendiente_verificacion": true,
+    "guardia": true,
+    "fecha_guardia": "2026-12-24",
+    "guardia_franja": "Servei d'Urgències Diürn (9:00h a 22:00h) · Servei d'Urgències Nocturn (22:00h a 9:00h)",
+    "guardia_franjas": [
+      "Servei d'Urgències Diürn (9:00h a 22:00h)",
+      "Servei d'Urgències Nocturn (22:00h a 9:00h)"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-24T09:00:00",
+        "fin": "2026-12-24T22:00:00",
+        "inicio_original": "2026-12-24T09:00:00",
+        "fin_original": "2026-12-24T22:00:00",
+        "tipo": "Diürn"
+      },
+      {
+        "inicio": "2026-12-24T22:00:00",
+        "fin": "2026-12-25T00:00:00",
+        "inicio_original": "2026-12-24T22:00:00",
+        "fin_original": "2026-12-25T09:00:00",
+        "tipo": "Nocturn"
+      }
+    ],
+    "localidades_atendidas": [
+      "Altafulla",
+      "Creixell",
+      "La Nou de Gaià",
+      "La Pobla de Montornès",
+      "La Riera de Gaià",
+      "Roda de Barà",
+      "Salomó",
+      "Torredembarra",
+      "Vespella de Gaià"
+    ],
+    "fuente": "https://www.coft.cat/font/guardies.php",
+    "fuentes": [
+      "https://www.coft.cat/font/guardies.php",
+      "https://www.coft.cat/font/fitxafarma.php?cfci=347"
+    ]
+  },
+  {
+    "id": "cof-tarragona-8",
+    "nombre": "Salom Jovani, Angela ,",
+    "direccion": "Sebastià Joan Arbó, 85",
+    "localidad": "Amposta",
+    "provincia": "Tarragona",
+    "cp": "43870",
+    "telefono": "977704076",
+    "observaciones": "Dilluns a Divendres : De 8:30 a 20:30 hores Dissabtes: De 9:00 a 14:00 hores Festius Tancat",
+    "lat": 40.706055,
+    "lng": 0.5754889,
+    "ubicacion_pendiente_verificacion": false,
+    "guardia": true,
+    "fecha_guardia": "2026-12-24",
+    "guardia_franja": "Servei d'Urgències Diürn (9:00h a 22:00h) · Servei d'Urgències Nocturn (22:00h a 9:00h)",
+    "guardia_franjas": [
+      "Servei d'Urgències Diürn (9:00h a 22:00h)",
+      "Servei d'Urgències Nocturn (22:00h a 9:00h)"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-24T09:00:00",
+        "fin": "2026-12-24T22:00:00",
+        "inicio_original": "2026-12-24T09:00:00",
+        "fin_original": "2026-12-24T22:00:00",
+        "tipo": "Diürn"
+      },
+      {
+        "inicio": "2026-12-24T22:00:00",
+        "fin": "2026-12-25T00:00:00",
+        "inicio_original": "2026-12-24T22:00:00",
+        "fin_original": "2026-12-25T09:00:00",
+        "tipo": "Nocturn"
+      }
+    ],
+    "localidades_atendidas": [
+      "Amposta",
+      "Els Muntells",
+      "Freginals",
+      "Godall",
+      "L'Aldea",
+      "La Galera",
+      "Masdenverge",
+      "Santa Bàrbara"
+    ],
+    "fuente": "https://www.coft.cat/font/guardies.php",
+    "fuentes": [
+      "https://www.coft.cat/font/guardies.php",
+      "https://www.coft.cat/font/fitxafarma.php?cfci=8"
+    ],
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.coft.cat/font/fitxafarma.php?cfci=8",
+    "ajuste_ubicacion_m": 13.1,
+    "osm_id": "osm-7295588779",
+    "referencia_ubicacion": "https://www.openstreetmap.org/node/7295588779",
+    "nota_ubicacion": "Marcador del Colegio contrastado con una farmacia OSM a 13.1 m."
+  },
+  {
+    "id": "cof-tarragona-313",
+    "nombre": "Villanueva Pla, Francisco",
+    "direccion": "Major,23",
+    "localidad": "Caseres",
+    "provincia": "Tarragona",
+    "cp": "43787",
+    "telefono": "977431859",
+    "observaciones": "",
+    "lat": null,
+    "lng": null,
+    "ubicacion_pendiente_verificacion": true,
+    "guardia": true,
+    "fecha_guardia": "2026-12-24",
+    "guardia_franja": "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior) · Servei d'Urgències Diürn (9:00h a 22:00h) · Servei d'Urgències Nocturn (22:00h a 9:00h)",
+    "guardia_franjas": [
+      "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)",
+      "Servei d'Urgències Diürn (9:00h a 22:00h)",
+      "Servei d'Urgències Nocturn (22:00h a 9:00h)"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-24T00:00:00",
+        "fin": "2026-12-24T09:00:00",
+        "inicio_original": "2026-12-23T22:00:00",
+        "fin_original": "2026-12-24T09:00:00",
+        "tipo": "Nocturn"
+      },
+      {
+        "inicio": "2026-12-24T09:00:00",
+        "fin": "2026-12-24T22:00:00",
+        "inicio_original": "2026-12-24T09:00:00",
+        "fin_original": "2026-12-24T22:00:00",
+        "tipo": "Diürn"
+      },
+      {
+        "inicio": "2026-12-24T22:00:00",
+        "fin": "2026-12-25T00:00:00",
+        "inicio_original": "2026-12-24T22:00:00",
+        "fin_original": "2026-12-25T09:00:00",
+        "tipo": "Nocturn"
+      }
+    ],
+    "localidades_atendidas": [
+      "Arnes",
+      "Batea",
+      "Bot",
+      "Caseres",
+      "Corbera d'Ebre",
+      "El Pinell de Brai",
+      "Gandesa",
+      "Ginestar",
+      "Horta de Sant Joan",
+      "La Fatarella",
+      "La Pobla de Massaluca",
+      "Prat de Comte",
+      "Vilalba dels Arcs"
+    ],
+    "fuente": "https://www.coft.cat/font/guardies.php",
+    "fuentes": [
+      "https://www.coft.cat/font/guardies.php",
+      "https://www.coft.cat/font/fitxafarma.php?cfci=313"
+    ]
+  },
+  {
+    "id": "cof-tarragona-32",
+    "nombre": "Barbero Pàmies, Mª Pilar",
+    "direccion": "Sant Jordi, 19",
+    "localidad": "Flix",
+    "provincia": "Tarragona",
+    "cp": "43750",
+    "telefono": "977410529",
+    "observaciones": "La guardia comença dissabte a les 14 h. i acabarà dilluns a les 9 h Horarí sense recepta: Dissabte 17,30h a 20,30h Diumenge 11,30h a 14,30h",
+    "lat": 41.230335,
+    "lng": 0.5506637,
+    "ubicacion_pendiente_verificacion": false,
+    "guardia": true,
+    "fecha_guardia": "2026-12-24",
+    "guardia_franja": "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior) · Servei d'Urgències Diürn (9:00h a 22:00h) · Servei d'Urgències Nocturn (22:00h a 9:00h)",
+    "guardia_franjas": [
+      "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)",
+      "Servei d'Urgències Diürn (9:00h a 22:00h)",
+      "Servei d'Urgències Nocturn (22:00h a 9:00h)"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-24T00:00:00",
+        "fin": "2026-12-24T09:00:00",
+        "inicio_original": "2026-12-23T22:00:00",
+        "fin_original": "2026-12-24T09:00:00",
+        "tipo": "Nocturn"
+      },
+      {
+        "inicio": "2026-12-24T09:00:00",
+        "fin": "2026-12-24T22:00:00",
+        "inicio_original": "2026-12-24T09:00:00",
+        "fin_original": "2026-12-24T22:00:00",
+        "tipo": "Diürn"
+      },
+      {
+        "inicio": "2026-12-24T22:00:00",
+        "fin": "2026-12-25T00:00:00",
+        "inicio_original": "2026-12-24T22:00:00",
+        "fin_original": "2026-12-25T09:00:00",
+        "tipo": "Nocturn"
+      }
+    ],
+    "localidades_atendidas": [
+      "Ascó",
+      "Flix",
+      "La Palma d'Ebre",
+      "La Torre de l'Espanyol",
+      "Riba-roja d'Ebre",
+      "Vinebre"
+    ],
+    "fuente": "https://www.coft.cat/font/guardies.php",
+    "fuentes": [
+      "https://www.coft.cat/font/guardies.php",
+      "https://www.coft.cat/font/fitxafarma.php?cfci=32"
+    ],
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.coft.cat/font/fitxafarma.php?cfci=32",
+    "ajuste_ubicacion_m": 8.3,
+    "osm_id": "osm-650907809",
+    "referencia_ubicacion": "https://www.openstreetmap.org/node/650907809",
+    "nota_ubicacion": "Marcador del Colegio contrastado con una farmacia OSM a 8.3 m."
+  },
+  {
+    "id": "cof-tarragona-182",
+    "nombre": "Suriol Roig, Ramón",
+    "direccion": "Av. Penedès, 8",
+    "localidad": "L'Arboç",
+    "provincia": "Tarragona",
+    "cp": "43720",
+    "telefono": "977670487",
+    "observaciones": "Dilluns a Divendres de 8.30 a 20.30 hores. Dissabtes de 9:00 a 13.30 hores.",
+    "lat": null,
+    "lng": null,
+    "ubicacion_pendiente_verificacion": true,
+    "guardia": true,
+    "fecha_guardia": "2026-12-24",
+    "guardia_franja": "Servei d'Urgències Diürn (9:00h a 22:00h)",
+    "guardia_franjas": [
+      "Servei d'Urgències Diürn (9:00h a 22:00h)"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-24T09:00:00",
+        "fin": "2026-12-24T22:00:00",
+        "inicio_original": "2026-12-24T09:00:00",
+        "fin_original": "2026-12-24T22:00:00",
+        "tipo": "Diürn"
+      }
+    ],
+    "localidades_atendidas": [
+      "Banyeres del Penedès",
+      "Bellvei",
+      "El Montmell",
+      "L'Arboç",
+      "La Bisbal del Penedès",
+      "Llorenç del Penedès",
+      "Sant Jaume dels Domenys"
+    ],
+    "fuente": "https://www.coft.cat/font/guardies.php",
+    "fuentes": [
+      "https://www.coft.cat/font/guardies.php",
+      "https://www.coft.cat/font/fitxafarma.php?cfci=182"
+    ]
+  },
+  {
+    "id": "cof-tarragona-40",
+    "nombre": "Sánchez Farré, Anna",
+    "direccion": "Carrer Batlle Dionís Mestre, núm. 1",
+    "localidad": "Montblanc",
+    "provincia": "Tarragona",
+    "cp": "43400",
+    "telefono": "977860020",
+    "observaciones": "Dilluns a Divendres de 09:00 a 21:00 Dissabtes de 09:00 a 14:00 Festius Tancat Fora d'aquest horari s'atendran les urgències (amb recepta mèdica) trucant al telefon móbil 630864014",
+    "lat": null,
+    "lng": null,
+    "ubicacion_pendiente_verificacion": true,
+    "guardia": true,
+    "fecha_guardia": "2026-12-24",
+    "guardia_franja": "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior) · Servei d'Urgències Diürn (9:00h a 22:00h) · Servei d'Urgències Nocturn (22:00h a 9:00h)",
+    "guardia_franjas": [
+      "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)",
+      "Servei d'Urgències Diürn (9:00h a 22:00h)",
+      "Servei d'Urgències Nocturn (22:00h a 9:00h)"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-24T00:00:00",
+        "fin": "2026-12-24T09:00:00",
+        "inicio_original": "2026-12-23T22:00:00",
+        "fin_original": "2026-12-24T09:00:00",
+        "tipo": "Nocturn"
+      },
+      {
+        "inicio": "2026-12-24T09:00:00",
+        "fin": "2026-12-24T22:00:00",
+        "inicio_original": "2026-12-24T09:00:00",
+        "fin_original": "2026-12-24T22:00:00",
+        "tipo": "Diürn"
+      },
+      {
+        "inicio": "2026-12-24T22:00:00",
+        "fin": "2026-12-25T00:00:00",
+        "inicio_original": "2026-12-24T22:00:00",
+        "fin_original": "2026-12-25T09:00:00",
+        "tipo": "Nocturn"
+      }
+    ],
+    "localidades_atendidas": [
+      "Barberà de la Conca",
+      "Blancafort",
+      "Conesa",
+      "Cornudella de Montsant",
+      "Forès",
+      "L'Espluga de Francolí",
+      "Les Piles",
+      "Montblanc",
+      "Passanant",
+      "Pira",
+      "Poboleda",
+      "Pontils",
+      "Prades",
+      "Rocafort de Queralt",
+      "Sarral",
+      "Savallà del Comtat",
+      "Senan",
+      "Solivella",
+      "Ulldemolins",
+      "Vallclara",
+      "Vallfogona de Riucorb",
+      "Vilanova de Prades",
+      "Vilaverd",
+      "Vimbodí"
+    ],
+    "fuente": "https://www.coft.cat/font/guardies.php",
+    "fuentes": [
+      "https://www.coft.cat/font/guardies.php",
+      "https://www.coft.cat/font/fitxafarma.php?cfci=40"
+    ]
+  },
+  {
+    "id": "cof-tarragona-30",
+    "nombre": "Pascual Barriga, Moixes",
+    "direccion": "Pça. de la Quartera, 40",
+    "localidad": "Falset",
+    "provincia": "Tarragona",
+    "cp": "43730",
+    "telefono": "644221701",
+    "observaciones": "dissabtes 9 a 13:30h. ELS DIES 24 i 25 gener 2 i 3 maig 29 i 30 d'agost 5 i 6 desembre GUARDIES A MORA DE D´EBRE",
+    "lat": null,
+    "lng": null,
+    "ubicacion_pendiente_verificacion": true,
+    "guardia": true,
+    "fecha_guardia": "2026-12-24",
+    "guardia_franja": "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior) · Servei d'Urgències Diürn (9:00h a 22:00h) · Servei d'Urgències Nocturn (22:00h a 9:00h)",
+    "guardia_franjas": [
+      "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)",
+      "Servei d'Urgències Diürn (9:00h a 22:00h)",
+      "Servei d'Urgències Nocturn (22:00h a 9:00h)"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-24T00:00:00",
+        "fin": "2026-12-24T09:00:00",
+        "inicio_original": "2026-12-23T22:00:00",
+        "fin_original": "2026-12-24T09:00:00",
+        "tipo": "Nocturn"
+      },
+      {
+        "inicio": "2026-12-24T09:00:00",
+        "fin": "2026-12-24T22:00:00",
+        "inicio_original": "2026-12-24T09:00:00",
+        "fin_original": "2026-12-24T22:00:00",
+        "tipo": "Diürn"
+      },
+      {
+        "inicio": "2026-12-24T22:00:00",
+        "fin": "2026-12-25T00:00:00",
+        "inicio_original": "2026-12-24T22:00:00",
+        "fin_original": "2026-12-25T09:00:00",
+        "tipo": "Nocturn"
+      }
+    ],
+    "localidades_atendidas": [
+      "Bellmunt del Priorat",
+      "Cabacés",
+      "Capçanes",
+      "El Lloar",
+      "El Masroig",
+      "El Molar",
+      "Els Guiamets",
+      "Falset",
+      "Gratallops",
+      "La Bisbal de Falset",
+      "La Figuera",
+      "La Torre de Fontaubella",
+      "La Vilella Alta",
+      "La Vilella Baixa",
+      "Marçà",
+      "Porrera",
+      "Pradell de la Teixeta",
+      "Torroja del Priorat"
+    ],
+    "fuente": "https://www.coft.cat/font/guardies.php",
+    "fuentes": [
+      "https://www.coft.cat/font/guardies.php",
+      "https://www.coft.cat/font/fitxafarma.php?cfci=30"
+    ]
+  },
+  {
+    "id": "cof-tarragona-44",
+    "nombre": "Nogues - Veciana , cb",
+    "direccion": "Major, 17",
+    "localidad": "Móra la Nova",
+    "provincia": "Tarragona",
+    "cp": "43770",
+    "telefono": "977400368",
+    "observaciones": "Farmàcia autoritzada a fer guàrdies localitzades. guardies diürnes de dissabtes de 9 a 13 hores",
+    "lat": null,
+    "lng": null,
+    "ubicacion_pendiente_verificacion": true,
+    "guardia": true,
+    "fecha_guardia": "2026-12-24",
+    "guardia_franja": "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior) · Servei d'Urgències Diürn (9:00h a 22:00h) · Servei d'Urgències Nocturn (22:00h a 9:00h)",
+    "guardia_franjas": [
+      "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)",
+      "Servei d'Urgències Diürn (9:00h a 22:00h)",
+      "Servei d'Urgències Nocturn (22:00h a 9:00h)"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-24T00:00:00",
+        "fin": "2026-12-24T09:00:00",
+        "inicio_original": "2026-12-23T22:00:00",
+        "fin_original": "2026-12-24T09:00:00",
+        "tipo": "Nocturn"
+      },
+      {
+        "inicio": "2026-12-24T09:00:00",
+        "fin": "2026-12-24T22:00:00",
+        "inicio_original": "2026-12-24T09:00:00",
+        "fin_original": "2026-12-24T22:00:00",
+        "tipo": "Diürn"
+      },
+      {
+        "inicio": "2026-12-24T22:00:00",
+        "fin": "2026-12-25T00:00:00",
+        "inicio_original": "2026-12-24T22:00:00",
+        "fin_original": "2026-12-25T09:00:00",
+        "tipo": "Nocturn"
+      }
+    ],
+    "localidades_atendidas": [
+      "Benissanet",
+      "Garcia",
+      "Ginestar",
+      "Miravet",
+      "Móra d'Ebre",
+      "Móra la Nova",
+      "Prat de Comte",
+      "Rasquera",
+      "Tivissa"
+    ],
+    "fuente": "https://www.coft.cat/font/guardies.php",
+    "fuentes": [
+      "https://www.coft.cat/font/guardies.php",
+      "https://www.coft.cat/font/fitxafarma.php?cfci=44"
+    ]
+  },
+  {
+    "id": "cof-tarragona-251",
+    "nombre": "Lluis M. Medrano - Maria A. Mauri ,",
+    "direccion": "Sant Pere, 44-46",
+    "localidad": "Calafell",
+    "provincia": "Tarragona",
+    "cp": "43820",
+    "telefono": "977690308",
+    "observaciones": "",
+    "lat": 41.188519,
+    "lng": 1.569479,
+    "ubicacion_pendiente_verificacion": false,
+    "guardia": true,
+    "fecha_guardia": "2026-12-24",
+    "guardia_franja": "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior) · Servei d'Urgències Diürn (9:00h a 22:00h) · Servei d'Urgències Nocturn (22:00h a 9:00h)",
+    "guardia_franjas": [
+      "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)",
+      "Servei d'Urgències Diürn (9:00h a 22:00h)",
+      "Servei d'Urgències Nocturn (22:00h a 9:00h)"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-24T00:00:00",
+        "fin": "2026-12-24T09:00:00",
+        "inicio_original": "2026-12-23T22:00:00",
+        "fin_original": "2026-12-24T09:00:00",
+        "tipo": "Nocturn"
+      },
+      {
+        "inicio": "2026-12-24T09:00:00",
+        "fin": "2026-12-24T22:00:00",
+        "inicio_original": "2026-12-24T09:00:00",
+        "fin_original": "2026-12-24T22:00:00",
+        "tipo": "Diürn"
+      },
+      {
+        "inicio": "2026-12-24T22:00:00",
+        "fin": "2026-12-25T00:00:00",
+        "inicio_original": "2026-12-24T22:00:00",
+        "fin_original": "2026-12-25T09:00:00",
+        "tipo": "Nocturn"
+      }
+    ],
+    "localidades_atendidas": [
+      "Calafell",
+      "Cubelles",
+      "Cunit"
+    ],
+    "fuente": "https://www.coft.cat/font/guardies.php",
+    "fuentes": [
+      "https://www.coft.cat/font/guardies.php",
+      "https://www.coft.cat/font/fitxafarma.php?cfci=251"
+    ],
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.coft.cat/font/fitxafarma.php?cfci=251",
+    "ajuste_ubicacion_m": 9.2,
+    "osm_id": "osm-3729476855",
+    "referencia_ubicacion": "https://www.openstreetmap.org/node/3729476855",
+    "nota_ubicacion": "Marcador del Colegio contrastado con una farmacia OSM a 9.2 m."
+  },
+  {
+    "id": "cof-tarragona-320",
+    "nombre": "Curto Gonzalvo, Mireia",
+    "direccion": "Avinguda Catalunya, 75",
+    "localidad": "L'Aldea",
+    "provincia": "Tarragona",
+    "cp": "43896",
+    "telefono": "977452056",
+    "observaciones": "GUARDIES NOCTURNES AMPOSTA Dissabte de 9:30 a 13:30",
+    "lat": 40.741333,
+    "lng": 0.610948,
+    "ubicacion_pendiente_verificacion": false,
+    "guardia": true,
+    "fecha_guardia": "2026-12-24",
+    "guardia_franja": "Servei d'Urgències Diürn (9:00h a 22:00h)",
+    "guardia_franjas": [
+      "Servei d'Urgències Diürn (9:00h a 22:00h)"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-24T09:00:00",
+        "fin": "2026-12-24T22:00:00",
+        "inicio_original": "2026-12-24T09:00:00",
+        "fin_original": "2026-12-24T22:00:00",
+        "tipo": "Diürn"
+      }
+    ],
+    "localidades_atendidas": [
+      "Camarles",
+      "L'Aldea",
+      "L'Ampolla"
+    ],
+    "fuente": "https://www.coft.cat/font/guardies.php",
+    "fuentes": [
+      "https://www.coft.cat/font/guardies.php",
+      "https://www.coft.cat/font/fitxafarma.php?cfci=320"
+    ],
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.coft.cat/font/fitxafarma.php?cfci=320",
+    "ajuste_ubicacion_m": 10.1,
+    "osm_id": "osm-7295588771",
+    "referencia_ubicacion": "https://www.openstreetmap.org/node/7295588771",
+    "nota_ubicacion": "Marcador del Colegio contrastado con una farmacia OSM a 10.1 m."
+  },
+  {
+    "id": "cof-tarragona-108",
+    "nombre": "Queralt, Matilde - Queralt, Montserrat ,",
+    "direccion": "Goles de l´Ebre, 272",
+    "localidad": "Deltebre",
+    "provincia": "Tarragona",
+    "cp": "43580",
+    "telefono": "977480070",
+    "observaciones": "CANVIS DE GUARDIA: -setmanals 20,30 del divendres -festius 9,30 del mati HORARI TARDA JUNY-JULIOL-AGOST:17-21",
+    "lat": null,
+    "lng": null,
+    "ubicacion_pendiente_verificacion": true,
+    "guardia": true,
+    "fecha_guardia": "2026-12-24",
+    "guardia_franja": "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior) · Servei d'Urgències Diürn (9:00h a 22:00h) · Servei d'Urgències Nocturn (22:00h a 9:00h)",
+    "guardia_franjas": [
+      "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)",
+      "Servei d'Urgències Diürn (9:00h a 22:00h)",
+      "Servei d'Urgències Nocturn (22:00h a 9:00h)"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-24T00:00:00",
+        "fin": "2026-12-24T09:00:00",
+        "inicio_original": "2026-12-23T22:00:00",
+        "fin_original": "2026-12-24T09:00:00",
+        "tipo": "Nocturn"
+      },
+      {
+        "inicio": "2026-12-24T09:00:00",
+        "fin": "2026-12-24T22:00:00",
+        "inicio_original": "2026-12-24T09:00:00",
+        "fin_original": "2026-12-24T22:00:00",
+        "tipo": "Diürn"
+      },
+      {
+        "inicio": "2026-12-24T22:00:00",
+        "fin": "2026-12-25T00:00:00",
+        "inicio_original": "2026-12-24T22:00:00",
+        "fin_original": "2026-12-25T09:00:00",
+        "tipo": "Nocturn"
+      }
+    ],
+    "localidades_atendidas": [
+      "Camarles",
+      "Deltebre",
+      "L'Ampolla",
+      "S. Jaume d'Enveja"
+    ],
+    "fuente": "https://www.coft.cat/font/guardies.php",
+    "fuentes": [
+      "https://www.coft.cat/font/guardies.php",
+      "https://www.coft.cat/font/fitxafarma.php?cfci=108"
+    ]
+  },
+  {
+    "id": "cof-tarragona-42",
+    "nombre": "Guillen Gibert, Eva",
+    "direccion": "Avinguda de Reus, núm. 1",
+    "localidad": "Mont-roig del Camp",
+    "provincia": "Tarragona",
+    "cp": "43300",
+    "telefono": "977837702",
+    "observaciones": "GUARDIES NOCTURNES CAMBRILS",
+    "lat": null,
+    "lng": null,
+    "ubicacion_pendiente_verificacion": true,
+    "guardia": true,
+    "fecha_guardia": "2026-12-24",
+    "guardia_franja": "Servei d'Urgències Diürn (9:00h a 22:00h)",
+    "guardia_franjas": [
+      "Servei d'Urgències Diürn (9:00h a 22:00h)"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-24T09:00:00",
+        "fin": "2026-12-24T22:00:00",
+        "inicio_original": "2026-12-24T09:00:00",
+        "fin_original": "2026-12-24T22:00:00",
+        "tipo": "Diürn"
+      }
+    ],
+    "localidades_atendidas": [
+      "Colldejou",
+      "Duesaigües",
+      "Miami-platja",
+      "Mont-roig del Camp",
+      "Pratdip",
+      "Vandellòs i L'Hospitalet de L'Infant",
+      "Vilanova d'Escornalbou"
+    ],
+    "fuente": "https://www.coft.cat/font/guardies.php",
+    "fuentes": [
+      "https://www.coft.cat/font/guardies.php",
+      "https://www.coft.cat/font/fitxafarma.php?cfci=42"
+    ]
+  },
+  {
+    "id": "cof-tarragona-29",
+    "nombre": "Rovira Sánchez, Albert",
+    "direccion": "Pau Casals, 1",
+    "localidad": "L'Espluga de Francolí",
+    "provincia": "Tarragona",
+    "cp": "43440",
+    "telefono": "977870031",
+    "observaciones": "Horari Estiu/Tardor, fins el 30 d’octubre Dilluns a Dissabte laborables: De 9:00 a 13:30 i de 17:00 a 20:30 Diumenges i Festius: De 10 a 13:30 i de 18 A 20:00. Horari Hivern/Primavera, fins l’1 de novembre Dilluns a Dissabte Laborables: De 9 a 13:30 i de 16:30 a 20:00. Diumenges i Festius: De 10 a 13:30 i de 17 A 20:30. guardies diurnes localitzades Trucar al Ajuntament Tel. 977 87 00 05 GUARDIES NOCTURNES A MONTBLANC",
+    "lat": null,
+    "lng": null,
+    "ubicacion_pendiente_verificacion": true,
+    "guardia": true,
+    "fecha_guardia": "2026-12-24",
+    "guardia_franja": "Servei d'Urgències Diürn (9:00h a 22:00h)",
+    "guardia_franjas": [
+      "Servei d'Urgències Diürn (9:00h a 22:00h)"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-24T09:00:00",
+        "fin": "2026-12-24T22:00:00",
+        "inicio_original": "2026-12-24T09:00:00",
+        "fin_original": "2026-12-24T22:00:00",
+        "tipo": "Diürn"
+      }
+    ],
+    "localidades_atendidas": [
+      "Conesa",
+      "L'Espluga de Francolí",
+      "Rocafort de Queralt",
+      "Vimbodí"
+    ],
+    "fuente": "https://www.coft.cat/font/guardies.php",
+    "fuentes": [
+      "https://www.coft.cat/font/guardies.php",
+      "https://www.coft.cat/font/fitxafarma.php?cfci=29"
+    ]
+  },
+  {
+    "id": "cof-tarragona-78",
+    "nombre": "Sabido Foraster, Julieta",
+    "direccion": "C/ Sant Antoni Maria Claret, 18",
+    "localidad": "Tarragona",
+    "provincia": "Tarragona",
+    "cp": "43002",
+    "telefono": "977896078",
+    "observaciones": "Horari d Hivern (1 de gener a 31 de maig i 16 setembre a 31 desembre) Dilluns a divendres 08:00 a 21:00h Dissabtes 09:00 a 21:00h ESTIU: (1 de juny a 15 de setembre) Dilluns a divendres de 09:00 a 22:00h Dissabtes de 09:00 a 22:00h",
+    "lat": null,
+    "lng": null,
+    "ubicacion_pendiente_verificacion": true,
+    "guardia": true,
+    "fecha_guardia": "2026-12-24",
+    "guardia_franja": "Servei d'Urgències Diürn (9:00h a 22:00h) · Servei d'Urgències Nocturn (22:00h a 9:00h)",
+    "guardia_franjas": [
+      "Servei d'Urgències Diürn (9:00h a 22:00h)",
+      "Servei d'Urgències Nocturn (22:00h a 9:00h)"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-24T09:00:00",
+        "fin": "2026-12-24T22:00:00",
+        "inicio_original": "2026-12-24T09:00:00",
+        "fin_original": "2026-12-24T22:00:00",
+        "tipo": "Diürn"
+      },
+      {
+        "inicio": "2026-12-24T22:00:00",
+        "fin": "2026-12-25T00:00:00",
+        "inicio_original": "2026-12-24T22:00:00",
+        "fin_original": "2026-12-25T09:00:00",
+        "tipo": "Nocturn"
+      }
+    ],
+    "localidades_atendidas": [
+      "Constantí",
+      "El Catllar",
+      "Els Pallaresos",
+      "La Canonja",
+      "Renau",
+      "Tarragona",
+      "Vespella de Gaià"
+    ],
+    "fuente": "https://www.coft.cat/font/guardies.php",
+    "fuentes": [
+      "https://www.coft.cat/font/guardies.php",
+      "https://www.coft.cat/font/fitxafarma.php?cfci=78"
+    ]
+  },
+  {
+    "id": "cof-tarragona-164",
+    "nombre": "Plana Garcia, Virginia",
+    "direccion": "Sant Benildo,10",
+    "localidad": "Tarragona",
+    "provincia": "Tarragona",
+    "cp": "43006",
+    "telefono": "977549790",
+    "observaciones": "Dilluns a divendres (LABORABLES) de 8:00h a 22:00h Dissabtes, diumenges i festius de 09:00h a 22:00h.",
+    "lat": null,
+    "lng": null,
+    "ubicacion_pendiente_verificacion": true,
+    "guardia": true,
+    "fecha_guardia": "2026-12-24",
+    "guardia_franja": "Servei d'Urgències Diürn (9:00h a 22:00h)",
+    "guardia_franjas": [
+      "Servei d'Urgències Diürn (9:00h a 22:00h)"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-24T09:00:00",
+        "fin": "2026-12-24T22:00:00",
+        "inicio_original": "2026-12-24T09:00:00",
+        "fin_original": "2026-12-24T22:00:00",
+        "tipo": "Diürn"
+      }
+    ],
+    "localidades_atendidas": [
+      "Constantí",
+      "El Catllar",
+      "Els Pallaresos",
+      "La Canonja",
+      "Renau",
+      "Tarragona",
+      "Vespella de Gaià"
+    ],
+    "fuente": "https://www.coft.cat/font/guardies.php",
+    "fuentes": [
+      "https://www.coft.cat/font/guardies.php",
+      "https://www.coft.cat/font/fitxafarma.php?cfci=164"
+    ]
+  },
+  {
+    "id": "cof-tarragona-338",
+    "nombre": "Serrano Baiget, Jordi",
+    "direccion": "Avda. Barcelona, 71 - 73",
+    "localidad": "Cunit",
+    "provincia": "Tarragona",
+    "cp": "43881",
+    "telefono": "977675243",
+    "observaciones": "Dilluns a dissabte de 9 a 20:30 El 24 i el 31 de desembre, de 9:00 a 19:00 l'1 de juny a l'11 de setembre: Dilluns a dissabte de 9:00 a 21:00 Diumenges i Festius de 9:00 a 14:00",
+    "lat": null,
+    "lng": null,
+    "ubicacion_pendiente_verificacion": true,
+    "guardia": true,
+    "fecha_guardia": "2026-12-24",
+    "guardia_franja": "Servei d'Urgències Diürn (9:00h a 22:00h)",
+    "guardia_franjas": [
+      "Servei d'Urgències Diürn (9:00h a 22:00h)"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-24T09:00:00",
+        "fin": "2026-12-24T22:00:00",
+        "inicio_original": "2026-12-24T09:00:00",
+        "fin_original": "2026-12-24T22:00:00",
+        "tipo": "Diürn"
+      }
+    ],
+    "localidades_atendidas": [
+      "Cubelles",
+      "Cunit"
+    ],
+    "fuente": "https://www.coft.cat/font/guardies.php",
+    "fuentes": [
+      "https://www.coft.cat/font/guardies.php",
+      "https://www.coft.cat/font/fitxafarma.php?cfci=338"
+    ]
+  },
+  {
+    "id": "cof-tarragona-337",
+    "nombre": "Rabal Fernandez, Clara",
+    "direccion": "Carrer Mestre Francisco Rodríguez, 2",
+    "localidad": "L'Ametlla de Mar",
+    "provincia": "Tarragona",
+    "cp": "43860",
+    "telefono": "977493493",
+    "observaciones": "De Gener a juny i de setembre a desembre (hivern) De Dilluns a divendres de 9 a 20h Juliol i Agost (estiu) De Dilluns a Dissabtes (1) de 9 a 20h",
+    "lat": 40.882179,
+    "lng": 0.7989702,
+    "ubicacion_pendiente_verificacion": false,
+    "guardia": true,
+    "fecha_guardia": "2026-12-24",
+    "guardia_franja": "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior) · Servei d'Urgències Diürn (9:00h a 22:00h) · Servei d'Urgències Nocturn (22:00h a 9:00h)",
+    "guardia_franjas": [
+      "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)",
+      "Servei d'Urgències Diürn (9:00h a 22:00h)",
+      "Servei d'Urgències Nocturn (22:00h a 9:00h)"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-24T00:00:00",
+        "fin": "2026-12-24T09:00:00",
+        "inicio_original": "2026-12-23T22:00:00",
+        "fin_original": "2026-12-24T09:00:00",
+        "tipo": "Nocturn"
+      },
+      {
+        "inicio": "2026-12-24T09:00:00",
+        "fin": "2026-12-24T22:00:00",
+        "inicio_original": "2026-12-24T09:00:00",
+        "fin_original": "2026-12-24T22:00:00",
+        "tipo": "Diürn"
+      },
+      {
+        "inicio": "2026-12-24T22:00:00",
+        "fin": "2026-12-25T00:00:00",
+        "inicio_original": "2026-12-24T22:00:00",
+        "fin_original": "2026-12-25T09:00:00",
+        "tipo": "Nocturn"
+      }
+    ],
+    "localidades_atendidas": [
+      "El Perelló",
+      "L'Ametlla de Mar",
+      "L'Ampolla"
+    ],
+    "fuente": "https://www.coft.cat/font/guardies.php",
+    "fuentes": [
+      "https://www.coft.cat/font/guardies.php",
+      "https://www.coft.cat/font/fitxafarma.php?cfci=337"
+    ],
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.coft.cat/font/fitxafarma.php?cfci=337",
+    "ajuste_ubicacion_m": 10.2,
+    "osm_id": "osm-9032302106",
+    "referencia_ubicacion": "https://www.openstreetmap.org/node/9032302106",
+    "nota_ubicacion": "Marcador del Colegio contrastado con una farmacia OSM a 10.2 m."
+  },
+  {
+    "id": "cof-tarragona-23",
+    "nombre": "Mestre Bellaubi, M. José",
+    "direccion": "Mig, 17",
+    "localidad": "La Sénia",
+    "provincia": "Tarragona",
+    "cp": "43560",
+    "telefono": "977713233",
+    "observaciones": "Dilluns a Divendres de 09:00 a 13.30 i de 16:30 a 20:30 Dissabtes: De 09:00 a 13:30 TELEF.URGÈNCIES 678 84 67 71 629 34 31 36",
+    "lat": 40.635017,
+    "lng": 0.281503,
+    "ubicacion_pendiente_verificacion": false,
+    "guardia": true,
+    "fecha_guardia": "2026-12-24",
+    "guardia_franja": "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior) · Servei d'Urgències Diürn (9:00h a 22:00h) · Servei d'Urgències Nocturn (22:00h a 9:00h)",
+    "guardia_franjas": [
+      "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)",
+      "Servei d'Urgències Diürn (9:00h a 22:00h)",
+      "Servei d'Urgències Nocturn (22:00h a 9:00h)"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-24T00:00:00",
+        "fin": "2026-12-24T09:00:00",
+        "inicio_original": "2026-12-23T22:00:00",
+        "fin_original": "2026-12-24T09:00:00",
+        "tipo": "Nocturn"
+      },
+      {
+        "inicio": "2026-12-24T09:00:00",
+        "fin": "2026-12-24T22:00:00",
+        "inicio_original": "2026-12-24T09:00:00",
+        "fin_original": "2026-12-24T22:00:00",
+        "tipo": "Diürn"
+      },
+      {
+        "inicio": "2026-12-24T22:00:00",
+        "fin": "2026-12-25T00:00:00",
+        "inicio_original": "2026-12-24T22:00:00",
+        "fin_original": "2026-12-25T09:00:00",
+        "tipo": "Nocturn"
+      }
+    ],
+    "localidades_atendidas": [
+      "La Sénia"
+    ],
+    "fuente": "https://www.coft.cat/font/guardies.php",
+    "fuentes": [
+      "https://www.coft.cat/font/guardies.php",
+      "https://www.coft.cat/font/fitxafarma.php?cfci=23"
+    ],
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.coft.cat/font/fitxafarma.php?cfci=23",
+    "ajuste_ubicacion_m": 4.8,
+    "osm_id": "osm-7343835531",
+    "referencia_ubicacion": "https://www.openstreetmap.org/node/7343835531",
+    "nota_ubicacion": "Marcador del Colegio contrastado con una farmacia OSM a 4.8 m."
+  },
+  {
+    "id": "cof-tarragona-179",
+    "nombre": "Bel, Mercè - Mur, Carles ,",
+    "direccion": "Sant Isidre, 87",
+    "localidad": "S. Carles de la Ràpita",
+    "provincia": "Tarragona",
+    "cp": "43540",
+    "telefono": "977741460",
+    "observaciones": "HORARI TARDES DE JUNY JULIOL AGOST I SEPTEMBRE DE 17.00 A 21.00",
+    "lat": null,
+    "lng": null,
+    "ubicacion_pendiente_verificacion": true,
+    "guardia": true,
+    "fecha_guardia": "2026-12-24",
+    "guardia_franja": "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior) · Servei d'Urgències Diürn (9:00h a 22:00h) · Servei d'Urgències Nocturn (22:00h a 9:00h)",
+    "guardia_franjas": [
+      "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)",
+      "Servei d'Urgències Diürn (9:00h a 22:00h)",
+      "Servei d'Urgències Nocturn (22:00h a 9:00h)"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-24T00:00:00",
+        "fin": "2026-12-24T09:00:00",
+        "inicio_original": "2026-12-23T22:00:00",
+        "fin_original": "2026-12-24T09:00:00",
+        "tipo": "Nocturn"
+      },
+      {
+        "inicio": "2026-12-24T09:00:00",
+        "fin": "2026-12-24T22:00:00",
+        "inicio_original": "2026-12-24T09:00:00",
+        "fin_original": "2026-12-24T22:00:00",
+        "tipo": "Diürn"
+      },
+      {
+        "inicio": "2026-12-24T22:00:00",
+        "fin": "2026-12-25T00:00:00",
+        "inicio_original": "2026-12-24T22:00:00",
+        "fin_original": "2026-12-25T09:00:00",
+        "tipo": "Nocturn"
+      }
+    ],
+    "localidades_atendidas": [
+      "S. Carles de la Ràpita"
+    ],
+    "fuente": "https://www.coft.cat/font/guardies.php",
+    "fuentes": [
+      "https://www.coft.cat/font/guardies.php",
+      "https://www.coft.cat/font/fitxafarma.php?cfci=179"
+    ]
+  },
+  {
+    "id": "cof-tarragona-109",
+    "nombre": "Blanch Pastor, Jordi Xavier",
+    "direccion": "Major, 1",
+    "localidad": "S. Jaume d'Enveja",
+    "provincia": "Tarragona",
+    "cp": "43877",
+    "telefono": "977468111",
+    "observaciones": "Horari d´hivern: de l’1 de gener al 31 de maig i de l’1 de setembre al 31 de desembre) Dilluns a Divendres: de 09:00 a 13:00h i de 16:30 a 20:30h Dissabtes: de 09:00 a 13:00h i de 17:00 a 20:00h Diumenge i festius de 10:00 a 13:00h Horari d´estiu: de l’1 de juny al 31 d'agost: Dilluns a Divendres de 09:00 a 13:00h i de 17:00 a 21:00h Dissabte de 09:00 a 13:00h i de 17:00 a 20:00h Diumenge i festius de 10:00 a 13:00h",
+    "lat": null,
+    "lng": null,
+    "ubicacion_pendiente_verificacion": true,
+    "guardia": true,
+    "fecha_guardia": "2026-12-24",
+    "guardia_franja": "Servei d'Urgències Diürn (9:00h a 22:00h)",
+    "guardia_franjas": [
+      "Servei d'Urgències Diürn (9:00h a 22:00h)"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-24T09:00:00",
+        "fin": "2026-12-24T22:00:00",
+        "inicio_original": "2026-12-24T09:00:00",
+        "fin_original": "2026-12-24T22:00:00",
+        "tipo": "Diürn"
+      }
+    ],
+    "localidades_atendidas": [
+      "S. Jaume d'Enveja"
+    ],
+    "fuente": "https://www.coft.cat/font/guardies.php",
+    "fuentes": [
+      "https://www.coft.cat/font/guardies.php",
+      "https://www.coft.cat/font/fitxafarma.php?cfci=109"
+    ]
+  },
+  {
+    "id": "cof-tarragona-223",
+    "nombre": "Calatayud Boquera, M. Dolors",
+    "direccion": "Vía Roma, 17-19",
+    "localidad": "Salou",
+    "provincia": "Tarragona",
+    "cp": "43840",
+    "telefono": "977382761",
+    "observaciones": "Dilluns a Dissabte 9:00 a 21:00",
+    "lat": 41.079163,
+    "lng": 1.133256,
+    "ubicacion_pendiente_verificacion": false,
+    "guardia": true,
+    "fecha_guardia": "2026-12-24",
+    "guardia_franja": "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior) · Servei d'Urgències Diürn (9:00h a 22:00h) · Servei d'Urgències Nocturn (22:00h a 9:00h)",
+    "guardia_franjas": [
+      "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)",
+      "Servei d'Urgències Diürn (9:00h a 22:00h)",
+      "Servei d'Urgències Nocturn (22:00h a 9:00h)"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-24T00:00:00",
+        "fin": "2026-12-24T09:00:00",
+        "inicio_original": "2026-12-23T22:00:00",
+        "fin_original": "2026-12-24T09:00:00",
+        "tipo": "Nocturn"
+      },
+      {
+        "inicio": "2026-12-24T09:00:00",
+        "fin": "2026-12-24T22:00:00",
+        "inicio_original": "2026-12-24T09:00:00",
+        "fin_original": "2026-12-24T22:00:00",
+        "tipo": "Diürn"
+      },
+      {
+        "inicio": "2026-12-24T22:00:00",
+        "fin": "2026-12-25T00:00:00",
+        "inicio_original": "2026-12-24T22:00:00",
+        "fin_original": "2026-12-25T09:00:00",
+        "tipo": "Nocturn"
+      }
+    ],
+    "localidades_atendidas": [
+      "Salou"
+    ],
+    "fuente": "https://www.coft.cat/font/guardies.php",
+    "fuentes": [
+      "https://www.coft.cat/font/guardies.php",
+      "https://www.coft.cat/font/fitxafarma.php?cfci=223"
+    ],
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.coft.cat/font/fitxafarma.php?cfci=223",
+    "ajuste_ubicacion_m": 13.6,
+    "osm_id": "osm-1215481787",
+    "referencia_ubicacion": "https://www.openstreetmap.org/node/1215481787",
+    "nota_ubicacion": "Marcador del Colegio contrastado con una farmacia OSM a 13.6 m."
+  },
+  {
+    "id": "cof-tarragona-71",
+    "nombre": "Balcells Sabate, Josep",
+    "direccion": "Major, 7",
+    "localidad": "Sta. Coloma de Queralt",
+    "provincia": "Tarragona",
+    "cp": "43420",
+    "telefono": "977880030",
+    "observaciones": "",
+    "lat": null,
+    "lng": null,
+    "ubicacion_pendiente_verificacion": true,
+    "guardia": true,
+    "fecha_guardia": "2026-12-24",
+    "guardia_franja": "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior) · Servei d'Urgències Diürn (9:00h a 22:00h) · Servei d'Urgències Nocturn (22:00h a 9:00h)",
+    "guardia_franjas": [
+      "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)",
+      "Servei d'Urgències Diürn (9:00h a 22:00h)",
+      "Servei d'Urgències Nocturn (22:00h a 9:00h)"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-24T00:00:00",
+        "fin": "2026-12-24T09:00:00",
+        "inicio_original": "2026-12-23T22:00:00",
+        "fin_original": "2026-12-24T09:00:00",
+        "tipo": "Nocturn"
+      },
+      {
+        "inicio": "2026-12-24T09:00:00",
+        "fin": "2026-12-24T22:00:00",
+        "inicio_original": "2026-12-24T09:00:00",
+        "fin_original": "2026-12-24T22:00:00",
+        "tipo": "Diürn"
+      },
+      {
+        "inicio": "2026-12-24T22:00:00",
+        "fin": "2026-12-25T00:00:00",
+        "inicio_original": "2026-12-24T22:00:00",
+        "fin_original": "2026-12-25T09:00:00",
+        "tipo": "Nocturn"
+      }
+    ],
+    "localidades_atendidas": [
+      "Sta. Coloma de Queralt"
+    ],
+    "fuente": "https://www.coft.cat/font/guardies.php",
+    "fuentes": [
+      "https://www.coft.cat/font/guardies.php",
+      "https://www.coft.cat/font/fitxafarma.php?cfci=71"
+    ]
+  },
+  {
+    "id": "cof-tarragona-339",
+    "nombre": "Soler Marquez, Rita",
+    "direccion": "Plaça Sales i Ferré, 7",
+    "localidad": "Ulldecona",
+    "provincia": "Tarragona",
+    "cp": "43550",
+    "telefono": "977720913",
+    "observaciones": "Dissabte : 9 a 13:30 Guardia dissabte: 9 a 13.30 i 18.00 a 20.00 Diumenges i festius: 11 a 14 Tarda: guàrdia localitzada Telf. guardia R.Soler: 630-21-70-02",
+    "lat": null,
+    "lng": null,
+    "ubicacion_pendiente_verificacion": true,
+    "guardia": true,
+    "fecha_guardia": "2026-12-24",
+    "guardia_franja": "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior) · Servei d'Urgències Diürn (9:00h a 22:00h) · Servei d'Urgències Nocturn (22:00h a 9:00h)",
+    "guardia_franjas": [
+      "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)",
+      "Servei d'Urgències Diürn (9:00h a 22:00h)",
+      "Servei d'Urgències Nocturn (22:00h a 9:00h)"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-24T00:00:00",
+        "fin": "2026-12-24T09:00:00",
+        "inicio_original": "2026-12-23T22:00:00",
+        "fin_original": "2026-12-24T09:00:00",
+        "tipo": "Nocturn"
+      },
+      {
+        "inicio": "2026-12-24T09:00:00",
+        "fin": "2026-12-24T22:00:00",
+        "inicio_original": "2026-12-24T09:00:00",
+        "fin_original": "2026-12-24T22:00:00",
+        "tipo": "Diürn"
+      },
+      {
+        "inicio": "2026-12-24T22:00:00",
+        "fin": "2026-12-25T00:00:00",
+        "inicio_original": "2026-12-24T22:00:00",
+        "fin_original": "2026-12-25T09:00:00",
+        "tipo": "Nocturn"
+      }
+    ],
+    "localidades_atendidas": [
+      "Ulldecona"
+    ],
+    "fuente": "https://www.coft.cat/font/guardies.php",
+    "fuentes": [
+      "https://www.coft.cat/font/guardies.php",
+      "https://www.coft.cat/font/fitxafarma.php?cfci=339"
+    ]
+  },
+  {
+    "id": "cof-tarragona-358",
+    "nombre": "Esteve Magriña - Xenia Magriña ,",
+    "direccion": "l’Avinguda Verge de Montserrat, núm. 24",
+    "localidad": "Vila-seca",
+    "provincia": "Tarragona",
+    "cp": "43480",
+    "telefono": "977396671",
+    "observaciones": "",
+    "lat": null,
+    "lng": null,
+    "ubicacion_pendiente_verificacion": true,
+    "guardia": true,
+    "fecha_guardia": "2026-12-24",
+    "guardia_franja": "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior) · Servei d'Urgències Diürn (9:00h a 22:00h) · Servei d'Urgències Nocturn (22:00h a 9:00h)",
+    "guardia_franjas": [
+      "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)",
+      "Servei d'Urgències Diürn (9:00h a 22:00h)",
+      "Servei d'Urgències Nocturn (22:00h a 9:00h)"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-24T00:00:00",
+        "fin": "2026-12-24T09:00:00",
+        "inicio_original": "2026-12-23T22:00:00",
+        "fin_original": "2026-12-24T09:00:00",
+        "tipo": "Nocturn"
+      },
+      {
+        "inicio": "2026-12-24T09:00:00",
+        "fin": "2026-12-24T22:00:00",
+        "inicio_original": "2026-12-24T09:00:00",
+        "fin_original": "2026-12-24T22:00:00",
+        "tipo": "Diürn"
+      },
+      {
+        "inicio": "2026-12-24T22:00:00",
+        "fin": "2026-12-25T00:00:00",
+        "inicio_original": "2026-12-24T22:00:00",
+        "fin_original": "2026-12-25T09:00:00",
+        "tipo": "Nocturn"
+      }
+    ],
+    "localidades_atendidas": [
+      "Vila-seca"
+    ],
+    "fuente": "https://www.coft.cat/font/guardies.php",
+    "fuentes": [
+      "https://www.coft.cat/font/guardies.php",
+      "https://www.coft.cat/font/fitxafarma.php?cfci=358"
+    ]
+  },
+  {
+    "id": "cof-tarragona-118",
+    "nombre": "Fernandez-Delgado Salmasm, Amalio",
+    "direccion": "Peixateria, 9",
+    "localidad": "Valls",
+    "provincia": "Tarragona",
+    "cp": "43800",
+    "telefono": "977600490",
+    "observaciones": "",
+    "lat": null,
+    "lng": null,
+    "ubicacion_pendiente_verificacion": true,
+    "guardia": true,
+    "fecha_guardia": "2026-12-24",
+    "guardia_franja": "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)",
+    "guardia_franjas": [
+      "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-24T00:00:00",
+        "fin": "2026-12-24T09:00:00",
+        "inicio_original": "2026-12-23T22:00:00",
+        "fin_original": "2026-12-24T09:00:00",
+        "tipo": "Nocturn"
+      }
+    ],
+    "localidades_atendidas": [
+      "Aiguamúrcia-Santes",
+      "Alcover",
+      "Alió",
+      "Bràfim",
+      "Cabra del Camp",
+      "El Milà",
+      "El Pla de Sta. Maria",
+      "El Pont d'Armentera",
+      "El Rourell",
+      "Els Garidells",
+      "Figuerola del Camp",
+      "La Masó",
+      "La Riba",
+      "La Secuita",
+      "Masllorenç",
+      "Mont-ral",
+      "Montferri",
+      "Nulles",
+      "Perafort",
+      "Puigpelat",
+      "Querol",
+      "Renau",
+      "Rodonyà",
+      "Santes Creus",
+      "Vallmoll",
+      "Valls",
+      "Vespella de Gaià",
+      "Vila-rodona",
+      "Vilabella",
+      "Vilallonga del camp"
+    ],
+    "fuente": "https://www.coft.cat/font/guardies.php",
+    "fuentes": [
+      "https://www.coft.cat/font/guardies.php",
+      "https://www.coft.cat/font/fitxafarma.php?cfci=118"
+    ]
+  },
+  {
+    "id": "cof-tarragona-239",
+    "nombre": "Artigau Sendrós, Mª. Dolors",
+    "direccion": "Montserrat, 9",
+    "localidad": "El Pont d'Armentera",
+    "provincia": "Tarragona",
+    "cp": "43817",
+    "telefono": "977639401",
+    "observaciones": "Guardies nocturnes a Valls",
+    "lat": null,
+    "lng": null,
+    "ubicacion_pendiente_verificacion": true,
+    "guardia": true,
+    "fecha_guardia": "2026-12-24",
+    "guardia_franja": "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)",
+    "guardia_franjas": [
+      "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-24T00:00:00",
+        "fin": "2026-12-24T09:00:00",
+        "inicio_original": "2026-12-23T22:00:00",
+        "fin_original": "2026-12-24T09:00:00",
+        "tipo": "Nocturn"
+      }
+    ],
+    "localidades_atendidas": [
+      "Aiguamúrcia-Santes",
+      "Alió",
+      "Bràfim",
+      "Cabra del Camp",
+      "El Milà",
+      "El Pla de Sta. Maria",
+      "El Pont d'Armentera",
+      "Masllorenç",
+      "Puigpelat",
+      "Rodonyà",
+      "Santes Creus",
+      "Vila-rodona",
+      "Vilabella"
+    ],
+    "fuente": "https://www.coft.cat/font/guardies.php",
+    "fuentes": [
+      "https://www.coft.cat/font/guardies.php",
+      "https://www.coft.cat/font/fitxafarma.php?cfci=239"
+    ]
+  },
+  {
+    "id": "cof-tarragona-193",
+    "nombre": "Bueno Andreu, Vicent",
+    "direccion": "Crta.Valls, 57",
+    "localidad": "El Vendrell",
+    "provincia": "Tarragona",
+    "cp": "43700",
+    "telefono": "977661656",
+    "observaciones": "De 9:00 a 13:30 i de 16:30 a 20:00 Dissabtes de 9:00 a 13:30 Maig, juny, juliol, agost i setembre) Dilluns a divendres De 9:00 a 13:30 i de 16:30 a 20:30 Dissabtes de 9:00 a 13:30",
+    "lat": null,
+    "lng": null,
+    "ubicacion_pendiente_verificacion": true,
+    "guardia": true,
+    "fecha_guardia": "2026-12-24",
+    "guardia_franja": "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)",
+    "guardia_franjas": [
+      "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-24T00:00:00",
+        "fin": "2026-12-24T09:00:00",
+        "inicio_original": "2026-12-23T22:00:00",
+        "fin_original": "2026-12-24T09:00:00",
+        "tipo": "Nocturn"
+      }
+    ],
+    "localidades_atendidas": [
+      "Albinyana",
+      "Banyeres del Penedès",
+      "Bellvei",
+      "Bonastre",
+      "El Montmell",
+      "El Vendrell",
+      "L'Arboç",
+      "La Bisbal del Penedès",
+      "Llorenç del Penedès",
+      "Sant Jaume dels Domenys",
+      "Santa Oliva"
+    ],
+    "fuente": "https://www.coft.cat/font/guardies.php",
+    "fuentes": [
+      "https://www.coft.cat/font/guardies.php",
+      "https://www.coft.cat/font/fitxafarma.php?cfci=193"
+    ]
+  },
+  {
+    "id": "cof-tarragona-94",
+    "nombre": "Renau Aguilar, Lluis",
+    "direccion": "Generalitat, 56",
+    "localidad": "Tortosa",
+    "provincia": "Tarragona",
+    "cp": "43500",
+    "telefono": "977440735",
+    "observaciones": "09:00 - 13:30 i de 17:00 - 20:00",
+    "lat": null,
+    "lng": null,
+    "ubicacion_pendiente_verificacion": true,
+    "guardia": true,
+    "fecha_guardia": "2026-12-24",
+    "guardia_franja": "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)",
+    "guardia_franjas": [
+      "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-24T00:00:00",
+        "fin": "2026-12-24T09:00:00",
+        "inicio_original": "2026-12-23T22:00:00",
+        "fin_original": "2026-12-24T09:00:00",
+        "tipo": "Nocturn"
+      }
+    ],
+    "localidades_atendidas": [
+      "Aldover",
+      "Alfara de Carles",
+      "Benifallet",
+      "Jesús",
+      "Mas de Barberans",
+      "Paüls",
+      "Roquetes",
+      "Tivenys",
+      "Tortosa",
+      "Xerta"
+    ],
+    "fuente": "https://www.coft.cat/font/guardies.php",
+    "fuentes": [
+      "https://www.coft.cat/font/guardies.php",
+      "https://www.coft.cat/font/fitxafarma.php?cfci=94"
+    ]
+  },
+  {
+    "id": "cof-tarragona-274",
+    "nombre": "Valls CB ,",
+    "direccion": "Rambla Jaume I, 15",
+    "localidad": "Cambrils",
+    "provincia": "Tarragona",
+    "cp": "43850",
+    "telefono": "977369003",
+    "observaciones": "HORARI HIVERN Dilluns a Dissabte de 08:30 a 20:30 Diumenges i Festius 09:00 a 14:00 HORARI ESTIU (20/06 A 31/08) Dilluns a Dissabte de 08:30 Diumenges i Festius 09:00 a 14:00 Tancaran els festius 25 i 26/12/26 i 01 i 06/01/26",
+    "lat": 41.066956,
+    "lng": 1.0589048,
+    "ubicacion_pendiente_verificacion": false,
+    "guardia": true,
+    "fecha_guardia": "2026-12-24",
+    "guardia_franja": "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)",
+    "guardia_franjas": [
+      "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-24T00:00:00",
+        "fin": "2026-12-24T09:00:00",
+        "inicio_original": "2026-12-23T22:00:00",
+        "fin_original": "2026-12-24T09:00:00",
+        "tipo": "Nocturn"
+      }
+    ],
+    "localidades_atendidas": [
+      "Alforja",
+      "Botarell",
+      "Cambrils",
+      "L'Aleixar",
+      "Les Borges del Camp",
+      "Maspujols",
+      "Miami-platja",
+      "Mont-roig del Camp",
+      "Montbrió del Camp",
+      "Pratdip",
+      "Riudecanyes",
+      "Riudecols",
+      "Riudoms",
+      "Vandellòs i L'Hospitalet de L'Infant",
+      "Vilanova d'Escornalbou",
+      "Vilaplana",
+      "Vinyols i Els Arcs"
+    ],
+    "fuente": "https://www.coft.cat/font/guardies.php",
+    "fuentes": [
+      "https://www.coft.cat/font/guardies.php",
+      "https://www.coft.cat/font/fitxafarma.php?cfci=274"
+    ],
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.coft.cat/font/fitxafarma.php?cfci=274",
+    "ajuste_ubicacion_m": 12.9,
+    "osm_id": "osm-7319854076",
+    "referencia_ubicacion": "https://www.openstreetmap.org/node/7319854076",
+    "nota_ubicacion": "Marcador del Colegio contrastado con una farmacia OSM a 12.9 m."
+  },
+  {
+    "id": "cof-tarragona-93",
+    "nombre": "Cogul Ardèvol, Mª Blanca",
+    "direccion": "Antoni Roig, 14",
+    "localidad": "Torredembarra",
+    "provincia": "Tarragona",
+    "cp": "43830",
+    "telefono": "977640003",
+    "observaciones": "Dilluns a Divendres de 8:30 a 21:00 Dissabtes de 9:00 a 13.30",
+    "lat": 41.144489,
+    "lng": 1.3978879,
+    "ubicacion_pendiente_verificacion": false,
+    "guardia": true,
+    "fecha_guardia": "2026-12-24",
+    "guardia_franja": "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)",
+    "guardia_franjas": [
+      "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-24T00:00:00",
+        "fin": "2026-12-24T09:00:00",
+        "inicio_original": "2026-12-23T22:00:00",
+        "fin_original": "2026-12-24T09:00:00",
+        "tipo": "Nocturn"
+      }
+    ],
+    "localidades_atendidas": [
+      "Altafulla",
+      "Creixell",
+      "La Nou de Gaià",
+      "La Pobla de Montornès",
+      "La Riera de Gaià",
+      "Roda de Barà",
+      "Salomó",
+      "Torredembarra",
+      "Vespella de Gaià"
+    ],
+    "fuente": "https://www.coft.cat/font/guardies.php",
+    "fuentes": [
+      "https://www.coft.cat/font/guardies.php",
+      "https://www.coft.cat/font/fitxafarma.php?cfci=93"
+    ],
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.coft.cat/font/fitxafarma.php?cfci=93",
+    "ajuste_ubicacion_m": 6.2,
+    "osm_id": "osm-7319727401",
+    "referencia_ubicacion": "https://www.openstreetmap.org/node/7319727401",
+    "nota_ubicacion": "Marcador del Colegio contrastado con una farmacia OSM a 6.2 m."
+  },
+  {
+    "id": "cof-tarragona-341",
+    "nombre": "Moran Sitja, Juan Carlos",
+    "direccion": "Josep Tarradellas, 132",
+    "localidad": "Amposta",
+    "provincia": "Tarragona",
+    "cp": "43870",
+    "telefono": "977707701",
+    "observaciones": "Dilluns a divendres 9:00-13:30 i 16:30-20:30 Dissabtes 9:00-13:00",
+    "lat": 40.703915,
+    "lng": 0.5795874,
+    "ubicacion_pendiente_verificacion": false,
+    "guardia": true,
+    "fecha_guardia": "2026-12-24",
+    "guardia_franja": "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)",
+    "guardia_franjas": [
+      "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-24T00:00:00",
+        "fin": "2026-12-24T09:00:00",
+        "inicio_original": "2026-12-23T22:00:00",
+        "fin_original": "2026-12-24T09:00:00",
+        "tipo": "Nocturn"
+      }
+    ],
+    "localidades_atendidas": [
+      "Amposta",
+      "Els Muntells",
+      "Freginals",
+      "Godall",
+      "L'Aldea",
+      "La Galera",
+      "Masdenverge",
+      "Santa Bàrbara"
+    ],
+    "fuente": "https://www.coft.cat/font/guardies.php",
+    "fuentes": [
+      "https://www.coft.cat/font/guardies.php",
+      "https://www.coft.cat/font/fitxafarma.php?cfci=341"
+    ],
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.coft.cat/font/fitxafarma.php?cfci=341",
+    "ajuste_ubicacion_m": 13.0,
+    "osm_id": "osm-5786521709",
+    "referencia_ubicacion": "https://www.openstreetmap.org/node/5786521709",
+    "nota_ubicacion": "Marcador del Colegio contrastado con una farmacia OSM a 13.0 m."
+  },
+  {
+    "id": "cof-tarragona-85",
+    "nombre": "Payo Sol, Anna",
+    "direccion": "Rambla Vella, 31",
+    "localidad": "Tarragona",
+    "provincia": "Tarragona",
+    "cp": "43003",
+    "telefono": "977233119",
+    "observaciones": "Dilluns a divendres de 08:30 a 21:00 Dissabtes de 09:00 a 14:00",
+    "lat": 41.116634,
+    "lng": 1.2548366,
+    "ubicacion_pendiente_verificacion": false,
+    "guardia": true,
+    "fecha_guardia": "2026-12-24",
+    "guardia_franja": "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)",
+    "guardia_franjas": [
+      "Servei d'Urgències Nocturn (22:00h a 9:00h) (madrugada del día anterior)"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-24T00:00:00",
+        "fin": "2026-12-24T09:00:00",
+        "inicio_original": "2026-12-23T22:00:00",
+        "fin_original": "2026-12-24T09:00:00",
+        "tipo": "Nocturn"
+      }
+    ],
+    "localidades_atendidas": [
+      "Constantí",
+      "El Catllar",
+      "Els Pallaresos",
+      "La Canonja",
+      "Renau",
+      "Tarragona",
+      "Vespella de Gaià"
+    ],
+    "fuente": "https://www.coft.cat/font/guardies.php",
+    "fuentes": [
+      "https://www.coft.cat/font/guardies.php",
+      "https://www.coft.cat/font/fitxafarma.php?cfci=85"
+    ],
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.coft.cat/font/fitxafarma.php?cfci=85",
+    "ajuste_ubicacion_m": 0.9,
+    "osm_id": "osm-7343775944",
+    "referencia_ubicacion": "https://www.openstreetmap.org/node/7343775944",
+    "nota_ubicacion": "Marcador del Colegio contrastado con una farmacia OSM a 0.9 m."
+  }
+]

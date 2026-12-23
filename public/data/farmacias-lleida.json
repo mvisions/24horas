@@ -52,19 +52,19 @@
     "lng": null,
     "ubicacion_pendiente_verificacion": true,
     "guardia": false,
-    "fecha_guardia": "2026-12-03",
+    "fecha_guardia": "2026-12-24",
     "guardia_franja": "DIA I NIT (guardia localizada: llamar antes de acudir)",
     "guardia_franjas": [
       "DIA I NIT (guardia localizada: llamar antes de acudir)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-03T00:00:00",
-        "fin": "2026-12-03T20:00:00",
-        "inicio_original": "2026-12-03T00:00:00",
-        "fin_original": "2026-12-04T00:00:00",
+        "inicio": "2026-12-24T20:00:00",
+        "fin": "2026-12-25T00:00:00",
+        "inicio_original": "2026-12-24T00:00:00",
+        "fin_original": "2026-12-25T00:00:00",
         "tipo": "DIA I NIT",
-        "publicado": "2026-12-02"
+        "publicado": "2026-12-25"
       }
     ],
     "localidades_atendidas": [
@@ -101,19 +101,19 @@
     "lng": 1.010456,
     "ubicacion_pendiente_verificacion": false,
     "guardia": false,
-    "fecha_guardia": "2026-12-17",
+    "fecha_guardia": "2026-12-24",
     "guardia_franja": "DIA de 9 a 22 hores (guardia localizada: llamar antes de acudir)",
     "guardia_franjas": [
       "DIA de 9 a 22 hores (guardia localizada: llamar antes de acudir)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-17T09:00:00",
-        "fin": "2026-12-17T20:00:00",
-        "inicio_original": "2026-12-17T09:00:00",
-        "fin_original": "2026-12-17T22:00:00",
+        "inicio": "2026-12-24T20:00:00",
+        "fin": "2026-12-24T22:00:00",
+        "inicio_original": "2026-12-24T09:00:00",
+        "fin_original": "2026-12-24T22:00:00",
         "tipo": "DIA de 9 a 22 hores",
-        "publicado": "2026-12-16"
+        "publicado": "2026-12-25"
       }
     ],
     "localidades_atendidas": [
@@ -242,19 +242,19 @@
     "lng": null,
     "ubicacion_pendiente_verificacion": true,
     "guardia": false,
-    "fecha_guardia": "2026-12-17",
+    "fecha_guardia": "2026-12-24",
     "guardia_franja": "DIA de 9 a 21 hores (guardia localizada: llamar antes de acudir)",
     "guardia_franjas": [
       "DIA de 9 a 21 hores (guardia localizada: llamar antes de acudir)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-17T09:00:00",
-        "fin": "2026-12-17T20:00:00",
-        "inicio_original": "2026-12-17T09:00:00",
-        "fin_original": "2026-12-17T21:00:00",
+        "inicio": "2026-12-24T20:00:00",
+        "fin": "2026-12-24T21:00:00",
+        "inicio_original": "2026-12-24T09:00:00",
+        "fin_original": "2026-12-24T21:00:00",
         "tipo": "DIA de 9 a 21 hores",
-        "publicado": "2026-12-16"
+        "publicado": "2026-12-25"
       }
     ],
     "localidades_atendidas": [
@@ -410,19 +410,19 @@
     "lng": null,
     "ubicacion_pendiente_verificacion": true,
     "guardia": false,
-    "fecha_guardia": "2026-12-23",
+    "fecha_guardia": "2026-12-24",
     "guardia_franja": "DIA de 9 a 22 hores",
     "guardia_franjas": [
       "DIA de 9 a 22 hores"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-23T09:00:00",
-        "fin": "2026-12-23T22:00:00",
-        "inicio_original": "2026-12-23T09:00:00",
-        "fin_original": "2026-12-23T22:00:00",
+        "inicio": "2026-12-24T09:00:00",
+        "fin": "2026-12-24T22:00:00",
+        "inicio_original": "2026-12-24T09:00:00",
+        "fin_original": "2026-12-24T22:00:00",
         "tipo": "DIA de 9 a 22 hores",
-        "publicado": "2026-12-23"
+        "publicado": "2026-12-24"
       }
     ],
     "localidades_atendidas": [
@@ -461,7 +461,7 @@
     "lng": 0.6245456,
     "ubicacion_pendiente_verificacion": false,
     "guardia": false,
-    "fecha_guardia": "2026-12-23",
+    "fecha_guardia": "2026-12-24",
     "guardia_franja": "DIA de 9 a 22 hores · NIT de 22 a 9 hores · Madrugada del turno anterior: NIT de 22 a 9 hores",
     "guardia_franjas": [
       "DIA de 9 a 22 hores",
@@ -470,28 +470,28 @@
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-23T00:00:00",
-        "fin": "2026-12-23T09:00:00",
-        "inicio_original": "2026-12-22T22:00:00",
-        "fin_original": "2026-12-23T09:00:00",
-        "tipo": "NIT de 22 a 9 hores",
-        "publicado": "2026-12-22"
-      },
-      {
-        "inicio": "2026-12-23T09:00:00",
-        "fin": "2026-12-23T22:00:00",
-        "inicio_original": "2026-12-23T09:00:00",
-        "fin_original": "2026-12-23T22:00:00",
-        "tipo": "DIA de 9 a 22 hores",
-        "publicado": "2026-12-23"
-      },
-      {
-        "inicio": "2026-12-23T22:00:00",
-        "fin": "2026-12-24T00:00:00",
+        "inicio": "2026-12-24T00:00:00",
+        "fin": "2026-12-24T09:00:00",
         "inicio_original": "2026-12-23T22:00:00",
         "fin_original": "2026-12-24T09:00:00",
         "tipo": "NIT de 22 a 9 hores",
         "publicado": "2026-12-23"
+      },
+      {
+        "inicio": "2026-12-24T09:00:00",
+        "fin": "2026-12-24T22:00:00",
+        "inicio_original": "2026-12-24T09:00:00",
+        "fin_original": "2026-12-24T22:00:00",
+        "tipo": "DIA de 9 a 22 hores",
+        "publicado": "2026-12-24"
+      },
+      {
+        "inicio": "2026-12-24T22:00:00",
+        "fin": "2026-12-25T00:00:00",
+        "inicio_original": "2026-12-24T22:00:00",
+        "fin_original": "2026-12-25T09:00:00",
+        "tipo": "NIT de 22 a 9 hores",
+        "publicado": "2026-12-24"
       }
     ],
     "localidades_atendidas": [
@@ -822,19 +822,19 @@
     "lng": null,
     "ubicacion_pendiente_verificacion": true,
     "guardia": false,
-    "fecha_guardia": "2026-12-17",
+    "fecha_guardia": "2026-12-24",
     "guardia_franja": "DIA I NIT (guardia localizada: llamar antes de acudir)",
     "guardia_franjas": [
       "DIA I NIT (guardia localizada: llamar antes de acudir)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-17T00:00:00",
-        "fin": "2026-12-17T20:00:00",
-        "inicio_original": "2026-12-17T00:00:00",
-        "fin_original": "2026-12-18T00:00:00",
+        "inicio": "2026-12-24T20:00:00",
+        "fin": "2026-12-25T00:00:00",
+        "inicio_original": "2026-12-24T00:00:00",
+        "fin_original": "2026-12-25T00:00:00",
         "tipo": "DIA I NIT",
-        "publicado": "2026-12-16"
+        "publicado": "2026-12-25"
       }
     ],
     "localidades_atendidas": [
@@ -913,19 +913,19 @@
     "lng": 1.2738127,
     "ubicacion_pendiente_verificacion": false,
     "guardia": false,
-    "fecha_guardia": "2026-12-03",
+    "fecha_guardia": "2026-12-24",
     "guardia_franja": "DIA I NIT (guardia localizada: llamar antes de acudir)",
     "guardia_franjas": [
       "DIA I NIT (guardia localizada: llamar antes de acudir)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-03T00:00:00",
-        "fin": "2026-12-03T20:00:00",
-        "inicio_original": "2026-12-03T00:00:00",
-        "fin_original": "2026-12-04T00:00:00",
+        "inicio": "2026-12-24T20:00:00",
+        "fin": "2026-12-25T00:00:00",
+        "inicio_original": "2026-12-24T00:00:00",
+        "fin_original": "2026-12-25T00:00:00",
         "tipo": "DIA I NIT",
-        "publicado": "2026-12-02"
+        "publicado": "2026-12-25"
       }
     ],
     "localidades_atendidas": [
@@ -1002,19 +1002,19 @@
     "lng": null,
     "ubicacion_pendiente_verificacion": true,
     "guardia": false,
-    "fecha_guardia": "2026-12-23",
+    "fecha_guardia": "2026-12-24",
     "guardia_franja": "DIA de 9 a 22 hores",
     "guardia_franjas": [
       "DIA de 9 a 22 hores"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-23T09:00:00",
-        "fin": "2026-12-23T22:00:00",
-        "inicio_original": "2026-12-23T09:00:00",
-        "fin_original": "2026-12-23T22:00:00",
+        "inicio": "2026-12-24T09:00:00",
+        "fin": "2026-12-24T22:00:00",
+        "inicio_original": "2026-12-24T09:00:00",
+        "fin_original": "2026-12-24T22:00:00",
         "tipo": "DIA de 9 a 22 hores",
-        "publicado": "2026-12-23"
+        "publicado": "2026-12-24"
       }
     ],
     "localidades_atendidas": [
@@ -1053,17 +1053,17 @@
     "lng": null,
     "ubicacion_pendiente_verificacion": true,
     "guardia": false,
-    "fecha_guardia": "2026-12-23",
+    "fecha_guardia": "2026-12-24",
     "guardia_franja": "DIA I NIT (guardia localizada: llamar antes de acudir)",
     "guardia_franjas": [
       "DIA I NIT (guardia localizada: llamar antes de acudir)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-23T00:00:00",
-        "fin": "2026-12-24T00:00:00",
-        "inicio_original": "2026-12-23T00:00:00",
-        "fin_original": "2026-12-24T00:00:00",
+        "inicio": "2026-12-24T00:00:00",
+        "fin": "2026-12-24T20:00:00",
+        "inicio_original": "2026-12-24T00:00:00",
+        "fin_original": "2026-12-25T00:00:00",
         "tipo": "DIA I NIT",
         "publicado": "2026-12-23"
       }
@@ -1149,17 +1149,17 @@
     "lng": null,
     "ubicacion_pendiente_verificacion": true,
     "guardia": false,
-    "fecha_guardia": "2026-12-23",
+    "fecha_guardia": "2026-12-24",
     "guardia_franja": "DIA de 9 a 22 hores (guardia localizada: llamar antes de acudir)",
     "guardia_franjas": [
       "DIA de 9 a 22 hores (guardia localizada: llamar antes de acudir)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-23T09:00:00",
-        "fin": "2026-12-23T22:00:00",
-        "inicio_original": "2026-12-23T09:00:00",
-        "fin_original": "2026-12-23T22:00:00",
+        "inicio": "2026-12-24T09:00:00",
+        "fin": "2026-12-24T20:00:00",
+        "inicio_original": "2026-12-24T09:00:00",
+        "fin_original": "2026-12-24T22:00:00",
         "tipo": "DIA de 9 a 22 hores",
         "publicado": "2026-12-23"
       }
@@ -1226,17 +1226,17 @@
     "lng": null,
     "ubicacion_pendiente_verificacion": true,
     "guardia": false,
-    "fecha_guardia": "2026-12-23",
+    "fecha_guardia": "2026-12-24",
     "guardia_franja": "DIA de 9 a 21 hores (guardia localizada: llamar antes de acudir)",
     "guardia_franjas": [
       "DIA de 9 a 21 hores (guardia localizada: llamar antes de acudir)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-23T09:00:00",
-        "fin": "2026-12-23T21:00:00",
-        "inicio_original": "2026-12-23T09:00:00",
-        "fin_original": "2026-12-23T21:00:00",
+        "inicio": "2026-12-24T09:00:00",
+        "fin": "2026-12-24T20:00:00",
+        "inicio_original": "2026-12-24T09:00:00",
+        "fin_original": "2026-12-24T21:00:00",
         "tipo": "DIA de 9 a 21 hores",
         "publicado": "2026-12-23"
       }
@@ -1263,17 +1263,17 @@
     "lng": null,
     "ubicacion_pendiente_verificacion": true,
     "guardia": false,
-    "fecha_guardia": "2026-12-23",
+    "fecha_guardia": "2026-12-24",
     "guardia_franja": "DIA I NIT (guardia localizada: llamar antes de acudir)",
     "guardia_franjas": [
       "DIA I NIT (guardia localizada: llamar antes de acudir)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-23T00:00:00",
-        "fin": "2026-12-24T00:00:00",
-        "inicio_original": "2026-12-23T00:00:00",
-        "fin_original": "2026-12-24T00:00:00",
+        "inicio": "2026-12-24T00:00:00",
+        "fin": "2026-12-24T20:00:00",
+        "inicio_original": "2026-12-24T00:00:00",
+        "fin_original": "2026-12-25T00:00:00",
         "tipo": "DIA I NIT",
         "publicado": "2026-12-23"
       }
@@ -1301,17 +1301,17 @@
     "lng": null,
     "ubicacion_pendiente_verificacion": true,
     "guardia": false,
-    "fecha_guardia": "2026-12-23",
+    "fecha_guardia": "2026-12-24",
     "guardia_franja": "DIA I NIT (guardia localizada: llamar antes de acudir)",
     "guardia_franjas": [
       "DIA I NIT (guardia localizada: llamar antes de acudir)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-23T00:00:00",
-        "fin": "2026-12-24T00:00:00",
-        "inicio_original": "2026-12-23T00:00:00",
-        "fin_original": "2026-12-24T00:00:00",
+        "inicio": "2026-12-24T00:00:00",
+        "fin": "2026-12-24T20:00:00",
+        "inicio_original": "2026-12-24T00:00:00",
+        "fin_original": "2026-12-25T00:00:00",
         "tipo": "DIA I NIT",
         "publicado": "2026-12-23"
       }
@@ -1339,17 +1339,17 @@
     "lng": 0.8955614,
     "ubicacion_pendiente_verificacion": false,
     "guardia": false,
-    "fecha_guardia": "2026-12-23",
+    "fecha_guardia": "2026-12-24",
     "guardia_franja": "DIA I NIT (guardia localizada: llamar antes de acudir)",
     "guardia_franjas": [
       "DIA I NIT (guardia localizada: llamar antes de acudir)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-23T00:00:00",
-        "fin": "2026-12-24T00:00:00",
-        "inicio_original": "2026-12-23T00:00:00",
-        "fin_original": "2026-12-24T00:00:00",
+        "inicio": "2026-12-24T00:00:00",
+        "fin": "2026-12-24T20:00:00",
+        "inicio_original": "2026-12-24T00:00:00",
+        "fin_original": "2026-12-25T00:00:00",
         "tipo": "DIA I NIT",
         "publicado": "2026-12-23"
       }
@@ -1382,19 +1382,19 @@
     "lng": 0.7939031,
     "ubicacion_pendiente_verificacion": false,
     "guardia": false,
-    "fecha_guardia": "2026-12-17",
+    "fecha_guardia": "2026-12-24",
     "guardia_franja": "DIA I NIT (guardia localizada: llamar antes de acudir)",
     "guardia_franjas": [
       "DIA I NIT (guardia localizada: llamar antes de acudir)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-17T00:00:00",
-        "fin": "2026-12-17T20:00:00",
-        "inicio_original": "2026-12-17T00:00:00",
-        "fin_original": "2026-12-18T00:00:00",
+        "inicio": "2026-12-24T20:00:00",
+        "fin": "2026-12-25T00:00:00",
+        "inicio_original": "2026-12-24T00:00:00",
+        "fin_original": "2026-12-25T00:00:00",
         "tipo": "DIA I NIT",
-        "publicado": "2026-12-16"
+        "publicado": "2026-12-25"
       }
     ],
     "localidades_atendidas": [
@@ -1427,17 +1427,17 @@
     "lng": 0.8921564,
     "ubicacion_pendiente_verificacion": false,
     "guardia": false,
-    "fecha_guardia": "2026-12-23",
+    "fecha_guardia": "2026-12-24",
     "guardia_franja": "DIA I NIT (guardia localizada: llamar antes de acudir)",
     "guardia_franjas": [
       "DIA I NIT (guardia localizada: llamar antes de acudir)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-23T00:00:00",
-        "fin": "2026-12-24T00:00:00",
-        "inicio_original": "2026-12-23T00:00:00",
-        "fin_original": "2026-12-24T00:00:00",
+        "inicio": "2026-12-24T00:00:00",
+        "fin": "2026-12-24T20:00:00",
+        "inicio_original": "2026-12-24T00:00:00",
+        "fin_original": "2026-12-25T00:00:00",
         "tipo": "DIA I NIT",
         "publicado": "2026-12-23"
       }
@@ -1485,17 +1485,17 @@
     "lng": 1.1383305,
     "ubicacion_pendiente_verificacion": false,
     "guardia": false,
-    "fecha_guardia": "2026-12-23",
+    "fecha_guardia": "2026-12-24",
     "guardia_franja": "DIA I NIT (guardia localizada: llamar antes de acudir)",
     "guardia_franjas": [
       "DIA I NIT (guardia localizada: llamar antes de acudir)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-23T00:00:00",
-        "fin": "2026-12-24T00:00:00",
-        "inicio_original": "2026-12-23T00:00:00",
-        "fin_original": "2026-12-24T00:00:00",
+        "inicio": "2026-12-24T00:00:00",
+        "fin": "2026-12-24T20:00:00",
+        "inicio_original": "2026-12-24T00:00:00",
+        "fin_original": "2026-12-25T00:00:00",
         "tipo": "DIA I NIT",
         "publicado": "2026-12-23"
       }
@@ -1618,17 +1618,17 @@
     "lng": null,
     "ubicacion_pendiente_verificacion": true,
     "guardia": false,
-    "fecha_guardia": "2026-12-23",
+    "fecha_guardia": "2026-12-24",
     "guardia_franja": "DIA de 9 a 24 hores (guardia localizada: llamar antes de acudir)",
     "guardia_franjas": [
       "DIA de 9 a 24 hores (guardia localizada: llamar antes de acudir)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-23T09:00:00",
-        "fin": "2026-12-24T00:00:00",
-        "inicio_original": "2026-12-23T09:00:00",
-        "fin_original": "2026-12-24T00:00:00",
+        "inicio": "2026-12-24T09:00:00",
+        "fin": "2026-12-24T20:00:00",
+        "inicio_original": "2026-12-24T09:00:00",
+        "fin_original": "2026-12-25T00:00:00",
         "tipo": "DIA de 9 a 24 hores",
         "publicado": "2026-12-23"
       }
@@ -1654,17 +1654,17 @@
     "lng": null,
     "ubicacion_pendiente_verificacion": true,
     "guardia": false,
-    "fecha_guardia": "2026-12-23",
+    "fecha_guardia": "2026-12-24",
     "guardia_franja": "DIA I NIT (guardia localizada: llamar antes de acudir)",
     "guardia_franjas": [
       "DIA I NIT (guardia localizada: llamar antes de acudir)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-23T00:00:00",
-        "fin": "2026-12-24T00:00:00",
-        "inicio_original": "2026-12-23T00:00:00",
-        "fin_original": "2026-12-24T00:00:00",
+        "inicio": "2026-12-24T00:00:00",
+        "fin": "2026-12-24T20:00:00",
+        "inicio_original": "2026-12-24T00:00:00",
+        "fin_original": "2026-12-25T00:00:00",
         "tipo": "DIA I NIT",
         "publicado": "2026-12-23"
       }
@@ -1787,17 +1787,17 @@
     "lng": null,
     "ubicacion_pendiente_verificacion": true,
     "guardia": false,
-    "fecha_guardia": "2026-12-23",
+    "fecha_guardia": "2026-12-24",
     "guardia_franja": "DIA I NIT (guardia localizada: llamar antes de acudir)",
     "guardia_franjas": [
       "DIA I NIT (guardia localizada: llamar antes de acudir)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-23T00:00:00",
-        "fin": "2026-12-24T00:00:00",
-        "inicio_original": "2026-12-23T00:00:00",
-        "fin_original": "2026-12-24T00:00:00",
+        "inicio": "2026-12-24T00:00:00",
+        "fin": "2026-12-24T22:00:00",
+        "inicio_original": "2026-12-24T00:00:00",
+        "fin_original": "2026-12-25T00:00:00",
         "tipo": "DIA I NIT",
         "publicado": "2026-12-23"
       }
@@ -1826,19 +1826,19 @@
     "lng": 0.8694853,
     "ubicacion_pendiente_verificacion": false,
     "guardia": false,
-    "fecha_guardia": "2026-12-23",
+    "fecha_guardia": "2026-12-24",
     "guardia_franja": "DIA I NIT (guardia localizada: llamar antes de acudir)",
     "guardia_franjas": [
       "DIA I NIT (guardia localizada: llamar antes de acudir)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-23T00:00:00",
-        "fin": "2026-12-24T00:00:00",
-        "inicio_original": "2026-12-23T00:00:00",
-        "fin_original": "2026-12-24T00:00:00",
+        "inicio": "2026-12-24T00:00:00",
+        "fin": "2026-12-25T00:00:00",
+        "inicio_original": "2026-12-24T00:00:00",
+        "fin_original": "2026-12-25T00:00:00",
         "tipo": "DIA I NIT",
-        "publicado": "2026-12-23"
+        "publicado": "2026-12-24"
       }
     ],
     "localidades_atendidas": [
@@ -1876,19 +1876,19 @@
     "lng": 1.2891405,
     "ubicacion_pendiente_verificacion": false,
     "guardia": false,
-    "fecha_guardia": "2026-12-23",
+    "fecha_guardia": "2026-12-24",
     "guardia_franja": "DIA I NIT (guardia localizada: llamar antes de acudir)",
     "guardia_franjas": [
       "DIA I NIT (guardia localizada: llamar antes de acudir)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-23T00:00:00",
-        "fin": "2026-12-24T00:00:00",
-        "inicio_original": "2026-12-23T00:00:00",
-        "fin_original": "2026-12-24T00:00:00",
+        "inicio": "2026-12-24T00:00:00",
+        "fin": "2026-12-25T00:00:00",
+        "inicio_original": "2026-12-24T00:00:00",
+        "fin_original": "2026-12-25T00:00:00",
         "tipo": "DIA I NIT",
-        "publicado": "2026-12-23"
+        "publicado": "2026-12-24"
       }
     ],
     "localidades_atendidas": [
@@ -1956,19 +1956,19 @@
     "lng": null,
     "ubicacion_pendiente_verificacion": true,
     "guardia": false,
-    "fecha_guardia": "2026-12-17",
-    "guardia_franja": "DIA I NIT (guardia localizada: llamar antes de acudir)",
+    "fecha_guardia": "2026-12-24",
+    "guardia_franja": "NIT de 22 a 9 hores (guardia localizada: llamar antes de acudir)",
     "guardia_franjas": [
-      "DIA I NIT (guardia localizada: llamar antes de acudir)"
+      "NIT de 22 a 9 hores (guardia localizada: llamar antes de acudir)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-17T00:00:00",
-        "fin": "2026-12-17T22:00:00",
-        "inicio_original": "2026-12-17T00:00:00",
-        "fin_original": "2026-12-18T00:00:00",
-        "tipo": "DIA I NIT",
-        "publicado": "2026-12-16"
+        "inicio": "2026-12-24T22:00:00",
+        "fin": "2026-12-25T00:00:00",
+        "inicio_original": "2026-12-24T22:00:00",
+        "fin_original": "2026-12-25T09:00:00",
+        "tipo": "NIT de 22 a 9 hores",
+        "publicado": "2026-12-25"
       }
     ],
     "localidades_atendidas": [
@@ -1995,19 +1995,19 @@
     "lng": null,
     "ubicacion_pendiente_verificacion": true,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-24",
     "guardia_franja": "DIA de 9 a 24 hores (guardia localizada: llamar antes de acudir)",
     "guardia_franjas": [
       "DIA de 9 a 24 hores (guardia localizada: llamar antes de acudir)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T09:00:00",
-        "fin": "2026-12-10T20:00:00",
-        "inicio_original": "2026-12-10T09:00:00",
-        "fin_original": "2026-12-11T00:00:00",
+        "inicio": "2026-12-24T20:00:00",
+        "fin": "2026-12-25T00:00:00",
+        "inicio_original": "2026-12-24T09:00:00",
+        "fin_original": "2026-12-25T00:00:00",
         "tipo": "DIA de 9 a 24 hores",
-        "publicado": "2026-12-09"
+        "publicado": "2026-12-25"
       }
     ],
     "localidades_atendidas": [
@@ -2031,19 +2031,19 @@
     "lng": null,
     "ubicacion_pendiente_verificacion": true,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-24",
     "guardia_franja": "DIA I NIT (guardia localizada: llamar antes de acudir)",
     "guardia_franjas": [
       "DIA I NIT (guardia localizada: llamar antes de acudir)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T00:00:00",
-        "fin": "2026-12-10T20:00:00",
-        "inicio_original": "2026-12-10T00:00:00",
-        "fin_original": "2026-12-11T00:00:00",
+        "inicio": "2026-12-24T20:00:00",
+        "fin": "2026-12-25T00:00:00",
+        "inicio_original": "2026-12-24T00:00:00",
+        "fin_original": "2026-12-25T00:00:00",
         "tipo": "DIA I NIT",
-        "publicado": "2026-12-09"
+        "publicado": "2026-12-25"
       }
     ],
     "localidades_atendidas": [
@@ -2083,19 +2083,19 @@
     "lng": null,
     "ubicacion_pendiente_verificacion": true,
     "guardia": false,
-    "fecha_guardia": "2026-11-19",
+    "fecha_guardia": "2026-12-24",
     "guardia_franja": "DIA I NIT (guardia localizada: llamar antes de acudir)",
     "guardia_franjas": [
       "DIA I NIT (guardia localizada: llamar antes de acudir)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-11-19T00:00:00",
-        "fin": "2026-11-19T20:00:00",
-        "inicio_original": "2026-11-19T00:00:00",
-        "fin_original": "2026-11-20T00:00:00",
+        "inicio": "2026-12-24T20:00:00",
+        "fin": "2026-12-25T00:00:00",
+        "inicio_original": "2026-12-24T00:00:00",
+        "fin_original": "2026-12-25T00:00:00",
         "tipo": "DIA I NIT",
-        "publicado": "2026-11-18"
+        "publicado": "2026-12-25"
       }
     ],
     "localidades_atendidas": [
@@ -2164,17 +2164,17 @@
     "lng": null,
     "ubicacion_pendiente_verificacion": true,
     "guardia": false,
-    "fecha_guardia": "2026-12-23",
+    "fecha_guardia": "2026-12-24",
     "guardia_franja": "DIA I NIT (guardia localizada: llamar antes de acudir)",
     "guardia_franjas": [
       "DIA I NIT (guardia localizada: llamar antes de acudir)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-23T00:00:00",
-        "fin": "2026-12-24T00:00:00",
-        "inicio_original": "2026-12-23T00:00:00",
-        "fin_original": "2026-12-24T00:00:00",
+        "inicio": "2026-12-24T00:00:00",
+        "fin": "2026-12-24T20:00:00",
+        "inicio_original": "2026-12-24T00:00:00",
+        "fin_original": "2026-12-25T00:00:00",
         "tipo": "DIA I NIT",
         "publicado": "2026-12-23"
       }
@@ -2205,19 +2205,19 @@
     "lng": null,
     "ubicacion_pendiente_verificacion": true,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-24",
     "guardia_franja": "DIA I NIT (guardia localizada: llamar antes de acudir)",
     "guardia_franjas": [
       "DIA I NIT (guardia localizada: llamar antes de acudir)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T00:00:00",
-        "fin": "2026-12-10T20:00:00",
-        "inicio_original": "2026-12-10T00:00:00",
-        "fin_original": "2026-12-11T00:00:00",
+        "inicio": "2026-12-24T20:00:00",
+        "fin": "2026-12-25T00:00:00",
+        "inicio_original": "2026-12-24T00:00:00",
+        "fin_original": "2026-12-25T00:00:00",
         "tipo": "DIA I NIT",
-        "publicado": "2026-12-09"
+        "publicado": "2026-12-25"
       }
     ],
     "localidades_atendidas": [
@@ -2297,17 +2297,17 @@
     "lng": null,
     "ubicacion_pendiente_verificacion": true,
     "guardia": false,
-    "fecha_guardia": "2026-12-23",
+    "fecha_guardia": "2026-12-24",
     "guardia_franja": "DIA I NIT (guardia localizada: llamar antes de acudir)",
     "guardia_franjas": [
       "DIA I NIT (guardia localizada: llamar antes de acudir)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-23T00:00:00",
-        "fin": "2026-12-24T00:00:00",
-        "inicio_original": "2026-12-23T00:00:00",
-        "fin_original": "2026-12-24T00:00:00",
+        "inicio": "2026-12-24T00:00:00",
+        "fin": "2026-12-24T20:00:00",
+        "inicio_original": "2026-12-24T00:00:00",
+        "fin_original": "2026-12-25T00:00:00",
         "tipo": "DIA I NIT",
         "publicado": "2026-12-23"
       }
@@ -2375,19 +2375,19 @@
     "lng": 0.5213279,
     "ubicacion_pendiente_verificacion": false,
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2026-12-24",
     "guardia_franja": "DIA I NIT (guardia localizada: llamar antes de acudir)",
     "guardia_franjas": [
       "DIA I NIT (guardia localizada: llamar antes de acudir)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T00:00:00",
-        "fin": "2026-12-10T20:00:00",
-        "inicio_original": "2026-12-10T00:00:00",
-        "fin_original": "2026-12-11T00:00:00",
+        "inicio": "2026-12-24T20:00:00",
+        "fin": "2026-12-25T00:00:00",
+        "inicio_original": "2026-12-24T00:00:00",
+        "fin_original": "2026-12-25T00:00:00",
         "tipo": "DIA I NIT",
-        "publicado": "2026-12-09"
+        "publicado": "2026-12-25"
       }
     ],
     "localidades_atendidas": [
@@ -2428,17 +2428,17 @@
     "lng": 1.6941973,
     "ubicacion_pendiente_verificacion": false,
     "guardia": false,
-    "fecha_guardia": "2026-12-23",
+    "fecha_guardia": "2026-12-24",
     "guardia_franja": "DIA de 9 a 22 hores (guardia localizada: llamar antes de acudir)",
     "guardia_franjas": [
       "DIA de 9 a 22 hores (guardia localizada: llamar antes de acudir)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-23T09:00:00",
-        "fin": "2026-12-23T22:00:00",
-        "inicio_original": "2026-12-23T09:00:00",
-        "fin_original": "2026-12-23T22:00:00",
+        "inicio": "2026-12-24T09:00:00",
+        "fin": "2026-12-24T20:00:00",
+        "inicio_original": "2026-12-24T09:00:00",
+        "fin_original": "2026-12-24T22:00:00",
         "tipo": "DIA de 9 a 22 hores",
         "publicado": "2026-12-23"
       }
@@ -2474,19 +2474,19 @@
     "lng": null,
     "ubicacion_pendiente_verificacion": true,
     "guardia": false,
-    "fecha_guardia": "2026-11-19",
+    "fecha_guardia": "2026-12-24",
     "guardia_franja": "DIA I NIT (guardia localizada: llamar antes de acudir)",
     "guardia_franjas": [
       "DIA I NIT (guardia localizada: llamar antes de acudir)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-11-19T00:00:00",
-        "fin": "2026-11-19T20:00:00",
-        "inicio_original": "2026-11-19T00:00:00",
-        "fin_original": "2026-11-20T00:00:00",
+        "inicio": "2026-12-24T20:00:00",
+        "fin": "2026-12-25T00:00:00",
+        "inicio_original": "2026-12-24T00:00:00",
+        "fin_original": "2026-12-25T00:00:00",
         "tipo": "DIA I NIT",
-        "publicado": "2026-11-18"
+        "publicado": "2026-12-25"
       }
     ],
     "localidades_atendidas": [
@@ -2642,17 +2642,17 @@
     "lng": 0.805735,
     "ubicacion_pendiente_verificacion": false,
     "guardia": false,
-    "fecha_guardia": "2026-12-23",
+    "fecha_guardia": "2026-12-24",
     "guardia_franja": "DIA I NIT (guardia localizada: llamar antes de acudir)",
     "guardia_franjas": [
       "DIA I NIT (guardia localizada: llamar antes de acudir)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-23T00:00:00",
-        "fin": "2026-12-24T00:00:00",
-        "inicio_original": "2026-12-23T00:00:00",
-        "fin_original": "2026-12-24T00:00:00",
+        "inicio": "2026-12-24T00:00:00",
+        "fin": "2026-12-24T20:00:00",
+        "inicio_original": "2026-12-24T00:00:00",
+        "fin_original": "2026-12-25T00:00:00",
         "tipo": "DIA I NIT",
         "publicado": "2026-12-23"
       }
@@ -2697,19 +2697,19 @@
     "lng": null,
     "ubicacion_pendiente_verificacion": true,
     "guardia": false,
-    "fecha_guardia": "2026-11-26",
+    "fecha_guardia": "2026-12-24",
     "guardia_franja": "DIA de 9 a 22 hores (guardia localizada: llamar antes de acudir)",
     "guardia_franjas": [
       "DIA de 9 a 22 hores (guardia localizada: llamar antes de acudir)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-11-26T09:00:00",
-        "fin": "2026-11-26T20:00:00",
-        "inicio_original": "2026-11-26T09:00:00",
-        "fin_original": "2026-11-26T22:00:00",
+        "inicio": "2026-12-24T20:00:00",
+        "fin": "2026-12-24T22:00:00",
+        "inicio_original": "2026-12-24T09:00:00",
+        "fin_original": "2026-12-24T22:00:00",
         "tipo": "DIA de 9 a 22 hores",
-        "publicado": "2026-11-25"
+        "publicado": "2026-12-25"
       }
     ],
     "localidades_atendidas": [
@@ -2737,17 +2737,17 @@
     "lng": 1.2712039,
     "ubicacion_pendiente_verificacion": false,
     "guardia": false,
-    "fecha_guardia": "2026-12-23",
+    "fecha_guardia": "2026-12-24",
     "guardia_franja": "DIA I NIT (guardia localizada: llamar antes de acudir)",
     "guardia_franjas": [
       "DIA I NIT (guardia localizada: llamar antes de acudir)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-23T00:00:00",
-        "fin": "2026-12-24T00:00:00",
-        "inicio_original": "2026-12-23T00:00:00",
-        "fin_original": "2026-12-24T00:00:00",
+        "inicio": "2026-12-24T00:00:00",
+        "fin": "2026-12-24T20:00:00",
+        "inicio_original": "2026-12-24T00:00:00",
+        "fin_original": "2026-12-25T00:00:00",
         "tipo": "DIA I NIT",
         "publicado": "2026-12-23"
       }
@@ -2782,19 +2782,19 @@
     "lng": 1.4606817,
     "ubicacion_pendiente_verificacion": false,
     "guardia": false,
-    "fecha_guardia": "2026-11-26",
+    "fecha_guardia": "2026-12-24",
     "guardia_franja": "DIA I NIT (guardia localizada: llamar antes de acudir)",
     "guardia_franjas": [
       "DIA I NIT (guardia localizada: llamar antes de acudir)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-11-26T00:00:00",
-        "fin": "2026-11-26T20:00:00",
-        "inicio_original": "2026-11-26T00:00:00",
-        "fin_original": "2026-11-27T00:00:00",
+        "inicio": "2026-12-24T20:00:00",
+        "fin": "2026-12-25T00:00:00",
+        "inicio_original": "2026-12-24T00:00:00",
+        "fin_original": "2026-12-25T00:00:00",
         "tipo": "DIA I NIT",
-        "publicado": "2026-11-25"
+        "publicado": "2026-12-25"
       }
     ],
     "localidades_atendidas": [
@@ -2966,19 +2966,19 @@
     "lng": 1.5146548,
     "ubicacion_pendiente_verificacion": false,
     "guardia": false,
-    "fecha_guardia": "2026-12-23",
+    "fecha_guardia": "2026-12-24",
     "guardia_franja": "DIA I NIT (guardia localizada: llamar antes de acudir)",
     "guardia_franjas": [
       "DIA I NIT (guardia localizada: llamar antes de acudir)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-23T00:00:00",
-        "fin": "2026-12-24T00:00:00",
-        "inicio_original": "2026-12-23T00:00:00",
-        "fin_original": "2026-12-24T00:00:00",
+        "inicio": "2026-12-24T00:00:00",
+        "fin": "2026-12-25T00:00:00",
+        "inicio_original": "2026-12-24T00:00:00",
+        "fin_original": "2026-12-25T00:00:00",
         "tipo": "DIA I NIT",
-        "publicado": "2026-12-23"
+        "publicado": "2026-12-24"
       }
     ],
     "localidades_atendidas": [
@@ -3010,19 +3010,19 @@
     "lng": null,
     "ubicacion_pendiente_verificacion": true,
     "guardia": false,
-    "fecha_guardia": "2026-12-23",
+    "fecha_guardia": "2026-12-24",
     "guardia_franja": "DIA I NIT (guardia localizada: llamar antes de acudir)",
     "guardia_franjas": [
       "DIA I NIT (guardia localizada: llamar antes de acudir)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-23T00:00:00",
-        "fin": "2026-12-24T00:00:00",
-        "inicio_original": "2026-12-23T00:00:00",
-        "fin_original": "2026-12-24T00:00:00",
+        "inicio": "2026-12-24T00:00:00",
+        "fin": "2026-12-25T00:00:00",
+        "inicio_original": "2026-12-24T00:00:00",
+        "fin_original": "2026-12-25T00:00:00",
         "tipo": "DIA I NIT",
-        "publicado": "2026-12-23"
+        "publicado": "2026-12-24"
       }
     ],
     "localidades_atendidas": [
@@ -3487,17 +3487,17 @@
     "lng": 0.4595259,
     "ubicacion_pendiente_verificacion": false,
     "guardia": false,
-    "fecha_guardia": "2026-12-23",
+    "fecha_guardia": "2026-12-24",
     "guardia_franja": "DIA I NIT (guardia localizada: llamar antes de acudir)",
     "guardia_franjas": [
       "DIA I NIT (guardia localizada: llamar antes de acudir)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-23T00:00:00",
-        "fin": "2026-12-24T00:00:00",
-        "inicio_original": "2026-12-23T00:00:00",
-        "fin_original": "2026-12-24T00:00:00",
+        "inicio": "2026-12-24T00:00:00",
+        "fin": "2026-12-24T20:00:00",
+        "inicio_original": "2026-12-24T00:00:00",
+        "fin_original": "2026-12-25T00:00:00",
         "tipo": "DIA I NIT",
         "publicado": "2026-12-23"
       }
@@ -3537,17 +3537,17 @@
     "lng": null,
     "ubicacion_pendiente_verificacion": true,
     "guardia": false,
-    "fecha_guardia": "2026-12-23",
+    "fecha_guardia": "2026-12-24",
     "guardia_franja": "DIA de 9 a 22 hores (guardia localizada: llamar antes de acudir)",
     "guardia_franjas": [
       "DIA de 9 a 22 hores (guardia localizada: llamar antes de acudir)"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-23T09:00:00",
-        "fin": "2026-12-23T22:00:00",
-        "inicio_original": "2026-12-23T09:00:00",
-        "fin_original": "2026-12-23T22:00:00",
+        "inicio": "2026-12-24T09:00:00",
+        "fin": "2026-12-24T20:00:00",
+        "inicio_original": "2026-12-24T09:00:00",
+        "fin_original": "2026-12-24T22:00:00",
         "tipo": "DIA de 9 a 22 hores",
         "publicado": "2026-12-23"
       }
@@ -3563,5 +3563,55 @@
       "https://www.coflleida.cat/cat/farmacies/farmacies.asp",
       "https://www.coflleida.cat/cat/farmacies/farmacies.asp?Detall=Farmacia&IdFarmacia=330"
     ]
+  },
+  {
+    "id": "cof-lleida-171",
+    "nombre": "Alfonso Galan, M. Encina",
+    "direccion": "Mestre Costa, 10",
+    "localidad": "Sarroca de Lleida",
+    "provincia": "Lleida",
+    "cp": "",
+    "telefono": "627766659",
+    "lat": 41.4582153,
+    "lng": 0.5617959,
+    "ubicacion_pendiente_verificacion": false,
+    "guardia": false,
+    "fecha_guardia": "2026-12-24",
+    "guardia_franja": "DIA I NIT (guardia localizada: llamar antes de acudir)",
+    "guardia_franjas": [
+      "DIA I NIT (guardia localizada: llamar antes de acudir)"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-24T20:00:00",
+        "fin": "2026-12-25T00:00:00",
+        "inicio_original": "2026-12-24T00:00:00",
+        "fin_original": "2026-12-25T00:00:00",
+        "tipo": "DIA I NIT",
+        "publicado": "2026-12-25"
+      }
+    ],
+    "localidades_atendidas": [
+      "Aitona",
+      "Juncosa",
+      "La Granadella",
+      "La Granja d'Escarp",
+      "Llardecans",
+      "Maials",
+      "Massalcoreig",
+      "Sarroca de Lleida",
+      "Seròs"
+    ],
+    "fuente": "https://www.coflleida.cat/cat/farmacies/farmacies.asp",
+    "fuentes": [
+      "https://www.coflleida.cat/cat/farmacies/farmacies.asp",
+      "https://www.coflleida.cat/cat/farmacies/farmacies.asp?Detall=Farmacia&IdFarmacia=171"
+    ],
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.coflleida.cat/cat/farmacies/farmacies.asp?Detall=Farmacia&IdFarmacia=171",
+    "ajuste_ubicacion_m": 13.2,
+    "osm_id": "osm-2598733948",
+    "referencia_ubicacion": "https://www.openstreetmap.org/node/2598733948",
+    "nota_ubicacion": "Marcador del Colegio contrastado con una farmacia OSM a 13.2 m."
   }
 ]
