@@ -7,11 +7,11 @@
     "localidad": "Inca",
     "provincia": "Baleares",
     "telefono": "609273090",
-    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Alar%C3%B3&data=14%2F12%2F2026",
+    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Alar%C3%B3&data=25%2F12%2F2026",
     "lat": 39.720144,
     "lng": 2.91700959,
     "guardia": false,
-    "fecha_guardia": "2026-12-15",
+    "fecha_guardia": "2026-12-25",
     "localidades_atendidas": [
       "Alaró",
       "Binissalem",
@@ -28,14 +28,19 @@
       "Sencelles",
       "Sineu"
     ],
-    "guardia_franja": "Guardia COFIB · 15/12 00:00–15/12 09:00",
+    "guardia_franja": "Guardia COFIB · 25/12 22:00–26/12 00:00 · Guardia COFIB · 25/12 09:00–26/12 00:00",
     "guardia_franjas": [
-      "Guardia COFIB · 15/12 00:00–15/12 09:00"
+      "Guardia COFIB · 25/12 22:00–26/12 00:00",
+      "Guardia COFIB · 25/12 09:00–26/12 00:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-15T00:00:00+01:00",
-        "fin": "2026-12-15T09:00:00+01:00"
+        "inicio": "2026-12-25T22:00:00+01:00",
+        "fin": "2026-12-26T00:00:00+01:00"
+      },
+      {
+        "inicio": "2026-12-25T09:00:00+01:00",
+        "fin": "2026-12-26T00:00:00+01:00"
       }
     ],
     "precision_ubicacion": "farmacia",
@@ -123,11 +128,11 @@
     "localidad": "Palma",
     "provincia": "Baleares",
     "telefono": "971909015",
-    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Algaida&data=23%2F12%2F2026",
+    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Algaida&data=24%2F12%2F2026",
     "lat": 39.5522880554199,
     "lng": 2.62143325805664,
     "guardia": false,
-    "fecha_guardia": "2026-12-24",
+    "fecha_guardia": "2026-12-25",
     "localidades_atendidas": [
       "Algaida",
       "Andratx",
@@ -149,29 +154,29 @@
       "Ses Salines",
       "Valldemossa"
     ],
-    "guardia_franja": "Guardia COFIB · 24/12 00:00–24/12 09:00 · Guardia COFIB · 24/12 21:00–25/12 00:00 · Guardia COFIB · 24/12 09:00–24/12 22:00 · Guardia COFIB · 24/12 22:00–25/12 00:00",
+    "guardia_franja": "Guardia COFIB · 25/12 00:00–25/12 09:00 · Guardia COFIB · 25/12 21:00–26/12 00:00 · Guardia COFIB · 25/12 09:00–25/12 22:00 · Guardia COFIB · 25/12 22:00–26/12 00:00",
     "guardia_franjas": [
-      "Guardia COFIB · 24/12 00:00–24/12 09:00",
-      "Guardia COFIB · 24/12 21:00–25/12 00:00",
-      "Guardia COFIB · 24/12 09:00–24/12 22:00",
-      "Guardia COFIB · 24/12 22:00–25/12 00:00"
+      "Guardia COFIB · 25/12 00:00–25/12 09:00",
+      "Guardia COFIB · 25/12 21:00–26/12 00:00",
+      "Guardia COFIB · 25/12 09:00–25/12 22:00",
+      "Guardia COFIB · 25/12 22:00–26/12 00:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-24T00:00:00+01:00",
-        "fin": "2026-12-24T09:00:00+01:00"
+        "inicio": "2026-12-25T00:00:00+01:00",
+        "fin": "2026-12-25T09:00:00+01:00"
       },
       {
-        "inicio": "2026-12-24T21:00:00+01:00",
-        "fin": "2026-12-25T00:00:00+01:00"
+        "inicio": "2026-12-25T21:00:00+01:00",
+        "fin": "2026-12-26T00:00:00+01:00"
       },
       {
-        "inicio": "2026-12-24T09:00:00+01:00",
-        "fin": "2026-12-24T22:00:00+01:00"
+        "inicio": "2026-12-25T09:00:00+01:00",
+        "fin": "2026-12-25T22:00:00+01:00"
       },
       {
-        "inicio": "2026-12-24T22:00:00+01:00",
-        "fin": "2026-12-25T00:00:00+01:00"
+        "inicio": "2026-12-25T22:00:00+01:00",
+        "fin": "2026-12-26T00:00:00+01:00"
       }
     ],
     "precision_ubicacion": "farmacia",
@@ -218,11 +223,11 @@
     "localidad": "Palma",
     "provincia": "Baleares",
     "telefono": "971458788",
-    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Algaida&data=23%2F12%2F2026",
+    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Algaida&data=24%2F12%2F2026",
     "lat": 39.5782852172852,
     "lng": 2.64139223098755,
     "guardia": false,
-    "fecha_guardia": "2026-12-24",
+    "fecha_guardia": "2026-12-25",
     "localidades_atendidas": [
       "Algaida",
       "Banyalbufar",
@@ -242,29 +247,29 @@
       "Ses Salines",
       "Valldemossa"
     ],
-    "guardia_franja": "Guardia COFIB · 24/12 00:00–24/12 09:00 · Guardia COFIB · 24/12 21:00–25/12 00:00 · Guardia COFIB · 24/12 09:00–24/12 22:00 · Guardia COFIB · 24/12 22:00–25/12 00:00",
+    "guardia_franja": "Guardia COFIB · 25/12 00:00–25/12 09:00 · Guardia COFIB · 25/12 21:00–26/12 00:00 · Guardia COFIB · 25/12 09:00–25/12 22:00 · Guardia COFIB · 25/12 22:00–26/12 00:00",
     "guardia_franjas": [
-      "Guardia COFIB · 24/12 00:00–24/12 09:00",
-      "Guardia COFIB · 24/12 21:00–25/12 00:00",
-      "Guardia COFIB · 24/12 09:00–24/12 22:00",
-      "Guardia COFIB · 24/12 22:00–25/12 00:00"
+      "Guardia COFIB · 25/12 00:00–25/12 09:00",
+      "Guardia COFIB · 25/12 21:00–26/12 00:00",
+      "Guardia COFIB · 25/12 09:00–25/12 22:00",
+      "Guardia COFIB · 25/12 22:00–26/12 00:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-24T00:00:00+01:00",
-        "fin": "2026-12-24T09:00:00+01:00"
+        "inicio": "2026-12-25T00:00:00+01:00",
+        "fin": "2026-12-25T09:00:00+01:00"
       },
       {
-        "inicio": "2026-12-24T21:00:00+01:00",
-        "fin": "2026-12-25T00:00:00+01:00"
+        "inicio": "2026-12-25T21:00:00+01:00",
+        "fin": "2026-12-26T00:00:00+01:00"
       },
       {
-        "inicio": "2026-12-24T09:00:00+01:00",
-        "fin": "2026-12-24T22:00:00+01:00"
+        "inicio": "2026-12-25T09:00:00+01:00",
+        "fin": "2026-12-25T22:00:00+01:00"
       },
       {
-        "inicio": "2026-12-24T22:00:00+01:00",
-        "fin": "2026-12-25T00:00:00+01:00"
+        "inicio": "2026-12-25T22:00:00+01:00",
+        "fin": "2026-12-26T00:00:00+01:00"
       }
     ],
     "precision_ubicacion": "farmacia",
@@ -278,11 +283,11 @@
     "localidad": "Palma",
     "provincia": "Baleares",
     "telefono": "971272501",
-    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Algaida&data=23%2F12%2F2026",
+    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Algaida&data=24%2F12%2F2026",
     "lat": 39.5784149169922,
     "lng": 2.66241145133972,
     "guardia": false,
-    "fecha_guardia": "2026-12-24",
+    "fecha_guardia": "2026-12-25",
     "localidades_atendidas": [
       "Algaida",
       "Banyalbufar",
@@ -302,29 +307,29 @@
       "Ses Salines",
       "Valldemossa"
     ],
-    "guardia_franja": "Guardia COFIB · 24/12 00:00–24/12 09:00 · Guardia COFIB · 24/12 21:00–25/12 00:00 · Guardia COFIB · 24/12 09:00–24/12 22:00 · Guardia COFIB · 24/12 22:00–25/12 00:00",
+    "guardia_franja": "Guardia COFIB · 25/12 00:00–25/12 09:00 · Guardia COFIB · 25/12 21:00–26/12 00:00 · Guardia COFIB · 25/12 09:00–25/12 22:00 · Guardia COFIB · 25/12 22:00–26/12 00:00",
     "guardia_franjas": [
-      "Guardia COFIB · 24/12 00:00–24/12 09:00",
-      "Guardia COFIB · 24/12 21:00–25/12 00:00",
-      "Guardia COFIB · 24/12 09:00–24/12 22:00",
-      "Guardia COFIB · 24/12 22:00–25/12 00:00"
+      "Guardia COFIB · 25/12 00:00–25/12 09:00",
+      "Guardia COFIB · 25/12 21:00–26/12 00:00",
+      "Guardia COFIB · 25/12 09:00–25/12 22:00",
+      "Guardia COFIB · 25/12 22:00–26/12 00:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-24T00:00:00+01:00",
-        "fin": "2026-12-24T09:00:00+01:00"
+        "inicio": "2026-12-25T00:00:00+01:00",
+        "fin": "2026-12-25T09:00:00+01:00"
       },
       {
-        "inicio": "2026-12-24T21:00:00+01:00",
-        "fin": "2026-12-25T00:00:00+01:00"
+        "inicio": "2026-12-25T21:00:00+01:00",
+        "fin": "2026-12-26T00:00:00+01:00"
       },
       {
-        "inicio": "2026-12-24T09:00:00+01:00",
-        "fin": "2026-12-24T22:00:00+01:00"
+        "inicio": "2026-12-25T09:00:00+01:00",
+        "fin": "2026-12-25T22:00:00+01:00"
       },
       {
-        "inicio": "2026-12-24T22:00:00+01:00",
-        "fin": "2026-12-25T00:00:00+01:00"
+        "inicio": "2026-12-25T22:00:00+01:00",
+        "fin": "2026-12-26T00:00:00+01:00"
       }
     ],
     "precision_ubicacion": "farmacia",
@@ -338,22 +343,22 @@
     "localidad": "Llucmajor",
     "provincia": "Baleares",
     "telefono": "971660210",
-    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Algaida&data=24%2F12%2F2026",
+    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Algaida&data=25%2F12%2F2026",
     "lat": 39.4875869750977,
     "lng": 2.88904309272766,
     "guardia": false,
-    "fecha_guardia": "2026-12-24",
+    "fecha_guardia": "2026-12-25",
     "localidades_atendidas": [
       "Algaida"
     ],
-    "guardia_franja": "Guardia COFIB · 24/12 09:00–24/12 21:00",
+    "guardia_franja": "Guardia COFIB · 25/12 09:00–25/12 21:00",
     "guardia_franjas": [
-      "Guardia COFIB · 24/12 09:00–24/12 21:00"
+      "Guardia COFIB · 25/12 09:00–25/12 21:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-24T09:00:00+01:00",
-        "fin": "2026-12-24T21:00:00+01:00"
+        "inicio": "2026-12-25T09:00:00+01:00",
+        "fin": "2026-12-25T21:00:00+01:00"
       }
     ],
     "precision_ubicacion": "farmacia",
@@ -367,27 +372,26 @@
     "localidad": "Llucmajor",
     "provincia": "Baleares",
     "telefono": "971660597",
-    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Algaida&data=24%2F12%2F2026",
+    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Campos&data=25%2F12%2F2026",
     "lat": 39.4913711547852,
     "lng": 2.89070916175842,
     "guardia": false,
-    "fecha_guardia": "2026-12-24",
+    "fecha_guardia": "2026-12-25",
     "localidades_atendidas": [
-      "Algaida",
       "Campos",
       "Felanitx",
       "Llucmajor",
       "Santanyí",
       "Ses Salines"
     ],
-    "guardia_franja": "Guardia COFIB · 24/12 09:00–24/12 21:00",
+    "guardia_franja": "Guardia COFIB · 25/12 09:00–25/12 21:00",
     "guardia_franjas": [
-      "Guardia COFIB · 24/12 09:00–24/12 21:00"
+      "Guardia COFIB · 25/12 09:00–25/12 21:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-24T09:00:00+01:00",
-        "fin": "2026-12-24T21:00:00+01:00"
+        "inicio": "2026-12-25T09:00:00+01:00",
+        "fin": "2026-12-25T21:00:00+01:00"
       }
     ],
     "precision_ubicacion": "farmacia",
@@ -401,11 +405,11 @@
     "localidad": "Alcúdia",
     "provincia": "Baleares",
     "telefono": "971548558",
-    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Alc%C3%BAdia&data=23%2F12%2F2026",
+    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Alc%C3%BAdia&data=24%2F12%2F2026",
     "lat": 39.851863861084,
     "lng": 3.12444472312927,
     "guardia": false,
-    "fecha_guardia": "2026-12-24",
+    "fecha_guardia": "2026-12-25",
     "localidades_atendidas": [
       "Alcúdia",
       "Búger",
@@ -415,29 +419,24 @@
       "Sa Pobla",
       "Santa Margalida"
     ],
-    "guardia_franja": "Guardia COFIB · 24/12 00:00–24/12 09:00 · Guardia COFIB · 24/12 09:00–24/12 21:00 · Guardia COFIB · 24/12 21:00–25/12 00:00 · Guardia COFIB · 24/12 22:00–25/12 00:00",
+    "guardia_franja": "Guardia COFIB · 25/12 00:00–25/12 09:00 · Guardia COFIB · 25/12 21:00–26/12 00:00 · Guardia COFIB · 25/12 22:00–26/12 00:00",
     "guardia_franjas": [
-      "Guardia COFIB · 24/12 00:00–24/12 09:00",
-      "Guardia COFIB · 24/12 09:00–24/12 21:00",
-      "Guardia COFIB · 24/12 21:00–25/12 00:00",
-      "Guardia COFIB · 24/12 22:00–25/12 00:00"
+      "Guardia COFIB · 25/12 00:00–25/12 09:00",
+      "Guardia COFIB · 25/12 21:00–26/12 00:00",
+      "Guardia COFIB · 25/12 22:00–26/12 00:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-24T00:00:00+01:00",
-        "fin": "2026-12-24T09:00:00+01:00"
+        "inicio": "2026-12-25T00:00:00+01:00",
+        "fin": "2026-12-25T09:00:00+01:00"
       },
       {
-        "inicio": "2026-12-24T09:00:00+01:00",
-        "fin": "2026-12-24T21:00:00+01:00"
+        "inicio": "2026-12-25T21:00:00+01:00",
+        "fin": "2026-12-26T00:00:00+01:00"
       },
       {
-        "inicio": "2026-12-24T21:00:00+01:00",
-        "fin": "2026-12-25T00:00:00+01:00"
-      },
-      {
-        "inicio": "2026-12-24T22:00:00+01:00",
-        "fin": "2026-12-25T00:00:00+01:00"
+        "inicio": "2026-12-25T22:00:00+01:00",
+        "fin": "2026-12-26T00:00:00+01:00"
       }
     ],
     "precision_ubicacion": "farmacia",
@@ -682,30 +681,30 @@
     "localidad": "Artà",
     "provincia": "Baleares",
     "telefono": "971585895",
-    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Art%C3%A0&data=23%2F12%2F2026",
+    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Art%C3%A0&data=24%2F12%2F2026",
     "lat": 39.6101989746094,
     "lng": 3.38956737518311,
     "guardia": false,
-    "fecha_guardia": "2026-12-24",
+    "fecha_guardia": "2026-12-25",
     "localidades_atendidas": [
       "Artà",
       "Capdepera",
       "Sant Llorenç",
       "Son Servera"
     ],
-    "guardia_franja": "Guardia COFIB · 24/12 00:00–24/12 09:00 · Guardia COFIB · 24/12 21:30–25/12 00:00",
+    "guardia_franja": "Guardia COFIB · 25/12 00:00–25/12 09:00 · Guardia COFIB · 25/12 21:30–26/12 00:00",
     "guardia_franjas": [
-      "Guardia COFIB · 24/12 00:00–24/12 09:00",
-      "Guardia COFIB · 24/12 21:30–25/12 00:00"
+      "Guardia COFIB · 25/12 00:00–25/12 09:00",
+      "Guardia COFIB · 25/12 21:30–26/12 00:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-24T00:00:00+01:00",
-        "fin": "2026-12-24T09:00:00+01:00"
+        "inicio": "2026-12-25T00:00:00+01:00",
+        "fin": "2026-12-25T09:00:00+01:00"
       },
       {
-        "inicio": "2026-12-24T21:30:00+01:00",
-        "fin": "2026-12-25T00:00:00+01:00"
+        "inicio": "2026-12-25T21:30:00+01:00",
+        "fin": "2026-12-26T00:00:00+01:00"
       }
     ],
     "precision_ubicacion": "farmacia",
@@ -749,11 +748,11 @@
     "localidad": "Banyalbufar",
     "provincia": "Baleares",
     "telefono": "971293740",
-    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Banyalbufar&data=24%2F12%2F2026",
+    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Banyalbufar&data=25%2F12%2F2026",
     "lat": 39.5936393737793,
     "lng": 2.64765286445618,
     "guardia": false,
-    "fecha_guardia": "2026-12-24",
+    "fecha_guardia": "2026-12-25",
     "localidades_atendidas": [
       "Banyalbufar",
       "Esporles",
@@ -762,14 +761,14 @@
       "Puigpunyent",
       "Valldemossa"
     ],
-    "guardia_franja": "Guardia COFIB · 24/12 09:00–24/12 22:00",
+    "guardia_franja": "Guardia COFIB · 25/12 09:00–25/12 22:00",
     "guardia_franjas": [
-      "Guardia COFIB · 24/12 09:00–24/12 22:00"
+      "Guardia COFIB · 25/12 09:00–25/12 22:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-24T09:00:00+01:00",
-        "fin": "2026-12-24T22:00:00+01:00"
+        "inicio": "2026-12-25T09:00:00+01:00",
+        "fin": "2026-12-25T22:00:00+01:00"
       }
     ],
     "precision_ubicacion": "farmacia",
@@ -783,11 +782,11 @@
     "localidad": "Banyalbufar",
     "provincia": "Baleares",
     "telefono": "971711511",
-    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Banyalbufar&data=24%2F12%2F2026",
+    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Banyalbufar&data=25%2F12%2F2026",
     "lat": 39.573616027832,
     "lng": 2.64956474304199,
     "guardia": false,
-    "fecha_guardia": "2026-12-24",
+    "fecha_guardia": "2026-12-25",
     "localidades_atendidas": [
       "Banyalbufar",
       "Esporles",
@@ -796,14 +795,14 @@
       "Puigpunyent",
       "Valldemossa"
     ],
-    "guardia_franja": "Guardia COFIB · 24/12 09:00–24/12 22:00",
+    "guardia_franja": "Guardia COFIB · 25/12 09:00–25/12 22:00",
     "guardia_franjas": [
-      "Guardia COFIB · 24/12 09:00–24/12 22:00"
+      "Guardia COFIB · 25/12 09:00–25/12 22:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-24T09:00:00+01:00",
-        "fin": "2026-12-24T22:00:00+01:00"
+        "inicio": "2026-12-25T09:00:00+01:00",
+        "fin": "2026-12-25T22:00:00+01:00"
       }
     ],
     "precision_ubicacion": "farmacia",
@@ -817,11 +816,11 @@
     "localidad": "Banyalbufar",
     "provincia": "Baleares",
     "telefono": "971070635",
-    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Banyalbufar&data=24%2F12%2F2026",
+    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Banyalbufar&data=25%2F12%2F2026",
     "lat": 39.5714988708496,
     "lng": 2.6470308303833,
     "guardia": false,
-    "fecha_guardia": "2026-12-24",
+    "fecha_guardia": "2026-12-25",
     "localidades_atendidas": [
       "Banyalbufar",
       "Esporles",
@@ -830,14 +829,14 @@
       "Puigpunyent",
       "Valldemossa"
     ],
-    "guardia_franja": "Guardia COFIB · 24/12 09:00–24/12 22:00",
+    "guardia_franja": "Guardia COFIB · 25/12 09:00–25/12 22:00",
     "guardia_franjas": [
-      "Guardia COFIB · 24/12 09:00–24/12 22:00"
+      "Guardia COFIB · 25/12 09:00–25/12 22:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-24T09:00:00+01:00",
-        "fin": "2026-12-24T22:00:00+01:00"
+        "inicio": "2026-12-25T09:00:00+01:00",
+        "fin": "2026-12-25T22:00:00+01:00"
       }
     ],
     "precision_ubicacion": "farmacia",
@@ -851,11 +850,11 @@
     "localidad": "Banyalbufar",
     "provincia": "Baleares",
     "telefono": "971474566",
-    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Banyalbufar&data=24%2F12%2F2026",
+    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Banyalbufar&data=25%2F12%2F2026",
     "lat": 39.5866165161133,
     "lng": 2.67405772209167,
     "guardia": false,
-    "fecha_guardia": "2026-12-24",
+    "fecha_guardia": "2026-12-25",
     "localidades_atendidas": [
       "Banyalbufar",
       "Esporles",
@@ -864,14 +863,14 @@
       "Puigpunyent",
       "Valldemossa"
     ],
-    "guardia_franja": "Guardia COFIB · 24/12 09:00–24/12 22:00",
+    "guardia_franja": "Guardia COFIB · 25/12 09:00–25/12 22:00",
     "guardia_franjas": [
-      "Guardia COFIB · 24/12 09:00–24/12 22:00"
+      "Guardia COFIB · 25/12 09:00–25/12 22:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-24T09:00:00+01:00",
-        "fin": "2026-12-24T22:00:00+01:00"
+        "inicio": "2026-12-25T09:00:00+01:00",
+        "fin": "2026-12-25T22:00:00+01:00"
       }
     ],
     "precision_ubicacion": "farmacia",
@@ -885,11 +884,11 @@
     "localidad": "Banyalbufar",
     "provincia": "Baleares",
     "telefono": "971298050",
-    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Banyalbufar&data=24%2F12%2F2026",
+    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Banyalbufar&data=25%2F12%2F2026",
     "lat": 39.5895347595215,
     "lng": 2.64951109886169,
     "guardia": false,
-    "fecha_guardia": "2026-12-24",
+    "fecha_guardia": "2026-12-25",
     "localidades_atendidas": [
       "Banyalbufar",
       "Esporles",
@@ -898,14 +897,14 @@
       "Puigpunyent",
       "Valldemossa"
     ],
-    "guardia_franja": "Guardia COFIB · 24/12 09:00–24/12 22:00",
+    "guardia_franja": "Guardia COFIB · 25/12 09:00–25/12 22:00",
     "guardia_franjas": [
-      "Guardia COFIB · 24/12 09:00–24/12 22:00"
+      "Guardia COFIB · 25/12 09:00–25/12 22:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-24T09:00:00+01:00",
-        "fin": "2026-12-24T22:00:00+01:00"
+        "inicio": "2026-12-25T09:00:00+01:00",
+        "fin": "2026-12-25T22:00:00+01:00"
       }
     ],
     "precision_ubicacion": "farmacia",
@@ -919,11 +918,11 @@
     "localidad": "Banyalbufar",
     "provincia": "Baleares",
     "telefono": "971666901",
-    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Banyalbufar&data=24%2F12%2F2026",
+    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Banyalbufar&data=25%2F12%2F2026",
     "lat": 39.5909881591797,
     "lng": 2.65296983718872,
     "guardia": false,
-    "fecha_guardia": "2026-12-24",
+    "fecha_guardia": "2026-12-25",
     "localidades_atendidas": [
       "Banyalbufar",
       "Esporles",
@@ -932,14 +931,14 @@
       "Puigpunyent",
       "Valldemossa"
     ],
-    "guardia_franja": "Guardia COFIB · 24/12 09:00–24/12 22:00",
+    "guardia_franja": "Guardia COFIB · 25/12 09:00–25/12 22:00",
     "guardia_franjas": [
-      "Guardia COFIB · 24/12 09:00–24/12 22:00"
+      "Guardia COFIB · 25/12 09:00–25/12 22:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-24T09:00:00+01:00",
-        "fin": "2026-12-24T22:00:00+01:00"
+        "inicio": "2026-12-25T09:00:00+01:00",
+        "fin": "2026-12-25T22:00:00+01:00"
       }
     ],
     "precision_ubicacion": "farmacia",
@@ -953,11 +952,11 @@
     "localidad": "Banyalbufar",
     "provincia": "Baleares",
     "telefono": "971267660",
-    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Banyalbufar&data=24%2F12%2F2026",
+    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Banyalbufar&data=25%2F12%2F2026",
     "lat": 39.551815032959,
     "lng": 2.69242310523987,
     "guardia": false,
-    "fecha_guardia": "2026-12-24",
+    "fecha_guardia": "2026-12-25",
     "localidades_atendidas": [
       "Banyalbufar",
       "Esporles",
@@ -966,14 +965,14 @@
       "Puigpunyent",
       "Valldemossa"
     ],
-    "guardia_franja": "Guardia COFIB · 24/12 09:00–24/12 22:00",
+    "guardia_franja": "Guardia COFIB · 25/12 09:00–25/12 22:00",
     "guardia_franjas": [
-      "Guardia COFIB · 24/12 09:00–24/12 22:00"
+      "Guardia COFIB · 25/12 09:00–25/12 22:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-24T09:00:00+01:00",
-        "fin": "2026-12-24T22:00:00+01:00"
+        "inicio": "2026-12-25T09:00:00+01:00",
+        "fin": "2026-12-25T22:00:00+01:00"
       }
     ],
     "precision_ubicacion": "farmacia",
@@ -987,11 +986,11 @@
     "localidad": "Banyalbufar",
     "provincia": "Baleares",
     "telefono": "971726817",
-    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Banyalbufar&data=24%2F12%2F2026",
+    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Banyalbufar&data=25%2F12%2F2026",
     "lat": 39.57373046875,
     "lng": 2.65553402900696,
     "guardia": false,
-    "fecha_guardia": "2026-12-24",
+    "fecha_guardia": "2026-12-25",
     "localidades_atendidas": [
       "Banyalbufar",
       "Esporles",
@@ -1000,14 +999,14 @@
       "Puigpunyent",
       "Valldemossa"
     ],
-    "guardia_franja": "Guardia COFIB · 24/12 09:00–24/12 22:00",
+    "guardia_franja": "Guardia COFIB · 25/12 09:00–25/12 22:00",
     "guardia_franjas": [
-      "Guardia COFIB · 24/12 09:00–24/12 22:00"
+      "Guardia COFIB · 25/12 09:00–25/12 22:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-24T09:00:00+01:00",
-        "fin": "2026-12-24T22:00:00+01:00"
+        "inicio": "2026-12-25T09:00:00+01:00",
+        "fin": "2026-12-25T22:00:00+01:00"
       }
     ],
     "precision_ubicacion": "farmacia",
@@ -1021,11 +1020,11 @@
     "localidad": "Banyalbufar",
     "provincia": "Baleares",
     "telefono": "971909095",
-    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Banyalbufar&data=24%2F12%2F2026",
+    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Banyalbufar&data=25%2F12%2F2026",
     "lat": 39.5821189880371,
     "lng": 2.64813184738159,
     "guardia": false,
-    "fecha_guardia": "2026-12-24",
+    "fecha_guardia": "2026-12-25",
     "localidades_atendidas": [
       "Banyalbufar",
       "Esporles",
@@ -1034,14 +1033,14 @@
       "Puigpunyent",
       "Valldemossa"
     ],
-    "guardia_franja": "Guardia COFIB · 24/12 09:00–24/12 22:00",
+    "guardia_franja": "Guardia COFIB · 25/12 09:00–25/12 22:00",
     "guardia_franjas": [
-      "Guardia COFIB · 24/12 09:00–24/12 22:00"
+      "Guardia COFIB · 25/12 09:00–25/12 22:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-24T09:00:00+01:00",
-        "fin": "2026-12-24T22:00:00+01:00"
+        "inicio": "2026-12-25T09:00:00+01:00",
+        "fin": "2026-12-25T22:00:00+01:00"
       }
     ],
     "precision_ubicacion": "farmacia",
@@ -1055,11 +1054,11 @@
     "localidad": "Banyalbufar",
     "provincia": "Baleares",
     "telefono": "971222202",
-    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Banyalbufar&data=24%2F12%2F2026",
+    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Banyalbufar&data=25%2F12%2F2026",
     "lat": 39.5761337280273,
     "lng": 2.65553689002991,
     "guardia": false,
-    "fecha_guardia": "2026-12-24",
+    "fecha_guardia": "2026-12-25",
     "localidades_atendidas": [
       "Banyalbufar",
       "Esporles",
@@ -1068,14 +1067,14 @@
       "Puigpunyent",
       "Valldemossa"
     ],
-    "guardia_franja": "Guardia COFIB · 24/12 09:00–24/12 22:00",
+    "guardia_franja": "Guardia COFIB · 25/12 09:00–25/12 22:00",
     "guardia_franjas": [
-      "Guardia COFIB · 24/12 09:00–24/12 22:00"
+      "Guardia COFIB · 25/12 09:00–25/12 22:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-24T09:00:00+01:00",
-        "fin": "2026-12-24T22:00:00+01:00"
+        "inicio": "2026-12-25T09:00:00+01:00",
+        "fin": "2026-12-25T22:00:00+01:00"
       }
     ],
     "precision_ubicacion": "farmacia",
@@ -1089,11 +1088,11 @@
     "localidad": "Banyalbufar",
     "provincia": "Baleares",
     "telefono": "971222201",
-    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Banyalbufar&data=24%2F12%2F2026",
+    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Banyalbufar&data=25%2F12%2F2026",
     "lat": 39.5810775756836,
     "lng": 2.63384556770325,
     "guardia": false,
-    "fecha_guardia": "2026-12-24",
+    "fecha_guardia": "2026-12-25",
     "localidades_atendidas": [
       "Banyalbufar",
       "Esporles",
@@ -1102,14 +1101,14 @@
       "Puigpunyent",
       "Valldemossa"
     ],
-    "guardia_franja": "Guardia COFIB · 24/12 09:00–24/12 22:00",
+    "guardia_franja": "Guardia COFIB · 25/12 09:00–25/12 22:00",
     "guardia_franjas": [
-      "Guardia COFIB · 24/12 09:00–24/12 22:00"
+      "Guardia COFIB · 25/12 09:00–25/12 22:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-24T09:00:00+01:00",
-        "fin": "2026-12-24T22:00:00+01:00"
+        "inicio": "2026-12-25T09:00:00+01:00",
+        "fin": "2026-12-25T22:00:00+01:00"
       }
     ],
     "precision_ubicacion": "farmacia",
@@ -1123,11 +1122,11 @@
     "localidad": "Banyalbufar",
     "provincia": "Baleares",
     "telefono": "971609946",
-    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Banyalbufar&data=24%2F12%2F2026",
+    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Banyalbufar&data=25%2F12%2F2026",
     "lat": 39.5848197937012,
     "lng": 2.61807727813721,
     "guardia": false,
-    "fecha_guardia": "2026-12-24",
+    "fecha_guardia": "2026-12-25",
     "localidades_atendidas": [
       "Banyalbufar",
       "Esporles",
@@ -1136,14 +1135,14 @@
       "Puigpunyent",
       "Valldemossa"
     ],
-    "guardia_franja": "Guardia COFIB · 24/12 09:00–24/12 22:00",
+    "guardia_franja": "Guardia COFIB · 25/12 09:00–25/12 22:00",
     "guardia_franjas": [
-      "Guardia COFIB · 24/12 09:00–24/12 22:00"
+      "Guardia COFIB · 25/12 09:00–25/12 22:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-24T09:00:00+01:00",
-        "fin": "2026-12-24T22:00:00+01:00"
+        "inicio": "2026-12-25T09:00:00+01:00",
+        "fin": "2026-12-25T22:00:00+01:00"
       }
     ],
     "precision_ubicacion": "farmacia",
@@ -1157,11 +1156,11 @@
     "localidad": "Banyalbufar",
     "provincia": "Baleares",
     "telefono": "645899135",
-    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Banyalbufar&data=24%2F12%2F2026",
+    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Banyalbufar&data=25%2F12%2F2026",
     "lat": 39.5684623718262,
     "lng": 2.6572048664093,
     "guardia": false,
-    "fecha_guardia": "2026-12-24",
+    "fecha_guardia": "2026-12-25",
     "localidades_atendidas": [
       "Banyalbufar",
       "Esporles",
@@ -1170,14 +1169,14 @@
       "Puigpunyent",
       "Valldemossa"
     ],
-    "guardia_franja": "Guardia COFIB · 24/12 09:00–24/12 22:00",
+    "guardia_franja": "Guardia COFIB · 25/12 09:00–25/12 22:00",
     "guardia_franjas": [
-      "Guardia COFIB · 24/12 09:00–24/12 22:00"
+      "Guardia COFIB · 25/12 09:00–25/12 22:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-24T09:00:00+01:00",
-        "fin": "2026-12-24T22:00:00+01:00"
+        "inicio": "2026-12-25T09:00:00+01:00",
+        "fin": "2026-12-25T22:00:00+01:00"
       }
     ],
     "precision_ubicacion": "farmacia",
@@ -1191,11 +1190,11 @@
     "localidad": "Banyalbufar",
     "provincia": "Baleares",
     "telefono": "971737529",
-    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Banyalbufar&data=24%2F12%2F2026",
+    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Banyalbufar&data=25%2F12%2F2026",
     "lat": 39.5707556,
     "lng": 2.63043039,
     "guardia": false,
-    "fecha_guardia": "2026-12-24",
+    "fecha_guardia": "2026-12-25",
     "localidades_atendidas": [
       "Banyalbufar",
       "Esporles",
@@ -1204,14 +1203,14 @@
       "Puigpunyent",
       "Valldemossa"
     ],
-    "guardia_franja": "Guardia COFIB · 24/12 09:00–24/12 22:00",
+    "guardia_franja": "Guardia COFIB · 25/12 09:00–25/12 22:00",
     "guardia_franjas": [
-      "Guardia COFIB · 24/12 09:00–24/12 22:00"
+      "Guardia COFIB · 25/12 09:00–25/12 22:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-24T09:00:00+01:00",
-        "fin": "2026-12-24T22:00:00+01:00"
+        "inicio": "2026-12-25T09:00:00+01:00",
+        "fin": "2026-12-25T22:00:00+01:00"
       }
     ],
     "precision_ubicacion": "farmacia",
@@ -1225,11 +1224,11 @@
     "localidad": "Banyalbufar",
     "provincia": "Baleares",
     "telefono": "971291159",
-    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Banyalbufar&data=24%2F12%2F2026",
+    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Banyalbufar&data=25%2F12%2F2026",
     "lat": 39.5818748474121,
     "lng": 2.64475083351135,
     "guardia": false,
-    "fecha_guardia": "2026-12-24",
+    "fecha_guardia": "2026-12-25",
     "localidades_atendidas": [
       "Banyalbufar",
       "Esporles",
@@ -1238,14 +1237,14 @@
       "Puigpunyent",
       "Valldemossa"
     ],
-    "guardia_franja": "Guardia COFIB · 24/12 09:00–24/12 22:00",
+    "guardia_franja": "Guardia COFIB · 25/12 09:00–25/12 22:00",
     "guardia_franjas": [
-      "Guardia COFIB · 24/12 09:00–24/12 22:00"
+      "Guardia COFIB · 25/12 09:00–25/12 22:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-24T09:00:00+01:00",
-        "fin": "2026-12-24T22:00:00+01:00"
+        "inicio": "2026-12-25T09:00:00+01:00",
+        "fin": "2026-12-25T22:00:00+01:00"
       }
     ],
     "precision_ubicacion": "farmacia",
@@ -1259,11 +1258,11 @@
     "localidad": "Banyalbufar",
     "provincia": "Baleares",
     "telefono": "971274756",
-    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Banyalbufar&data=24%2F12%2F2026",
+    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Banyalbufar&data=25%2F12%2F2026",
     "lat": 39.5743675231934,
     "lng": 2.6698203086853,
     "guardia": false,
-    "fecha_guardia": "2026-12-24",
+    "fecha_guardia": "2026-12-25",
     "localidades_atendidas": [
       "Banyalbufar",
       "Esporles",
@@ -1272,14 +1271,14 @@
       "Puigpunyent",
       "Valldemossa"
     ],
-    "guardia_franja": "Guardia COFIB · 24/12 09:00–24/12 22:00",
+    "guardia_franja": "Guardia COFIB · 25/12 09:00–25/12 22:00",
     "guardia_franjas": [
-      "Guardia COFIB · 24/12 09:00–24/12 22:00"
+      "Guardia COFIB · 25/12 09:00–25/12 22:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-24T09:00:00+01:00",
-        "fin": "2026-12-24T22:00:00+01:00"
+        "inicio": "2026-12-25T09:00:00+01:00",
+        "fin": "2026-12-25T22:00:00+01:00"
       }
     ],
     "precision_ubicacion": "farmacia",
@@ -1324,25 +1323,25 @@
     "localidad": "Bunyola",
     "provincia": "Baleares",
     "telefono": "971794613",
-    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Bunyola&data=24%2F12%2F2026",
+    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Bunyola&data=25%2F12%2F2026",
     "lat": 39.6052894592285,
     "lng": 2.70039844512939,
     "guardia": false,
-    "fecha_guardia": "2026-12-24",
+    "fecha_guardia": "2026-12-25",
     "localidades_atendidas": [
       "Bunyola",
       "Marratxí",
       "Santa Eugènia",
       "Santa Maria"
     ],
-    "guardia_franja": "Guardia COFIB · 24/12 09:00–24/12 22:00",
+    "guardia_franja": "Guardia COFIB · 25/12 09:00–25/12 22:00",
     "guardia_franjas": [
-      "Guardia COFIB · 24/12 09:00–24/12 22:00"
+      "Guardia COFIB · 25/12 09:00–25/12 22:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-24T09:00:00+01:00",
-        "fin": "2026-12-24T22:00:00+01:00"
+        "inicio": "2026-12-25T09:00:00+01:00",
+        "fin": "2026-12-25T22:00:00+01:00"
       }
     ],
     "precision_ubicacion": "farmacia",
@@ -1356,25 +1355,25 @@
     "localidad": "Bunyola",
     "provincia": "Baleares",
     "telefono": "971794671",
-    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Bunyola&data=20%2F12%2F2026",
+    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Bunyola&data=25%2F12%2F2026",
     "lat": 39.6017112731934,
     "lng": 2.68896317481995,
     "guardia": false,
-    "fecha_guardia": "2026-12-20",
+    "fecha_guardia": "2026-12-25",
     "localidades_atendidas": [
       "Bunyola",
       "Marratxí",
       "Santa Eugènia",
       "Santa Maria"
     ],
-    "guardia_franja": "Guardia COFIB · 20/12 09:00–20/12 22:00",
+    "guardia_franja": "Guardia COFIB · 25/12 09:00–25/12 22:00",
     "guardia_franjas": [
-      "Guardia COFIB · 20/12 09:00–20/12 22:00"
+      "Guardia COFIB · 25/12 09:00–25/12 22:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-20T09:00:00+01:00",
-        "fin": "2026-12-20T22:00:00+01:00"
+        "inicio": "2026-12-25T09:00:00+01:00",
+        "fin": "2026-12-25T22:00:00+01:00"
       }
     ],
     "precision_ubicacion": "farmacia",
@@ -1385,26 +1384,25 @@
     "cofa_id": "19281",
     "nombre": "RIERA DEL OJO",
     "direccion": "Avda. Paguera, 78 (Final Bulevar dirección Palma) PAGUERA",
-    "localidad": "Andratx",
+    "localidad": "Calvià",
     "provincia": "Baleares",
     "telefono": "971686761",
-    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Andratx&data=23%2F11%2F2026",
+    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Calvi%C3%A0&data=25%2F12%2F2026",
     "lat": 39.5365333557129,
     "lng": 2.45623683929443,
     "guardia": false,
-    "fecha_guardia": "2026-11-24",
+    "fecha_guardia": "2026-12-25",
     "localidades_atendidas": [
-      "Andratx",
       "Calvià"
     ],
-    "guardia_franja": "Guardia COFIB · 24/11 00:00–24/11 09:00",
+    "guardia_franja": "Guardia COFIB · 25/12 09:00–25/12 19:00",
     "guardia_franjas": [
-      "Guardia COFIB · 24/11 00:00–24/11 09:00"
+      "Guardia COFIB · 25/12 09:00–25/12 19:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-11-24T00:00:00+01:00",
-        "fin": "2026-11-24T09:00:00+01:00"
+        "inicio": "2026-12-25T09:00:00+01:00",
+        "fin": "2026-12-25T19:00:00+01:00"
       }
     ],
     "precision_ubicacion": "farmacia",
@@ -1447,27 +1445,26 @@
     "localidad": "Felanitx",
     "provincia": "Baleares",
     "telefono": "971581797",
-    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Algaida&data=19%2F12%2F2026",
+    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Campos&data=25%2F12%2F2026",
     "lat": 39.4738082885742,
     "lng": 3.15064811706543,
     "guardia": false,
-    "fecha_guardia": "2026-12-20",
+    "fecha_guardia": "2026-12-25",
     "localidades_atendidas": [
-      "Algaida",
       "Campos",
       "Felanitx",
       "Llucmajor",
       "Santanyí",
       "Ses Salines"
     ],
-    "guardia_franja": "Guardia COFIB · 20/12 00:00–20/12 09:00",
+    "guardia_franja": "Guardia COFIB · 25/12 09:00–25/12 21:00",
     "guardia_franjas": [
-      "Guardia COFIB · 20/12 00:00–20/12 09:00"
+      "Guardia COFIB · 25/12 09:00–25/12 21:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-20T00:00:00+01:00",
-        "fin": "2026-12-20T09:00:00+01:00"
+        "inicio": "2026-12-25T09:00:00+01:00",
+        "fin": "2026-12-25T21:00:00+01:00"
       }
     ],
     "precision_ubicacion": "farmacia",
@@ -1575,23 +1572,23 @@
     "localidad": "Sant Llorenç",
     "provincia": "Baleares",
     "telefono": "971813922",
-    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Sant+Lloren%C3%A7&data=01%2F11%2F2026",
+    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Sant+Lloren%C3%A7&data=25%2F12%2F2026",
     "lat": 39.5922393798828,
     "lng": 3.38313150405884,
     "guardia": false,
-    "fecha_guardia": "2026-11-01",
+    "fecha_guardia": "2026-12-25",
     "localidades_atendidas": [
       "Sant Llorenç",
       "Son Servera"
     ],
-    "guardia_franja": "Guardia COFIB · 01/11 09:00–01/11 21:30",
+    "guardia_franja": "Guardia COFIB · 25/12 09:00–25/12 21:30",
     "guardia_franjas": [
-      "Guardia COFIB · 01/11 09:00–01/11 21:30"
+      "Guardia COFIB · 25/12 09:00–25/12 21:30"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-11-01T09:00:00+01:00",
-        "fin": "2026-11-01T21:30:00+01:00"
+        "inicio": "2026-12-25T09:00:00+01:00",
+        "fin": "2026-12-25T21:30:00+01:00"
       }
     ],
     "precision_ubicacion": "farmacia",
@@ -1802,27 +1799,27 @@
     "localidad": "Formentera",
     "provincia": "Baleares",
     "telefono": "971281418",
-    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Formentera&data=23%2F12%2F2026",
+    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Formentera&data=24%2F12%2F2026",
     "lat": 38.7237502,
     "lng": 1.45737789,
     "guardia": false,
-    "fecha_guardia": "2026-12-24",
+    "fecha_guardia": "2026-12-25",
     "localidades_atendidas": [
       "Formentera"
     ],
-    "guardia_franja": "Guardia COFIB · 24/12 00:00–24/12 09:00 · Guardia COFIB · 24/12 22:00–25/12 00:00",
+    "guardia_franja": "Guardia COFIB · 25/12 00:00–25/12 09:00 · Guardia COFIB · 25/12 09:00–26/12 00:00",
     "guardia_franjas": [
-      "Guardia COFIB · 24/12 00:00–24/12 09:00",
-      "Guardia COFIB · 24/12 22:00–25/12 00:00"
+      "Guardia COFIB · 25/12 00:00–25/12 09:00",
+      "Guardia COFIB · 25/12 09:00–26/12 00:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-24T00:00:00+01:00",
-        "fin": "2026-12-24T09:00:00+01:00"
+        "inicio": "2026-12-25T00:00:00+01:00",
+        "fin": "2026-12-25T09:00:00+01:00"
       },
       {
-        "inicio": "2026-12-24T22:00:00+01:00",
-        "fin": "2026-12-25T00:00:00+01:00"
+        "inicio": "2026-12-25T09:00:00+01:00",
+        "fin": "2026-12-26T00:00:00+01:00"
       }
     ],
     "precision_ubicacion": "farmacia",
@@ -1836,23 +1833,28 @@
     "localidad": "Sant Antoni",
     "provincia": "Baleares",
     "telefono": "971340891",
-    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Sant+Antoni&data=19%2F12%2F2026",
+    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Sant+Antoni&data=25%2F12%2F2026",
     "lat": 38.9803314208984,
     "lng": 1.30394303798676,
     "guardia": false,
-    "fecha_guardia": "2026-12-20",
+    "fecha_guardia": "2026-12-25",
     "localidades_atendidas": [
       "Sant Antoni",
       "Sant Josep de sa Talaia"
     ],
-    "guardia_franja": "Guardia COFIB · 20/12 00:00–20/12 09:00",
+    "guardia_franja": "Guardia COFIB · 25/12 09:00–25/12 21:00 · Guardia COFIB · 25/12 21:00–26/12 00:00",
     "guardia_franjas": [
-      "Guardia COFIB · 20/12 00:00–20/12 09:00"
+      "Guardia COFIB · 25/12 09:00–25/12 21:00",
+      "Guardia COFIB · 25/12 21:00–26/12 00:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-20T00:00:00+01:00",
-        "fin": "2026-12-20T09:00:00+01:00"
+        "inicio": "2026-12-25T09:00:00+01:00",
+        "fin": "2026-12-25T21:00:00+01:00"
+      },
+      {
+        "inicio": "2026-12-25T21:00:00+01:00",
+        "fin": "2026-12-26T00:00:00+01:00"
       }
     ],
     "precision_ubicacion": "farmacia",
@@ -1956,22 +1958,22 @@
     "localidad": "Platja de Palma",
     "provincia": "Baleares",
     "telefono": "971264560",
-    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Platja+de+Palma&data=23%2F12%2F2026",
+    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Platja+de+Palma&data=25%2F12%2F2026",
     "lat": 39.5352668762207,
     "lng": 2.71200346946716,
     "guardia": false,
-    "fecha_guardia": "2026-12-23",
+    "fecha_guardia": "2026-12-25",
     "localidades_atendidas": [
       "Platja de Palma"
     ],
-    "guardia_franja": "Guardia COFIB · 23/12 09:00–23/12 22:00",
+    "guardia_franja": "Guardia COFIB · 25/12 09:00–25/12 22:00",
     "guardia_franjas": [
-      "Guardia COFIB · 23/12 09:00–23/12 22:00"
+      "Guardia COFIB · 25/12 09:00–25/12 22:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-23T09:00:00+01:00",
-        "fin": "2026-12-23T22:00:00+01:00"
+        "inicio": "2026-12-25T09:00:00+01:00",
+        "fin": "2026-12-25T22:00:00+01:00"
       }
     ],
     "precision_ubicacion": "farmacia",
@@ -1985,22 +1987,22 @@
     "localidad": "Platja de Palma",
     "provincia": "Baleares",
     "telefono": "971260074",
-    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Platja+de+Palma&data=24%2F12%2F2026",
+    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Platja+de+Palma&data=25%2F12%2F2026",
     "lat": 39.50537109375,
     "lng": 2.75319409370422,
     "guardia": false,
-    "fecha_guardia": "2026-12-24",
+    "fecha_guardia": "2026-12-25",
     "localidades_atendidas": [
       "Platja de Palma"
     ],
-    "guardia_franja": "Guardia COFIB · 24/12 09:00–24/12 22:00",
+    "guardia_franja": "Guardia COFIB · 25/12 09:00–25/12 22:00",
     "guardia_franjas": [
-      "Guardia COFIB · 24/12 09:00–24/12 22:00"
+      "Guardia COFIB · 25/12 09:00–25/12 22:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-24T09:00:00+01:00",
-        "fin": "2026-12-24T22:00:00+01:00"
+        "inicio": "2026-12-25T09:00:00+01:00",
+        "fin": "2026-12-25T22:00:00+01:00"
       }
     ],
     "precision_ubicacion": "farmacia",
@@ -2014,22 +2016,22 @@
     "localidad": "Llucmajor",
     "provincia": "Baleares",
     "telefono": "871712922",
-    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Platja+de+Palma&data=24%2F12%2F2026",
+    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Platja+de+Palma&data=25%2F12%2F2026",
     "lat": null,
     "lng": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-24",
+    "fecha_guardia": "2026-12-25",
     "localidades_atendidas": [
       "Platja de Palma"
     ],
-    "guardia_franja": "Guardia COFIB · 24/12 09:00–24/12 22:00",
+    "guardia_franja": "Guardia COFIB · 25/12 09:00–25/12 22:00",
     "guardia_franjas": [
-      "Guardia COFIB · 24/12 09:00–24/12 22:00"
+      "Guardia COFIB · 25/12 09:00–25/12 22:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-24T09:00:00+01:00",
-        "fin": "2026-12-24T22:00:00+01:00"
+        "inicio": "2026-12-25T09:00:00+01:00",
+        "fin": "2026-12-25T22:00:00+01:00"
       }
     ]
   },
@@ -2227,22 +2229,27 @@
     "localidad": "Llucmajor",
     "provincia": "Baleares",
     "telefono": "871031061",
-    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Algaida&data=24%2F12%2F2026",
+    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Algaida&data=25%2F12%2F2026",
     "lat": 39.4875297546387,
     "lng": 2.88595628738403,
     "guardia": false,
-    "fecha_guardia": "2026-12-24",
+    "fecha_guardia": "2026-12-25",
     "localidades_atendidas": [
-      "Algaida"
+      "Algaida",
+      "Campos",
+      "Felanitx",
+      "Llucmajor",
+      "Santanyí",
+      "Ses Salines"
     ],
-    "guardia_franja": "Guardia COFIB · 24/12 09:00–24/12 21:00",
+    "guardia_franja": "Guardia COFIB · 25/12 21:00–26/12 00:00",
     "guardia_franjas": [
-      "Guardia COFIB · 24/12 09:00–24/12 21:00"
+      "Guardia COFIB · 25/12 21:00–26/12 00:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-24T09:00:00+01:00",
-        "fin": "2026-12-24T21:00:00+01:00"
+        "inicio": "2026-12-25T21:00:00+01:00",
+        "fin": "2026-12-26T00:00:00+01:00"
       }
     ],
     "precision_ubicacion": "farmacia",
@@ -2383,11 +2390,11 @@
     "localidad": "Porreres",
     "provincia": "Baleares",
     "telefono": "971647084",
-    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Ariany&data=24%2F12%2F2026",
+    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Ariany&data=25%2F12%2F2026",
     "lat": 39.5158882141113,
     "lng": 3.02229976654053,
     "guardia": false,
-    "fecha_guardia": "2026-12-24",
+    "fecha_guardia": "2026-12-25",
     "localidades_atendidas": [
       "Ariany",
       "Montuïri",
@@ -2396,14 +2403,14 @@
       "Sant Joan",
       "Villafranca"
     ],
-    "guardia_franja": "Guardia COFIB · 24/12 09:00–24/12 22:00",
+    "guardia_franja": "Guardia COFIB · 25/12 09:00–25/12 22:00",
     "guardia_franjas": [
-      "Guardia COFIB · 24/12 09:00–24/12 22:00"
+      "Guardia COFIB · 25/12 09:00–25/12 22:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-24T09:00:00+01:00",
-        "fin": "2026-12-24T22:00:00+01:00"
+        "inicio": "2026-12-25T09:00:00+01:00",
+        "fin": "2026-12-25T22:00:00+01:00"
       }
     ],
     "precision_ubicacion": "farmacia",
@@ -2517,23 +2524,23 @@
     "localidad": "Artà",
     "provincia": "Baleares",
     "telefono": "971836524",
-    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Art%C3%A0&data=23%2F12%2F2026",
+    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Art%C3%A0&data=25%2F12%2F2026",
     "lat": 39.6927795410156,
     "lng": 3.34763717651367,
     "guardia": false,
-    "fecha_guardia": "2026-12-23",
+    "fecha_guardia": "2026-12-25",
     "localidades_atendidas": [
       "Artà",
       "Capdepera"
     ],
-    "guardia_franja": "Guardia COFIB · 23/12 09:00–23/12 21:00",
+    "guardia_franja": "Guardia COFIB · 25/12 09:00–25/12 21:00",
     "guardia_franjas": [
-      "Guardia COFIB · 23/12 09:00–23/12 21:00"
+      "Guardia COFIB · 25/12 09:00–25/12 21:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-23T09:00:00+01:00",
-        "fin": "2026-12-23T21:00:00+01:00"
+        "inicio": "2026-12-25T09:00:00+01:00",
+        "fin": "2026-12-25T21:00:00+01:00"
       }
     ],
     "precision_ubicacion": "farmacia",
@@ -3426,24 +3433,19 @@
     "lat": 38.986609,
     "lng": 1.537421,
     "guardia": false,
-    "fecha_guardia": "2026-12-24",
+    "fecha_guardia": "2026-12-25",
     "localidades_atendidas": [
       "Sant Joan de Labritja",
       "Santa Eulària"
     ],
-    "guardia_franja": "Guardia COFIB · 24/12 09:00–24/12 21:00 · Guardia COFIB · 24/12 21:00–25/12 00:00",
+    "guardia_franja": "Guardia COFIB · 25/12 00:00–25/12 09:00",
     "guardia_franjas": [
-      "Guardia COFIB · 24/12 09:00–24/12 21:00",
-      "Guardia COFIB · 24/12 21:00–25/12 00:00"
+      "Guardia COFIB · 25/12 00:00–25/12 09:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-24T09:00:00+01:00",
-        "fin": "2026-12-24T21:00:00+01:00"
-      },
-      {
-        "inicio": "2026-12-24T21:00:00+01:00",
-        "fin": "2026-12-25T00:00:00+01:00"
+        "inicio": "2026-12-25T00:00:00+01:00",
+        "fin": "2026-12-25T09:00:00+01:00"
       }
     ],
     "precision_ubicacion": "farmacia",
@@ -3487,23 +3489,28 @@
     "localidad": "Sant Joan de Labritja",
     "provincia": "Baleares",
     "telefono": "971714557",
-    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Sant+Joan+de+Labritja&data=23%2F12%2F2026",
+    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Sant+Joan+de+Labritja&data=25%2F12%2F2026",
     "lat": 38.988036,
     "lng": 1.53992995,
     "guardia": false,
-    "fecha_guardia": "2026-12-23",
+    "fecha_guardia": "2026-12-25",
     "localidades_atendidas": [
       "Sant Joan de Labritja",
       "Santa Eulària"
     ],
-    "guardia_franja": "Guardia COFIB · 23/12 09:00–23/12 21:00",
+    "guardia_franja": "Guardia COFIB · 25/12 09:00–25/12 21:00 · Guardia COFIB · 25/12 21:00–26/12 00:00",
     "guardia_franjas": [
-      "Guardia COFIB · 23/12 09:00–23/12 21:00"
+      "Guardia COFIB · 25/12 09:00–25/12 21:00",
+      "Guardia COFIB · 25/12 21:00–26/12 00:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-23T09:00:00+01:00",
-        "fin": "2026-12-23T21:00:00+01:00"
+        "inicio": "2026-12-25T09:00:00+01:00",
+        "fin": "2026-12-25T21:00:00+01:00"
+      },
+      {
+        "inicio": "2026-12-25T21:00:00+01:00",
+        "fin": "2026-12-26T00:00:00+01:00"
       }
     ],
     "precision_ubicacion": "farmacia",
@@ -3598,7 +3605,7 @@
     "lat": 39.4640235900879,
     "lng": 3.14719533920288,
     "guardia": false,
-    "fecha_guardia": "2026-12-24",
+    "fecha_guardia": "2026-12-25",
     "localidades_atendidas": [
       "Algaida",
       "Campos",
@@ -3607,14 +3614,14 @@
       "Santanyí",
       "Ses Salines"
     ],
-    "guardia_franja": "Guardia COFIB · 24/12 21:00–25/12 00:00",
+    "guardia_franja": "Guardia COFIB · 25/12 00:00–25/12 09:00",
     "guardia_franjas": [
-      "Guardia COFIB · 24/12 21:00–25/12 00:00"
+      "Guardia COFIB · 25/12 00:00–25/12 09:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-24T21:00:00+01:00",
-        "fin": "2026-12-25T00:00:00+01:00"
+        "inicio": "2026-12-25T00:00:00+01:00",
+        "fin": "2026-12-25T09:00:00+01:00"
       }
     ],
     "precision_ubicacion": "farmacia",
@@ -3756,24 +3763,24 @@
     "localidad": "Sa Pobla",
     "provincia": "Baleares",
     "telefono": "971541551",
-    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=B%C3%BAger&data=20%2F12%2F2026",
+    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=B%C3%BAger&data=25%2F12%2F2026",
     "lat": 39.7694854736328,
     "lng": 3.02483153343201,
     "guardia": false,
-    "fecha_guardia": "2026-12-20",
+    "fecha_guardia": "2026-12-25",
     "localidades_atendidas": [
       "Búger",
       "Campanet",
       "Sa Pobla"
     ],
-    "guardia_franja": "Guardia COFIB · 20/12 09:00–20/12 22:00",
+    "guardia_franja": "Guardia COFIB · 25/12 09:00–25/12 22:00",
     "guardia_franjas": [
-      "Guardia COFIB · 20/12 09:00–20/12 22:00"
+      "Guardia COFIB · 25/12 09:00–25/12 22:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-20T09:00:00+01:00",
-        "fin": "2026-12-20T22:00:00+01:00"
+        "inicio": "2026-12-25T09:00:00+01:00",
+        "fin": "2026-12-25T22:00:00+01:00"
       }
     ],
     "precision_ubicacion": "farmacia",
@@ -3883,22 +3890,22 @@
     "localidad": "Pollença",
     "provincia": "Baleares",
     "telefono": "971864039",
-    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Pollen%C3%A7a&data=21%2F12%2F2026",
+    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Pollen%C3%A7a&data=25%2F12%2F2026",
     "lat": 39.9096832275391,
     "lng": 3.08189845085144,
     "guardia": false,
-    "fecha_guardia": "2026-12-21",
+    "fecha_guardia": "2026-12-25",
     "localidades_atendidas": [
       "Pollença"
     ],
-    "guardia_franja": "Guardia COFIB · 21/12 09:00–21/12 21:00",
+    "guardia_franja": "Guardia COFIB · 25/12 09:00–25/12 21:00",
     "guardia_franjas": [
-      "Guardia COFIB · 21/12 09:00–21/12 21:00"
+      "Guardia COFIB · 25/12 09:00–25/12 21:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-21T09:00:00+01:00",
-        "fin": "2026-12-21T21:00:00+01:00"
+        "inicio": "2026-12-25T09:00:00+01:00",
+        "fin": "2026-12-25T21:00:00+01:00"
       }
     ],
     "precision_ubicacion": "farmacia",
@@ -4178,7 +4185,7 @@
     "lat": 39.5690269470215,
     "lng": 3.20991325378418,
     "guardia": false,
-    "fecha_guardia": "2026-12-24",
+    "fecha_guardia": "2026-12-25",
     "localidades_atendidas": [
       "Ariany",
       "Campos",
@@ -4193,24 +4200,14 @@
       "Ses Salines",
       "Villafranca"
     ],
-    "guardia_franja": "Guardia COFIB · 24/12 22:00–25/12 00:00 · Guardia COFIB · 24/12 21:00–25/12 00:00 · Guardia COFIB · 24/12 09:00–25/12 00:00",
+    "guardia_franja": "Guardia COFIB · 25/12 00:00–25/12 09:00",
     "guardia_franjas": [
-      "Guardia COFIB · 24/12 22:00–25/12 00:00",
-      "Guardia COFIB · 24/12 21:00–25/12 00:00",
-      "Guardia COFIB · 24/12 09:00–25/12 00:00"
+      "Guardia COFIB · 25/12 00:00–25/12 09:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-24T22:00:00+01:00",
-        "fin": "2026-12-25T00:00:00+01:00"
-      },
-      {
-        "inicio": "2026-12-24T21:00:00+01:00",
-        "fin": "2026-12-25T00:00:00+01:00"
-      },
-      {
-        "inicio": "2026-12-24T09:00:00+01:00",
-        "fin": "2026-12-25T00:00:00+01:00"
+        "inicio": "2026-12-25T00:00:00+01:00",
+        "fin": "2026-12-25T09:00:00+01:00"
       }
     ],
     "precision_ubicacion": "farmacia",
@@ -4288,11 +4285,11 @@
     "localidad": "Ses Salines",
     "provincia": "Baleares",
     "telefono": "971649144",
-    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Campos&data=08%2F12%2F2026",
+    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Campos&data=25%2F12%2F2026",
     "lat": 39.3386611938477,
     "lng": 3.05418348312378,
     "guardia": false,
-    "fecha_guardia": "2026-12-08",
+    "fecha_guardia": "2026-12-25",
     "localidades_atendidas": [
       "Campos",
       "Felanitx",
@@ -4300,14 +4297,14 @@
       "Santanyí",
       "Ses Salines"
     ],
-    "guardia_franja": "Guardia COFIB · 08/12 09:00–08/12 21:00",
+    "guardia_franja": "Guardia COFIB · 25/12 09:00–25/12 21:00",
     "guardia_franjas": [
-      "Guardia COFIB · 08/12 09:00–08/12 21:00"
+      "Guardia COFIB · 25/12 09:00–25/12 21:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-08T09:00:00+01:00",
-        "fin": "2026-12-08T21:00:00+01:00"
+        "inicio": "2026-12-25T09:00:00+01:00",
+        "fin": "2026-12-25T21:00:00+01:00"
       }
     ],
     "precision_ubicacion": "farmacia",
@@ -4380,25 +4377,25 @@
     "localidad": "Es Migjorn Gran",
     "provincia": "Baleares",
     "telefono": "971370564",
-    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Alaior&data=19%2F12%2F2026",
+    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Alaior&data=25%2F12%2F2026",
     "lat": 39.9494590759277,
     "lng": 4.05049562454224,
     "guardia": false,
-    "fecha_guardia": "2026-12-19",
+    "fecha_guardia": "2026-12-25",
     "localidades_atendidas": [
       "Alaior",
       "Es Mercadal",
       "Es Migjorn Gran",
       "Ferreries"
     ],
-    "guardia_franja": "Guardia COFIB · 19/12 09:00–19/12 22:00",
+    "guardia_franja": "Guardia COFIB · 25/12 09:00–25/12 22:00",
     "guardia_franjas": [
-      "Guardia COFIB · 19/12 09:00–19/12 22:00"
+      "Guardia COFIB · 25/12 09:00–25/12 22:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-19T09:00:00+01:00",
-        "fin": "2026-12-19T22:00:00+01:00"
+        "inicio": "2026-12-25T09:00:00+01:00",
+        "fin": "2026-12-25T22:00:00+01:00"
       }
     ],
     "precision_ubicacion": "farmacia",
@@ -4451,7 +4448,7 @@
     "lat": 40.0060920715332,
     "lng": 3.83638477325439,
     "guardia": false,
-    "fecha_guardia": "2026-12-24",
+    "fecha_guardia": "2026-12-25",
     "localidades_atendidas": [
       "Alaior",
       "Ciutadella",
@@ -4459,19 +4456,14 @@
       "Es Migjorn Gran",
       "Ferreries"
     ],
-    "guardia_franja": "Guardia COFIB · 24/12 22:00–25/12 00:00 · Guardia COFIB · 24/12 09:00–25/12 00:00",
+    "guardia_franja": "Guardia COFIB · 25/12 00:00–25/12 09:00",
     "guardia_franjas": [
-      "Guardia COFIB · 24/12 22:00–25/12 00:00",
-      "Guardia COFIB · 24/12 09:00–25/12 00:00"
+      "Guardia COFIB · 25/12 00:00–25/12 09:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-24T22:00:00+01:00",
-        "fin": "2026-12-25T00:00:00+01:00"
-      },
-      {
-        "inicio": "2026-12-24T09:00:00+01:00",
-        "fin": "2026-12-25T00:00:00+01:00"
+        "inicio": "2026-12-25T00:00:00+01:00",
+        "fin": "2026-12-25T09:00:00+01:00"
       }
     ],
     "precision_ubicacion": "farmacia",
@@ -4652,11 +4644,11 @@
     "localidad": "Manacor",
     "provincia": "Baleares",
     "telefono": "971551268",
-    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Ariany&data=15%2F12%2F2026",
+    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Ariany&data=25%2F12%2F2026",
     "lat": 39.5718116760254,
     "lng": 3.21580004692078,
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-25",
     "localidades_atendidas": [
       "Ariany",
       "Campos",
@@ -4671,14 +4663,24 @@
       "Ses Salines",
       "Villafranca"
     ],
-    "guardia_franja": "Guardia COFIB · 16/12 00:00–16/12 09:00",
+    "guardia_franja": "Guardia COFIB · 25/12 22:00–26/12 00:00 · Guardia COFIB · 25/12 21:00–26/12 00:00 · Guardia COFIB · 25/12 09:00–26/12 00:00",
     "guardia_franjas": [
-      "Guardia COFIB · 16/12 00:00–16/12 09:00"
+      "Guardia COFIB · 25/12 22:00–26/12 00:00",
+      "Guardia COFIB · 25/12 21:00–26/12 00:00",
+      "Guardia COFIB · 25/12 09:00–26/12 00:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T00:00:00+01:00",
-        "fin": "2026-12-16T09:00:00+01:00"
+        "inicio": "2026-12-25T22:00:00+01:00",
+        "fin": "2026-12-26T00:00:00+01:00"
+      },
+      {
+        "inicio": "2026-12-25T21:00:00+01:00",
+        "fin": "2026-12-26T00:00:00+01:00"
+      },
+      {
+        "inicio": "2026-12-25T09:00:00+01:00",
+        "fin": "2026-12-26T00:00:00+01:00"
       }
     ],
     "precision_ubicacion": "farmacia",
@@ -4880,24 +4882,19 @@
     "lat": 38.9831767,
     "lng": 1.30449389,
     "guardia": false,
-    "fecha_guardia": "2026-12-24",
+    "fecha_guardia": "2026-12-25",
     "localidades_atendidas": [
       "Sant Antoni",
       "Sant Josep de sa Talaia"
     ],
-    "guardia_franja": "Guardia COFIB · 24/12 09:00–24/12 21:00 · Guardia COFIB · 24/12 21:00–25/12 00:00",
+    "guardia_franja": "Guardia COFIB · 25/12 00:00–25/12 09:00",
     "guardia_franjas": [
-      "Guardia COFIB · 24/12 09:00–24/12 21:00",
-      "Guardia COFIB · 24/12 21:00–25/12 00:00"
+      "Guardia COFIB · 25/12 00:00–25/12 09:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-24T09:00:00+01:00",
-        "fin": "2026-12-24T21:00:00+01:00"
-      },
-      {
-        "inicio": "2026-12-24T21:00:00+01:00",
-        "fin": "2026-12-25T00:00:00+01:00"
+        "inicio": "2026-12-25T00:00:00+01:00",
+        "fin": "2026-12-25T09:00:00+01:00"
       }
     ],
     "precision_ubicacion": "farmacia",
@@ -5088,23 +5085,23 @@
     "localidad": "Santa Margalida",
     "provincia": "Baleares",
     "telefono": "971523489",
-    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Muro&data=30%2F11%2F2026",
+    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Muro&data=25%2F12%2F2026",
     "lat": 39.7031669616699,
     "lng": 3.1032018661499,
     "guardia": false,
-    "fecha_guardia": "2026-11-30",
+    "fecha_guardia": "2026-12-25",
     "localidades_atendidas": [
       "Muro",
       "Santa Margalida"
     ],
-    "guardia_franja": "Guardia COFIB · 30/11 09:00–30/11 21:00",
+    "guardia_franja": "Guardia COFIB · 25/12 09:00–25/12 21:00",
     "guardia_franjas": [
-      "Guardia COFIB · 30/11 09:00–30/11 21:00"
+      "Guardia COFIB · 25/12 09:00–25/12 21:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-11-30T09:00:00+01:00",
-        "fin": "2026-11-30T21:00:00+01:00"
+        "inicio": "2026-12-25T09:00:00+01:00",
+        "fin": "2026-12-25T21:00:00+01:00"
       }
     ],
     "precision_ubicacion": "farmacia",
@@ -5251,22 +5248,22 @@
     "localidad": "Andratx",
     "provincia": "Baleares",
     "telefono": "971235361",
-    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Andratx&data=24%2F12%2F2026",
+    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Andratx&data=25%2F12%2F2026",
     "lat": 39.5733413696289,
     "lng": 2.4195601940155,
     "guardia": false,
-    "fecha_guardia": "2026-12-24",
+    "fecha_guardia": "2026-12-25",
     "localidades_atendidas": [
       "Andratx"
     ],
-    "guardia_franja": "Guardia COFIB · 24/12 09:00–24/12 21:00",
+    "guardia_franja": "Guardia COFIB · 25/12 09:00–25/12 21:00",
     "guardia_franjas": [
-      "Guardia COFIB · 24/12 09:00–24/12 21:00"
+      "Guardia COFIB · 25/12 09:00–25/12 21:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-24T09:00:00+01:00",
-        "fin": "2026-12-24T21:00:00+01:00"
+        "inicio": "2026-12-25T09:00:00+01:00",
+        "fin": "2026-12-25T21:00:00+01:00"
       }
     ],
     "precision_ubicacion": "farmacia",
@@ -5481,7 +5478,7 @@
     "lat": 39.8841018676758,
     "lng": 4.27262878417969,
     "guardia": false,
-    "fecha_guardia": "2026-12-24",
+    "fecha_guardia": "2026-12-25",
     "localidades_atendidas": [
       "Alaior",
       "Es Castell",
@@ -5491,19 +5488,14 @@
       "Maó",
       "Sant Lluís"
     ],
-    "guardia_franja": "Guardia COFIB · 24/12 22:00–25/12 00:00 · Guardia COFIB · 24/12 09:00–25/12 00:00",
+    "guardia_franja": "Guardia COFIB · 25/12 00:00–25/12 09:00",
     "guardia_franjas": [
-      "Guardia COFIB · 24/12 22:00–25/12 00:00",
-      "Guardia COFIB · 24/12 09:00–25/12 00:00"
+      "Guardia COFIB · 25/12 00:00–25/12 09:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-24T22:00:00+01:00",
-        "fin": "2026-12-25T00:00:00+01:00"
-      },
-      {
-        "inicio": "2026-12-24T09:00:00+01:00",
-        "fin": "2026-12-25T00:00:00+01:00"
+        "inicio": "2026-12-25T00:00:00+01:00",
+        "fin": "2026-12-25T09:00:00+01:00"
       }
     ],
     "precision_ubicacion": "farmacia",
@@ -5517,11 +5509,11 @@
     "localidad": "Ciutadella",
     "provincia": "Baleares",
     "telefono": "971380394",
-    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Alaior&data=17%2F12%2F2026",
+    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Alaior&data=25%2F12%2F2026",
     "lat": 39.9989318847656,
     "lng": 3.83663606643677,
     "guardia": false,
-    "fecha_guardia": "2026-12-18",
+    "fecha_guardia": "2026-12-25",
     "localidades_atendidas": [
       "Alaior",
       "Ciutadella",
@@ -5529,14 +5521,19 @@
       "Es Migjorn Gran",
       "Ferreries"
     ],
-    "guardia_franja": "Guardia COFIB · 18/12 00:00–18/12 09:00",
+    "guardia_franja": "Guardia COFIB · 25/12 22:00–26/12 00:00 · Guardia COFIB · 25/12 09:00–26/12 00:00",
     "guardia_franjas": [
-      "Guardia COFIB · 18/12 00:00–18/12 09:00"
+      "Guardia COFIB · 25/12 22:00–26/12 00:00",
+      "Guardia COFIB · 25/12 09:00–26/12 00:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-18T00:00:00+01:00",
-        "fin": "2026-12-18T09:00:00+01:00"
+        "inicio": "2026-12-25T22:00:00+01:00",
+        "fin": "2026-12-26T00:00:00+01:00"
+      },
+      {
+        "inicio": "2026-12-25T09:00:00+01:00",
+        "fin": "2026-12-26T00:00:00+01:00"
       }
     ],
     "precision_ubicacion": "farmacia",
@@ -5550,25 +5547,25 @@
     "localidad": "Binissalem",
     "provincia": "Baleares",
     "telefono": "971870030",
-    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Alar%C3%B3&data=08%2F11%2F2026",
+    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Alar%C3%B3&data=25%2F12%2F2026",
     "lat": 39.6888542175293,
     "lng": 2.84265565872192,
     "guardia": false,
-    "fecha_guardia": "2026-11-08",
+    "fecha_guardia": "2026-12-25",
     "localidades_atendidas": [
       "Alaró",
       "Binissalem",
       "Consell",
       "Sencelles"
     ],
-    "guardia_franja": "Guardia COFIB · 08/11 09:00–08/11 22:00",
+    "guardia_franja": "Guardia COFIB · 25/12 09:00–25/12 22:00",
     "guardia_franjas": [
-      "Guardia COFIB · 08/11 09:00–08/11 22:00"
+      "Guardia COFIB · 25/12 09:00–25/12 22:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-11-08T09:00:00+01:00",
-        "fin": "2026-11-08T22:00:00+01:00"
+        "inicio": "2026-12-25T09:00:00+01:00",
+        "fin": "2026-12-25T22:00:00+01:00"
       }
     ],
     "precision_ubicacion": "farmacia",
@@ -5658,22 +5655,22 @@
     "localidad": "Alcúdia",
     "provincia": "Baleares",
     "telefono": "971548924",
-    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Alc%C3%BAdia&data=14%2F12%2F2026",
+    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Alc%C3%BAdia&data=25%2F12%2F2026",
     "lat": 39.8422546386719,
     "lng": 3.13123488426209,
     "guardia": false,
-    "fecha_guardia": "2026-12-14",
+    "fecha_guardia": "2026-12-25",
     "localidades_atendidas": [
       "Alcúdia"
     ],
-    "guardia_franja": "Guardia COFIB · 14/12 09:00–14/12 21:00",
+    "guardia_franja": "Guardia COFIB · 25/12 09:00–25/12 21:00",
     "guardia_franjas": [
-      "Guardia COFIB · 14/12 09:00–14/12 21:00"
+      "Guardia COFIB · 25/12 09:00–25/12 21:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-14T09:00:00+01:00",
-        "fin": "2026-12-14T21:00:00+01:00"
+        "inicio": "2026-12-25T09:00:00+01:00",
+        "fin": "2026-12-25T21:00:00+01:00"
       }
     ],
     "precision_ubicacion": "farmacia",
@@ -6273,7 +6270,7 @@
     "lat": 39.7227557,
     "lng": 2.91235294,
     "guardia": false,
-    "fecha_guardia": "2026-12-24",
+    "fecha_guardia": "2026-12-25",
     "localidades_atendidas": [
       "Alaró",
       "Binissalem",
@@ -6290,19 +6287,14 @@
       "Sencelles",
       "Sineu"
     ],
-    "guardia_franja": "Guardia COFIB · 24/12 22:00–25/12 00:00 · Guardia COFIB · 24/12 09:00–25/12 00:00",
+    "guardia_franja": "Guardia COFIB · 25/12 00:00–25/12 09:00",
     "guardia_franjas": [
-      "Guardia COFIB · 24/12 22:00–25/12 00:00",
-      "Guardia COFIB · 24/12 09:00–25/12 00:00"
+      "Guardia COFIB · 25/12 00:00–25/12 09:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-24T22:00:00+01:00",
-        "fin": "2026-12-25T00:00:00+01:00"
-      },
-      {
-        "inicio": "2026-12-24T09:00:00+01:00",
-        "fin": "2026-12-25T00:00:00+01:00"
+        "inicio": "2026-12-25T00:00:00+01:00",
+        "fin": "2026-12-25T09:00:00+01:00"
       }
     ],
     "precision_ubicacion": "farmacia",
@@ -6569,11 +6561,11 @@
     "localidad": "Alaior",
     "provincia": "Baleares",
     "telefono": "971360369",
-    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Alaior&data=18%2F12%2F2026",
+    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Alaior&data=25%2F12%2F2026",
     "lat": 39.8884201049805,
     "lng": 4.26277828216553,
     "guardia": false,
-    "fecha_guardia": "2026-12-19",
+    "fecha_guardia": "2026-12-25",
     "localidades_atendidas": [
       "Alaior",
       "Es Castell",
@@ -6583,14 +6575,19 @@
       "Maó",
       "Sant Lluís"
     ],
-    "guardia_franja": "Guardia COFIB · 19/12 00:00–19/12 09:00",
+    "guardia_franja": "Guardia COFIB · 25/12 22:00–26/12 00:00 · Guardia COFIB · 25/12 09:00–26/12 00:00",
     "guardia_franjas": [
-      "Guardia COFIB · 19/12 00:00–19/12 09:00"
+      "Guardia COFIB · 25/12 22:00–26/12 00:00",
+      "Guardia COFIB · 25/12 09:00–26/12 00:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-19T00:00:00+01:00",
-        "fin": "2026-12-19T09:00:00+01:00"
+        "inicio": "2026-12-25T22:00:00+01:00",
+        "fin": "2026-12-26T00:00:00+01:00"
+      },
+      {
+        "inicio": "2026-12-25T09:00:00+01:00",
+        "fin": "2026-12-26T00:00:00+01:00"
       }
     ],
     "precision_ubicacion": "farmacia",
@@ -6855,29 +6852,29 @@
     "localidad": "Sóller",
     "provincia": "Baleares",
     "telefono": "971630850",
-    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Dei%C3%A0&data=23%2F12%2F2026",
+    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Dei%C3%A0&data=24%2F12%2F2026",
     "lat": 39.7669334411621,
     "lng": 2.71558403968811,
     "guardia": false,
-    "fecha_guardia": "2026-12-24",
+    "fecha_guardia": "2026-12-25",
     "localidades_atendidas": [
       "Deià",
       "Fornalutx",
       "Sóller"
     ],
-    "guardia_franja": "Guardia COFIB · 24/12 00:00–24/12 09:00 · Guardia COFIB · 24/12 09:00–25/12 00:00",
+    "guardia_franja": "Guardia COFIB · 25/12 00:00–25/12 09:00 · Guardia COFIB · 25/12 09:00–26/12 00:00",
     "guardia_franjas": [
-      "Guardia COFIB · 24/12 00:00–24/12 09:00",
-      "Guardia COFIB · 24/12 09:00–25/12 00:00"
+      "Guardia COFIB · 25/12 00:00–25/12 09:00",
+      "Guardia COFIB · 25/12 09:00–26/12 00:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-24T00:00:00+01:00",
-        "fin": "2026-12-24T09:00:00+01:00"
+        "inicio": "2026-12-25T00:00:00+01:00",
+        "fin": "2026-12-25T09:00:00+01:00"
       },
       {
-        "inicio": "2026-12-24T09:00:00+01:00",
-        "fin": "2026-12-25T00:00:00+01:00"
+        "inicio": "2026-12-25T09:00:00+01:00",
+        "fin": "2026-12-26T00:00:00+01:00"
       }
     ],
     "precision_ubicacion": "farmacia",
@@ -7294,18 +7291,18 @@
     "lat": 38.9088516235352,
     "lng": 1.43659746646881,
     "guardia": false,
-    "fecha_guardia": "2026-12-24",
+    "fecha_guardia": "2026-12-25",
     "localidades_atendidas": [
       "Eivissa"
     ],
-    "guardia_franja": "Guardia COFIB · 24/12 09:00–25/12 00:00",
+    "guardia_franja": "Guardia COFIB · 25/12 00:00–25/12 09:00",
     "guardia_franjas": [
-      "Guardia COFIB · 24/12 09:00–25/12 00:00"
+      "Guardia COFIB · 25/12 00:00–25/12 09:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-24T09:00:00+01:00",
-        "fin": "2026-12-25T00:00:00+01:00"
+        "inicio": "2026-12-25T00:00:00+01:00",
+        "fin": "2026-12-25T09:00:00+01:00"
       }
     ],
     "precision_ubicacion": "farmacia",
@@ -7353,22 +7350,22 @@
     "localidad": "Eivissa",
     "provincia": "Baleares",
     "telefono": "971740563",
-    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Eivissa&data=06%2F12%2F2026",
+    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Eivissa&data=25%2F12%2F2026",
     "lat": 38.9138822,
     "lng": 1.42952822,
     "guardia": false,
-    "fecha_guardia": "2026-12-07",
+    "fecha_guardia": "2026-12-25",
     "localidades_atendidas": [
       "Eivissa"
     ],
-    "guardia_franja": "Guardia COFIB · 07/12 00:00–07/12 09:00",
+    "guardia_franja": "Guardia COFIB · 25/12 09:00–26/12 00:00",
     "guardia_franjas": [
-      "Guardia COFIB · 07/12 00:00–07/12 09:00"
+      "Guardia COFIB · 25/12 09:00–26/12 00:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-07T00:00:00+01:00",
-        "fin": "2026-12-07T09:00:00+01:00"
+        "inicio": "2026-12-25T09:00:00+01:00",
+        "fin": "2026-12-26T00:00:00+01:00"
       }
     ],
     "precision_ubicacion": "farmacia",
@@ -7382,23 +7379,28 @@
     "localidad": "Calvià",
     "provincia": "Baleares",
     "telefono": "971670005",
-    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Andratx&data=04%2F12%2F2026",
+    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Andratx&data=25%2F12%2F2026",
     "lat": 39.5660095214844,
     "lng": 2.50619959831238,
     "guardia": false,
-    "fecha_guardia": "2026-12-05",
+    "fecha_guardia": "2026-12-25",
     "localidades_atendidas": [
       "Andratx",
       "Calvià"
     ],
-    "guardia_franja": "Guardia COFIB · 05/12 00:00–05/12 09:00",
+    "guardia_franja": "Guardia COFIB · 25/12 21:00–26/12 00:00 · Guardia COFIB · 25/12 19:00–26/12 00:00",
     "guardia_franjas": [
-      "Guardia COFIB · 05/12 00:00–05/12 09:00"
+      "Guardia COFIB · 25/12 21:00–26/12 00:00",
+      "Guardia COFIB · 25/12 19:00–26/12 00:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-05T00:00:00+01:00",
-        "fin": "2026-12-05T09:00:00+01:00"
+        "inicio": "2026-12-25T21:00:00+01:00",
+        "fin": "2026-12-26T00:00:00+01:00"
+      },
+      {
+        "inicio": "2026-12-25T19:00:00+01:00",
+        "fin": "2026-12-26T00:00:00+01:00"
       }
     ],
     "precision_ubicacion": "farmacia",
@@ -7590,11 +7592,11 @@
     "localidad": "Llubí",
     "provincia": "Baleares",
     "telefono": "971522144",
-    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Costitx&data=28%2F11%2F2026",
+    "fuente": "https://www.cofib.es/es/llistat_guardies.aspx?z=Costitx&data=25%2F12%2F2026",
     "lat": 39.6998329162598,
     "lng": 3.00682902336121,
     "guardia": false,
-    "fecha_guardia": "2026-11-28",
+    "fecha_guardia": "2026-12-25",
     "localidades_atendidas": [
       "Costitx",
       "Lloret",
@@ -7602,14 +7604,14 @@
       "MARIA DE LA SALUT",
       "Sineu"
     ],
-    "guardia_franja": "Guardia COFIB · 28/11 09:00–28/11 22:00",
+    "guardia_franja": "Guardia COFIB · 25/12 09:00–25/12 22:00",
     "guardia_franjas": [
-      "Guardia COFIB · 28/11 09:00–28/11 22:00"
+      "Guardia COFIB · 25/12 09:00–25/12 22:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-11-28T09:00:00+01:00",
-        "fin": "2026-11-28T22:00:00+01:00"
+        "inicio": "2026-12-25T09:00:00+01:00",
+        "fin": "2026-12-25T22:00:00+01:00"
       }
     ],
     "precision_ubicacion": "farmacia",
@@ -7810,19 +7812,19 @@
     "lat": 39.5445861816406,
     "lng": 2.59504842758179,
     "guardia": false,
-    "fecha_guardia": "2026-12-24",
+    "fecha_guardia": "2026-12-25",
     "localidades_atendidas": [
       "Andratx",
       "Calvià"
     ],
-    "guardia_franja": "Guardia COFIB · 24/12 21:00–25/12 00:00",
+    "guardia_franja": "Guardia COFIB · 25/12 00:00–25/12 09:00",
     "guardia_franjas": [
-      "Guardia COFIB · 24/12 21:00–25/12 00:00"
+      "Guardia COFIB · 25/12 00:00–25/12 09:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-24T21:00:00+01:00",
-        "fin": "2026-12-25T00:00:00+01:00"
+        "inicio": "2026-12-25T00:00:00+01:00",
+        "fin": "2026-12-25T09:00:00+01:00"
       }
     ],
     "precision_ubicacion": "farmacia",

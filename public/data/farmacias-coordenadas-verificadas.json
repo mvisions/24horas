@@ -13,6 +13,19 @@
     "ajuste_ubicacion_m": 12.8
   },
   {
+    "id": "09-9000025",
+    "provincia": "Burgos",
+    "localidad": "Burgos",
+    "direccion": "San Francisco, 31",
+    "lat": 42.3461196,
+    "lng": -3.7016271,
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/1132726580",
+    "nota_ubicacion": "Ubicación contrastada: la dirección y una farmacia de OpenStreetMap coinciden a 3 m.",
+    "osm_id": "osm-1132726580",
+    "ajuste_ubicacion_m": 3.2
+  },
+  {
     "id": "09-9000030",
     "provincia": "Burgos",
     "localidad": "Burgos",
@@ -2709,6 +2722,19 @@
   },
   {
     "id": "cof-tenerife-santa-cruz-de-la-palma-lcda-da-carmen-yelitza-hernandez-perez-2026-12-24",
+    "provincia": "Santa Cruz de Tenerife",
+    "localidad": "SANTA CRUZ DE LA PALMA",
+    "direccion": "C/ O`Daly, 42",
+    "lat": 28.6814462,
+    "lng": -17.76663,
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/583228368",
+    "nota_ubicacion": "Ubicación contrastada: la dirección y una farmacia de OpenStreetMap coinciden a 13 m.",
+    "osm_id": "osm-583228368",
+    "ajuste_ubicacion_m": 13.2
+  },
+  {
+    "id": "cof-tenerife-santa-cruz-de-la-palma-lcda-da-carmen-yelitza-hernandez-perez-2026-12-25",
     "provincia": "Santa Cruz de Tenerife",
     "localidad": "SANTA CRUZ DE LA PALMA",
     "direccion": "C/ O`Daly, 42",

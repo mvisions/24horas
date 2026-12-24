@@ -3162,12 +3162,13 @@
     "cofm_id": "29000086",
     "direccion": "ADOLFO SUAREZ, 2",
     "localidad": "Estepona",
+    "sector": "",
     "zona": "Estepona",
     "provincia": "Málaga",
     "guardia": false,
+    "fuente": "https://farmaciasguardia.farmaceuticos.com/web_guardias",
     "lat": null,
-    "lng": null,
-    "sector": ""
+    "lng": null
   },
   {
     "id": "29-29000423",
@@ -5409,7 +5410,6 @@
     "lat": 36.6905663,
     "lng": -4.4530282,
     "precision_ubicacion": "farmacia",
-    "fuente_coordenadas": "https://www.openstreetmap.org",
-    "osm_id": "osm-10583904206"
+    "fuente_coordenadas": "https://www.openstreetmap.org"
   }
 ]
