@@ -1,0 +1,913 @@
+{
+  "fecha": "2026-12-25",
+  "provincia": "Madrid",
+  "fuente": "https://www.cofm.es/es/buscador-de-farmacias/",
+  "completa": false,
+  "consultas": [
+    {
+      "nombre": "API provincial COFM",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "ACEBEDA, LA",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "AJALVIR",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "ALAMEDA DEL VALLE",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "ÁLAMO, EL",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "ALCALÁ DE HENARES",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "ALCOBENDAS",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "ALCORCÓN",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "ALDEA DEL FRESNO",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "ALGETE",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "ALPEDRETE",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "AMBITE",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "ANCHUELO",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "ARANJUEZ",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "ARGANDA DEL REY",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "ARROYOMOLINOS",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "ATAZAR, EL",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "BATRES",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "BECERRIL DE LA SIERRA",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "BELMONTE DE TAJO",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "BERRUECO, EL",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "BERZOSA DEL LOZOYA",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "BOADILLA DEL MONTE",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "BOALO, EL",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "BRAOJOS",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "BREA DE TAJO",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "BRUNETE",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "BUITRAGO DEL LOZOYA",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "BUSTARVIEJO",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "CABANILLAS DE LA SIERRA",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "CABRERA, LA",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "CADALSO DE LOS VIDRIOS",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "CAMARMA DE ESTERUELAS",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "CAMPO REAL",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "CANENCIA",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "CARABAÑA",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "CASARRUBUELOS",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "CENICIENTOS",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "CERCEDILLA",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "CERVERA DE BUITRAGO",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "CHAPINERÍA",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "CHINCHÓN",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "CIEMPOZUELOS",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "COBEÑA",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "COLLADO MEDIANO",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "COLLADO VILLALBA",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "COLMENAR DE OREJA",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "COLMENAR DEL ARROYO",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "COLMENAR VIEJO",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "COLMENAREJO",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "CORPA",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "COSLADA",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "CUBAS DE LA SAGRA",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "DAGANZO DE ARRIBA",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "ESCORIAL, EL",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "ESTREMERA",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "FRESNEDILLAS DE LA OLIVA",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "FRESNO DE TOROTE",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "FUENLABRADA",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "FUENTE EL SAZ DE JARAMA",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "FUENTIDUEÑA DE TAJO",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "GALAPAGAR",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "GARGANTA DE LOS MONTES",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "GARGANTILLA DEL LOZOYA Y PINILLA DE BUITRAGO",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "GASCONES",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "GETAFE",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "GRIÑÓN",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "GUADALIX DE LA SIERRA",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "GUADARRAMA",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "HIRUELA, LA",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "HORCAJO DE LA SIERRA-AOSLOS",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "HORCAJUELO DE LA SIERRA",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "HOYO DE MANZANARES",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "HUMANES DE MADRID",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "LAS ROZAS",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "LEGANÉS",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "LOECHES",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "LOZOYA",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "LOZOYUELA-NAVAS-SIETEIGLESIAS",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "MADARCOS",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "MADRID",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "MAJADAHONDA",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "MANZANARES EL REAL",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "MECO",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "MEJORADA DEL CAMPO",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "MIRAFLORES DE LA SIERRA",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "MOLAR, EL",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "MOLINOS, LOS",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "MONTEJO DE LA SIERRA",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "MORALEJA DE ENMEDIO",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "MORALZARZAL",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "MORATA DE TAJUÑA",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "MÓSTOLES",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "NAVACERRADA",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "NAVALAFUENTE",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "NAVALAGAMELLA",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "NAVALCARNERO",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "NAVARREDONDA Y SAN MAMÉS",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "NAVAS DEL REY",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "NUEVO BAZTÁN",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "OLMEDA DE LAS FUENTES",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "ORUSCO DE TAJUÑA",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "PARACUELLOS DE JARAMA",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "PARLA",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "PATONES",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "PEDREZUELA",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "PELAYOS DE LA PRESA",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "PERALES DE TAJUÑA",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "PEZUELA DE LAS TORRES",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "PINILLA DEL VALLE",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "PINTO",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "PIÑUÉCAR-GANDULLAS",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "POZUELO DE ALARCÓN",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "POZUELO DEL REY",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "PRÁDENA DEL RINCÓN",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "PUEBLA DE LA SIERRA",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "PUENTES VIEJAS",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "QUIJORNA",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "RASCAFRÍA",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "REDUEÑA",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "RIBATEJADA",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "RIVAS-VACIAMADRID",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "ROBLEDILLO DE LA JARA",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "ROBLEDO DE CHAVELA",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "ROBREGORDO",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "ROZAS DE PUERTO REAL",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "SAN AGUSTÍN DEL GUADALIX",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "SAN FERNANDO DE HENARES",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "SAN LORENZO DE EL ESCORIAL",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "SAN MARTÍN DE LA VEGA",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "SAN MARTÍN DE VALDEIGLESIAS",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "SAN SEBASTIÁN DE LOS REYES",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "SANTA MARÍA DE LA ALAMEDA",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "SANTORCAZ",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "SANTOS DE LA HUMOSA, LOS",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "SERNA DEL MONTE, LA",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "SERRANILLOS DEL VALLE",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "SEVILLA LA NUEVA",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "SOMOSIERRA",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "SOTO DEL REAL",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "TALAMANCA DE JARAMA",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "TIELMES",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "TITULCIA",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "TORREJÓN DE ARDOZ",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "TORREJÓN DE LA CALZADA",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "TORREJÓN DE VELASCO",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "TORRELAGUNA",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "TORRELODONES",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "TORREMOCHA DE JARAMA",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "TORRES DE LA ALAMEDA",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "TRES CANTOS",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "VALDARACETE",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "VALDEAVERO",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "VALDELAGUNA",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "VALDEMANCO",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "VALDEMAQUEDA",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "VALDEMORILLO",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "VALDEMORO",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "VALDEOLMOS-ALALPARDO",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "VALDEPIÉLAGOS",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "VALDETORRES DE JARAMA",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "VALDILECHA",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "VALVERDE DE ALCALÁ",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "VELILLA DE SAN ANTONIO",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "VELLÓN, EL",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "VENTURADA",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "VILLA DEL PRADO",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "VILLACONEJOS",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "VILLALBILLA",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "VILLAMANRIQUE DE TAJO",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "VILLAMANTA",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "VILLAMANTILLA",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "VILLANUEVA DE LA CAÑADA",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "VILLANUEVA DE PERALES",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "VILLANUEVA DEL PARDILLO",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "VILLAR DEL OLMO",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "VILLAREJO DE SALVANÉS",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "VILLAVICIOSA DE ODÓN",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "VILLAVIEJA DEL LOZOYA",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "nombre": "ZARZALEJO",
+      "estado": "error",
+      "error": "HTTP Error 403: Forbidden"
+    }
+  ],
+  "farmacias": 0,
+  "farmacias_confirmadas": 0,
+  "con_coordenadas": 0,
+  "calendario_actualizado": false,
+  "guardias_conservadas_no_reconfirmadas": 0
+}
