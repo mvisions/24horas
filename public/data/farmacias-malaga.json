@@ -5411,5 +5411,40 @@
     "lng": -4.4530282,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://www.openstreetmap.org"
+  },
+  {
+    "id": "29-29010193",
+    "cofm_id": "29010193",
+    "direccion": "C/ RIVAS FERNÁNDEZ NÚM. 16",
+    "localidad": "Málaga",
+    "sector": "SECTOR GAMARRA",
+    "zona": "Málaga capital",
+    "provincia": "Málaga",
+    "guardia": false,
+    "fuente": "https://farmaciasguardia.farmaceuticos.com/web_guardias",
+    "lat": 36.7254209,
+    "lng": -4.4369991,
+    "precision_ubicacion": "direccion",
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/9633441317",
+    "nota_ubicacion": "OpenStreetMap y CartoCiudad (IGN) sitúan esta dirección a menos de 15 m entre sí.",
+    "ajuste_ubicacion_m": 0.5
+  },
+  {
+    "id": "29-29010173",
+    "cofm_id": "29010173",
+    "direccion": "C/ JUAN J. CEBALLOS BAENA 1",
+    "localidad": "Málaga",
+    "sector": "SECTOR LA UNION",
+    "zona": "Málaga capital",
+    "provincia": "Málaga",
+    "guardia": false,
+    "fuente": "https://farmaciasguardia.farmaceuticos.com/web_guardias",
+    "lat": 36.7101542,
+    "lng": -4.4425432,
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/10594160468",
+    "nota_ubicacion": "Ubicación contrastada: la dirección y una farmacia de OpenStreetMap coinciden a 12 m.",
+    "osm_id": "osm-10594160468",
+    "ajuste_ubicacion_m": 12.4
   }
 ]

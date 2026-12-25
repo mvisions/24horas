@@ -260,6 +260,19 @@
     "osm_id": "osm-10594013768"
   },
   {
+    "id": "29-29010173",
+    "provincia": "Malaga",
+    "localidad": "Málaga",
+    "direccion": "C/ JUAN J. CEBALLOS BAENA 1",
+    "lat": 36.7101542,
+    "lng": -4.4425432,
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/10594160468",
+    "nota_ubicacion": "Ubicación contrastada: la dirección y una farmacia de OpenStreetMap coinciden a 12 m.",
+    "osm_id": "osm-10594160468",
+    "ajuste_ubicacion_m": 12.4
+  },
+  {
     "id": "29-29010175",
     "provincia": "Malaga",
     "localidad": "Málaga",
@@ -271,6 +284,18 @@
     "nota_ubicacion": "Ubicación contrastada: una farmacia de OpenStreetMap y una fuente independiente coinciden a 5.1 m.",
     "ajuste_ubicacion_m": 5.1,
     "osm_id": "osm-5748842507"
+  },
+  {
+    "id": "29-29010193",
+    "provincia": "Malaga",
+    "localidad": "Málaga",
+    "direccion": "C/ RIVAS FERNÁNDEZ NÚM. 16",
+    "lat": 36.7254209,
+    "lng": -4.4369991,
+    "precision_ubicacion": "direccion",
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/9633441317",
+    "nota_ubicacion": "OpenStreetMap y CartoCiudad (IGN) sitúan esta dirección a menos de 15 m entre sí.",
+    "ajuste_ubicacion_m": 0.5
   },
   {
     "id": "29-29010208",
@@ -490,6 +515,19 @@
     "nota_ubicacion": "Ubicación contrastada: una farmacia de OpenStreetMap y una fuente independiente coinciden a 3.9 m.",
     "ajuste_ubicacion_m": 3.9,
     "osm_id": "osm-1792487478"
+  },
+  {
+    "id": "50-50000217",
+    "provincia": "Zaragoza",
+    "localidad": "ZARAGOZA",
+    "direccion": "Pº. DE SAGASTA, 13",
+    "lat": 41.6432687,
+    "lng": -0.8857662,
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/1792486689",
+    "nota_ubicacion": "Ubicación contrastada: la dirección y una farmacia de OpenStreetMap coinciden a 8 m.",
+    "osm_id": "osm-1792486689",
+    "ajuste_ubicacion_m": 8.3
   },
   {
     "id": "50-50000226",

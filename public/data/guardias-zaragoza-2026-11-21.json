@@ -1216,15 +1216,20 @@
     "guardia_franja": "Guardia fechada según CGCOF; consultar horas del cartel y confirmar por teléfono.",
     "fecha_guardia": "2026-11-21",
     "fuente": "https://farmaciasguardia.farmaceuticos.com/web_guardias",
-    "lat": null,
-    "lng": null,
+    "lat": 41.6432687,
+    "lng": -0.8857662,
     "localidades_atendidas": [
       "ZARAGOZA"
     ],
     "guardia_franjas": [
       "Guardia fechada según CGCOF; consultar horas del cartel y confirmar por teléfono."
     ],
-    "nombre": "DE MIGUEL GOLVANO, CRISTÓBAL"
+    "nombre": "DE MIGUEL GOLVANO, CRISTÓBAL",
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/1792486689",
+    "nota_ubicacion": "Ubicación contrastada: la dirección y una farmacia de OpenStreetMap coinciden a 8 m.",
+    "osm_id": "osm-1792486689",
+    "ajuste_ubicacion_m": 8.3
   },
   {
     "id": "50-50000218",
