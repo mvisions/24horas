@@ -5446,5 +5446,36 @@
     "nota_ubicacion": "Ubicación contrastada: la dirección y una farmacia de OpenStreetMap coinciden a 12 m.",
     "osm_id": "osm-10594160468",
     "ajuste_ubicacion_m": 12.4
+  },
+  {
+    "id": "29-29010166",
+    "cofm_id": "29010166",
+    "direccion": "AVDA. DE LAS AMERICAS EDF. AMERICA PLAZA LOCAL 14",
+    "localidad": "Málaga",
+    "sector": "SECTOR LOS TILOS",
+    "zona": "Málaga capital",
+    "provincia": "Málaga",
+    "guardia": false,
+    "fuente": "https://farmaciasguardia.farmaceuticos.com/web_guardias",
+    "lat": null,
+    "lng": null
+  },
+  {
+    "id": "29-29010195",
+    "cofm_id": "29010195",
+    "direccion": "C/ MARTÍNEZ DE LA ROSA NÚM. 113",
+    "localidad": "Málaga",
+    "sector": "SECTOR SUAREZ",
+    "zona": "Málaga capital",
+    "provincia": "Málaga",
+    "guardia": false,
+    "fuente": "https://farmaciasguardia.farmaceuticos.com/web_guardias",
+    "lat": 36.7266884,
+    "lng": -4.4395789,
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/10598405000",
+    "nota_ubicacion": "Ubicación contrastada: la dirección y una farmacia de OpenStreetMap coinciden a 3 m.",
+    "osm_id": "osm-10598405000",
+    "ajuste_ubicacion_m": 3.3
   }
 ]
