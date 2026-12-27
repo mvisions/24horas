@@ -11,26 +11,7 @@
     "lat": 43.1961082,
     "lng": -3.921468,
     "precision_ubicacion": "farmacia",
-    "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/",
-    "fecha_guardia": "2026-12-27",
-    "guardia_franjas": [
-      "27/12/2026: 09:00 — 00:00 · Zona Alto Pas"
-    ],
-    "guardia_intervalos": [
-      {
-        "inicio": "2026-12-27T09:00:00",
-        "fin": "2026-12-28T00:00:00",
-        "inicio_original": "2026-12-27T09:00:00",
-        "fin_original": "2026-12-28T00:00:00"
-      }
-    ],
-    "zonas_atendidas": [
-      "Alto Pas"
-    ],
-    "localidades_atendidas": [
-      "Alceda"
-    ],
-    "guardia_franja": "27/12/2026: 09:00 — 00:00 · Zona Alto Pas"
+    "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/"
   },
   {
     "id": "cof-cantabria-1bb0e88b03ddd04d",
@@ -45,48 +26,48 @@
     "lng": -4.048571,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/",
-    "fecha_guardia": "2026-12-27",
+    "fecha_guardia": "2026-12-28",
     "guardia_franjas": [
-      "27/12/2026: 00:00 — 09:00 · Zona Alto Pas",
-      "26/12/2026: 22:00 — 09:00 · Zona Bajo Pas",
+      "28/12/2026: 00:00 — 09:00 · Zona Alto Pas",
       "27/12/2026: 22:00 — 09:00 · Zona Bajo Pas",
-      "26/12/2026: 22:00 — 09:00 · Zona Bezana",
+      "28/12/2026: 22:00 — 09:00 · Zona Bajo Pas",
       "27/12/2026: 22:00 — 09:00 · Zona Bezana",
-      "26/12/2026: 09:00 — 09:00 · Zona Torrelavega",
+      "28/12/2026: 22:00 — 09:00 · Zona Bezana",
       "27/12/2026: 09:00 — 09:00 · Zona Torrelavega",
-      "26/12/2026: 22:00 — 09:00 · Zona Polanco · Suances · Altamira",
-      "27/12/2026: 22:00 — 09:00 · Zona Polanco · Suances · Altamira"
+      "28/12/2026: 09:00 — 09:00 · Zona Torrelavega",
+      "27/12/2026: 22:00 — 09:00 · Zona Polanco · Suances · Altamira",
+      "28/12/2026: 22:00 — 09:00 · Zona Polanco · Suances · Altamira"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-27T00:00:00",
-        "fin": "2026-12-27T09:00:00",
-        "inicio_original": "2026-12-27T00:00:00",
-        "fin_original": "2026-12-27T09:00:00"
+        "inicio": "2026-12-28T00:00:00",
+        "fin": "2026-12-28T09:00:00",
+        "inicio_original": "2026-12-28T00:00:00",
+        "fin_original": "2026-12-28T09:00:00"
       },
       {
-        "inicio": "2026-12-27T00:00:00",
-        "fin": "2026-12-27T09:00:00",
-        "inicio_original": "2026-12-26T22:00:00",
-        "fin_original": "2026-12-27T09:00:00"
-      },
-      {
-        "inicio": "2026-12-27T22:00:00",
-        "fin": "2026-12-28T00:00:00",
+        "inicio": "2026-12-28T00:00:00",
+        "fin": "2026-12-28T09:00:00",
         "inicio_original": "2026-12-27T22:00:00",
         "fin_original": "2026-12-28T09:00:00"
       },
       {
-        "inicio": "2026-12-27T00:00:00",
-        "fin": "2026-12-27T09:00:00",
-        "inicio_original": "2026-12-26T09:00:00",
-        "fin_original": "2026-12-27T09:00:00"
+        "inicio": "2026-12-28T22:00:00",
+        "fin": "2026-12-29T00:00:00",
+        "inicio_original": "2026-12-28T22:00:00",
+        "fin_original": "2026-12-29T09:00:00"
       },
       {
-        "inicio": "2026-12-27T09:00:00",
-        "fin": "2026-12-28T00:00:00",
+        "inicio": "2026-12-28T00:00:00",
+        "fin": "2026-12-28T09:00:00",
         "inicio_original": "2026-12-27T09:00:00",
         "fin_original": "2026-12-28T09:00:00"
+      },
+      {
+        "inicio": "2026-12-28T09:00:00",
+        "fin": "2026-12-29T00:00:00",
+        "inicio_original": "2026-12-28T09:00:00",
+        "fin_original": "2026-12-29T09:00:00"
       }
     ],
     "zonas_atendidas": [
@@ -99,7 +80,7 @@
     "localidades_atendidas": [
       "Torrelavega"
     ],
-    "guardia_franja": "27/12/2026: 00:00 — 09:00 · Zona Alto Pas · 26/12/2026: 22:00 — 09:00 · Zona Bajo Pas · 27/12/2026: 22:00 — 09:00 · Zona Bajo Pas · 26/12/2026: 22:00 — 09:00 · Zona Bezana · 27/12/2026: 22:00 — 09:00 · Zona Bezana · 26/12/2026: 09:00 — 09:00 · Zona Torrelavega · 27/12/2026: 09:00 — 09:00 · Zona Torrelavega · 26/12/2026: 22:00 — 09:00 · Zona Polanco · Suances · Altamira · 27/12/2026: 22:00 — 09:00 · Zona Polanco · Suances · Altamira"
+    "guardia_franja": "28/12/2026: 00:00 — 09:00 · Zona Alto Pas · 27/12/2026: 22:00 — 09:00 · Zona Bajo Pas · 28/12/2026: 22:00 — 09:00 · Zona Bajo Pas · 27/12/2026: 22:00 — 09:00 · Zona Bezana · 28/12/2026: 22:00 — 09:00 · Zona Bezana · 27/12/2026: 09:00 — 09:00 · Zona Torrelavega · 28/12/2026: 09:00 — 09:00 · Zona Torrelavega · 27/12/2026: 22:00 — 09:00 · Zona Polanco · Suances · Altamira · 28/12/2026: 22:00 — 09:00 · Zona Polanco · Suances · Altamira"
   },
   {
     "id": "cof-cantabria-6f39ed3113159383",
@@ -113,7 +94,26 @@
     "lat": 43.1979367,
     "lng": -3.9245003,
     "precision_ubicacion": "farmacia",
-    "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/"
+    "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/",
+    "fecha_guardia": "2026-12-28",
+    "guardia_franjas": [
+      "28/12/2026: 09:00 — 00:00 · Zona Alto Pas"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-28T09:00:00",
+        "fin": "2026-12-29T00:00:00",
+        "inicio_original": "2026-12-28T09:00:00",
+        "fin_original": "2026-12-29T00:00:00"
+      }
+    ],
+    "zonas_atendidas": [
+      "Alto Pas"
+    ],
+    "localidades_atendidas": [
+      "Ontaneda"
+    ],
+    "guardia_franja": "28/12/2026: 09:00 — 00:00 · Zona Alto Pas"
   },
   {
     "id": "cof-cantabria-530d7fc67ea5b51b",
@@ -142,7 +142,7 @@
     "lng": -3.7916255,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/",
-    "fecha_guardia": "2026-12-27",
+    "fecha_guardia": "2026-12-28",
     "guardia_franjas": [
       "27/12/2026: 22:00 — 09:00 · Zona Bajo Pas",
       "27/12/2026: 22:00 — 09:00 · Zona Bezana",
@@ -150,8 +150,8 @@
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-27T22:00:00",
-        "fin": "2026-12-28T00:00:00",
+        "inicio": "2026-12-28T00:00:00",
+        "fin": "2026-12-28T09:00:00",
         "inicio_original": "2026-12-27T22:00:00",
         "fin_original": "2026-12-28T09:00:00"
       }
@@ -179,7 +179,7 @@
     "lng": -3.827243,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/",
-    "fecha_guardia": "2026-12-27",
+    "fecha_guardia": "2026-12-28",
     "guardia_franjas": [
       "27/12/2026: 22:00 — 09:00 · Zona Bajo Pas",
       "27/12/2026: 22:00 — 09:00 · Zona Bezana",
@@ -187,8 +187,8 @@
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-27T22:00:00",
-        "fin": "2026-12-28T00:00:00",
+        "inicio": "2026-12-28T00:00:00",
+        "fin": "2026-12-28T09:00:00",
         "inicio_original": "2026-12-27T22:00:00",
         "fin_original": "2026-12-28T09:00:00"
       }
@@ -216,16 +216,16 @@
     "lng": -3.9573355,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/",
-    "fecha_guardia": "2026-12-27",
+    "fecha_guardia": "2026-12-28",
     "guardia_franjas": [
-      "27/12/2026: 09:00 — 22:00 · Zona Bajo Pas"
+      "28/12/2026: 09:00 — 22:00 · Zona Bajo Pas"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-27T09:00:00",
-        "fin": "2026-12-27T22:00:00",
-        "inicio_original": "2026-12-27T09:00:00",
-        "fin_original": "2026-12-27T22:00:00"
+        "inicio": "2026-12-28T09:00:00",
+        "fin": "2026-12-28T22:00:00",
+        "inicio_original": "2026-12-28T09:00:00",
+        "fin_original": "2026-12-28T22:00:00"
       }
     ],
     "zonas_atendidas": [
@@ -234,7 +234,7 @@
     "localidades_atendidas": [
       "Renedo De Piélagos"
     ],
-    "guardia_franja": "27/12/2026: 09:00 — 22:00 · Zona Bajo Pas"
+    "guardia_franja": "28/12/2026: 09:00 — 22:00 · Zona Bajo Pas"
   },
   {
     "id": "cof-cantabria-640c570666537bc2",
@@ -248,7 +248,30 @@
     "lat": 43.4508876,
     "lng": -3.8198145,
     "precision_ubicacion": "farmacia",
-    "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/"
+    "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/",
+    "fecha_guardia": "2026-12-28",
+    "guardia_franjas": [
+      "28/12/2026: 22:00 — 09:00 · Zona Bajo Pas",
+      "28/12/2026: 22:00 — 09:00 · Zona Bezana",
+      "28/12/2026: 22:00 — 09:00 · Zona Santander"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-28T22:00:00",
+        "fin": "2026-12-29T00:00:00",
+        "inicio_original": "2026-12-28T22:00:00",
+        "fin_original": "2026-12-29T09:00:00"
+      }
+    ],
+    "zonas_atendidas": [
+      "Bajo Pas",
+      "Bezana",
+      "Santander"
+    ],
+    "localidades_atendidas": [
+      "Santander"
+    ],
+    "guardia_franja": "28/12/2026: 22:00 — 09:00 · Zona Bajo Pas · 28/12/2026: 22:00 — 09:00 · Zona Bezana · 28/12/2026: 22:00 — 09:00 · Zona Santander"
   },
   {
     "id": "cof-cantabria-d0dea6f85398d360",
@@ -262,7 +285,30 @@
     "lat": 43.4646373,
     "lng": -3.8115051,
     "precision_ubicacion": "farmacia",
-    "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/"
+    "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/",
+    "fecha_guardia": "2026-12-28",
+    "guardia_franjas": [
+      "28/12/2026: 22:00 — 09:00 · Zona Bajo Pas",
+      "28/12/2026: 22:00 — 09:00 · Zona Bezana",
+      "28/12/2026: 22:00 — 09:00 · Zona Santander"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-28T22:00:00",
+        "fin": "2026-12-29T00:00:00",
+        "inicio_original": "2026-12-28T22:00:00",
+        "fin_original": "2026-12-29T09:00:00"
+      }
+    ],
+    "zonas_atendidas": [
+      "Bajo Pas",
+      "Bezana",
+      "Santander"
+    ],
+    "localidades_atendidas": [
+      "Santander"
+    ],
+    "guardia_franja": "28/12/2026: 22:00 — 09:00 · Zona Bajo Pas · 28/12/2026: 22:00 — 09:00 · Zona Bezana · 28/12/2026: 22:00 — 09:00 · Zona Santander"
   },
   {
     "id": "cof-cantabria-8b63416db536bc2d",
@@ -515,16 +561,16 @@
     "lng": -3.8525271,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/",
-    "fecha_guardia": "2026-12-27",
+    "fecha_guardia": "2026-12-28",
     "guardia_franjas": [
-      "27/12/2026: 09:00 — 22:00 · Zona Santander"
+      "28/12/2026: 09:00 — 22:00 · Zona Santander"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-27T09:00:00",
-        "fin": "2026-12-27T22:00:00",
-        "inicio_original": "2026-12-27T09:00:00",
-        "fin_original": "2026-12-27T22:00:00"
+        "inicio": "2026-12-28T09:00:00",
+        "fin": "2026-12-28T22:00:00",
+        "inicio_original": "2026-12-28T09:00:00",
+        "fin_original": "2026-12-28T22:00:00"
       }
     ],
     "zonas_atendidas": [
@@ -533,7 +579,7 @@
     "localidades_atendidas": [
       "Santander"
     ],
-    "guardia_franja": "27/12/2026: 09:00 — 22:00 · Zona Santander"
+    "guardia_franja": "28/12/2026: 09:00 — 22:00 · Zona Santander"
   },
   {
     "id": "cof-cantabria-3fda175236340461",
@@ -716,16 +762,16 @@
     "lng": -3.8101826,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/",
-    "fecha_guardia": "2026-12-27",
+    "fecha_guardia": "2026-12-28",
     "guardia_franjas": [
-      "27/12/2026: 09:00 — 22:00 · Zona Santander"
+      "28/12/2026: 09:00 — 22:00 · Zona Santander"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-27T09:00:00",
-        "fin": "2026-12-27T22:00:00",
-        "inicio_original": "2026-12-27T09:00:00",
-        "fin_original": "2026-12-27T22:00:00"
+        "inicio": "2026-12-28T09:00:00",
+        "fin": "2026-12-28T22:00:00",
+        "inicio_original": "2026-12-28T09:00:00",
+        "fin_original": "2026-12-28T22:00:00"
       }
     ],
     "zonas_atendidas": [
@@ -734,7 +780,7 @@
     "localidades_atendidas": [
       "Santander"
     ],
-    "guardia_franja": "27/12/2026: 09:00 — 22:00 · Zona Santander"
+    "guardia_franja": "28/12/2026: 09:00 — 22:00 · Zona Santander"
   },
   {
     "id": "cof-cantabria-b79e6cc7b6660b99",
@@ -833,16 +879,16 @@
     "lng": -3.8282452,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/",
-    "fecha_guardia": "2026-12-27",
+    "fecha_guardia": "2026-12-28",
     "guardia_franjas": [
-      "27/12/2026: 09:00 — 22:00 · Zona Santander"
+      "28/12/2026: 09:00 — 22:00 · Zona Santander"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-27T09:00:00",
-        "fin": "2026-12-27T22:00:00",
-        "inicio_original": "2026-12-27T09:00:00",
-        "fin_original": "2026-12-27T22:00:00"
+        "inicio": "2026-12-28T09:00:00",
+        "fin": "2026-12-28T22:00:00",
+        "inicio_original": "2026-12-28T09:00:00",
+        "fin_original": "2026-12-28T22:00:00"
       }
     ],
     "zonas_atendidas": [
@@ -851,7 +897,7 @@
     "localidades_atendidas": [
       "Santander"
     ],
-    "guardia_franja": "27/12/2026: 09:00 — 22:00 · Zona Santander"
+    "guardia_franja": "28/12/2026: 09:00 — 22:00 · Zona Santander"
   },
   {
     "id": "cof-cantabria-ce25465165a91088",
@@ -1468,16 +1514,16 @@
     "lng": -3.8034708,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/",
-    "fecha_guardia": "2026-12-27",
+    "fecha_guardia": "2026-12-28",
     "guardia_franjas": [
-      "27/12/2026: 09:00 — 22:00 · Zona Santander"
+      "28/12/2026: 09:00 — 22:00 · Zona Santander"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-27T09:00:00",
-        "fin": "2026-12-27T22:00:00",
-        "inicio_original": "2026-12-27T09:00:00",
-        "fin_original": "2026-12-27T22:00:00"
+        "inicio": "2026-12-28T09:00:00",
+        "fin": "2026-12-28T22:00:00",
+        "inicio_original": "2026-12-28T09:00:00",
+        "fin_original": "2026-12-28T22:00:00"
       }
     ],
     "zonas_atendidas": [
@@ -1486,7 +1532,7 @@
     "localidades_atendidas": [
       "Santander"
     ],
-    "guardia_franja": "27/12/2026: 09:00 — 22:00 · Zona Santander"
+    "guardia_franja": "28/12/2026: 09:00 — 22:00 · Zona Santander"
   },
   {
     "id": "cof-cantabria-3a86ae0129d3fbaa",
@@ -1528,30 +1574,7 @@
     "lat": 43.4674381,
     "lng": -3.8081449,
     "precision_ubicacion": "farmacia",
-    "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/",
-    "fecha_guardia": "2026-12-27",
-    "guardia_franjas": [
-      "26/12/2026: 22:00 — 09:00 · Zona Bajo Pas",
-      "26/12/2026: 22:00 — 09:00 · Zona Bezana",
-      "26/12/2026: 22:00 — 09:00 · Zona Santander"
-    ],
-    "guardia_intervalos": [
-      {
-        "inicio": "2026-12-27T00:00:00",
-        "fin": "2026-12-27T09:00:00",
-        "inicio_original": "2026-12-26T22:00:00",
-        "fin_original": "2026-12-27T09:00:00"
-      }
-    ],
-    "zonas_atendidas": [
-      "Bajo Pas",
-      "Bezana",
-      "Santander"
-    ],
-    "localidades_atendidas": [
-      "Santander"
-    ],
-    "guardia_franja": "26/12/2026: 22:00 — 09:00 · Zona Bajo Pas · 26/12/2026: 22:00 — 09:00 · Zona Bezana · 26/12/2026: 22:00 — 09:00 · Zona Santander"
+    "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/"
   },
   {
     "id": "cof-cantabria-6bfd3f63dafe7d18",
@@ -1565,30 +1588,7 @@
     "lat": 43.4597801,
     "lng": -3.809253,
     "precision_ubicacion": "farmacia",
-    "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/",
-    "fecha_guardia": "2026-12-27",
-    "guardia_franjas": [
-      "26/12/2026: 22:00 — 09:00 · Zona Bajo Pas",
-      "26/12/2026: 22:00 — 09:00 · Zona Bezana",
-      "26/12/2026: 22:00 — 09:00 · Zona Santander"
-    ],
-    "guardia_intervalos": [
-      {
-        "inicio": "2026-12-27T00:00:00",
-        "fin": "2026-12-27T09:00:00",
-        "inicio_original": "2026-12-26T22:00:00",
-        "fin_original": "2026-12-27T09:00:00"
-      }
-    ],
-    "zonas_atendidas": [
-      "Bajo Pas",
-      "Bezana",
-      "Santander"
-    ],
-    "localidades_atendidas": [
-      "Santander"
-    ],
-    "guardia_franja": "26/12/2026: 22:00 — 09:00 · Zona Bajo Pas · 26/12/2026: 22:00 — 09:00 · Zona Bezana · 26/12/2026: 22:00 — 09:00 · Zona Santander"
+    "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/"
   },
   {
     "id": "cof-cantabria-dadc7603539e5962",
@@ -1603,23 +1603,23 @@
     "lng": -4.0644038,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/",
-    "fecha_guardia": "2026-12-27",
+    "fecha_guardia": "2026-12-28",
     "guardia_franjas": [
-      "26/12/2026: 09:00 — 09:00 · Zona Besaya",
-      "27/12/2026: 09:00 — 09:00 · Zona Besaya"
+      "27/12/2026: 09:00 — 09:00 · Zona Besaya",
+      "28/12/2026: 09:00 — 09:00 · Zona Besaya"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-27T00:00:00",
-        "fin": "2026-12-27T09:00:00",
-        "inicio_original": "2026-12-26T09:00:00",
-        "fin_original": "2026-12-27T09:00:00"
-      },
-      {
-        "inicio": "2026-12-27T09:00:00",
-        "fin": "2026-12-28T00:00:00",
+        "inicio": "2026-12-28T00:00:00",
+        "fin": "2026-12-28T09:00:00",
         "inicio_original": "2026-12-27T09:00:00",
         "fin_original": "2026-12-28T09:00:00"
+      },
+      {
+        "inicio": "2026-12-28T09:00:00",
+        "fin": "2026-12-29T00:00:00",
+        "inicio_original": "2026-12-28T09:00:00",
+        "fin_original": "2026-12-29T09:00:00"
       }
     ],
     "zonas_atendidas": [
@@ -1628,7 +1628,7 @@
     "localidades_atendidas": [
       "Corrales De Buelna, Los"
     ],
-    "guardia_franja": "26/12/2026: 09:00 — 09:00 · Zona Besaya · 27/12/2026: 09:00 — 09:00 · Zona Besaya"
+    "guardia_franja": "27/12/2026: 09:00 — 09:00 · Zona Besaya · 28/12/2026: 09:00 — 09:00 · Zona Besaya"
   },
   {
     "id": "cof-cantabria-0a116bcb6f6d25b5",
@@ -1699,16 +1699,16 @@
     "lng": -3.9198565,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/",
-    "fecha_guardia": "2026-12-27",
+    "fecha_guardia": "2026-12-28",
     "guardia_franjas": [
-      "27/12/2026: 09:00 — 22:00 · Zona Bezana"
+      "28/12/2026: 09:00 — 22:00 · Zona Bezana"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-27T09:00:00",
-        "fin": "2026-12-27T22:00:00",
-        "inicio_original": "2026-12-27T09:00:00",
-        "fin_original": "2026-12-27T22:00:00"
+        "inicio": "2026-12-28T09:00:00",
+        "fin": "2026-12-28T22:00:00",
+        "inicio_original": "2026-12-28T09:00:00",
+        "fin_original": "2026-12-28T22:00:00"
       }
     ],
     "zonas_atendidas": [
@@ -1717,7 +1717,7 @@
     "localidades_atendidas": [
       "Mompia"
     ],
-    "guardia_franja": "27/12/2026: 09:00 — 22:00 · Zona Bezana"
+    "guardia_franja": "28/12/2026: 09:00 — 22:00 · Zona Bezana"
   },
   {
     "id": "cof-cantabria-ca03e802968fc99f",
@@ -1774,21 +1774,14 @@
     "lng": -3.806253,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/",
-    "fecha_guardia": "2026-12-27",
+    "fecha_guardia": "2026-12-28",
     "guardia_franjas": [
-      "26/12/2026: 09:00 — 09:00 · Zona Cudeyo · Miera",
       "27/12/2026: 09:00 — 09:00 · Zona Cudeyo · Miera"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-27T00:00:00",
-        "fin": "2026-12-27T09:00:00",
-        "inicio_original": "2026-12-26T09:00:00",
-        "fin_original": "2026-12-27T09:00:00"
-      },
-      {
-        "inicio": "2026-12-27T09:00:00",
-        "fin": "2026-12-28T00:00:00",
+        "inicio": "2026-12-28T00:00:00",
+        "fin": "2026-12-28T09:00:00",
         "inicio_original": "2026-12-27T09:00:00",
         "fin_original": "2026-12-28T09:00:00"
       }
@@ -1799,7 +1792,7 @@
     "localidades_atendidas": [
       "Pontejos"
     ],
-    "guardia_franja": "26/12/2026: 09:00 — 09:00 · Zona Cudeyo · Miera · 27/12/2026: 09:00 — 09:00 · Zona Cudeyo · Miera"
+    "guardia_franja": "27/12/2026: 09:00 — 09:00 · Zona Cudeyo · Miera"
   },
   {
     "id": "cof-cantabria-443f4e5b31904a32",
@@ -1813,7 +1806,26 @@
     "lat": 43.4404688,
     "lng": -3.7144493,
     "precision_ubicacion": "farmacia",
-    "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/"
+    "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/",
+    "fecha_guardia": "2026-12-28",
+    "guardia_franjas": [
+      "28/12/2026: 09:00 — 09:00 · Zona Cudeyo · Miera"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-28T09:00:00",
+        "fin": "2026-12-29T00:00:00",
+        "inicio_original": "2026-12-28T09:00:00",
+        "fin_original": "2026-12-29T09:00:00"
+      }
+    ],
+    "zonas_atendidas": [
+      "Cudeyo · Miera"
+    ],
+    "localidades_atendidas": [
+      "Suesa"
+    ],
+    "guardia_franja": "28/12/2026: 09:00 — 09:00 · Zona Cudeyo · Miera"
   },
   {
     "id": "cof-cantabria-05a3cb1e84f4242c",
@@ -1925,26 +1937,7 @@
     "lat": 43.1554625,
     "lng": -4.6366361,
     "precision_ubicacion": "farmacia",
-    "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/",
-    "fecha_guardia": "2026-12-27",
-    "guardia_franjas": [
-      "27/12/2026: 09:00 — 22:00 · Zona Liébana"
-    ],
-    "guardia_intervalos": [
-      {
-        "inicio": "2026-12-27T09:00:00",
-        "fin": "2026-12-27T22:00:00",
-        "inicio_original": "2026-12-27T09:00:00",
-        "fin_original": "2026-12-27T22:00:00"
-      }
-    ],
-    "zonas_atendidas": [
-      "Liébana"
-    ],
-    "localidades_atendidas": [
-      "Camaleño"
-    ],
-    "guardia_franja": "27/12/2026: 09:00 — 22:00 · Zona Liébana"
+    "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/"
   },
   {
     "id": "cof-cantabria-f102dafc9152ced5",
@@ -1958,7 +1951,26 @@
     "lat": 43.1534349,
     "lng": -4.6236838,
     "precision_ubicacion": "farmacia",
-    "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/"
+    "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/",
+    "fecha_guardia": "2026-12-28",
+    "guardia_franjas": [
+      "28/12/2026: 09:00 — 22:00 · Zona Liébana"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-28T09:00:00",
+        "fin": "2026-12-28T22:00:00",
+        "inicio_original": "2026-12-28T09:00:00",
+        "fin_original": "2026-12-28T22:00:00"
+      }
+    ],
+    "zonas_atendidas": [
+      "Liébana"
+    ],
+    "localidades_atendidas": [
+      "Potes"
+    ],
+    "guardia_franja": "28/12/2026: 09:00 — 22:00 · Zona Liébana"
   },
   {
     "id": "cof-cantabria-c3dd61c964c68232",
@@ -1986,26 +1998,7 @@
     "lat": 43.4150866,
     "lng": -3.5776388,
     "precision_ubicacion": "farmacia",
-    "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/",
-    "fecha_guardia": "2026-12-27",
-    "guardia_franjas": [
-      "27/12/2026: 09:00 — 22:00 · Zona Meruelo · Gama"
-    ],
-    "guardia_intervalos": [
-      {
-        "inicio": "2026-12-27T09:00:00",
-        "fin": "2026-12-27T22:00:00",
-        "inicio_original": "2026-12-27T09:00:00",
-        "fin_original": "2026-12-27T22:00:00"
-      }
-    ],
-    "zonas_atendidas": [
-      "Meruelo · Gama"
-    ],
-    "localidades_atendidas": [
-      "Beranga"
-    ],
-    "guardia_franja": "27/12/2026: 09:00 — 22:00 · Zona Meruelo · Gama"
+    "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/"
   },
   {
     "id": "cof-cantabria-1592d5b67bddbae1",
@@ -2034,37 +2027,37 @@
     "lng": -3.4557597,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/",
-    "fecha_guardia": "2026-12-27",
+    "fecha_guardia": "2026-12-28",
     "guardia_franjas": [
-      "26/12/2026: 22:00 — 09:00 · Zona Meruelo · Gama",
       "27/12/2026: 22:00 — 09:00 · Zona Meruelo · Gama",
-      "26/12/2026: 09:00 — 09:00 · Zona Santoña",
-      "27/12/2026: 09:00 — 09:00 · Zona Santoña"
+      "28/12/2026: 22:00 — 09:00 · Zona Meruelo · Gama",
+      "27/12/2026: 09:00 — 09:00 · Zona Santoña",
+      "28/12/2026: 09:00 — 09:00 · Zona Santoña"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-27T00:00:00",
-        "fin": "2026-12-27T09:00:00",
-        "inicio_original": "2026-12-26T22:00:00",
-        "fin_original": "2026-12-27T09:00:00"
-      },
-      {
-        "inicio": "2026-12-27T22:00:00",
-        "fin": "2026-12-28T00:00:00",
+        "inicio": "2026-12-28T00:00:00",
+        "fin": "2026-12-28T09:00:00",
         "inicio_original": "2026-12-27T22:00:00",
         "fin_original": "2026-12-28T09:00:00"
       },
       {
-        "inicio": "2026-12-27T00:00:00",
-        "fin": "2026-12-27T09:00:00",
-        "inicio_original": "2026-12-26T09:00:00",
-        "fin_original": "2026-12-27T09:00:00"
+        "inicio": "2026-12-28T22:00:00",
+        "fin": "2026-12-29T00:00:00",
+        "inicio_original": "2026-12-28T22:00:00",
+        "fin_original": "2026-12-29T09:00:00"
       },
       {
-        "inicio": "2026-12-27T09:00:00",
-        "fin": "2026-12-28T00:00:00",
+        "inicio": "2026-12-28T00:00:00",
+        "fin": "2026-12-28T09:00:00",
         "inicio_original": "2026-12-27T09:00:00",
         "fin_original": "2026-12-28T09:00:00"
+      },
+      {
+        "inicio": "2026-12-28T09:00:00",
+        "fin": "2026-12-29T00:00:00",
+        "inicio_original": "2026-12-28T09:00:00",
+        "fin_original": "2026-12-29T09:00:00"
       }
     ],
     "zonas_atendidas": [
@@ -2074,7 +2067,7 @@
     "localidades_atendidas": [
       "Santoña"
     ],
-    "guardia_franja": "26/12/2026: 22:00 — 09:00 · Zona Meruelo · Gama · 27/12/2026: 22:00 — 09:00 · Zona Meruelo · Gama · 26/12/2026: 09:00 — 09:00 · Zona Santoña · 27/12/2026: 09:00 — 09:00 · Zona Santoña"
+    "guardia_franja": "27/12/2026: 22:00 — 09:00 · Zona Meruelo · Gama · 28/12/2026: 22:00 — 09:00 · Zona Meruelo · Gama · 27/12/2026: 09:00 — 09:00 · Zona Santoña · 28/12/2026: 09:00 — 09:00 · Zona Santoña"
   },
   {
     "id": "cof-cantabria-9e38820f5a8c1a98",
@@ -2088,7 +2081,26 @@
     "lat": 43.4568434,
     "lng": -3.4873576,
     "precision_ubicacion": "farmacia",
-    "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/"
+    "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/",
+    "fecha_guardia": "2026-12-28",
+    "guardia_franjas": [
+      "28/12/2026: 09:00 — 22:00 · Zona Meruelo · Gama"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-28T09:00:00",
+        "fin": "2026-12-28T22:00:00",
+        "inicio_original": "2026-12-28T09:00:00",
+        "fin_original": "2026-12-28T22:00:00"
+      }
+    ],
+    "zonas_atendidas": [
+      "Meruelo · Gama"
+    ],
+    "localidades_atendidas": [
+      "Argoños"
+    ],
+    "guardia_franja": "28/12/2026: 09:00 — 22:00 · Zona Meruelo · Gama"
   },
   {
     "id": "cof-cantabria-9c335f71c238609f",
@@ -2284,26 +2296,7 @@
     "lat": 43.1526661,
     "lng": -4.3753984,
     "precision_ubicacion": "farmacia",
-    "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/",
-    "fecha_guardia": "2026-12-27",
-    "guardia_franjas": [
-      "27/12/2026: 09:00 — 22:00 · Zona Nansa"
-    ],
-    "guardia_intervalos": [
-      {
-        "inicio": "2026-12-27T09:00:00",
-        "fin": "2026-12-27T22:00:00",
-        "inicio_original": "2026-12-27T09:00:00",
-        "fin_original": "2026-12-27T22:00:00"
-      }
-    ],
-    "zonas_atendidas": [
-      "Nansa"
-    ],
-    "localidades_atendidas": [
-      "Tudanca"
-    ],
-    "guardia_franja": "27/12/2026: 09:00 — 22:00 · Zona Nansa"
+    "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/"
   },
   {
     "id": "cof-cantabria-bb3efb79d6c61e31",
@@ -2317,7 +2310,26 @@
     "lat": 43.2534457,
     "lng": -4.4076489,
     "precision_ubicacion": "farmacia",
-    "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/"
+    "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/",
+    "fecha_guardia": "2026-12-28",
+    "guardia_franjas": [
+      "28/12/2026: 09:00 — 22:00 · Zona Nansa"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-28T09:00:00",
+        "fin": "2026-12-28T22:00:00",
+        "inicio_original": "2026-12-28T09:00:00",
+        "fin_original": "2026-12-28T22:00:00"
+      }
+    ],
+    "zonas_atendidas": [
+      "Nansa"
+    ],
+    "localidades_atendidas": [
+      "Puentenansa"
+    ],
+    "guardia_franja": "28/12/2026: 09:00 — 22:00 · Zona Nansa"
   },
   {
     "id": "cof-cantabria-a31c7109afccf045",
@@ -2360,21 +2372,14 @@
     "lng": -3.8514239,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/",
-    "fecha_guardia": "2026-12-27",
+    "fecha_guardia": "2026-12-28",
     "guardia_franjas": [
-      "26/12/2026: 09:00 — 09:00 · Zona Pisueña · Cayón · Selaya",
       "27/12/2026: 09:00 — 09:00 · Zona Pisueña · Cayón · Selaya"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-27T00:00:00",
-        "fin": "2026-12-27T09:00:00",
-        "inicio_original": "2026-12-26T09:00:00",
-        "fin_original": "2026-12-27T09:00:00"
-      },
-      {
-        "inicio": "2026-12-27T09:00:00",
-        "fin": "2026-12-28T00:00:00",
+        "inicio": "2026-12-28T00:00:00",
+        "fin": "2026-12-28T09:00:00",
         "inicio_original": "2026-12-27T09:00:00",
         "fin_original": "2026-12-28T09:00:00"
       }
@@ -2385,7 +2390,7 @@
     "localidades_atendidas": [
       "Sarón"
     ],
-    "guardia_franja": "26/12/2026: 09:00 — 09:00 · Zona Pisueña · Cayón · Selaya · 27/12/2026: 09:00 — 09:00 · Zona Pisueña · Cayón · Selaya"
+    "guardia_franja": "27/12/2026: 09:00 — 09:00 · Zona Pisueña · Cayón · Selaya"
   },
   {
     "id": "cof-cantabria-dcfe8f36863f3167",
@@ -2399,7 +2404,26 @@
     "lat": 43.2277658,
     "lng": -3.8103069,
     "precision_ubicacion": "farmacia",
-    "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/"
+    "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/",
+    "fecha_guardia": "2026-12-28",
+    "guardia_franjas": [
+      "28/12/2026: 09:00 — 09:00 · Zona Pisueña · Cayón · Selaya"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-28T09:00:00",
+        "fin": "2026-12-29T00:00:00",
+        "inicio_original": "2026-12-28T09:00:00",
+        "fin_original": "2026-12-29T09:00:00"
+      }
+    ],
+    "zonas_atendidas": [
+      "Pisueña · Cayón · Selaya"
+    ],
+    "localidades_atendidas": [
+      "Villacarriedo"
+    ],
+    "guardia_franja": "28/12/2026: 09:00 — 09:00 · Zona Pisueña · Cayón · Selaya"
   },
   {
     "id": "cof-cantabria-fc0fe35052048c91",
@@ -2526,21 +2550,21 @@
     "lng": -3.4521728,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/",
-    "fecha_guardia": "2026-12-27",
+    "fecha_guardia": "2026-12-28",
     "guardia_franjas": [
       "27/12/2026: 22:00 — 09:00 · Zona Alto y Bajo Asón",
       "27/12/2026: 09:00 — 09:00 · Zona Laredo · Colindres"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-27T22:00:00",
-        "fin": "2026-12-28T00:00:00",
+        "inicio": "2026-12-28T00:00:00",
+        "fin": "2026-12-28T09:00:00",
         "inicio_original": "2026-12-27T22:00:00",
         "fin_original": "2026-12-28T09:00:00"
       },
       {
-        "inicio": "2026-12-27T09:00:00",
-        "fin": "2026-12-28T00:00:00",
+        "inicio": "2026-12-28T00:00:00",
+        "fin": "2026-12-28T09:00:00",
         "inicio_original": "2026-12-27T09:00:00",
         "fin_original": "2026-12-28T09:00:00"
       }
@@ -2566,7 +2590,28 @@
     "lat": 43.4118412,
     "lng": -3.4134703,
     "precision_ubicacion": "farmacia",
-    "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/"
+    "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/",
+    "fecha_guardia": "2026-12-28",
+    "guardia_franjas": [
+      "28/12/2026: 22:00 — 09:00 · Zona Alto y Bajo Asón",
+      "28/12/2026: 22:00 — 09:00 · Zona Laredo · Colindres"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-28T22:00:00",
+        "fin": "2026-12-29T00:00:00",
+        "inicio_original": "2026-12-28T22:00:00",
+        "fin_original": "2026-12-29T09:00:00"
+      }
+    ],
+    "zonas_atendidas": [
+      "Alto y Bajo Asón",
+      "Laredo · Colindres"
+    ],
+    "localidades_atendidas": [
+      "Laredo"
+    ],
+    "guardia_franja": "28/12/2026: 22:00 — 09:00 · Zona Alto y Bajo Asón · 28/12/2026: 22:00 — 09:00 · Zona Laredo · Colindres"
   },
   {
     "id": "cof-cantabria-657b1bf1b2584da4",
@@ -2608,7 +2653,26 @@
     "lat": 43.3053029,
     "lng": -3.4281268,
     "precision_ubicacion": "farmacia",
-    "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/"
+    "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/",
+    "fecha_guardia": "2026-12-28",
+    "guardia_franjas": [
+      "28/12/2026: 09:00 — 22:00 · Zona Alto y Bajo Asón"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-28T09:00:00",
+        "fin": "2026-12-28T22:00:00",
+        "inicio_original": "2026-12-28T09:00:00",
+        "fin_original": "2026-12-28T22:00:00"
+      }
+    ],
+    "zonas_atendidas": [
+      "Alto y Bajo Asón"
+    ],
+    "localidades_atendidas": [
+      "Rasines"
+    ],
+    "guardia_franja": "28/12/2026: 09:00 — 22:00 · Zona Alto y Bajo Asón"
   },
   {
     "id": "cof-cantabria-da9808a625bf1375",
@@ -2665,16 +2729,16 @@
     "lng": -3.4171073,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/",
-    "fecha_guardia": "2026-12-27",
+    "fecha_guardia": "2026-12-28",
     "guardia_franjas": [
-      "27/12/2026: 09:00 — 22:00 · Zona Laredo · Colindres"
+      "28/12/2026: 09:00 — 22:00 · Zona Laredo · Colindres"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-27T09:00:00",
-        "fin": "2026-12-27T22:00:00",
-        "inicio_original": "2026-12-27T09:00:00",
-        "fin_original": "2026-12-27T22:00:00"
+        "inicio": "2026-12-28T09:00:00",
+        "fin": "2026-12-28T22:00:00",
+        "inicio_original": "2026-12-28T09:00:00",
+        "fin_original": "2026-12-28T22:00:00"
       }
     ],
     "zonas_atendidas": [
@@ -2683,7 +2747,7 @@
     "localidades_atendidas": [
       "Laredo"
     ],
-    "guardia_franja": "27/12/2026: 09:00 — 22:00 · Zona Laredo · Colindres"
+    "guardia_franja": "28/12/2026: 09:00 — 22:00 · Zona Laredo · Colindres"
   },
   {
     "id": "cof-cantabria-74acaa00d98a5ea1",
@@ -2697,28 +2761,7 @@
     "lat": 43.4102511,
     "lng": -3.4327943,
     "precision_ubicacion": "farmacia",
-    "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/",
-    "fecha_guardia": "2026-12-27",
-    "guardia_franjas": [
-      "26/12/2026: 22:00 — 09:00 · Zona Alto y Bajo Asón",
-      "26/12/2026: 22:00 — 09:00 · Zona Laredo · Colindres"
-    ],
-    "guardia_intervalos": [
-      {
-        "inicio": "2026-12-27T00:00:00",
-        "fin": "2026-12-27T09:00:00",
-        "inicio_original": "2026-12-26T22:00:00",
-        "fin_original": "2026-12-27T09:00:00"
-      }
-    ],
-    "zonas_atendidas": [
-      "Alto y Bajo Asón",
-      "Laredo · Colindres"
-    ],
-    "localidades_atendidas": [
-      "Laredo"
-    ],
-    "guardia_franja": "26/12/2026: 22:00 — 09:00 · Zona Alto y Bajo Asón · 26/12/2026: 22:00 — 09:00 · Zona Laredo · Colindres"
+    "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/"
   },
   {
     "id": "cof-cantabria-a2c4be5b314cfe08",
@@ -2746,26 +2789,7 @@
     "lat": 43.3597878,
     "lng": -3.4265623,
     "precision_ubicacion": "farmacia",
-    "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/",
-    "fecha_guardia": "2026-12-27",
-    "guardia_franjas": [
-      "27/12/2026: 09:00 — 22:00 · Zona Alto y Bajo Asón"
-    ],
-    "guardia_intervalos": [
-      {
-        "inicio": "2026-12-27T09:00:00",
-        "fin": "2026-12-27T22:00:00",
-        "inicio_original": "2026-12-27T09:00:00",
-        "fin_original": "2026-12-27T22:00:00"
-      }
-    ],
-    "zonas_atendidas": [
-      "Alto y Bajo Asón"
-    ],
-    "localidades_atendidas": [
-      "Limpias"
-    ],
-    "guardia_franja": "27/12/2026: 09:00 — 22:00 · Zona Alto y Bajo Asón"
+    "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/"
   },
   {
     "id": "cof-cantabria-7491026a39ce8264",
@@ -2780,16 +2804,16 @@
     "lng": -3.8446878,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/",
-    "fecha_guardia": "2026-12-27",
+    "fecha_guardia": "2026-12-28",
     "guardia_franjas": [
-      "27/12/2026: 09:00 — 22:00 · Zona Camargo"
+      "28/12/2026: 09:00 — 22:00 · Zona Camargo"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-27T09:00:00",
-        "fin": "2026-12-27T22:00:00",
-        "inicio_original": "2026-12-27T09:00:00",
-        "fin_original": "2026-12-27T22:00:00"
+        "inicio": "2026-12-28T09:00:00",
+        "fin": "2026-12-28T22:00:00",
+        "inicio_original": "2026-12-28T09:00:00",
+        "fin_original": "2026-12-28T22:00:00"
       }
     ],
     "zonas_atendidas": [
@@ -2798,7 +2822,7 @@
     "localidades_atendidas": [
       "Muriedas"
     ],
-    "guardia_franja": "27/12/2026: 09:00 — 22:00 · Zona Camargo"
+    "guardia_franja": "28/12/2026: 09:00 — 22:00 · Zona Camargo"
   },
   {
     "id": "cof-cantabria-e15c7bd9420d0371",
@@ -2910,26 +2934,7 @@
     "lat": 43.3961685,
     "lng": -3.8181497,
     "precision_ubicacion": "farmacia",
-    "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/",
-    "fecha_guardia": "2026-12-27",
-    "guardia_franjas": [
-      "27/12/2026: 09:00 — 22:00 · Zona El Astillero"
-    ],
-    "guardia_intervalos": [
-      {
-        "inicio": "2026-12-27T09:00:00",
-        "fin": "2026-12-27T22:00:00",
-        "inicio_original": "2026-12-27T09:00:00",
-        "fin_original": "2026-12-27T22:00:00"
-      }
-    ],
-    "zonas_atendidas": [
-      "El Astillero"
-    ],
-    "localidades_atendidas": [
-      "Astillero, El"
-    ],
-    "guardia_franja": "27/12/2026: 09:00 — 22:00 · Zona El Astillero"
+    "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/"
   },
   {
     "id": "cof-cantabria-df69d15bae7c12d6",
@@ -2971,7 +2976,26 @@
     "lat": 43.4002741,
     "lng": -3.8197589,
     "precision_ubicacion": "farmacia",
-    "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/"
+    "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/",
+    "fecha_guardia": "2026-12-28",
+    "guardia_franjas": [
+      "28/12/2026: 09:00 — 22:00 · Zona El Astillero"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-28T09:00:00",
+        "fin": "2026-12-28T22:00:00",
+        "inicio_original": "2026-12-28T09:00:00",
+        "fin_original": "2026-12-28T22:00:00"
+      }
+    ],
+    "zonas_atendidas": [
+      "El Astillero"
+    ],
+    "localidades_atendidas": [
+      "Astillero, El"
+    ],
+    "guardia_franja": "28/12/2026: 09:00 — 22:00 · Zona El Astillero"
   },
   {
     "id": "cof-cantabria-3444322586f54ebe",
@@ -3013,28 +3037,7 @@
     "lat": 43.4254899,
     "lng": -3.8556424,
     "precision_ubicacion": "farmacia",
-    "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/",
-    "fecha_guardia": "2026-12-27",
-    "guardia_franjas": [
-      "26/12/2026: 22:00 — 09:00 · Zona Camargo",
-      "26/12/2026: 22:00 — 09:00 · Zona El Astillero"
-    ],
-    "guardia_intervalos": [
-      {
-        "inicio": "2026-12-27T00:00:00",
-        "fin": "2026-12-27T09:00:00",
-        "inicio_original": "2026-12-26T22:00:00",
-        "fin_original": "2026-12-27T09:00:00"
-      }
-    ],
-    "zonas_atendidas": [
-      "Camargo",
-      "El Astillero"
-    ],
-    "localidades_atendidas": [
-      "Muriedas"
-    ],
-    "guardia_franja": "26/12/2026: 22:00 — 09:00 · Zona Camargo · 26/12/2026: 22:00 — 09:00 · Zona El Astillero"
+    "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/"
   },
   {
     "id": "cof-cantabria-d4503275ea1491af",
@@ -3049,17 +3052,25 @@
     "lng": -3.8610918,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/",
-    "fecha_guardia": "2026-12-27",
+    "fecha_guardia": "2026-12-28",
     "guardia_franjas": [
       "27/12/2026: 22:00 — 09:00 · Zona Camargo",
-      "27/12/2026: 22:00 — 09:00 · Zona El Astillero"
+      "28/12/2026: 22:00 — 09:00 · Zona Camargo",
+      "27/12/2026: 22:00 — 09:00 · Zona El Astillero",
+      "28/12/2026: 22:00 — 09:00 · Zona El Astillero"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-27T22:00:00",
-        "fin": "2026-12-28T00:00:00",
+        "inicio": "2026-12-28T00:00:00",
+        "fin": "2026-12-28T09:00:00",
         "inicio_original": "2026-12-27T22:00:00",
         "fin_original": "2026-12-28T09:00:00"
+      },
+      {
+        "inicio": "2026-12-28T22:00:00",
+        "fin": "2026-12-29T00:00:00",
+        "inicio_original": "2026-12-28T22:00:00",
+        "fin_original": "2026-12-29T09:00:00"
       }
     ],
     "zonas_atendidas": [
@@ -3069,7 +3080,7 @@
     "localidades_atendidas": [
       "Revilla De Camargo"
     ],
-    "guardia_franja": "27/12/2026: 22:00 — 09:00 · Zona Camargo · 27/12/2026: 22:00 — 09:00 · Zona El Astillero"
+    "guardia_franja": "27/12/2026: 22:00 — 09:00 · Zona Camargo · 28/12/2026: 22:00 — 09:00 · Zona Camargo · 27/12/2026: 22:00 — 09:00 · Zona El Astillero · 28/12/2026: 22:00 — 09:00 · Zona El Astillero"
   },
   {
     "id": "cof-cantabria-8ac5cf4645995c7a",
@@ -3098,16 +3109,16 @@
     "lng": -4.137112,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/",
-    "fecha_guardia": "2026-12-27",
+    "fecha_guardia": "2026-12-28",
     "guardia_franjas": [
-      "27/12/2026: 09:00 — 22:00 · Zona Campoo · Los Valles"
+      "28/12/2026: 09:00 — 09:00 · Zona Campoo · Los Valles"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-27T09:00:00",
-        "fin": "2026-12-27T22:00:00",
-        "inicio_original": "2026-12-27T09:00:00",
-        "fin_original": "2026-12-27T22:00:00"
+        "inicio": "2026-12-28T09:00:00",
+        "fin": "2026-12-29T00:00:00",
+        "inicio_original": "2026-12-28T09:00:00",
+        "fin_original": "2026-12-29T09:00:00"
       }
     ],
     "zonas_atendidas": [
@@ -3116,7 +3127,7 @@
     "localidades_atendidas": [
       "Reinosa"
     ],
-    "guardia_franja": "27/12/2026: 09:00 — 22:00 · Zona Campoo · Los Valles"
+    "guardia_franja": "28/12/2026: 09:00 — 09:00 · Zona Campoo · Los Valles"
   },
   {
     "id": "cof-cantabria-312d8f447ce84eac",
@@ -3131,14 +3142,14 @@
     "lng": -4.136907,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/",
-    "fecha_guardia": "2026-12-27",
+    "fecha_guardia": "2026-12-28",
     "guardia_franjas": [
       "27/12/2026: 09:00 — 09:00 · Zona Campoo · Los Valles"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-27T09:00:00",
-        "fin": "2026-12-28T00:00:00",
+        "inicio": "2026-12-28T00:00:00",
+        "fin": "2026-12-28T09:00:00",
         "inicio_original": "2026-12-27T09:00:00",
         "fin_original": "2026-12-28T09:00:00"
       }
@@ -3205,26 +3216,7 @@
     "lat": 42.9975882,
     "lng": -4.139191,
     "precision_ubicacion": "farmacia",
-    "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/",
-    "fecha_guardia": "2026-12-27",
-    "guardia_franjas": [
-      "26/12/2026: 09:00 — 09:00 · Zona Campoo · Los Valles"
-    ],
-    "guardia_intervalos": [
-      {
-        "inicio": "2026-12-27T00:00:00",
-        "fin": "2026-12-27T09:00:00",
-        "inicio_original": "2026-12-26T09:00:00",
-        "fin_original": "2026-12-27T09:00:00"
-      }
-    ],
-    "zonas_atendidas": [
-      "Campoo · Los Valles"
-    ],
-    "localidades_atendidas": [
-      "Reinosa"
-    ],
-    "guardia_franja": "26/12/2026: 09:00 — 09:00 · Zona Campoo · Los Valles"
+    "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/"
   },
   {
     "id": "cof-cantabria-ae97b3eae378e5b5",
@@ -3239,16 +3231,16 @@
     "lng": -3.2047008,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/",
-    "fecha_guardia": "2026-12-27",
+    "fecha_guardia": "2026-12-28",
     "guardia_franjas": [
-      "27/12/2026: 09:00 — 22:00 · Zona Castro Urdiales"
+      "28/12/2026: 09:00 — 22:00 · Zona Castro Urdiales"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-27T09:00:00",
-        "fin": "2026-12-27T22:00:00",
-        "inicio_original": "2026-12-27T09:00:00",
-        "fin_original": "2026-12-27T22:00:00"
+        "inicio": "2026-12-28T09:00:00",
+        "fin": "2026-12-28T22:00:00",
+        "inicio_original": "2026-12-28T09:00:00",
+        "fin_original": "2026-12-28T22:00:00"
       }
     ],
     "zonas_atendidas": [
@@ -3257,7 +3249,7 @@
     "localidades_atendidas": [
       "Castro Urdiales"
     ],
-    "guardia_franja": "27/12/2026: 09:00 — 22:00 · Zona Castro Urdiales"
+    "guardia_franja": "28/12/2026: 09:00 — 22:00 · Zona Castro Urdiales"
   },
   {
     "id": "cof-cantabria-60a3b574a32cf69f",
@@ -3272,14 +3264,14 @@
     "lng": -3.220237,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/",
-    "fecha_guardia": "2026-12-27",
+    "fecha_guardia": "2026-12-28",
     "guardia_franjas": [
       "27/12/2026: 09:00 — 09:00 · Zona Castro Urdiales"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-27T09:00:00",
-        "fin": "2026-12-28T00:00:00",
+        "inicio": "2026-12-28T00:00:00",
+        "fin": "2026-12-28T09:00:00",
         "inicio_original": "2026-12-27T09:00:00",
         "fin_original": "2026-12-28T09:00:00"
       }
@@ -3304,7 +3296,26 @@
     "lat": 43.3845348,
     "lng": -3.2204021,
     "precision_ubicacion": "farmacia",
-    "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/"
+    "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/",
+    "fecha_guardia": "2026-12-28",
+    "guardia_franjas": [
+      "28/12/2026: 09:00 — 09:00 · Zona Castro Urdiales"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-28T09:00:00",
+        "fin": "2026-12-29T00:00:00",
+        "inicio_original": "2026-12-28T09:00:00",
+        "fin_original": "2026-12-29T09:00:00"
+      }
+    ],
+    "zonas_atendidas": [
+      "Castro Urdiales"
+    ],
+    "localidades_atendidas": [
+      "Castro Urdiales"
+    ],
+    "guardia_franja": "28/12/2026: 09:00 — 09:00 · Zona Castro Urdiales"
   },
   {
     "id": "cof-cantabria-66d9e8afc70b01da",
@@ -3430,26 +3441,7 @@
     "lat": 43.3720233,
     "lng": -3.2076885,
     "precision_ubicacion": "farmacia",
-    "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/",
-    "fecha_guardia": "2026-12-27",
-    "guardia_franjas": [
-      "26/12/2026: 09:00 — 09:00 · Zona Castro Urdiales"
-    ],
-    "guardia_intervalos": [
-      {
-        "inicio": "2026-12-27T00:00:00",
-        "fin": "2026-12-27T09:00:00",
-        "inicio_original": "2026-12-26T09:00:00",
-        "fin_original": "2026-12-27T09:00:00"
-      }
-    ],
-    "zonas_atendidas": [
-      "Castro Urdiales"
-    ],
-    "localidades_atendidas": [
-      "Castro Urdiales"
-    ],
-    "guardia_franja": "26/12/2026: 09:00 — 09:00 · Zona Castro Urdiales"
+    "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/"
   },
   {
     "id": "cof-cantabria-5813e2b9515eedb6",
@@ -3463,7 +3455,26 @@
     "lat": 43.425382,
     "lng": -4.0407068,
     "precision_ubicacion": "farmacia",
-    "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/"
+    "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/",
+    "fecha_guardia": "2026-12-28",
+    "guardia_franjas": [
+      "28/12/2026: 09:00 — 22:00 · Zona Polanco · Suances · Altamira"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-28T09:00:00",
+        "fin": "2026-12-28T22:00:00",
+        "inicio_original": "2026-12-28T09:00:00",
+        "fin_original": "2026-12-28T22:00:00"
+      }
+    ],
+    "zonas_atendidas": [
+      "Polanco · Suances · Altamira"
+    ],
+    "localidades_atendidas": [
+      "Suances"
+    ],
+    "guardia_franja": "28/12/2026: 09:00 — 22:00 · Zona Polanco · Suances · Altamira"
   },
   {
     "id": "cof-cantabria-787f7fc3159ca4f0",
@@ -3561,26 +3572,7 @@
     "lat": 43.3779688,
     "lng": -4.1800163,
     "precision_ubicacion": "farmacia",
-    "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/",
-    "fecha_guardia": "2026-12-27",
-    "guardia_franjas": [
-      "27/12/2026: 09:00 — 22:00 · Zona Polanco · Suances · Altamira"
-    ],
-    "guardia_intervalos": [
-      {
-        "inicio": "2026-12-27T09:00:00",
-        "fin": "2026-12-27T22:00:00",
-        "inicio_original": "2026-12-27T09:00:00",
-        "fin_original": "2026-12-27T22:00:00"
-      }
-    ],
-    "zonas_atendidas": [
-      "Polanco · Suances · Altamira"
-    ],
-    "localidades_atendidas": [
-      "Novales"
-    ],
-    "guardia_franja": "27/12/2026: 09:00 — 22:00 · Zona Polanco · Suances · Altamira"
+    "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/"
   },
   {
     "id": "cof-cantabria-4575039181cd501c",
@@ -3650,7 +3642,26 @@
     "lat": 43.3020609,
     "lng": -4.2378775,
     "precision_ubicacion": "farmacia",
-    "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/"
+    "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/",
+    "fecha_guardia": "2026-12-28",
+    "guardia_franjas": [
+      "28/12/2026: 22:00 — 09:00 · Zona Saja · San Vicente"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-28T22:00:00",
+        "fin": "2026-12-29T00:00:00",
+        "inicio_original": "2026-12-28T22:00:00",
+        "fin_original": "2026-12-29T09:00:00"
+      }
+    ],
+    "zonas_atendidas": [
+      "Saja · San Vicente"
+    ],
+    "localidades_atendidas": [
+      "Cabezon De La Sal"
+    ],
+    "guardia_franja": "28/12/2026: 22:00 — 09:00 · Zona Saja · San Vicente"
   },
   {
     "id": "cof-cantabria-6acf8d267b2c1520",
@@ -3692,7 +3703,26 @@
     "lat": 43.3073363,
     "lng": -4.2378428,
     "precision_ubicacion": "farmacia",
-    "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/"
+    "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/",
+    "fecha_guardia": "2026-12-28",
+    "guardia_franjas": [
+      "28/12/2026: 09:00 — 22:00 · Zona Saja · San Vicente"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-28T09:00:00",
+        "fin": "2026-12-28T22:00:00",
+        "inicio_original": "2026-12-28T09:00:00",
+        "fin_original": "2026-12-28T22:00:00"
+      }
+    ],
+    "zonas_atendidas": [
+      "Saja · San Vicente"
+    ],
+    "localidades_atendidas": [
+      "Cabezon De La Sal"
+    ],
+    "guardia_franja": "28/12/2026: 09:00 — 22:00 · Zona Saja · San Vicente"
   },
   {
     "id": "cof-cantabria-60626a41fdccf288",
@@ -3791,21 +3821,14 @@
     "lng": -4.2476104,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://cofcantabria.org/cofguardiasclient/",
-    "fecha_guardia": "2026-12-27",
+    "fecha_guardia": "2026-12-28",
     "guardia_franjas": [
-      "26/12/2026: 22:00 — 09:00 · Zona Saja · San Vicente",
       "27/12/2026: 09:00 — 09:00 · Zona Saja · San Vicente"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-27T00:00:00",
-        "fin": "2026-12-27T09:00:00",
-        "inicio_original": "2026-12-26T22:00:00",
-        "fin_original": "2026-12-27T09:00:00"
-      },
-      {
-        "inicio": "2026-12-27T09:00:00",
-        "fin": "2026-12-28T00:00:00",
+        "inicio": "2026-12-28T00:00:00",
+        "fin": "2026-12-28T09:00:00",
         "inicio_original": "2026-12-27T09:00:00",
         "fin_original": "2026-12-28T09:00:00"
       }
@@ -3816,7 +3839,7 @@
     "localidades_atendidas": [
       "Ruiloba"
     ],
-    "guardia_franja": "26/12/2026: 22:00 — 09:00 · Zona Saja · San Vicente · 27/12/2026: 09:00 — 09:00 · Zona Saja · San Vicente"
+    "guardia_franja": "27/12/2026: 09:00 — 09:00 · Zona Saja · San Vicente"
   },
   {
     "id": "cof-cantabria-2e71eeeac172f90a",

@@ -1709,14 +1709,15 @@
     "cofm_id": "29010085",
     "direccion": "AV. PORTALES DEL PEÑON NUM. 1",
     "localidad": "Alhaurin de la Torre",
+    "sector": "",
     "zona": "Alhaurin de la Torre",
     "provincia": "Málaga",
     "guardia": false,
+    "fuente": "https://farmaciasguardia.farmaceuticos.com/web_guardias",
     "lat": 36.683051,
     "lng": -4.535905,
     "precision_ubicacion": "farmacia",
-    "fuente_coordenadas": "https://www.openstreetmap.org",
-    "sector": ""
+    "fuente_coordenadas": "https://www.openstreetmap.org"
   },
   {
     "id": "29-29000603",
@@ -5477,5 +5478,52 @@
     "nota_ubicacion": "Ubicación contrastada: la dirección y una farmacia de OpenStreetMap coinciden a 3 m.",
     "osm_id": "osm-10598405000",
     "ajuste_ubicacion_m": 3.3
+  },
+  {
+    "id": "29-29010196",
+    "cofm_id": "29010196",
+    "direccion": "AVDA. FÁTIMA NÚM. 22",
+    "localidad": "Málaga",
+    "sector": "SECTOR ARROYO DE LOS ANGELES",
+    "zona": "Málaga capital",
+    "provincia": "Málaga",
+    "guardia": false,
+    "fuente": "https://farmaciasguardia.farmaceuticos.com/web_guardias",
+    "lat": 36.7258175,
+    "lng": -4.4267288,
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/5621200022",
+    "nota_ubicacion": "Ubicación contrastada: una farmacia de OpenStreetMap y una fuente independiente coinciden a 8.7 m.",
+    "osm_id": "osm-5621200022",
+    "ajuste_ubicacion_m": 8.7
+  },
+  {
+    "id": "29-29010044",
+    "cofm_id": "29010044",
+    "direccion": "C/ TRAFALGAR NUM. 5 BDA. LAS DELICIAS",
+    "localidad": "Málaga",
+    "sector": "SECTOR CARRETERA DE CADIZ",
+    "zona": "Málaga capital",
+    "provincia": "Málaga",
+    "guardia": false,
+    "fuente": "https://farmaciasguardia.farmaceuticos.com/web_guardias",
+    "lat": null,
+    "lng": null
+  },
+  {
+    "id": "29-29010168",
+    "cofm_id": "29010168",
+    "direccion": "PASAJE DRACMA NÚM. 4",
+    "localidad": "Málaga",
+    "sector": "SECTOR LA UNION",
+    "zona": "Málaga capital",
+    "provincia": "Málaga",
+    "guardia": false,
+    "fuente": "https://farmaciasguardia.farmaceuticos.com/web_guardias",
+    "lat": 36.7117498,
+    "lng": -4.4360461,
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.openstreetmap.org",
+    "osm_id": "osm-10594142841"
   }
 ]
