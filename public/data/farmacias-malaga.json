@@ -4378,14 +4378,15 @@
   {
     "id": "29-29010147",
     "cofm_id": "29010147",
-    "direccion": "C/ PIO BAROJA S/N (ECHEVERRIA DEL PALO",
+    "direccion": "C/ PIO BAROJA S/N (ECHEVERRIA DEL PALO - FRENTE A CAFETERIA TEJERINGOS)",
     "localidad": "Málaga",
+    "sector": "SECTOR EL PALO",
     "zona": "Málaga capital",
     "provincia": "Málaga",
     "guardia": false,
+    "fuente": "https://farmaciasguardia.farmaceuticos.com/web_guardias",
     "lat": null,
-    "lng": null,
-    "sector": ""
+    "lng": null
   },
   {
     "id": "29-29000055",
@@ -5523,7 +5524,19 @@
     "lat": 36.7117498,
     "lng": -4.4360461,
     "precision_ubicacion": "farmacia",
-    "fuente_coordenadas": "https://www.openstreetmap.org",
-    "osm_id": "osm-10594142841"
+    "fuente_coordenadas": "https://www.openstreetmap.org"
+  },
+  {
+    "id": "29-29010198",
+    "cofm_id": "29010198",
+    "direccion": "AV. DR. GÁLVEZ GINACHERO NÚM. 21",
+    "localidad": "Málaga",
+    "sector": "SECTOR HOSPITAL CIVIL",
+    "zona": "Málaga capital",
+    "provincia": "Málaga",
+    "guardia": false,
+    "fuente": "https://farmaciasguardia.farmaceuticos.com/web_guardias",
+    "lat": null,
+    "lng": null
   }
 ]

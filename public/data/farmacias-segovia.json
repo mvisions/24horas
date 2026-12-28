@@ -112,7 +112,7 @@
     "telefono": "921171105",
     "fuente": "https://cofsegovia.com/wp-content/uploads/2026/01/Guardias-EL-ESPINAR_2026.pdf",
     "guardia": false,
-    "fecha_guardia": "2026-12-28",
+    "fecha_guardia": "2026-12-29",
     "localidades_atendidas": [
       "El Espinar"
     ],
@@ -210,7 +210,7 @@
     "telefono": "921596007",
     "fuente": "https://cofsegovia.com/wp-content/uploads/2026/11/SERVICIOS-DE-URGENCIA-RURALES-2026.pdf",
     "guardia": false,
-    "fecha_guardia": "2026-12-20",
+    "fecha_guardia": "2026-12-29",
     "localidades_atendidas": [
       "Santiuste"
     ],
@@ -220,8 +220,8 @@
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-20T10:00:00+01:00",
-        "fin": "2026-12-20T20:00:00+01:00"
+        "inicio": "2026-12-29T10:00:00+01:00",
+        "fin": "2026-12-29T20:00:00+01:00"
       }
     ],
     "lat": null,
@@ -332,7 +332,7 @@
     "telefono": "921470017",
     "fuente": "https://cofsegovia.com/wp-content/uploads/2026/11/SERVICIOS-DE-URGENCIA-RURALES-2026.pdf",
     "guardia": false,
-    "fecha_guardia": "2026-12-28",
+    "fecha_guardia": "2026-12-29",
     "localidades_atendidas": [
       "La Granja"
     ],
@@ -342,8 +342,8 @@
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-28T10:00:00+01:00",
-        "fin": "2026-12-28T22:00:00+01:00"
+        "inicio": "2026-12-29T10:00:00+01:00",
+        "fin": "2026-12-29T22:00:00+01:00"
       }
     ],
     "lat": null,
@@ -442,7 +442,7 @@
     "telefono": "921506113",
     "fuente": "https://cofsegovia.com/wp-content/uploads/2026/11/SERVICIOS-DE-URGENCIA-RURALES-2026.pdf",
     "guardia": false,
-    "fecha_guardia": "2026-12-22",
+    "fecha_guardia": "2026-12-29",
     "localidades_atendidas": [
       "Navafría"
     ],
@@ -452,8 +452,8 @@
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-22T10:00:00+01:00",
-        "fin": "2026-12-22T20:00:00+01:00"
+        "inicio": "2026-12-29T10:00:00+01:00",
+        "fin": "2026-12-29T20:00:00+01:00"
       }
     ],
     "lat": null,
@@ -497,7 +497,7 @@
     "telefono": "921198173",
     "fuente": "https://cofsegovia.com/wp-content/uploads/2026/11/SERVICIOS-DE-URGENCIA-RURALES-2026.pdf",
     "guardia": false,
-    "fecha_guardia": "2026-12-28",
+    "fecha_guardia": "2026-12-29",
     "localidades_atendidas": [
       "Villacastín"
     ],
@@ -507,8 +507,8 @@
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-28T10:00:00+01:00",
-        "fin": "2026-12-28T20:00:00+01:00"
+        "inicio": "2026-12-29T10:00:00+01:00",
+        "fin": "2026-12-29T20:00:00+01:00"
       }
     ],
     "lat": null,
@@ -662,18 +662,23 @@
     "telefono": "921435749",
     "fuente": "https://cofsegovia.com/wp-content/uploads/2026/09/CALENDARIO-GUARDIAS-SEGOVIA-CAPITAL-2026.pdf",
     "guardia": false,
-    "fecha_guardia": "2026-12-23",
+    "fecha_guardia": "2026-12-29",
     "localidades_atendidas": [
       "Segovia"
     ],
-    "guardia_franja": "Guardia COF Segovia · diurna 23/12 10:15–23/12 22:00",
+    "guardia_franja": "Guardia COF Segovia · diurna 29/12 10:15–29/12 22:00 · Guardia COF Segovia · nocturna 29/12 22:00–30/12 10:15",
     "guardia_franjas": [
-      "Guardia COF Segovia · diurna 23/12 10:15–23/12 22:00"
+      "Guardia COF Segovia · diurna 29/12 10:15–29/12 22:00",
+      "Guardia COF Segovia · nocturna 29/12 22:00–30/12 10:15"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-23T10:15:00+01:00",
-        "fin": "2026-12-23T22:00:00+01:00"
+        "inicio": "2026-12-29T10:15:00+01:00",
+        "fin": "2026-12-29T22:00:00+01:00"
+      },
+      {
+        "inicio": "2026-12-29T22:00:00+01:00",
+        "fin": "2026-12-30T10:15:00+01:00"
       }
     ],
     "lat": null,
@@ -954,7 +959,7 @@
     "telefono": "921527501",
     "fuente": "https://cofsegovia.com/wp-content/uploads/2026/11/SERVICIOS-DE-URGENCIA-RURALES-2026.pdf",
     "guardia": false,
-    "fecha_guardia": "2026-12-21",
+    "fecha_guardia": "2026-12-29",
     "localidades_atendidas": [
       "Sacramenia"
     ],
@@ -964,8 +969,8 @@
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-21T10:00:00+01:00",
-        "fin": "2026-12-21T20:00:00+01:00"
+        "inicio": "2026-12-29T10:00:00+01:00",
+        "fin": "2026-12-29T20:00:00+01:00"
       }
     ],
     "lat": 41.4924815,
@@ -1119,7 +1124,7 @@
     "telefono": "921434858",
     "fuente": "https://cofsegovia.com/wp-content/uploads/2026/09/CALENDARIO-GUARDIAS-SEGOVIA-CAPITAL-2026.pdf",
     "guardia": false,
-    "fecha_guardia": "2026-12-28",
+    "fecha_guardia": "2026-12-29",
     "localidades_atendidas": [
       "Segovia"
     ],
@@ -1547,7 +1552,7 @@
     "telefono": "921562159",
     "fuente": "https://cofsegovia.com/wp-content/uploads/2026/11/SERVICIOS-DE-URGENCIA-RURALES-2026.pdf",
     "guardia": false,
-    "fecha_guardia": "2026-12-16",
+    "fecha_guardia": "2026-12-29",
     "localidades_atendidas": [
       "Escarabajosa"
     ],
@@ -1557,8 +1562,8 @@
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-16T10:00:00+01:00",
-        "fin": "2026-12-16T20:00:00+01:00"
+        "inicio": "2026-12-29T10:00:00+01:00",
+        "fin": "2026-12-29T20:00:00+01:00"
       }
     ],
     "lat": null,
