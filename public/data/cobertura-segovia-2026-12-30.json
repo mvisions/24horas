@@ -23,14 +23,14 @@
     },
     {
       "nombre": "Servicios rurales de Segovia",
-      "estado": "parcial",
-      "farmacias": 6,
-      "error": "La guardia de 24 h de Cantalejo no identifica cuál de sus 2 farmacias está asignada."
+      "estado": "error",
+      "farmacias": 0,
+      "error": "HTTP Error 404: Not Found"
     }
   ],
   "farmacias": 9,
-  "farmacias_confirmadas": 9,
+  "farmacias_confirmadas": 3,
   "con_coordenadas": 1,
   "calendario_actualizado": true,
-  "guardias_conservadas_no_reconfirmadas": 0
+  "guardias_conservadas_no_reconfirmadas": 6
 }

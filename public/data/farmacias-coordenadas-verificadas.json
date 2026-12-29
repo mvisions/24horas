@@ -349,6 +349,19 @@
     "ajuste_ubicacion_m": 9.6
   },
   {
+    "id": "37-37000057",
+    "provincia": "Salamanca",
+    "localidad": "Salamanca",
+    "direccion": "PLAZA DE LOS BASILIOS, 2 (Zona Gran Via-Dominicos)",
+    "lat": 40.9612101,
+    "lng": -5.6618732,
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/3934548616",
+    "nota_ubicacion": "Ubicación contrastada: una farmacia de OpenStreetMap y una fuente independiente coinciden a 5.4 m.",
+    "ajuste_ubicacion_m": 5.4,
+    "osm_id": "osm-3934548616"
+  },
+  {
     "id": "37-37000095",
     "provincia": "Salamanca",
     "localidad": "Salamanca",
@@ -1075,6 +1088,18 @@
     "ajuste_ubicacion_m": 2.7
   },
   {
+    "id": "cof-alicante-100114",
+    "provincia": "Alicante",
+    "localidad": "Alicante/Alacant",
+    "direccion": "AV. ALFONSO EL SABIO Nº13",
+    "lat": 38.3473864,
+    "lng": -0.4865574,
+    "precision_ubicacion": "direccion",
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/6698494862",
+    "nota_ubicacion": "OpenStreetMap y CartoCiudad (IGN) sitúan esta dirección a menos de 15 m entre sí.",
+    "ajuste_ubicacion_m": 4.2
+  },
+  {
     "id": "cof-alicante-100132",
     "provincia": "Alicante",
     "localidad": "Alicante/Alacant",
@@ -1200,6 +1225,19 @@
     "nota_ubicacion": "Ubicación contrastada: la dirección y una farmacia de OpenStreetMap coinciden a 6 m.",
     "osm_id": "osm-1989925710",
     "ajuste_ubicacion_m": 6.2
+  },
+  {
+    "id": "cof-alicante-120205",
+    "provincia": "Alicante",
+    "localidad": "Alicante/Alacant",
+    "direccion": "AV. DE AGUILERA, Nº19",
+    "lat": 38.3430303,
+    "lng": -0.4966313,
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/4063263540",
+    "nota_ubicacion": "Ubicación contrastada: una farmacia de OpenStreetMap y una fuente independiente coinciden a 12.7 m.",
+    "ajuste_ubicacion_m": 12.7,
+    "osm_id": "osm-4063263540"
   },
   {
     "id": "cof-asturias-123",

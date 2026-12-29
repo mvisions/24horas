@@ -350,7 +350,8 @@
     "guardia": false,
     "telefono": "979722626",
     "precision_ubicacion": "farmacia",
-    "fuente_coordenadas": "https://www.openstreetmap.org"
+    "fuente_coordenadas": "https://www.openstreetmap.org",
+    "nota_ubicacion": null
   },
   {
     "id": "cof-palencia-7203fa00bd05cd5e",
@@ -690,7 +691,7 @@
     "lng": null,
     "guardia": false,
     "telefono": "979122092",
-    "fecha_guardia": "2026-12-29",
+    "fecha_guardia": "2026-12-30",
     "localidades_atendidas": [
       "Aguilar De Campoo"
     ],
@@ -699,10 +700,9 @@
     ],
     "guardia_intervalos": [],
     "guardia_franjas": [
-      "Guardia 24 horas · Aguilar De Campoo · Horario exacto pendiente; confirmar por teléfono",
       "Madrugada del día anterior · Aguilar De Campoo · Horario exacto pendiente; confirmar por teléfono"
     ],
-    "guardia_franja": "Guardia 24 horas · Aguilar De Campoo · Horario exacto pendiente; confirmar por teléfono · Madrugada del día anterior · Aguilar De Campoo · Horario exacto pendiente; confirmar por teléfono"
+    "guardia_franja": "Madrugada del día anterior · Aguilar De Campoo · Horario exacto pendiente; confirmar por teléfono"
   },
   {
     "id": "cof-palencia-9b6e5e4a4fb42b4c",
@@ -772,7 +772,19 @@
     "lat": null,
     "lng": null,
     "guardia": false,
-    "telefono": "683364986"
+    "telefono": "683364986",
+    "fecha_guardia": "2026-12-30",
+    "localidades_atendidas": [
+      "Aguilar De Campoo"
+    ],
+    "provincias_atendidas": [
+      "Palencia"
+    ],
+    "guardia_intervalos": [],
+    "guardia_franjas": [
+      "Guardia 24 horas · Aguilar De Campoo · Horario exacto pendiente; confirmar por teléfono"
+    ],
+    "guardia_franja": "Guardia 24 horas · Aguilar De Campoo · Horario exacto pendiente; confirmar por teléfono"
   },
   {
     "id": "cof-palencia-58b357ce60e77729",
@@ -845,7 +857,7 @@
     "lng": -4.4980314,
     "guardia": false,
     "telefono": "979870093",
-    "fecha_guardia": "2026-12-29",
+    "fecha_guardia": "2026-12-30",
     "localidades_atendidas": [
       "Cervera De Pisuerga"
     ],
@@ -933,7 +945,7 @@
     "lng": null,
     "guardia": false,
     "telefono": "979853015",
-    "fecha_guardia": "2026-12-29",
+    "fecha_guardia": "2026-12-30",
     "localidades_atendidas": [
       "Guardo"
     ],
