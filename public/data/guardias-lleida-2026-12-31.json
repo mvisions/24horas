@@ -1,0 +1,354 @@
+[
+  {
+    "id": "cof-lleida-93",
+    "nombre": "Freixinet Fondevila, Joan",
+    "direccion": "Passeig de Ronda, 70",
+    "localidad": "Lleida",
+    "provincia": "Lleida",
+    "cp": "",
+    "telefono": "973261125",
+    "lat": null,
+    "lng": null,
+    "ubicacion_pendiente_verificacion": true,
+    "guardia": true,
+    "fecha_guardia": "2026-12-31",
+    "guardia_franja": "DIA de 9 a 22 hores",
+    "guardia_franjas": [
+      "DIA de 9 a 22 hores"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-31T09:00:00",
+        "fin": "2026-12-31T22:00:00",
+        "inicio_original": "2026-12-31T09:00:00",
+        "fin_original": "2026-12-31T22:00:00",
+        "tipo": "DIA de 9 a 22 hores",
+        "publicado": "2026-12-31"
+      }
+    ],
+    "localidades_atendidas": [
+      "Albatàrrec",
+      "Albesa",
+      "Alcoletge",
+      "Alpicat",
+      "Artesa de Lleida",
+      "Benavent de Segrià",
+      "Corbins",
+      "La Portella",
+      "Lleida",
+      "Montoliu",
+      "Puigverd de Lleida",
+      "Rosselló",
+      "Sudanell",
+      "Torrefarrera",
+      "Vilanova de la Barca",
+      "Vilanova de Segrià"
+    ],
+    "fuente": "https://www.coflleida.cat/cat/farmacies/farmacies.asp",
+    "fuentes": [
+      "https://www.coflleida.cat/cat/farmacies/farmacies.asp",
+      "https://www.coflleida.cat/cat/farmacies/farmacies.asp?Detall=Farmacia&IdFarmacia=93"
+    ]
+  },
+  {
+    "id": "cof-lleida-102",
+    "nombre": "Garrós Iglesias, Esther",
+    "direccion": "Prat de la Riba, 53",
+    "localidad": "Lleida",
+    "provincia": "Lleida",
+    "cp": "",
+    "telefono": "973232112",
+    "lat": 41.6214262,
+    "lng": 0.6245456,
+    "ubicacion_pendiente_verificacion": false,
+    "guardia": true,
+    "fecha_guardia": "2026-12-31",
+    "guardia_franja": "DIA de 9 a 22 hores · NIT de 22 a 9 hores · Madrugada del turno anterior: NIT de 22 a 9 hores",
+    "guardia_franjas": [
+      "DIA de 9 a 22 hores",
+      "NIT de 22 a 9 hores",
+      "Madrugada del turno anterior: NIT de 22 a 9 hores"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-31T00:00:00",
+        "fin": "2026-12-31T09:00:00",
+        "inicio_original": "2026-12-30T22:00:00",
+        "fin_original": "2026-12-31T09:00:00",
+        "tipo": "NIT de 22 a 9 hores",
+        "publicado": "2026-12-30"
+      },
+      {
+        "inicio": "2026-12-31T09:00:00",
+        "fin": "2026-12-31T22:00:00",
+        "inicio_original": "2026-12-31T09:00:00",
+        "fin_original": "2026-12-31T22:00:00",
+        "tipo": "DIA de 9 a 22 hores",
+        "publicado": "2026-12-31"
+      },
+      {
+        "inicio": "2026-12-31T22:00:00",
+        "fin": "2027-01-01T00:00:00",
+        "inicio_original": "2026-12-31T22:00:00",
+        "fin_original": "2027-01-01T09:00:00",
+        "tipo": "NIT de 22 a 9 hores",
+        "publicado": "2026-12-31"
+      }
+    ],
+    "localidades_atendidas": [
+      "Albatàrrec",
+      "Albesa",
+      "Alcoletge",
+      "Alpicat",
+      "Artesa de Lleida",
+      "Benavent de Segrià",
+      "Corbins",
+      "La Portella",
+      "Lleida",
+      "Montoliu",
+      "Puigverd de Lleida",
+      "Rosselló",
+      "Sudanell",
+      "Torrefarrera",
+      "Vilanova de la Barca",
+      "Vilanova de Segrià"
+    ],
+    "fuente": "https://www.coflleida.cat/cat/farmacies/farmacies.asp",
+    "fuentes": [
+      "https://www.coflleida.cat/cat/farmacies/farmacies.asp",
+      "https://www.coflleida.cat/cat/farmacies/farmacies.asp?Detall=Farmacia&IdFarmacia=102"
+    ],
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.coflleida.cat/cat/farmacies/farmacies.asp?Detall=Farmacia&IdFarmacia=102",
+    "ajuste_ubicacion_m": 12.9,
+    "osm_id": "osm-4279217694",
+    "referencia_ubicacion": "https://www.openstreetmap.org/node/4279217694",
+    "nota_ubicacion": "Marcador del Colegio contrastado con una farmacia OSM a 12.9 m."
+  },
+  {
+    "id": "cof-lleida-220",
+    "nombre": "Cinca Codina, Rosa",
+    "direccion": "Generalitat, 45",
+    "localidad": "Guissona",
+    "provincia": "Lleida",
+    "cp": "",
+    "telefono": "973552506",
+    "lat": null,
+    "lng": null,
+    "ubicacion_pendiente_verificacion": true,
+    "guardia": true,
+    "fecha_guardia": "2026-12-31",
+    "guardia_franja": "DIA de 9 a 21 hores (guardia localizada: llamar antes de acudir)",
+    "guardia_franjas": [
+      "DIA de 9 a 21 hores (guardia localizada: llamar antes de acudir)"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-31T09:00:00",
+        "fin": "2026-12-31T21:00:00",
+        "inicio_original": "2026-12-31T09:00:00",
+        "fin_original": "2026-12-31T21:00:00",
+        "tipo": "DIA de 9 a 21 hores",
+        "publicado": "2026-12-31"
+      }
+    ],
+    "localidades_atendidas": [
+      "Guissona"
+    ],
+    "fuente": "https://www.coflleida.cat/cat/farmacies/farmacies.asp",
+    "fuentes": [
+      "https://www.coflleida.cat/cat/farmacies/farmacies.asp",
+      "https://www.coflleida.cat/cat/farmacies/farmacies.asp?Detall=Farmacia&IdFarmacia=220"
+    ]
+  },
+  {
+    "id": "cof-lleida-243",
+    "nombre": "Riu Vilalta, Maria",
+    "direccion": "Ctra. Manresa, 22",
+    "localidad": "Solsona",
+    "provincia": "Lleida",
+    "cp": "",
+    "telefono": "973480148",
+    "lat": 41.9943763,
+    "lng": 1.5225817,
+    "ubicacion_pendiente_verificacion": false,
+    "guardia": true,
+    "fecha_guardia": "2026-12-31",
+    "guardia_franja": "DIA I NIT (guardia localizada: llamar antes de acudir)",
+    "guardia_franjas": [
+      "DIA I NIT (guardia localizada: llamar antes de acudir)"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-31T00:00:00",
+        "fin": "2027-01-01T00:00:00",
+        "inicio_original": "2026-12-31T00:00:00",
+        "fin_original": "2027-01-01T00:00:00",
+        "tipo": "DIA I NIT",
+        "publicado": "2026-12-31"
+      }
+    ],
+    "localidades_atendidas": [
+      "Olius",
+      "Sant Llorenç de Morunys",
+      "Solsona"
+    ],
+    "fuente": "https://www.coflleida.cat/cat/farmacies/farmacies.asp",
+    "fuentes": [
+      "https://www.coflleida.cat/cat/farmacies/farmacies.asp",
+      "https://www.coflleida.cat/cat/farmacies/farmacies.asp?Detall=Farmacia&IdFarmacia=243"
+    ],
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.coflleida.cat/cat/farmacies/farmacies.asp?Detall=Farmacia&IdFarmacia=243",
+    "ajuste_ubicacion_m": 3.5,
+    "osm_id": "osm-7296748286",
+    "referencia_ubicacion": "https://www.openstreetmap.org/node/7296748286",
+    "nota_ubicacion": "Marcador del Colegio contrastado con una farmacia OSM a 3.5 m."
+  },
+  {
+    "id": "cof-lleida-326",
+    "nombre": "Niubò Aragüés, Eugènia - Pagés Niubò, Laura",
+    "direccion": "Plaça de l'U d'Octubre, 3",
+    "localidad": "Les Borges Blanques",
+    "provincia": "Lleida",
+    "cp": "",
+    "telefono": "973142068",
+    "lat": null,
+    "lng": null,
+    "ubicacion_pendiente_verificacion": true,
+    "guardia": true,
+    "fecha_guardia": "2026-12-31",
+    "guardia_franja": "DIA I NIT (guardia localizada: llamar antes de acudir)",
+    "guardia_franjas": [
+      "DIA I NIT (guardia localizada: llamar antes de acudir)"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-31T00:00:00",
+        "fin": "2027-01-01T00:00:00",
+        "inicio_original": "2026-12-31T00:00:00",
+        "fin_original": "2027-01-01T00:00:00",
+        "tipo": "DIA I NIT",
+        "publicado": "2026-12-31"
+      }
+    ],
+    "localidades_atendidas": [
+      "Arbeca",
+      "Castelldans",
+      "Cervià",
+      "Juneda",
+      "L'Albagès",
+      "L'Albi",
+      "L'Espluga Calba",
+      "Les Borges Blanques",
+      "Vinaixa"
+    ],
+    "fuente": "https://www.coflleida.cat/cat/farmacies/farmacies.asp",
+    "fuentes": [
+      "https://www.coflleida.cat/cat/farmacies/farmacies.asp",
+      "https://www.coflleida.cat/cat/farmacies/farmacies.asp?Detall=Farmacia&IdFarmacia=326"
+    ]
+  },
+  {
+    "id": "cof-lleida-336",
+    "nombre": "Barios Baquero, Rosalía",
+    "direccion": "Riu Ebre, 10 (Dra. Castells)",
+    "localidad": "Lleida",
+    "provincia": "Lleida",
+    "cp": "",
+    "telefono": "973211855",
+    "lat": null,
+    "lng": null,
+    "ubicacion_pendiente_verificacion": true,
+    "guardia": true,
+    "fecha_guardia": "2026-12-31",
+    "guardia_franja": "DIA de 9 a 22 hores",
+    "guardia_franjas": [
+      "DIA de 9 a 22 hores"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-31T09:00:00",
+        "fin": "2026-12-31T22:00:00",
+        "inicio_original": "2026-12-31T09:00:00",
+        "fin_original": "2026-12-31T22:00:00",
+        "tipo": "DIA de 9 a 22 hores",
+        "publicado": "2026-12-31"
+      }
+    ],
+    "localidades_atendidas": [
+      "Albatàrrec",
+      "Albesa",
+      "Alcoletge",
+      "Alpicat",
+      "Artesa de Lleida",
+      "Benavent de Segrià",
+      "Corbins",
+      "La Portella",
+      "Lleida",
+      "Montoliu",
+      "Puigverd de Lleida",
+      "Rosselló",
+      "Sudanell",
+      "Torrefarrera",
+      "Vilanova de la Barca",
+      "Vilanova de Segrià"
+    ],
+    "fuente": "https://www.coflleida.cat/cat/farmacies/farmacies.asp",
+    "fuentes": [
+      "https://www.coflleida.cat/cat/farmacies/farmacies.asp",
+      "https://www.coflleida.cat/cat/farmacies/farmacies.asp?Detall=Farmacia&IdFarmacia=336"
+    ]
+  },
+  {
+    "id": "cof-lleida-341",
+    "nombre": "Pujol Balcells, Josep",
+    "direccion": "Plaça de la Plana, 1",
+    "localidad": "Guissona",
+    "provincia": "Lleida",
+    "cp": "",
+    "telefono": "873458688",
+    "lat": 41.78234,
+    "lng": 1.28521,
+    "ubicacion_pendiente_verificacion": false,
+    "guardia": true,
+    "fecha_guardia": "2026-12-31",
+    "guardia_franja": "Madrugada del turno anterior: NIT de 20 a 9 hores (guardia localizada: llamar antes de acudir) · NIT de 20 a 9 hores (guardia localizada: llamar antes de acudir)",
+    "guardia_franjas": [
+      "Madrugada del turno anterior: NIT de 20 a 9 hores (guardia localizada: llamar antes de acudir)",
+      "NIT de 20 a 9 hores (guardia localizada: llamar antes de acudir)"
+    ],
+    "guardia_intervalos": [
+      {
+        "inicio": "2026-12-31T00:00:00",
+        "fin": "2026-12-31T09:00:00",
+        "inicio_original": "2026-12-30T20:00:00",
+        "fin_original": "2026-12-31T09:00:00",
+        "tipo": "NIT de 20 a 9 hores",
+        "publicado": "2026-12-31"
+      },
+      {
+        "inicio": "2026-12-31T20:00:00",
+        "fin": "2027-01-01T00:00:00",
+        "inicio_original": "2026-12-31T20:00:00",
+        "fin_original": "2027-01-01T09:00:00",
+        "tipo": "NIT de 20 a 9 hores",
+        "publicado": "2026-12-31"
+      }
+    ],
+    "localidades_atendidas": [
+      "Guissona"
+    ],
+    "fuente": "https://www.coflleida.cat/cat/farmacies/farmacies.asp",
+    "fuentes": [
+      "https://www.coflleida.cat/cat/farmacies/farmacies.asp",
+      "https://www.coflleida.cat/cat/farmacies/farmacies.asp?Detall=Farmacia&IdFarmacia=341"
+    ],
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.coflleida.cat/cat/farmacies/farmacies.asp?Detall=Farmacia&IdFarmacia=341",
+    "ajuste_ubicacion_m": 5.7,
+    "osm_id": "osm-13408633015",
+    "referencia_ubicacion": "https://www.openstreetmap.org/node/13408633015",
+    "nota_ubicacion": "Marcador del Colegio contrastado con una farmacia OSM a 5.7 m."
+  }
+]

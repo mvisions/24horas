@@ -1734,10 +1734,12 @@
     "localidad": "Torredonjimeno",
     "provincia": "Jaén",
     "telefono": "953571232",
-    "lat": null,
-    "lng": null,
+    "lat": 37.7646169,
+    "lng": -3.9533217,
     "guardia": false,
-    "fuente": "https://www.farmaceuticosdejaen.es/Paginas/Farmacias.asp"
+    "fuente": "https://www.farmaceuticosdejaen.es/Paginas/Farmacias.asp",
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://www.openstreetmap.org/node/14512734442"
   },
   {
     "id": "cof-jaen-151",

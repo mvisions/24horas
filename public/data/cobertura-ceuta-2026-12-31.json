@@ -1,0 +1,18 @@
+{
+  "fecha": "2026-12-31",
+  "provincia": "Ceuta",
+  "fuente": "https://farmaciasguardia.farmaceuticos.com/web_guardias/publico/Provincia_pNew.asp?id=51",
+  "completa": false,
+  "consultas": [
+    {
+      "nombre": "Fuente provincial",
+      "estado": "error",
+      "error": "<urlopen error timed out>"
+    }
+  ],
+  "farmacias": 0,
+  "farmacias_confirmadas": 0,
+  "con_coordenadas": 0,
+  "calendario_actualizado": false,
+  "guardias_conservadas_no_reconfirmadas": 0
+}

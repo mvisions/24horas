@@ -81,9 +81,7 @@
     "lng": -4.1235441,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://www.openstreetmap.org/node/13313545052",
-    "nota_ubicacion": "Ubicación contrastada: la dirección y una farmacia de OpenStreetMap coinciden a 3 m.",
-    "osm_id": "osm-13313545052",
-    "ajuste_ubicacion_m": 2.8
+    "nota_ubicacion": "Ubicación contrastada: la dirección y una farmacia de OpenStreetMap coinciden a 3 m."
   },
   {
     "id": "jcyl-40-e1-00064",
@@ -98,9 +96,10 @@
     "localidades_atendidas": [
       "La Granja"
     ],
-    "guardia_franja": "Guardia rural COF Segovia · 10:00–22:00",
+    "guardia_franja": "Guardia rural COF Segovia · 10:00–22:00 · Guardia anterior no reconfirmada; confirmar por teléfono",
     "guardia_franjas": [
-      "Guardia rural COF Segovia · 10:00–22:00"
+      "Guardia rural COF Segovia · 10:00–22:00",
+      "Guardia anterior no reconfirmada; confirmar por teléfono"
     ],
     "guardia_intervalos": [
       {
@@ -109,7 +108,8 @@
       }
     ],
     "lat": null,
-    "lng": null
+    "lng": null,
+    "guardia_reconfirmada": false
   },
   {
     "id": "jcyl-40-e1-00057",
@@ -124,9 +124,10 @@
     "localidades_atendidas": [
       "Torreval"
     ],
-    "guardia_franja": "Guardia rural COF Segovia · 10:00–20:00",
+    "guardia_franja": "Guardia rural COF Segovia · 10:00–20:00 · Guardia anterior no reconfirmada; confirmar por teléfono",
     "guardia_franjas": [
-      "Guardia rural COF Segovia · 10:00–20:00"
+      "Guardia rural COF Segovia · 10:00–20:00",
+      "Guardia anterior no reconfirmada; confirmar por teléfono"
     ],
     "guardia_intervalos": [
       {
@@ -135,7 +136,8 @@
       }
     ],
     "lat": null,
-    "lng": null
+    "lng": null,
+    "guardia_reconfirmada": false
   },
   {
     "id": "jcyl-40-e1-00041",
@@ -150,9 +152,10 @@
     "localidades_atendidas": [
       "Fuentepelayo"
     ],
-    "guardia_franja": "Guardia rural COF Segovia · 10:00–20:00",
+    "guardia_franja": "Guardia rural COF Segovia · 10:00–20:00 · Guardia anterior no reconfirmada; confirmar por teléfono",
     "guardia_franjas": [
-      "Guardia rural COF Segovia · 10:00–20:00"
+      "Guardia rural COF Segovia · 10:00–20:00",
+      "Guardia anterior no reconfirmada; confirmar por teléfono"
     ],
     "guardia_intervalos": [
       {
@@ -164,6 +167,7 @@
     "lng": -4.1752541,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://www.openstreetmap.org",
-    "nota_ubicacion": null
+    "nota_ubicacion": null,
+    "guardia_reconfirmada": false
   }
 ]

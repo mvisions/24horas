@@ -37,18 +37,18 @@
     "telefono": "683396809",
     "fuente": "https://cofsegovia.com/wp-content/uploads/2026/09/CALENDARIO-GUARDIAS-SEGOVIA-CAPITAL-2026.pdf",
     "guardia": false,
-    "fecha_guardia": "2026-12-23",
+    "fecha_guardia": "2026-12-31",
     "localidades_atendidas": [
       "Segovia"
     ],
-    "guardia_franja": "Guardia COF Segovia · nocturna 22/12 22:00–23/12 10:15",
+    "guardia_franja": "Guardia COF Segovia · diurna 31/12 10:15–31/12 22:00",
     "guardia_franjas": [
-      "Guardia COF Segovia · nocturna 22/12 22:00–23/12 10:15"
+      "Guardia COF Segovia · diurna 31/12 10:15–31/12 22:00"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-22T22:00:00+01:00",
-        "fin": "2026-12-23T10:15:00+01:00"
+        "inicio": "2026-12-31T10:15:00+01:00",
+        "fin": "2026-12-31T22:00:00+01:00"
       }
     ],
     "lat": null,
@@ -523,20 +523,15 @@
     "telefono": "921466015",
     "fuente": "https://cofsegovia.com/wp-content/uploads/2026/09/CALENDARIO-GUARDIAS-SEGOVIA-CAPITAL-2026.pdf",
     "guardia": false,
-    "fecha_guardia": "2026-12-30",
+    "fecha_guardia": "2026-12-31",
     "localidades_atendidas": [
       "Segovia"
     ],
-    "guardia_franja": "Guardia COF Segovia · diurna 30/12 10:15–30/12 22:00 · Guardia COF Segovia · nocturna 30/12 22:00–31/12 10:15",
+    "guardia_franja": "Guardia COF Segovia · nocturna 30/12 22:00–31/12 10:15",
     "guardia_franjas": [
-      "Guardia COF Segovia · diurna 30/12 10:15–30/12 22:00",
       "Guardia COF Segovia · nocturna 30/12 22:00–31/12 10:15"
     ],
     "guardia_intervalos": [
-      {
-        "inicio": "2026-12-30T10:15:00+01:00",
-        "fin": "2026-12-30T22:00:00+01:00"
-      },
       {
         "inicio": "2026-12-30T22:00:00+01:00",
         "fin": "2026-12-31T10:15:00+01:00"
@@ -1150,18 +1145,18 @@
     "telefono": "921462254",
     "fuente": "https://cofsegovia.com/wp-content/uploads/2026/09/CALENDARIO-GUARDIAS-SEGOVIA-CAPITAL-2026.pdf",
     "guardia": false,
-    "fecha_guardia": "2026-12-09",
+    "fecha_guardia": "2026-12-31",
     "localidades_atendidas": [
       "Segovia"
     ],
-    "guardia_franja": "Guardia COF Segovia · nocturna 08/12 22:00–09/12 10:15",
+    "guardia_franja": "Guardia COF Segovia · nocturna 31/12 22:00–01/01 10:15",
     "guardia_franjas": [
-      "Guardia COF Segovia · nocturna 08/12 22:00–09/12 10:15"
+      "Guardia COF Segovia · nocturna 31/12 22:00–01/01 10:15"
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-08T22:00:00+01:00",
-        "fin": "2026-12-09T10:15:00+01:00"
+        "inicio": "2026-12-31T22:00:00+01:00",
+        "fin": "2027-01-01T10:15:00+01:00"
       }
     ],
     "lat": 40.9494737,
