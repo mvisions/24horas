@@ -1,0 +1,783 @@
+{
+  "fecha": "2027-01-01",
+  "provincia": "Huelva",
+  "fuente": "https://cofhuelva.org/cuadro-de-guardias",
+  "completa": false,
+  "consultas": [
+    {
+      "codigo": "1",
+      "nombre": "Alajar",
+      "estado": "disponible",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1720&localty=Alajar%20Enero%202027"
+      ],
+      "farmacias": 1
+    },
+    {
+      "codigo": "2",
+      "nombre": "Aljaraque",
+      "estado": "disponible",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1721&localty=Aljaraque%20Enero%202027"
+      ],
+      "farmacias": 1
+    },
+    {
+      "codigo": "4",
+      "nombre": "Almonaster la Real",
+      "estado": "error",
+      "error": "Sin PDF publicado para el mes y año solicitados."
+    },
+    {
+      "codigo": "5",
+      "nombre": "Almonte",
+      "estado": "disponible",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1722&localty=Almonte%20Enero%202027"
+      ],
+      "farmacias": 1
+    },
+    {
+      "codigo": "6",
+      "nombre": "Alosno",
+      "estado": "disponible",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1723&localty=Alosno%20Enero%202027"
+      ],
+      "farmacias": 1
+    },
+    {
+      "codigo": "7",
+      "nombre": "Aracena",
+      "estado": "disponible",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1724&localty=Aracena%20Enero%202027"
+      ],
+      "farmacias": 1
+    },
+    {
+      "codigo": "8",
+      "nombre": "Aroche",
+      "estado": "error",
+      "error": "Sin PDF publicado para el mes y año solicitados."
+    },
+    {
+      "codigo": "9",
+      "nombre": "Arroyomolinos de León",
+      "estado": "error",
+      "error": "Sin PDF publicado para el mes y año solicitados."
+    },
+    {
+      "codigo": "10",
+      "nombre": "Ayamonte",
+      "estado": "disponible",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1725&localty=Ayamonte%20Enero%202027"
+      ],
+      "farmacias": 1
+    },
+    {
+      "codigo": "11",
+      "nombre": "Beas",
+      "estado": "disponible",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1726&localty=Beas%20Enero%202027"
+      ],
+      "farmacias": 1
+    },
+    {
+      "codigo": "12",
+      "nombre": "Bellavista",
+      "estado": "disponible",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1721&localty=Bellavista%20Enero%202027"
+      ],
+      "farmacias": 1
+    },
+    {
+      "codigo": "13",
+      "nombre": "Berrocal",
+      "estado": "error",
+      "error": "Sin PDF publicado para el mes y año solicitados."
+    },
+    {
+      "codigo": "14",
+      "nombre": "Bollullos Par del Condado",
+      "estado": "disponible",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1727&localty=Bollullos%20Par%20del%20Condado%20Enero%202027"
+      ],
+      "farmacias": 1
+    },
+    {
+      "codigo": "15",
+      "nombre": "Bonares",
+      "estado": "error",
+      "error": "No se identifica una casilla única para la fecha y día de la semana."
+    },
+    {
+      "codigo": "16",
+      "nombre": "Cabezas Rubias",
+      "estado": "disponible",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1729&localty=Cabezas%20Rubias%20Enero%202027"
+      ],
+      "farmacias": 1
+    },
+    {
+      "codigo": "17",
+      "nombre": "Cala",
+      "estado": "disponible",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1778&localty=Cala%20Enero%202027"
+      ],
+      "farmacias": 1
+    },
+    {
+      "codigo": "18",
+      "nombre": "Calañas",
+      "estado": "disponible",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1730&localty=Cala%C3%B1as%20Enero%202027"
+      ],
+      "farmacias": 1
+    },
+    {
+      "codigo": "20",
+      "nombre": "Campofrío",
+      "estado": "disponible",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1731&localty=Campofr%C3%ADo%20Enero%202027"
+      ],
+      "farmacias": 1
+    },
+    {
+      "codigo": "23",
+      "nombre": "Cañaveral de León",
+      "estado": "disponible",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1732&localty=Ca%C3%B1averal%20de%20Le%C3%B3n%20Enero%202027"
+      ],
+      "farmacias": 1
+    },
+    {
+      "codigo": "21",
+      "nombre": "Cartaya",
+      "estado": "disponible",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1734&localty=Cartaya%20Enero%202027"
+      ],
+      "farmacias": 1
+    },
+    {
+      "codigo": "22",
+      "nombre": "Castaño del Robledo",
+      "estado": "disponible",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1733&localty=Casta%C3%B1o%20del%20Robledo%20Enero%202027"
+      ],
+      "farmacias": 1
+    },
+    {
+      "codigo": "25",
+      "nombre": "Chucena",
+      "estado": "error",
+      "error": "Sin PDF publicado para el mes y año solicitados."
+    },
+    {
+      "codigo": "26",
+      "nombre": "Corrales",
+      "estado": "disponible",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1721&localty=Corrales%20Enero%202027"
+      ],
+      "farmacias": 1
+    },
+    {
+      "codigo": "27",
+      "nombre": "Corteconcepción",
+      "estado": "error",
+      "error": "Calendario sin siete columnas reconocibles."
+    },
+    {
+      "codigo": "28",
+      "nombre": "Cortegana",
+      "estado": "disponible",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1737&localty=Cortegana%20Enero%202027"
+      ],
+      "farmacias": 1
+    },
+    {
+      "codigo": "29",
+      "nombre": "Cortelazor",
+      "estado": "disponible",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1736&localty=Cortelazor%20Enero%202027"
+      ],
+      "farmacias": 1
+    },
+    {
+      "codigo": "30",
+      "nombre": "Cumbres de San Bartolomé",
+      "estado": "error",
+      "error": "Sin PDF publicado para el mes y año solicitados."
+    },
+    {
+      "codigo": "31",
+      "nombre": "Cumbres Mayores",
+      "estado": "error",
+      "error": "Sin PDF publicado para el mes y año solicitados."
+    },
+    {
+      "codigo": "3",
+      "nombre": "El Almendro",
+      "estado": "disponible",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1738&localty=El%20Almendro%20Enero%202027"
+      ],
+      "farmacias": 1
+    },
+    {
+      "codigo": "19",
+      "nombre": "El Campillo",
+      "estado": "error",
+      "error": "Sin PDF publicado para el mes y año solicitados."
+    },
+    {
+      "codigo": "24",
+      "nombre": "El Cerro de Andévalo",
+      "estado": "disponible",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1730&localty=El%20Cerro%20de%20And%C3%A9valo%20Enero%202027"
+      ],
+      "farmacias": 1
+    },
+    {
+      "codigo": "42",
+      "nombre": "El Granado",
+      "estado": "error",
+      "error": "Formato de casilla pendiente: Mª Mercedes Morena | Morales | ALMENDRO (EL)"
+    },
+    {
+      "codigo": "32",
+      "nombre": "El Portil",
+      "estado": "disponible",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1740&localty=El%20Portil%20Enero%202027"
+      ],
+      "farmacias": 1
+    },
+    {
+      "codigo": "33",
+      "nombre": "El Repilado",
+      "estado": "disponible",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1741&localty=El%20Repilado%20Enero%202027"
+      ],
+      "farmacias": 1
+    },
+    {
+      "codigo": "34",
+      "nombre": "El Rocío",
+      "estado": "error",
+      "error": "Sin PDF publicado para el mes y año solicitados."
+    },
+    {
+      "codigo": "35",
+      "nombre": "El Rompido",
+      "estado": "disponible",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1742&localty=El%20Rompido%20Enero%202027"
+      ],
+      "farmacias": 1
+    },
+    {
+      "codigo": "36",
+      "nombre": "Encinasola",
+      "estado": "error",
+      "error": "Sin PDF publicado para el mes y año solicitados."
+    },
+    {
+      "codigo": "37",
+      "nombre": "Escacena del Campo",
+      "estado": "disponible",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1743&localty=Escacena%20del%20Campo%20Enero%202027"
+      ],
+      "farmacias": 1
+    },
+    {
+      "codigo": "38",
+      "nombre": "Fuenteheridos",
+      "estado": "error",
+      "error": "Calendario sin siete columnas reconocibles."
+    },
+    {
+      "codigo": "39",
+      "nombre": "Galaroza",
+      "estado": "disponible",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1750&localty=Galaroza%20Enero%202027"
+      ],
+      "farmacias": 1
+    },
+    {
+      "codigo": "40",
+      "nombre": "Gibraleón",
+      "estado": "error",
+      "error": "No se identifica una casilla única para la fecha y día de la semana."
+    },
+    {
+      "codigo": "43",
+      "nombre": "Higuera de la Sierra",
+      "estado": "disponible",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1746&localty=Higuera%20de%20la%20Sierra%20Enero%202027"
+      ],
+      "farmacias": 1
+    },
+    {
+      "codigo": "44",
+      "nombre": "Hinojales",
+      "estado": "disponible",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1747&localty=Hinojales%20Enero%202027"
+      ],
+      "farmacias": 1
+    },
+    {
+      "codigo": "45",
+      "nombre": "Hinojos",
+      "estado": "error",
+      "error": "Sin PDF publicado para el mes y año solicitados."
+    },
+    {
+      "codigo": "46",
+      "nombre": "Huelva",
+      "estado": "parcial",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1748&localty=Huelva%20Enero%202027"
+      ],
+      "farmacias": 7,
+      "error": "Cuadro diurno y farmacias 24h confirmados; no se certifica el resto de turnos nocturnos de la capital."
+    },
+    {
+      "codigo": "47",
+      "nombre": "Isla Cristina",
+      "estado": "disponible",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1749&localty=Isla%20Cristina%20Enero%202027"
+      ],
+      "farmacias": 1
+    },
+    {
+      "codigo": "48",
+      "nombre": "Islantilla",
+      "estado": "disponible",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1751&localty=Islantilla%20Enero%202027"
+      ],
+      "farmacias": 1
+    },
+    {
+      "codigo": "49",
+      "nombre": "Jabugo",
+      "estado": "disponible",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1750&localty=Jabugo%20Enero%202027"
+      ],
+      "farmacias": 1
+    },
+    {
+      "codigo": "50",
+      "nombre": "La Antilla",
+      "estado": "disponible",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1751&localty=La%20Antilla%20Enero%202027"
+      ],
+      "farmacias": 1
+    },
+    {
+      "codigo": "41",
+      "nombre": "La Granada de Riotinto",
+      "estado": "disponible",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1752&localty=La%20Granada%20de%20Riotinto%20Enero%202027"
+      ],
+      "farmacias": 1
+    },
+    {
+      "codigo": "62",
+      "nombre": "La Nava",
+      "estado": "disponible",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1753&localty=La%20Nava%20Enero%202027"
+      ],
+      "farmacias": 1
+    },
+    {
+      "codigo": "65",
+      "nombre": "La Palma del Condado",
+      "estado": "disponible",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1754&localty=La%20Palma%20del%20Condado%20Enero%202027"
+      ],
+      "farmacias": 1
+    },
+    {
+      "codigo": "51",
+      "nombre": "La Redondela",
+      "estado": "disponible",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1755&localty=La%20Redondela%20Enero%202027"
+      ],
+      "farmacias": 1
+    },
+    {
+      "codigo": "52",
+      "nombre": "La Zarza",
+      "estado": "disponible",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1730&localty=La%20Zarza%20Enero%202027"
+      ],
+      "farmacias": 1
+    },
+    {
+      "codigo": "53",
+      "nombre": "Lepe",
+      "estado": "parcial",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1756&localty=Lepe%20Enero%202027"
+      ],
+      "farmacias": 2,
+      "error": "Cuadro diurno y farmacias 24h confirmados; no se certifica el resto de turnos nocturnos de la capital."
+    },
+    {
+      "codigo": "54",
+      "nombre": "Linares de La Sierra",
+      "estado": "disponible",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1757&localty=Linares%20de%20La%20Sierra%20Enero%202027"
+      ],
+      "farmacias": 1
+    },
+    {
+      "codigo": "57",
+      "nombre": "Los Marines",
+      "estado": "disponible",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1758&localty=Los%20Marines%20Enero%202027"
+      ],
+      "farmacias": 1
+    },
+    {
+      "codigo": "55",
+      "nombre": "Lucena del Puerto",
+      "estado": "error",
+      "error": "Sin PDF publicado para el mes y año solicitados."
+    },
+    {
+      "codigo": "56",
+      "nombre": "Manzanilla",
+      "estado": "disponible",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1759&localty=Manzanilla%20Enero%202027"
+      ],
+      "farmacias": 1
+    },
+    {
+      "codigo": "58",
+      "nombre": "Matalascañas",
+      "estado": "error",
+      "error": "Formato de casilla pendiente: Juan M. Pérez Guisado | Sector Somormujo Parc | 28, local 10 | MATALASCAÑAS"
+    },
+    {
+      "codigo": "59",
+      "nombre": "Mazagón",
+      "estado": "disponible",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1761&localty=Mazag%C3%B3n%20Enero%202027"
+      ],
+      "farmacias": 1
+    },
+    {
+      "codigo": "60",
+      "nombre": "Minas de Riotinto",
+      "estado": "disponible",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1762&localty=Minas%20de%20Riotinto%20Enero%202027"
+      ],
+      "farmacias": 1
+    },
+    {
+      "codigo": "61",
+      "nombre": "Moguer",
+      "estado": "disponible",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1763&localty=Moguer%20Enero%202027"
+      ],
+      "farmacias": 1
+    },
+    {
+      "codigo": "63",
+      "nombre": "Nerva",
+      "estado": "disponible",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1764&localty=Nerva%20Enero%202027"
+      ],
+      "farmacias": 1
+    },
+    {
+      "codigo": "64",
+      "nombre": "Niebla",
+      "estado": "disponible",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1765&localty=Niebla%20Enero%202027"
+      ],
+      "farmacias": 1
+    },
+    {
+      "codigo": "66",
+      "nombre": "Palos de la Frontera",
+      "estado": "error",
+      "error": "No se identifica una casilla única para la fecha y día de la semana."
+    },
+    {
+      "codigo": "67",
+      "nombre": "Paterna del Campo",
+      "estado": "disponible",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1743&localty=Paterna%20del%20Campo%20Enero%202027"
+      ],
+      "farmacias": 1
+    },
+    {
+      "codigo": "68",
+      "nombre": "Paymogo",
+      "estado": "disponible",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1767&localty=Paymogo%20Enero%202027"
+      ],
+      "farmacias": 1
+    },
+    {
+      "codigo": "69",
+      "nombre": "Pozo del Camino",
+      "estado": "disponible",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1768&localty=Pozo%20del%20Camino%20Enero%202027"
+      ],
+      "farmacias": 1
+    },
+    {
+      "codigo": "70",
+      "nombre": "Puebla de Guzmán",
+      "estado": "disponible",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1769&localty=Puebla%20de%20Guzm%C3%A1n%20Enero%202027"
+      ],
+      "farmacias": 1
+    },
+    {
+      "codigo": "71",
+      "nombre": "Puerto Moral",
+      "estado": "disponible",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1770&localty=Puerto%20Moral%20Enero%202027"
+      ],
+      "farmacias": 1
+    },
+    {
+      "codigo": "72",
+      "nombre": "Punta del Moral",
+      "estado": "disponible",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1771&localty=Punta%20del%20Moral%20Enero%202027"
+      ],
+      "farmacias": 1
+    },
+    {
+      "codigo": "73",
+      "nombre": "Punta Umbría",
+      "estado": "disponible",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1772&localty=Punta%20Umbr%C3%ADa%20Enero%202027"
+      ],
+      "farmacias": 1
+    },
+    {
+      "codigo": "74",
+      "nombre": "Rociana del Condado",
+      "estado": "error",
+      "error": "No se identifica una casilla única para la fecha y día de la semana."
+    },
+    {
+      "codigo": "75",
+      "nombre": "Rosal de la Frontera",
+      "estado": "error",
+      "error": "Sin PDF publicado para el mes y año solicitados."
+    },
+    {
+      "codigo": "76",
+      "nombre": "San Bartolome de la Torre",
+      "estado": "error",
+      "error": "Sin PDF publicado para el mes y año solicitados."
+    },
+    {
+      "codigo": "77",
+      "nombre": "San Juan del Puerto",
+      "estado": "disponible",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1774&localty=San%20Juan%20del%20Puerto%20Enero%202027"
+      ],
+      "farmacias": 1
+    },
+    {
+      "codigo": "78",
+      "nombre": "San Silvestre de Guzmán",
+      "estado": "disponible",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1775&localty=San%20Silvestre%20de%20Guzm%C3%A1n%20Enero%202027"
+      ],
+      "farmacias": 1
+    },
+    {
+      "codigo": "79",
+      "nombre": "Sanlúcar de Guadiana",
+      "estado": "error",
+      "error": "Formato de casilla pendiente: Mª Mercedes Morena | Morales | ALMENDRO (EL)"
+    },
+    {
+      "codigo": "80",
+      "nombre": "Santa Ana la Real",
+      "estado": "disponible",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1777&localty=Santa%20Ana%20la%20Real%20Enero%202027"
+      ],
+      "farmacias": 1
+    },
+    {
+      "codigo": "81",
+      "nombre": "Santa Bárbara de Casa",
+      "estado": "disponible",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1729&localty=Santa%20B%C3%A1rbara%20de%20Casa%20Enero%202027"
+      ],
+      "farmacias": 1
+    },
+    {
+      "codigo": "82",
+      "nombre": "Santa Olalla del Cala",
+      "estado": "disponible",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1778&localty=Santa%20Olalla%20del%20Cala%20Enero%202027"
+      ],
+      "farmacias": 1
+    },
+    {
+      "codigo": "83",
+      "nombre": "Tharsis",
+      "estado": "disponible",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1723&localty=Tharsis%20Enero%202027"
+      ],
+      "farmacias": 1
+    },
+    {
+      "codigo": "84",
+      "nombre": "Trigueros",
+      "estado": "disponible",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1779&localty=Trigueros%20Enero%202027"
+      ],
+      "farmacias": 1
+    },
+    {
+      "codigo": "85",
+      "nombre": "Valdelamusa",
+      "estado": "error",
+      "error": "Sin PDF publicado para el mes y año solicitados."
+    },
+    {
+      "codigo": "86",
+      "nombre": "Valdelarco",
+      "estado": "disponible",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1780&localty=Valdelarco%20Enero%202027"
+      ],
+      "farmacias": 1
+    },
+    {
+      "codigo": "87",
+      "nombre": "Valverde del Camino",
+      "estado": "disponible",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1781&localty=Valverde%20del%20Camino%20Enero%202027"
+      ],
+      "farmacias": 1
+    },
+    {
+      "codigo": "88",
+      "nombre": "Villablanca",
+      "estado": "error",
+      "error": "Sin PDF publicado para el mes y año solicitados."
+    },
+    {
+      "codigo": "89",
+      "nombre": "Villalba del Alcor",
+      "estado": "disponible",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1759&localty=Villalba%20del%20Alcor%20Enero%202027"
+      ],
+      "farmacias": 1
+    },
+    {
+      "codigo": "90",
+      "nombre": "Villanueva de las Cruces",
+      "estado": "disponible",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1782&localty=Villanueva%20de%20las%20Cruces%20Enero%202027"
+      ],
+      "farmacias": 1
+    },
+    {
+      "codigo": "91",
+      "nombre": "Villanueva de los Castillejos",
+      "estado": "disponible",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1738&localty=Villanueva%20de%20los%20Castillejos%20Enero%202027"
+      ],
+      "farmacias": 1
+    },
+    {
+      "codigo": "92",
+      "nombre": "Villarrasa",
+      "estado": "error",
+      "error": "Sin PDF publicado para el mes y año solicitados."
+    },
+    {
+      "codigo": "93",
+      "nombre": "Zalamea la Real",
+      "estado": "disponible",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1783&localty=Zalamea%20la%20Real%20Enero%202027"
+      ],
+      "farmacias": 1
+    },
+    {
+      "codigo": "94",
+      "nombre": "Zufre",
+      "estado": "disponible",
+      "documentos": [
+        "https://cofhuelva.org/template/modules/cuadro-de-guardias/downloader.php?file=1784&localty=Zufre%20Enero%202027"
+      ],
+      "farmacias": 1
+    }
+  ],
+  "farmacias": 41,
+  "farmacias_confirmadas": 41,
+  "con_coordenadas": 37,
+  "calendario_actualizado": true,
+  "guardias_conservadas_no_reconfirmadas": 0
+}

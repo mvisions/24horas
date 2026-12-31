@@ -115,13 +115,13 @@
       "Alcazar De San Juan"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-01",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-31T09:15:00",
-        "fin": "2027-01-01T00:00:00",
+        "inicio": "2027-01-01T00:00:00",
+        "fin": "2027-01-01T09:15:00",
         "inicio_original": "2026-12-31T09:15:00",
         "fin_original": "2027-01-01T09:15:00"
       }
@@ -285,25 +285,25 @@
       "Argamasilla De Calatrava"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-18",
+    "fecha_guardia": "2027-01-01",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-18T00:00:00",
-        "fin": "2026-12-18T10:00:00",
-        "inicio_original": "2026-12-17T10:00:00",
-        "fin_original": "2026-12-18T10:00:00"
+        "inicio": "2027-01-01T10:00:00",
+        "fin": "2027-01-02T00:00:00",
+        "inicio_original": "2027-01-01T10:00:00",
+        "fin_original": "2027-01-02T10:00:00"
       }
     ],
     "guardia_franjas": [
-      "17/12/2026 10:00–18/12/2026 10:00"
+      "01/01/2027 10:00–02/01/2027 10:00"
     ],
     "lat": 38.72761745,
     "lng": -4.0800592,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "17/12/2026 10:00–18/12/2026 10:00"
+    "guardia_franja": "01/01/2027 10:00–02/01/2027 10:00"
   },
   {
     "id": "cof-ciudad-real-1206",
@@ -387,32 +387,32 @@
       "Calzada De Calatrava"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-01",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-31T00:00:00",
-        "fin": "2026-12-31T09:30:00",
-        "inicio_original": "2026-12-30T09:30:00",
-        "fin_original": "2026-12-31T09:30:00"
-      },
-      {
-        "inicio": "2026-12-31T09:30:00",
-        "fin": "2027-01-01T00:00:00",
+        "inicio": "2027-01-01T00:00:00",
+        "fin": "2027-01-01T09:30:00",
         "inicio_original": "2026-12-31T09:30:00",
         "fin_original": "2027-01-01T09:30:00"
+      },
+      {
+        "inicio": "2027-01-01T09:30:00",
+        "fin": "2027-01-02T00:00:00",
+        "inicio_original": "2027-01-01T09:30:00",
+        "fin_original": "2027-01-02T09:30:00"
       }
     ],
     "guardia_franjas": [
-      "30/12/2026 09:30–31/12/2026 09:30",
-      "31/12/2026 09:30–01/01/2027 09:30"
+      "31/12/2026 09:30–01/01/2027 09:30",
+      "01/01/2027 09:30–02/01/2027 09:30"
     ],
     "lat": 38.7008512,
     "lng": -3.774106,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "30/12/2026 09:30–31/12/2026 09:30 · 31/12/2026 09:30–01/01/2027 09:30"
+    "guardia_franja": "31/12/2026 09:30–01/01/2027 09:30 · 01/01/2027 09:30–02/01/2027 09:30"
   },
   {
     "id": "cof-ciudad-real-225",
@@ -469,32 +469,32 @@
       "Carrion De Calatrava"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-01",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-31T00:00:00",
-        "fin": "2026-12-31T10:00:00",
-        "inicio_original": "2026-12-30T10:00:00",
-        "fin_original": "2026-12-31T10:00:00"
-      },
-      {
-        "inicio": "2026-12-31T10:00:00",
-        "fin": "2027-01-01T00:00:00",
+        "inicio": "2027-01-01T00:00:00",
+        "fin": "2027-01-01T10:00:00",
         "inicio_original": "2026-12-31T10:00:00",
         "fin_original": "2027-01-01T10:00:00"
+      },
+      {
+        "inicio": "2027-01-01T10:00:00",
+        "fin": "2027-01-02T00:00:00",
+        "inicio_original": "2027-01-01T10:00:00",
+        "fin_original": "2027-01-02T10:00:00"
       }
     ],
     "guardia_franjas": [
-      "30/12/2026 10:00–31/12/2026 10:00",
-      "31/12/2026 10:00–01/01/2027 10:00"
+      "31/12/2026 10:00–01/01/2027 10:00",
+      "01/01/2027 10:00–02/01/2027 10:00"
     ],
     "lat": 39.0175955,
     "lng": -3.81633324,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "30/12/2026 10:00–31/12/2026 10:00 · 31/12/2026 10:00–01/01/2027 10:00"
+    "guardia_franja": "31/12/2026 10:00–01/01/2027 10:00 · 01/01/2027 10:00–02/01/2027 10:00"
   },
   {
     "id": "cof-ciudad-real-2178",
@@ -544,25 +544,25 @@
       "Ciudad Real"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-01",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-31T09:30:00",
-        "fin": "2026-12-31T21:30:00",
-        "inicio_original": "2026-12-31T09:30:00",
-        "fin_original": "2026-12-31T21:30:00"
+        "inicio": "2027-01-01T09:30:00",
+        "fin": "2027-01-01T21:30:00",
+        "inicio_original": "2027-01-01T09:30:00",
+        "fin_original": "2027-01-01T21:30:00"
       }
     ],
     "guardia_franjas": [
-      "31/12/2026 09:30–31/12/2026 21:30"
+      "01/01/2027 09:30–01/01/2027 21:30"
     ],
     "lat": 38.9925474,
     "lng": -3.93666467,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "31/12/2026 09:30–31/12/2026 21:30"
+    "guardia_franja": "01/01/2027 09:30–01/01/2027 21:30"
   },
   {
     "id": "cof-ciudad-real-1273",
@@ -612,32 +612,32 @@
       "Corral De Calatrava"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-01",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-31T00:00:00",
-        "fin": "2026-12-31T10:00:00",
-        "inicio_original": "2026-12-30T10:00:00",
-        "fin_original": "2026-12-31T10:00:00"
-      },
-      {
-        "inicio": "2026-12-31T10:00:00",
-        "fin": "2027-01-01T00:00:00",
+        "inicio": "2027-01-01T00:00:00",
+        "fin": "2027-01-01T10:00:00",
         "inicio_original": "2026-12-31T10:00:00",
         "fin_original": "2027-01-01T10:00:00"
+      },
+      {
+        "inicio": "2027-01-01T10:00:00",
+        "fin": "2027-01-02T00:00:00",
+        "inicio_original": "2027-01-01T10:00:00",
+        "fin_original": "2027-01-02T10:00:00"
       }
     ],
     "guardia_franjas": [
-      "30/12/2026 10:00–31/12/2026 10:00",
-      "31/12/2026 10:00–01/01/2027 10:00"
+      "31/12/2026 10:00–01/01/2027 10:00",
+      "01/01/2027 10:00–02/01/2027 10:00"
     ],
     "lat": 38.85863092,
     "lng": -4.0810944,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "30/12/2026 10:00–31/12/2026 10:00 · 31/12/2026 10:00–01/01/2027 10:00"
+    "guardia_franja": "31/12/2026 10:00–01/01/2027 10:00 · 01/01/2027 10:00–02/01/2027 10:00"
   },
   {
     "id": "cof-ciudad-real-1315",
@@ -721,32 +721,32 @@
       "Fuencaliente"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-01",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-31T00:00:00",
-        "fin": "2026-12-31T10:00:00",
-        "inicio_original": "2026-12-30T10:00:00",
-        "fin_original": "2026-12-31T10:00:00"
-      },
-      {
-        "inicio": "2026-12-31T10:00:00",
-        "fin": "2027-01-01T00:00:00",
+        "inicio": "2027-01-01T00:00:00",
+        "fin": "2027-01-01T10:00:00",
         "inicio_original": "2026-12-31T10:00:00",
         "fin_original": "2027-01-01T10:00:00"
+      },
+      {
+        "inicio": "2027-01-01T10:00:00",
+        "fin": "2027-01-02T00:00:00",
+        "inicio_original": "2027-01-01T10:00:00",
+        "fin_original": "2027-01-02T10:00:00"
       }
     ],
     "guardia_franjas": [
-      "30/12/2026 10:00–31/12/2026 10:00",
-      "31/12/2026 10:00–01/01/2027 10:00"
+      "31/12/2026 10:00–01/01/2027 10:00",
+      "01/01/2027 10:00–02/01/2027 10:00"
     ],
     "lat": 38.4059,
     "lng": -4.305835,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "30/12/2026 10:00–31/12/2026 10:00 · 31/12/2026 10:00–01/01/2027 10:00"
+    "guardia_franja": "31/12/2026 10:00–01/01/2027 10:00 · 01/01/2027 10:00–02/01/2027 10:00"
   },
   {
     "id": "cof-ciudad-real-72",
@@ -762,32 +762,25 @@
       "Herencia"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-01",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-31T00:00:00",
-        "fin": "2026-12-31T10:00:00",
-        "inicio_original": "2026-12-30T10:00:00",
-        "fin_original": "2026-12-31T10:00:00"
-      },
-      {
-        "inicio": "2026-12-31T10:00:00",
-        "fin": "2027-01-01T00:00:00",
+        "inicio": "2027-01-01T00:00:00",
+        "fin": "2027-01-01T10:00:00",
         "inicio_original": "2026-12-31T10:00:00",
         "fin_original": "2027-01-01T10:00:00"
       }
     ],
     "guardia_franjas": [
-      "30/12/2026 10:00–31/12/2026 10:00",
       "31/12/2026 10:00–01/01/2027 10:00"
     ],
     "lat": 39.36811741,
     "lng": -3.35361421,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "30/12/2026 10:00–31/12/2026 10:00 · 31/12/2026 10:00–01/01/2027 10:00"
+    "guardia_franja": "31/12/2026 10:00–01/01/2027 10:00"
   },
   {
     "id": "cof-ciudad-real-1306",
@@ -871,13 +864,13 @@
       "Manzanares"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-01",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-31T09:30:00",
-        "fin": "2027-01-01T00:00:00",
+        "inicio": "2027-01-01T00:00:00",
+        "fin": "2027-01-01T09:30:00",
         "inicio_original": "2026-12-31T09:30:00",
         "fin_original": "2027-01-01T09:30:00"
       }
@@ -905,25 +898,25 @@
       "Manzanares"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-21",
+    "fecha_guardia": "2027-01-01",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-21T00:00:00",
-        "fin": "2026-12-21T09:30:00",
-        "inicio_original": "2026-12-20T09:30:00",
-        "fin_original": "2026-12-21T09:30:00"
+        "inicio": "2027-01-01T09:30:00",
+        "fin": "2027-01-02T00:00:00",
+        "inicio_original": "2027-01-01T09:30:00",
+        "fin_original": "2027-01-02T09:30:00"
       }
     ],
     "guardia_franjas": [
-      "20/12/2026 09:30–21/12/2026 09:30"
+      "01/01/2027 09:30–02/01/2027 09:30"
     ],
     "lat": 39.0017552,
     "lng": -3.3668994,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "20/12/2026 09:30–21/12/2026 09:30"
+    "guardia_franja": "01/01/2027 09:30–02/01/2027 09:30"
   },
   {
     "id": "cof-ciudad-real-1262",
@@ -973,25 +966,25 @@
       "Moral De Calatrava"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-01",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-31T00:00:00",
-        "fin": "2026-12-31T09:30:00",
-        "inicio_original": "2026-12-30T09:30:00",
-        "fin_original": "2026-12-31T09:30:00"
+        "inicio": "2027-01-01T09:30:00",
+        "fin": "2027-01-02T00:00:00",
+        "inicio_original": "2027-01-01T09:30:00",
+        "fin_original": "2027-01-02T09:30:00"
       }
     ],
     "guardia_franjas": [
-      "30/12/2026 09:30–31/12/2026 09:30"
+      "01/01/2027 09:30–02/01/2027 09:30"
     ],
     "lat": 38.829087,
     "lng": -3.58203,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "30/12/2026 09:30–31/12/2026 09:30"
+    "guardia_franja": "01/01/2027 09:30–02/01/2027 09:30"
   },
   {
     "id": "cof-ciudad-real-2184",
@@ -1007,32 +1000,32 @@
       "Pedro Muñoz"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-01",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-31T00:00:00",
-        "fin": "2026-12-31T09:00:00",
-        "inicio_original": "2026-12-30T09:00:00",
-        "fin_original": "2026-12-31T09:00:00"
-      },
-      {
-        "inicio": "2026-12-31T09:00:00",
-        "fin": "2027-01-01T00:00:00",
+        "inicio": "2027-01-01T00:00:00",
+        "fin": "2027-01-01T09:00:00",
         "inicio_original": "2026-12-31T09:00:00",
         "fin_original": "2027-01-01T09:00:00"
+      },
+      {
+        "inicio": "2027-01-01T09:00:00",
+        "fin": "2027-01-02T00:00:00",
+        "inicio_original": "2027-01-01T09:00:00",
+        "fin_original": "2027-01-02T09:00:00"
       }
     ],
     "guardia_franjas": [
-      "30/12/2026 09:00–31/12/2026 09:00",
-      "31/12/2026 09:00–01/01/2027 09:00"
+      "31/12/2026 09:00–01/01/2027 09:00",
+      "01/01/2027 09:00–02/01/2027 09:00"
     ],
     "lat": 39.4013585,
     "lng": -2.9523489,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "30/12/2026 09:00–31/12/2026 09:00 · 31/12/2026 09:00–01/01/2027 09:00"
+    "guardia_franja": "31/12/2026 09:00–01/01/2027 09:00 · 01/01/2027 09:00–02/01/2027 09:00"
   },
   {
     "id": "cof-ciudad-real-2103",
@@ -1116,32 +1109,32 @@
       "Puertollano"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-01",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-31T00:00:00",
-        "fin": "2026-12-31T09:30:00",
-        "inicio_original": "2026-12-30T21:30:00",
-        "fin_original": "2026-12-31T09:30:00"
-      },
-      {
-        "inicio": "2026-12-31T21:30:00",
-        "fin": "2027-01-01T00:00:00",
+        "inicio": "2027-01-01T00:00:00",
+        "fin": "2027-01-01T09:30:00",
         "inicio_original": "2026-12-31T21:30:00",
         "fin_original": "2027-01-01T09:30:00"
+      },
+      {
+        "inicio": "2027-01-01T21:30:00",
+        "fin": "2027-01-02T00:00:00",
+        "inicio_original": "2027-01-01T21:30:00",
+        "fin_original": "2027-01-02T09:30:00"
       }
     ],
     "guardia_franjas": [
-      "30/12/2026 21:30–31/12/2026 09:30",
-      "31/12/2026 21:30–01/01/2027 09:30"
+      "31/12/2026 21:30–01/01/2027 09:30",
+      "01/01/2027 21:30–02/01/2027 09:30"
     ],
     "lat": 38.70022442,
     "lng": -4.10338146,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "30/12/2026 21:30–31/12/2026 09:30 · 31/12/2026 21:30–01/01/2027 09:30"
+    "guardia_franja": "31/12/2026 21:30–01/01/2027 09:30 · 01/01/2027 21:30–02/01/2027 09:30"
   },
   {
     "id": "cof-ciudad-real-1126",
@@ -1157,25 +1150,25 @@
       "Puertollano"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-01",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-31T09:30:00",
-        "fin": "2026-12-31T21:30:00",
-        "inicio_original": "2026-12-31T09:30:00",
-        "fin_original": "2026-12-31T21:30:00"
+        "inicio": "2027-01-01T09:30:00",
+        "fin": "2027-01-01T21:30:00",
+        "inicio_original": "2027-01-01T09:30:00",
+        "fin_original": "2027-01-01T21:30:00"
       }
     ],
     "guardia_franjas": [
-      "31/12/2026 09:30–31/12/2026 21:30"
+      "01/01/2027 09:30–01/01/2027 21:30"
     ],
     "lat": 38.68678335,
     "lng": -4.10437747,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "31/12/2026 09:30–31/12/2026 21:30"
+    "guardia_franja": "01/01/2027 09:30–01/01/2027 21:30"
   },
   {
     "id": "cof-ciudad-real-1201",
@@ -1191,32 +1184,32 @@
       "Retuerta Del Bullaque"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-01",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-31T00:00:00",
-        "fin": "2026-12-31T10:00:00",
-        "inicio_original": "2026-12-30T10:00:00",
-        "fin_original": "2026-12-31T10:00:00"
-      },
-      {
-        "inicio": "2026-12-31T10:00:00",
-        "fin": "2027-01-01T00:00:00",
+        "inicio": "2027-01-01T00:00:00",
+        "fin": "2027-01-01T10:00:00",
         "inicio_original": "2026-12-31T10:00:00",
         "fin_original": "2027-01-01T10:00:00"
+      },
+      {
+        "inicio": "2027-01-01T10:00:00",
+        "fin": "2027-01-02T00:00:00",
+        "inicio_original": "2027-01-01T10:00:00",
+        "fin_original": "2027-01-02T10:00:00"
       }
     ],
     "guardia_franjas": [
-      "30/12/2026 10:00–31/12/2026 10:00",
-      "31/12/2026 10:00–01/01/2027 10:00"
+      "31/12/2026 10:00–01/01/2027 10:00",
+      "01/01/2027 10:00–02/01/2027 10:00"
     ],
     "lat": 39.46114668,
     "lng": -4.40974817,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "30/12/2026 10:00–31/12/2026 10:00 · 31/12/2026 10:00–01/01/2027 10:00"
+    "guardia_franja": "31/12/2026 10:00–01/01/2027 10:00 · 01/01/2027 10:00–02/01/2027 10:00"
   },
   {
     "id": "cof-ciudad-real-2214",
@@ -1266,32 +1259,32 @@
       "Santa Cruz De Mudela"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-01",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-31T00:00:00",
-        "fin": "2026-12-31T09:30:00",
-        "inicio_original": "2026-12-30T09:30:00",
-        "fin_original": "2026-12-31T09:30:00"
-      },
-      {
-        "inicio": "2026-12-31T09:30:00",
-        "fin": "2027-01-01T00:00:00",
+        "inicio": "2027-01-01T00:00:00",
+        "fin": "2027-01-01T09:30:00",
         "inicio_original": "2026-12-31T09:30:00",
         "fin_original": "2027-01-01T09:30:00"
+      },
+      {
+        "inicio": "2027-01-01T09:30:00",
+        "fin": "2027-01-02T00:00:00",
+        "inicio_original": "2027-01-01T09:30:00",
+        "fin_original": "2027-01-02T09:30:00"
       }
     ],
     "guardia_franjas": [
-      "30/12/2026 09:30–31/12/2026 09:30",
-      "31/12/2026 09:30–01/01/2027 09:30"
+      "31/12/2026 09:30–01/01/2027 09:30",
+      "01/01/2027 09:30–02/01/2027 09:30"
     ],
     "lat": 38.6414974,
     "lng": -3.4678429,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "30/12/2026 09:30–31/12/2026 09:30 · 31/12/2026 09:30–01/01/2027 09:30"
+    "guardia_franja": "31/12/2026 09:30–01/01/2027 09:30 · 01/01/2027 09:30–02/01/2027 09:30"
   },
   {
     "id": "cof-ciudad-real-1131",
@@ -1443,25 +1436,25 @@
       "Valdepeñas"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-30",
+    "fecha_guardia": "2027-01-01",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-30T09:30:00",
-        "fin": "2026-12-30T21:30:00",
-        "inicio_original": "2026-12-30T09:30:00",
-        "fin_original": "2026-12-30T21:30:00"
+        "inicio": "2027-01-01T09:30:00",
+        "fin": "2027-01-01T21:30:00",
+        "inicio_original": "2027-01-01T09:30:00",
+        "fin_original": "2027-01-01T21:30:00"
       }
     ],
     "guardia_franjas": [
-      "30/12/2026 09:30–30/12/2026 21:30"
+      "01/01/2027 09:30–01/01/2027 21:30"
     ],
     "lat": 38.7595961,
     "lng": -3.3908173,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "30/12/2026 09:30–30/12/2026 21:30"
+    "guardia_franja": "01/01/2027 09:30–01/01/2027 21:30"
   },
   {
     "id": "cof-ciudad-real-1154",
@@ -1477,25 +1470,25 @@
       "Valdepeñas"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-28",
+    "fecha_guardia": "2027-01-01",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-28T00:00:00",
-        "fin": "2026-12-28T09:30:00",
-        "inicio_original": "2026-12-27T21:30:00",
-        "fin_original": "2026-12-28T09:30:00"
+        "inicio": "2027-01-01T21:30:00",
+        "fin": "2027-01-02T00:00:00",
+        "inicio_original": "2027-01-01T21:30:00",
+        "fin_original": "2027-01-02T09:30:00"
       }
     ],
     "guardia_franjas": [
-      "27/12/2026 21:30–28/12/2026 09:30"
+      "01/01/2027 21:30–02/01/2027 09:30"
     ],
     "lat": 38.76168992,
     "lng": -3.38215028,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "27/12/2026 21:30–28/12/2026 09:30"
+    "guardia_franja": "01/01/2027 21:30–02/01/2027 09:30"
   },
   {
     "id": "cof-ciudad-real-1282",
@@ -1579,32 +1572,32 @@
       "Villanueva De Los Infantes"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-01",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-31T00:00:00",
-        "fin": "2026-12-31T10:00:00",
-        "inicio_original": "2026-12-30T10:00:00",
-        "fin_original": "2026-12-31T10:00:00"
-      },
-      {
-        "inicio": "2026-12-31T10:00:00",
-        "fin": "2027-01-01T00:00:00",
+        "inicio": "2027-01-01T00:00:00",
+        "fin": "2027-01-01T10:00:00",
         "inicio_original": "2026-12-31T10:00:00",
         "fin_original": "2027-01-01T10:00:00"
+      },
+      {
+        "inicio": "2027-01-01T10:00:00",
+        "fin": "2027-01-02T00:00:00",
+        "inicio_original": "2027-01-01T10:00:00",
+        "fin_original": "2027-01-02T10:00:00"
       }
     ],
     "guardia_franjas": [
-      "30/12/2026 10:00–31/12/2026 10:00",
-      "31/12/2026 10:00–01/01/2027 10:00"
+      "31/12/2026 10:00–01/01/2027 10:00",
+      "01/01/2027 10:00–02/01/2027 10:00"
     ],
     "lat": 38.7371179,
     "lng": -3.0137835,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "30/12/2026 10:00–31/12/2026 10:00 · 31/12/2026 10:00–01/01/2027 10:00"
+    "guardia_franja": "31/12/2026 10:00–01/01/2027 10:00 · 01/01/2027 10:00–02/01/2027 10:00"
   },
   {
     "id": "cof-ciudad-real-1268",
@@ -1756,32 +1749,32 @@
       "Almaden"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-01",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-31T00:00:00",
-        "fin": "2026-12-31T09:30:00",
-        "inicio_original": "2026-12-30T09:30:00",
-        "fin_original": "2026-12-31T09:30:00"
-      },
-      {
-        "inicio": "2026-12-31T09:30:00",
-        "fin": "2027-01-01T00:00:00",
+        "inicio": "2027-01-01T00:00:00",
+        "fin": "2027-01-01T09:30:00",
         "inicio_original": "2026-12-31T09:30:00",
         "fin_original": "2027-01-01T09:30:00"
+      },
+      {
+        "inicio": "2027-01-01T09:30:00",
+        "fin": "2027-01-02T00:00:00",
+        "inicio_original": "2027-01-01T09:30:00",
+        "fin_original": "2027-01-02T09:30:00"
       }
     ],
     "guardia_franjas": [
-      "30/12/2026 09:30–31/12/2026 09:30",
-      "31/12/2026 09:30–01/01/2027 09:30"
+      "31/12/2026 09:30–01/01/2027 09:30",
+      "01/01/2027 09:30–02/01/2027 09:30"
     ],
     "lat": 38.77716,
     "lng": -4.83156,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "30/12/2026 09:30–31/12/2026 09:30 · 31/12/2026 09:30–01/01/2027 09:30"
+    "guardia_franja": "31/12/2026 09:30–01/01/2027 09:30 · 01/01/2027 09:30–02/01/2027 09:30"
   },
   {
     "id": "cof-ciudad-real-1233",
@@ -1797,32 +1790,32 @@
       "Almagro"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-01",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-31T00:00:00",
-        "fin": "2026-12-31T09:30:00",
-        "inicio_original": "2026-12-30T09:30:00",
-        "fin_original": "2026-12-31T09:30:00"
-      },
-      {
-        "inicio": "2026-12-31T09:30:00",
-        "fin": "2027-01-01T00:00:00",
+        "inicio": "2027-01-01T00:00:00",
+        "fin": "2027-01-01T09:30:00",
         "inicio_original": "2026-12-31T09:30:00",
         "fin_original": "2027-01-01T09:30:00"
+      },
+      {
+        "inicio": "2027-01-01T09:30:00",
+        "fin": "2027-01-02T00:00:00",
+        "inicio_original": "2027-01-01T09:30:00",
+        "fin_original": "2027-01-02T09:30:00"
       }
     ],
     "guardia_franjas": [
-      "30/12/2026 09:30–31/12/2026 09:30",
-      "31/12/2026 09:30–01/01/2027 09:30"
+      "31/12/2026 09:30–01/01/2027 09:30",
+      "01/01/2027 09:30–02/01/2027 09:30"
     ],
     "lat": 38.89151077,
     "lng": -3.71256309,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "30/12/2026 09:30–31/12/2026 09:30 · 31/12/2026 09:30–01/01/2027 09:30"
+    "guardia_franja": "31/12/2026 09:30–01/01/2027 09:30 · 01/01/2027 09:30–02/01/2027 09:30"
   },
   {
     "id": "cof-ciudad-real-1289",
@@ -1838,32 +1831,32 @@
       "Almodovar Del Campo"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-01",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-31T00:00:00",
-        "fin": "2026-12-31T09:30:00",
-        "inicio_original": "2026-12-30T09:30:00",
-        "fin_original": "2026-12-31T09:30:00"
-      },
-      {
-        "inicio": "2026-12-31T09:30:00",
-        "fin": "2027-01-01T00:00:00",
+        "inicio": "2027-01-01T00:00:00",
+        "fin": "2027-01-01T09:30:00",
         "inicio_original": "2026-12-31T09:30:00",
         "fin_original": "2027-01-01T09:30:00"
+      },
+      {
+        "inicio": "2027-01-01T09:30:00",
+        "fin": "2027-01-02T00:00:00",
+        "inicio_original": "2027-01-01T09:30:00",
+        "fin_original": "2027-01-02T09:30:00"
       }
     ],
     "guardia_franjas": [
-      "30/12/2026 09:30–31/12/2026 09:30",
-      "31/12/2026 09:30–01/01/2027 09:30"
+      "31/12/2026 09:30–01/01/2027 09:30",
+      "01/01/2027 09:30–02/01/2027 09:30"
     ],
     "lat": 38.71134389,
     "lng": -4.17527307,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "30/12/2026 09:30–31/12/2026 09:30 · 31/12/2026 09:30–01/01/2027 09:30"
+    "guardia_franja": "31/12/2026 09:30–01/01/2027 09:30 · 01/01/2027 09:30–02/01/2027 09:30"
   },
   {
     "id": "cof-ciudad-real-1310",
@@ -2117,32 +2110,32 @@
       "Horcajo De Los Montes"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-01",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-31T00:00:00",
-        "fin": "2026-12-31T10:00:00",
-        "inicio_original": "2026-12-30T10:00:00",
-        "fin_original": "2026-12-31T10:00:00"
-      },
-      {
-        "inicio": "2026-12-31T10:00:00",
-        "fin": "2027-01-01T00:00:00",
+        "inicio": "2027-01-01T00:00:00",
+        "fin": "2027-01-01T10:00:00",
         "inicio_original": "2026-12-31T10:00:00",
         "fin_original": "2027-01-01T10:00:00"
+      },
+      {
+        "inicio": "2027-01-01T10:00:00",
+        "fin": "2027-01-02T00:00:00",
+        "inicio_original": "2027-01-01T10:00:00",
+        "fin_original": "2027-01-02T10:00:00"
       }
     ],
     "guardia_franjas": [
-      "30/12/2026 10:00–31/12/2026 10:00",
-      "31/12/2026 10:00–01/01/2027 10:00"
+      "31/12/2026 10:00–01/01/2027 10:00",
+      "01/01/2027 10:00–02/01/2027 10:00"
     ],
     "lat": 39.3269793,
     "lng": -4.6512072,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "30/12/2026 10:00–31/12/2026 10:00 · 31/12/2026 10:00–01/01/2027 10:00"
+    "guardia_franja": "31/12/2026 10:00–01/01/2027 10:00 · 01/01/2027 10:00–02/01/2027 10:00"
   },
   {
     "id": "cof-ciudad-real-254",
@@ -2192,32 +2185,32 @@
       "Malagon"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-01",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-31T00:00:00",
-        "fin": "2026-12-31T09:30:00",
-        "inicio_original": "2026-12-30T09:30:00",
-        "fin_original": "2026-12-31T09:30:00"
-      },
-      {
-        "inicio": "2026-12-31T09:30:00",
-        "fin": "2027-01-01T00:00:00",
+        "inicio": "2027-01-01T00:00:00",
+        "fin": "2027-01-01T09:30:00",
         "inicio_original": "2026-12-31T09:30:00",
         "fin_original": "2027-01-01T09:30:00"
+      },
+      {
+        "inicio": "2027-01-01T09:30:00",
+        "fin": "2027-01-02T00:00:00",
+        "inicio_original": "2027-01-01T09:30:00",
+        "fin_original": "2027-01-02T09:30:00"
       }
     ],
     "guardia_franjas": [
-      "30/12/2026 09:30–31/12/2026 09:30",
-      "31/12/2026 09:30–01/01/2027 09:30"
+      "31/12/2026 09:30–01/01/2027 09:30",
+      "01/01/2027 09:30–02/01/2027 09:30"
     ],
     "lat": 39.167317,
     "lng": -3.8521338,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "30/12/2026 09:30–31/12/2026 09:30 · 31/12/2026 09:30–01/01/2027 09:30"
+    "guardia_franja": "31/12/2026 09:30–01/01/2027 09:30 · 01/01/2027 09:30–02/01/2027 09:30"
   },
   {
     "id": "cof-ciudad-real-2091",
@@ -2369,32 +2362,32 @@
       "Piedrabuena"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-01",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-31T00:00:00",
-        "fin": "2026-12-31T09:30:00",
-        "inicio_original": "2026-12-30T09:30:00",
-        "fin_original": "2026-12-31T09:30:00"
-      },
-      {
-        "inicio": "2026-12-31T09:30:00",
-        "fin": "2027-01-01T00:00:00",
+        "inicio": "2027-01-01T00:00:00",
+        "fin": "2027-01-01T09:30:00",
         "inicio_original": "2026-12-31T09:30:00",
         "fin_original": "2027-01-01T09:30:00"
+      },
+      {
+        "inicio": "2027-01-01T10:00:00",
+        "fin": "2027-01-02T00:00:00",
+        "inicio_original": "2027-01-01T10:00:00",
+        "fin_original": "2027-01-02T10:00:00"
       }
     ],
     "guardia_franjas": [
-      "30/12/2026 09:30–31/12/2026 09:30",
-      "31/12/2026 09:30–01/01/2027 09:30"
+      "31/12/2026 09:30–01/01/2027 09:30",
+      "01/01/2027 10:00–02/01/2027 10:00"
     ],
     "lat": 39.03570809,
     "lng": -4.17617432,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "30/12/2026 09:30–31/12/2026 09:30 · 31/12/2026 09:30–01/01/2027 09:30"
+    "guardia_franja": "31/12/2026 09:30–01/01/2027 09:30 · 01/01/2027 10:00–02/01/2027 10:00"
   },
   {
     "id": "cof-ciudad-real-1106",
@@ -2410,32 +2403,32 @@
       "Porzuna"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-01",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-31T00:00:00",
-        "fin": "2026-12-31T09:00:00",
-        "inicio_original": "2026-12-30T09:00:00",
-        "fin_original": "2026-12-31T09:00:00"
-      },
-      {
-        "inicio": "2026-12-31T09:00:00",
-        "fin": "2027-01-01T00:00:00",
+        "inicio": "2027-01-01T00:00:00",
+        "fin": "2027-01-01T09:00:00",
         "inicio_original": "2026-12-31T09:00:00",
         "fin_original": "2027-01-01T09:00:00"
+      },
+      {
+        "inicio": "2027-01-01T09:00:00",
+        "fin": "2027-01-02T00:00:00",
+        "inicio_original": "2027-01-01T09:00:00",
+        "fin_original": "2027-01-02T09:00:00"
       }
     ],
     "guardia_franjas": [
-      "30/12/2026 09:00–31/12/2026 09:00",
-      "31/12/2026 09:00–01/01/2027 09:00"
+      "31/12/2026 09:00–01/01/2027 09:00",
+      "01/01/2027 09:00–02/01/2027 09:00"
     ],
     "lat": 39.1474282,
     "lng": -4.1538209,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "30/12/2026 09:00–31/12/2026 09:00 · 31/12/2026 09:00–01/01/2027 09:00"
+    "guardia_franja": "31/12/2026 09:00–01/01/2027 09:00 · 01/01/2027 09:00–02/01/2027 09:00"
   },
   {
     "id": "cof-ciudad-real-324",
@@ -2485,32 +2478,32 @@
       "Puebla De Don Rodrigo"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-01",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-31T00:00:00",
-        "fin": "2026-12-31T09:30:00",
-        "inicio_original": "2026-12-30T09:30:00",
-        "fin_original": "2026-12-31T09:30:00"
-      },
-      {
-        "inicio": "2026-12-31T09:30:00",
-        "fin": "2027-01-01T00:00:00",
+        "inicio": "2027-01-01T00:00:00",
+        "fin": "2027-01-01T09:30:00",
         "inicio_original": "2026-12-31T09:30:00",
         "fin_original": "2027-01-01T09:30:00"
+      },
+      {
+        "inicio": "2027-01-01T09:30:00",
+        "fin": "2027-01-02T00:00:00",
+        "inicio_original": "2027-01-01T09:30:00",
+        "fin_original": "2027-01-02T09:30:00"
       }
     ],
     "guardia_franjas": [
-      "30/12/2026 09:30–31/12/2026 09:30",
-      "31/12/2026 09:30–01/01/2027 09:30"
+      "31/12/2026 09:30–01/01/2027 09:30",
+      "01/01/2027 09:30–02/01/2027 09:30"
     ],
     "lat": 39.0848449,
     "lng": -4.6197069,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "30/12/2026 09:30–31/12/2026 09:30 · 31/12/2026 09:30–01/01/2027 09:30"
+    "guardia_franja": "31/12/2026 09:30–01/01/2027 09:30 · 01/01/2027 09:30–02/01/2027 09:30"
   },
   {
     "id": "cof-ciudad-real-2133",
@@ -2526,25 +2519,25 @@
       "Socuellamos"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-28",
+    "fecha_guardia": "2027-01-01",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-28T00:00:00",
-        "fin": "2026-12-28T09:30:00",
-        "inicio_original": "2026-12-27T09:30:00",
-        "fin_original": "2026-12-28T09:30:00"
+        "inicio": "2027-01-01T09:30:00",
+        "fin": "2027-01-02T00:00:00",
+        "inicio_original": "2027-01-01T09:30:00",
+        "fin_original": "2027-01-02T09:30:00"
       }
     ],
     "guardia_franjas": [
-      "27/12/2026 09:30–28/12/2026 09:30"
+      "01/01/2027 09:30–02/01/2027 09:30"
     ],
     "lat": 39.2871385,
     "lng": -2.7898917,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "27/12/2026 09:30–28/12/2026 09:30"
+    "guardia_franja": "01/01/2027 09:30–02/01/2027 09:30"
   },
   {
     "id": "cof-ciudad-real-280",
@@ -2662,32 +2655,32 @@
       "Villanueva De La Fuente"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-01",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-31T00:00:00",
-        "fin": "2026-12-31T10:00:00",
-        "inicio_original": "2026-12-30T10:00:00",
-        "fin_original": "2026-12-31T10:00:00"
-      },
-      {
-        "inicio": "2026-12-31T10:00:00",
-        "fin": "2027-01-01T00:00:00",
+        "inicio": "2027-01-01T00:00:00",
+        "fin": "2027-01-01T10:00:00",
         "inicio_original": "2026-12-31T10:00:00",
         "fin_original": "2027-01-01T10:00:00"
+      },
+      {
+        "inicio": "2027-01-01T10:00:00",
+        "fin": "2027-01-02T00:00:00",
+        "inicio_original": "2027-01-01T10:00:00",
+        "fin_original": "2027-01-02T10:00:00"
       }
     ],
     "guardia_franjas": [
-      "30/12/2026 10:00–31/12/2026 10:00",
-      "31/12/2026 10:00–01/01/2027 10:00"
+      "31/12/2026 10:00–01/01/2027 10:00",
+      "01/01/2027 10:00–02/01/2027 10:00"
     ],
     "lat": 38.69259104,
     "lng": -2.69670084,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "30/12/2026 10:00–31/12/2026 10:00 · 31/12/2026 10:00–01/01/2027 10:00"
+    "guardia_franja": "31/12/2026 10:00–01/01/2027 10:00 · 01/01/2027 10:00–02/01/2027 10:00"
   },
   {
     "id": "cof-ciudad-real-1077",
@@ -2737,25 +2730,25 @@
       "Villarrubia De Los Ojos"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-28",
+    "fecha_guardia": "2027-01-01",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-28T00:00:00",
-        "fin": "2026-12-28T09:00:00",
-        "inicio_original": "2026-12-27T09:00:00",
-        "fin_original": "2026-12-28T09:00:00"
+        "inicio": "2027-01-01T09:00:00",
+        "fin": "2027-01-02T00:00:00",
+        "inicio_original": "2027-01-01T09:00:00",
+        "fin_original": "2027-01-02T09:00:00"
       }
     ],
     "guardia_franjas": [
-      "27/12/2026 09:00–28/12/2026 09:00"
+      "01/01/2027 09:00–02/01/2027 09:00"
     ],
     "lat": 39.2230518,
     "lng": -3.6049623,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "27/12/2026 09:00–28/12/2026 09:00"
+    "guardia_franja": "01/01/2027 09:00–02/01/2027 09:00"
   },
   {
     "id": "cof-ciudad-real-1163",
@@ -2771,25 +2764,25 @@
       "Villarta De San Juan"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-01",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-31T00:00:00",
-        "fin": "2026-12-31T09:30:00",
-        "inicio_original": "2026-12-30T09:30:00",
-        "fin_original": "2026-12-31T09:30:00"
+        "inicio": "2027-01-01T09:30:00",
+        "fin": "2027-01-02T00:00:00",
+        "inicio_original": "2027-01-01T09:30:00",
+        "fin_original": "2027-01-02T09:30:00"
       }
     ],
     "guardia_franjas": [
-      "30/12/2026 09:30–31/12/2026 09:30"
+      "01/01/2027 09:30–02/01/2027 09:30"
     ],
     "lat": 39.2360599,
     "lng": -3.4238745,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "30/12/2026 09:30–31/12/2026 09:30"
+    "guardia_franja": "01/01/2027 09:30–02/01/2027 09:30"
   },
   {
     "id": "cof-ciudad-real-1181",
@@ -2907,39 +2900,25 @@
       "Bolaños De Calatrava"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-01",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-31T00:00:00",
-        "fin": "2026-12-31T09:30:00",
-        "inicio_original": "2026-12-30T21:30:00",
-        "fin_original": "2026-12-31T09:30:00"
-      },
-      {
-        "inicio": "2026-12-31T09:30:00",
-        "fin": "2026-12-31T21:30:00",
-        "inicio_original": "2026-12-31T09:30:00",
-        "fin_original": "2026-12-31T21:30:00"
-      },
-      {
-        "inicio": "2026-12-31T21:30:00",
-        "fin": "2027-01-01T00:00:00",
+        "inicio": "2027-01-01T00:00:00",
+        "fin": "2027-01-01T10:00:00",
         "inicio_original": "2026-12-31T21:30:00",
         "fin_original": "2027-01-01T10:00:00"
       }
     ],
     "guardia_franjas": [
-      "30/12/2026 21:30–31/12/2026 09:30",
-      "31/12/2026 09:30–31/12/2026 21:30",
       "31/12/2026 21:30–01/01/2027 10:00"
     ],
     "lat": 38.9069336,
     "lng": -3.6685738,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "30/12/2026 21:30–31/12/2026 09:30 · 31/12/2026 09:30–31/12/2026 21:30 · 31/12/2026 21:30–01/01/2027 10:00"
+    "guardia_franja": "31/12/2026 21:30–01/01/2027 10:00"
   },
   {
     "id": "cof-ciudad-real-3195",
@@ -3431,32 +3410,32 @@
       "Saceruela"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-01",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-31T00:00:00",
-        "fin": "2026-12-31T10:00:00",
-        "inicio_original": "2026-12-30T10:00:00",
-        "fin_original": "2026-12-31T10:00:00"
-      },
-      {
-        "inicio": "2026-12-31T10:00:00",
-        "fin": "2027-01-01T00:00:00",
+        "inicio": "2027-01-01T00:00:00",
+        "fin": "2027-01-01T10:00:00",
         "inicio_original": "2026-12-31T10:00:00",
         "fin_original": "2027-01-01T10:00:00"
+      },
+      {
+        "inicio": "2027-01-01T10:00:00",
+        "fin": "2027-01-02T00:00:00",
+        "inicio_original": "2027-01-01T10:00:00",
+        "fin_original": "2027-01-02T10:00:00"
       }
     ],
     "guardia_franjas": [
-      "30/12/2026 10:00–31/12/2026 10:00",
-      "31/12/2026 10:00–01/01/2027 10:00"
+      "31/12/2026 10:00–01/01/2027 10:00",
+      "01/01/2027 10:00–02/01/2027 10:00"
     ],
     "lat": 38.94526773,
     "lng": -4.60635096,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "30/12/2026 10:00–31/12/2026 10:00 · 31/12/2026 10:00–01/01/2027 10:00"
+    "guardia_franja": "31/12/2026 10:00–01/01/2027 10:00 · 01/01/2027 10:00–02/01/2027 10:00"
   },
   {
     "id": "cof-ciudad-real-2197",
@@ -4492,13 +4471,13 @@
       "Socuellamos"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-01",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-31T09:30:00",
-        "fin": "2027-01-01T00:00:00",
+        "inicio": "2027-01-01T00:00:00",
+        "fin": "2027-01-01T09:30:00",
         "inicio_original": "2026-12-31T09:30:00",
         "fin_original": "2027-01-01T09:30:00"
       }
@@ -4526,32 +4505,32 @@
       "Solana Del Pino"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-01",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-31T00:00:00",
-        "fin": "2026-12-31T09:00:00",
-        "inicio_original": "2026-12-30T09:00:00",
-        "fin_original": "2026-12-31T09:00:00"
-      },
-      {
-        "inicio": "2026-12-31T09:00:00",
-        "fin": "2027-01-01T00:00:00",
+        "inicio": "2027-01-01T00:00:00",
+        "fin": "2027-01-01T09:00:00",
         "inicio_original": "2026-12-31T09:00:00",
         "fin_original": "2027-01-01T09:00:00"
+      },
+      {
+        "inicio": "2027-01-01T09:00:00",
+        "fin": "2027-01-02T00:00:00",
+        "inicio_original": "2027-01-01T09:00:00",
+        "fin_original": "2027-01-02T09:00:00"
       }
     ],
     "guardia_franjas": [
-      "30/12/2026 09:00–31/12/2026 09:00",
-      "31/12/2026 09:00–01/01/2027 09:00"
+      "31/12/2026 09:00–01/01/2027 09:00",
+      "01/01/2027 09:00–02/01/2027 09:00"
     ],
     "lat": 38.46533908,
     "lng": -4.07362025,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "30/12/2026 09:00–31/12/2026 09:00 · 31/12/2026 09:00–01/01/2027 09:00"
+    "guardia_franja": "31/12/2026 09:00–01/01/2027 09:00 · 01/01/2027 09:00–02/01/2027 09:00"
   },
   {
     "id": "cof-ciudad-real-169",
@@ -4805,13 +4784,13 @@
       "Argamasilla De Alba"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-01",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-31T10:00:00",
-        "fin": "2027-01-01T00:00:00",
+        "inicio": "2027-01-01T00:00:00",
+        "fin": "2027-01-01T10:00:00",
         "inicio_original": "2026-12-31T10:00:00",
         "fin_original": "2027-01-01T10:00:00"
       }
@@ -5179,13 +5158,13 @@
       "Miguelturra"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-01",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-31T10:00:00",
-        "fin": "2027-01-01T00:00:00",
+        "inicio": "2027-01-01T00:00:00",
+        "fin": "2027-01-01T10:00:00",
         "inicio_original": "2026-12-31T10:00:00",
         "fin_original": "2027-01-01T10:00:00"
       }
@@ -5451,25 +5430,32 @@
       "Bolaños De Calatrava"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-25",
+    "fecha_guardia": "2027-01-01",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-25T00:00:00",
-        "fin": "2026-12-25T10:00:00",
-        "inicio_original": "2026-12-24T21:30:00",
-        "fin_original": "2026-12-25T10:00:00"
+        "inicio": "2027-01-01T10:00:00",
+        "fin": "2027-01-01T22:00:00",
+        "inicio_original": "2027-01-01T10:00:00",
+        "fin_original": "2027-01-01T22:00:00"
+      },
+      {
+        "inicio": "2027-01-01T22:00:00",
+        "fin": "2027-01-02T00:00:00",
+        "inicio_original": "2027-01-01T22:00:00",
+        "fin_original": "2027-01-02T10:00:00"
       }
     ],
     "guardia_franjas": [
-      "24/12/2026 21:30–25/12/2026 10:00"
+      "01/01/2027 10:00–01/01/2027 22:00",
+      "01/01/2027 22:00–02/01/2027 10:00"
     ],
     "lat": 38.9057869,
     "lng": -3.6647203,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "24/12/2026 21:30–25/12/2026 10:00"
+    "guardia_franja": "01/01/2027 10:00–01/01/2027 22:00 · 01/01/2027 22:00–02/01/2027 10:00"
   },
   {
     "id": "cof-ciudad-real-1039",
@@ -5485,25 +5471,25 @@
       "Campo De Criptana"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-25",
+    "fecha_guardia": "2027-01-01",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-25T00:00:00",
-        "fin": "2026-12-25T09:00:00",
-        "inicio_original": "2026-12-24T09:00:00",
-        "fin_original": "2026-12-25T09:00:00"
+        "inicio": "2027-01-01T09:00:00",
+        "fin": "2027-01-02T00:00:00",
+        "inicio_original": "2027-01-01T09:00:00",
+        "fin_original": "2027-01-02T09:00:00"
       }
     ],
     "guardia_franjas": [
-      "24/12/2026 09:00–25/12/2026 09:00"
+      "01/01/2027 09:00–02/01/2027 09:00"
     ],
     "lat": 39.40487957,
     "lng": -3.12544884,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "24/12/2026 09:00–25/12/2026 09:00"
+    "guardia_franja": "01/01/2027 09:00–02/01/2027 09:00"
   },
   {
     "id": "cof-ciudad-real-52",
@@ -5587,13 +5573,13 @@
       "Daimiel"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-01",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-31T21:30:00",
-        "fin": "2027-01-01T00:00:00",
+        "inicio": "2027-01-01T00:00:00",
+        "fin": "2027-01-01T09:30:00",
         "inicio_original": "2026-12-31T21:30:00",
         "fin_original": "2027-01-01T09:30:00"
       }
@@ -5621,32 +5607,25 @@
       "Herencia"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2027-01-01",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T00:00:00",
-        "fin": "2026-12-10T10:00:00",
-        "inicio_original": "2026-12-09T10:00:00",
-        "fin_original": "2026-12-10T10:00:00"
-      },
-      {
-        "inicio": "2026-12-10T10:00:00",
-        "fin": "2026-12-11T00:00:00",
-        "inicio_original": "2026-12-10T10:00:00",
-        "fin_original": "2026-12-11T10:00:00"
+        "inicio": "2027-01-01T10:00:00",
+        "fin": "2027-01-02T00:00:00",
+        "inicio_original": "2027-01-01T10:00:00",
+        "fin_original": "2027-01-02T10:00:00"
       }
     ],
     "guardia_franjas": [
-      "09/12/2026 10:00–10/12/2026 10:00",
-      "10/12/2026 10:00–11/12/2026 10:00"
+      "01/01/2027 10:00–02/01/2027 10:00"
     ],
     "lat": 39.36561819,
     "lng": -3.35377406,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "09/12/2026 10:00–10/12/2026 10:00 · 10/12/2026 10:00–11/12/2026 10:00"
+    "guardia_franja": "01/01/2027 10:00–02/01/2027 10:00"
   },
   {
     "id": "cof-ciudad-real-1081",
@@ -5730,25 +5709,25 @@
       "Miguelturra"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-28",
+    "fecha_guardia": "2027-01-01",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-28T00:00:00",
-        "fin": "2026-12-28T10:00:00",
-        "inicio_original": "2026-12-27T10:00:00",
-        "fin_original": "2026-12-28T10:00:00"
+        "inicio": "2027-01-01T10:00:00",
+        "fin": "2027-01-02T00:00:00",
+        "inicio_original": "2027-01-01T10:00:00",
+        "fin_original": "2027-01-02T10:00:00"
       }
     ],
     "guardia_franjas": [
-      "27/12/2026 10:00–28/12/2026 10:00"
+      "01/01/2027 10:00–02/01/2027 10:00"
     ],
     "lat": 38.9643927,
     "lng": -3.8915541,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "27/12/2026 10:00–28/12/2026 10:00"
+    "guardia_franja": "01/01/2027 10:00–02/01/2027 10:00"
   },
   {
     "id": "cof-ciudad-real-1102",
@@ -6009,13 +5988,13 @@
       "La Solana"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-01",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-31T09:30:00",
-        "fin": "2027-01-01T00:00:00",
+        "inicio": "2027-01-01T00:00:00",
+        "fin": "2027-01-01T09:30:00",
         "inicio_original": "2026-12-31T09:30:00",
         "fin_original": "2027-01-01T09:30:00"
       }
@@ -6111,13 +6090,13 @@
       "Villarrubia De Los Ojos"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-01",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-31T09:00:00",
-        "fin": "2027-01-01T00:00:00",
+        "inicio": "2027-01-01T00:00:00",
+        "fin": "2027-01-01T09:00:00",
         "inicio_original": "2026-12-31T09:00:00",
         "fin_original": "2027-01-01T09:00:00"
       }
@@ -6281,25 +6260,25 @@
       "Alcazar De San Juan"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-05",
+    "fecha_guardia": "2027-01-01",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-05T00:00:00",
-        "fin": "2026-12-05T09:15:00",
-        "inicio_original": "2026-12-04T09:15:00",
-        "fin_original": "2026-12-05T09:15:00"
+        "inicio": "2027-01-01T09:15:00",
+        "fin": "2027-01-02T00:00:00",
+        "inicio_original": "2027-01-01T09:15:00",
+        "fin_original": "2027-01-02T09:15:00"
       }
     ],
     "guardia_franjas": [
-      "04/12/2026 09:15–05/12/2026 09:15"
+      "01/01/2027 09:15–02/01/2027 09:15"
     ],
     "lat": 39.3961969,
     "lng": -3.2142662,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "04/12/2026 09:15–05/12/2026 09:15"
+    "guardia_franja": "01/01/2027 09:15–02/01/2027 09:15"
   },
   {
     "id": "cof-ciudad-real-1013",
@@ -6451,25 +6430,25 @@
       "Argamasilla De Alba"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-14",
+    "fecha_guardia": "2027-01-01",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-14T00:00:00",
-        "fin": "2026-12-14T10:00:00",
-        "inicio_original": "2026-12-13T10:00:00",
-        "fin_original": "2026-12-14T10:00:00"
+        "inicio": "2027-01-01T10:00:00",
+        "fin": "2027-01-02T00:00:00",
+        "inicio_original": "2027-01-01T10:00:00",
+        "fin_original": "2027-01-02T10:00:00"
       }
     ],
     "guardia_franjas": [
-      "13/12/2026 10:00–14/12/2026 10:00"
+      "01/01/2027 10:00–02/01/2027 10:00"
     ],
     "lat": 39.1288853,
     "lng": -3.089939,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "13/12/2026 10:00–14/12/2026 10:00"
+    "guardia_franja": "01/01/2027 10:00–02/01/2027 10:00"
   },
   {
     "id": "cof-ciudad-real-1032",
@@ -7335,13 +7314,13 @@
       "Ciudad Real"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-01",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-31T21:30:00",
-        "fin": "2027-01-01T00:00:00",
+        "inicio": "2027-01-01T00:00:00",
+        "fin": "2027-01-01T09:30:00",
         "inicio_original": "2026-12-31T21:30:00",
         "fin_original": "2027-01-01T09:30:00"
       }
@@ -7709,32 +7688,25 @@
       "Argamasilla De Calatrava"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-01",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-31T00:00:00",
-        "fin": "2026-12-31T10:00:00",
-        "inicio_original": "2026-12-30T10:00:00",
-        "fin_original": "2026-12-31T10:00:00"
-      },
-      {
-        "inicio": "2026-12-31T10:00:00",
-        "fin": "2027-01-01T00:00:00",
+        "inicio": "2027-01-01T00:00:00",
+        "fin": "2027-01-01T10:00:00",
         "inicio_original": "2026-12-31T10:00:00",
         "fin_original": "2027-01-01T10:00:00"
       }
     ],
     "guardia_franjas": [
-      "30/12/2026 10:00–31/12/2026 10:00",
       "31/12/2026 10:00–01/01/2027 10:00"
     ],
     "lat": 38.72703579,
     "lng": -4.0801298,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "30/12/2026 10:00–31/12/2026 10:00 · 31/12/2026 10:00–01/01/2027 10:00"
+    "guardia_franja": "31/12/2026 10:00–01/01/2027 10:00"
   },
   {
     "id": "cof-ciudad-real-241",
@@ -8090,32 +8062,25 @@
       "Valdepeñas"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-01",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-31T09:30:00",
-        "fin": "2026-12-31T21:30:00",
-        "inicio_original": "2026-12-31T09:30:00",
-        "fin_original": "2026-12-31T21:30:00"
-      },
-      {
-        "inicio": "2026-12-31T21:30:00",
-        "fin": "2027-01-01T00:00:00",
+        "inicio": "2027-01-01T00:00:00",
+        "fin": "2027-01-01T09:30:00",
         "inicio_original": "2026-12-31T21:30:00",
         "fin_original": "2027-01-01T09:30:00"
       }
     ],
     "guardia_franjas": [
-      "31/12/2026 09:30–31/12/2026 21:30",
       "31/12/2026 21:30–01/01/2027 09:30"
     ],
     "lat": 38.76152,
     "lng": -3.38358,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "31/12/2026 09:30–31/12/2026 21:30 · 31/12/2026 21:30–01/01/2027 09:30"
+    "guardia_franja": "31/12/2026 21:30–01/01/2027 09:30"
   },
   {
     "id": "cof-ciudad-real-2204",
@@ -8437,13 +8402,13 @@
       "Tomelloso"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-01",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-31T09:30:00",
-        "fin": "2027-01-01T00:00:00",
+        "inicio": "2027-01-01T00:00:00",
+        "fin": "2027-01-01T09:30:00",
         "inicio_original": "2026-12-31T09:30:00",
         "fin_original": "2027-01-01T09:30:00"
       }
@@ -8471,13 +8436,13 @@
       "Tomelloso"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-01",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-31T09:30:00",
-        "fin": "2027-01-01T00:00:00",
+        "inicio": "2027-01-01T00:00:00",
+        "fin": "2027-01-01T09:30:00",
         "inicio_original": "2026-12-31T09:30:00",
         "fin_original": "2027-01-01T09:30:00"
       }
@@ -8675,25 +8640,25 @@
       "Tomelloso"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2027-01-01",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T09:30:00",
-        "fin": "2026-12-11T00:00:00",
-        "inicio_original": "2026-12-10T09:30:00",
-        "fin_original": "2026-12-11T09:30:00"
+        "inicio": "2027-01-01T09:30:00",
+        "fin": "2027-01-02T00:00:00",
+        "inicio_original": "2027-01-01T09:30:00",
+        "fin_original": "2027-01-02T09:30:00"
       }
     ],
     "guardia_franjas": [
-      "10/12/2026 09:30–11/12/2026 09:30"
+      "01/01/2027 09:30–02/01/2027 09:30"
     ],
     "lat": 39.1578006,
     "lng": -3.0208984,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "10/12/2026 09:30–11/12/2026 09:30"
+    "guardia_franja": "01/01/2027 09:30–02/01/2027 09:30"
   },
   {
     "id": "cof-ciudad-real-1258",
@@ -8845,25 +8810,25 @@
       "Daimiel"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-22",
+    "fecha_guardia": "2027-01-01",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-22T00:00:00",
-        "fin": "2026-12-22T09:30:00",
-        "inicio_original": "2026-12-21T09:30:00",
-        "fin_original": "2026-12-22T09:30:00"
+        "inicio": "2027-01-01T09:30:00",
+        "fin": "2027-01-02T00:00:00",
+        "inicio_original": "2027-01-01T09:30:00",
+        "fin_original": "2027-01-02T09:30:00"
       }
     ],
     "guardia_franjas": [
-      "21/12/2026 09:30–22/12/2026 09:30"
+      "01/01/2027 09:30–02/01/2027 09:30"
     ],
     "lat": 39.06682536,
     "lng": -3.61082063,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "21/12/2026 09:30–22/12/2026 09:30"
+    "guardia_franja": "01/01/2027 09:30–02/01/2027 09:30"
   },
   {
     "id": "cof-ciudad-real-1316",
@@ -9253,25 +9218,25 @@
       "La Solana"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-26",
+    "fecha_guardia": "2027-01-01",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-26T00:00:00",
-        "fin": "2026-12-26T09:30:00",
-        "inicio_original": "2026-12-25T09:30:00",
-        "fin_original": "2026-12-26T09:30:00"
+        "inicio": "2027-01-01T09:30:00",
+        "fin": "2027-01-02T00:00:00",
+        "inicio_original": "2027-01-01T09:30:00",
+        "fin_original": "2027-01-02T09:30:00"
       }
     ],
     "guardia_franjas": [
-      "25/12/2026 09:30–26/12/2026 09:30"
+      "01/01/2027 09:30–02/01/2027 09:30"
     ],
     "lat": 38.93963169,
     "lng": -3.23788063,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "25/12/2026 09:30–26/12/2026 09:30"
+    "guardia_franja": "01/01/2027 09:30–02/01/2027 09:30"
   },
   {
     "id": "cof-ciudad-real-2246",
@@ -9525,25 +9490,25 @@
       "Ciudad Real"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-30",
+    "fecha_guardia": "2027-01-01",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-30T00:00:00",
-        "fin": "2026-12-30T09:30:00",
-        "inicio_original": "2026-12-29T21:30:00",
-        "fin_original": "2026-12-30T09:30:00"
+        "inicio": "2027-01-01T09:30:00",
+        "fin": "2027-01-01T21:30:00",
+        "inicio_original": "2027-01-01T09:30:00",
+        "fin_original": "2027-01-01T21:30:00"
       }
     ],
     "guardia_franjas": [
-      "29/12/2026 21:30–30/12/2026 09:30"
+      "01/01/2027 09:30–01/01/2027 21:30"
     ],
     "lat": 38.98155135,
     "lng": -3.93244982,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "29/12/2026 21:30–30/12/2026 09:30"
+    "guardia_franja": "01/01/2027 09:30–01/01/2027 21:30"
   },
   {
     "id": "cof-ciudad-real-1190",
@@ -9593,32 +9558,32 @@
       "Almedina"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-01",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-31T00:00:00",
-        "fin": "2026-12-31T10:00:00",
-        "inicio_original": "2026-12-30T10:00:00",
-        "fin_original": "2026-12-31T10:00:00"
-      },
-      {
-        "inicio": "2026-12-31T10:00:00",
-        "fin": "2027-01-01T00:00:00",
+        "inicio": "2027-01-01T00:00:00",
+        "fin": "2027-01-01T10:00:00",
         "inicio_original": "2026-12-31T10:00:00",
         "fin_original": "2027-01-01T10:00:00"
+      },
+      {
+        "inicio": "2027-01-01T10:00:00",
+        "fin": "2027-01-02T00:00:00",
+        "inicio_original": "2027-01-01T10:00:00",
+        "fin_original": "2027-01-02T10:00:00"
       }
     ],
     "guardia_franjas": [
-      "30/12/2026 10:00–31/12/2026 10:00",
-      "31/12/2026 10:00–01/01/2027 10:00"
+      "31/12/2026 10:00–01/01/2027 10:00",
+      "01/01/2027 10:00–02/01/2027 10:00"
     ],
     "lat": 38.62296456,
     "lng": -2.95632798,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "30/12/2026 10:00–31/12/2026 10:00 · 31/12/2026 10:00–01/01/2027 10:00"
+    "guardia_franja": "31/12/2026 10:00–01/01/2027 10:00 · 01/01/2027 10:00–02/01/2027 10:00"
   },
   {
     "id": "cof-ciudad-real-1110",
@@ -9653,5 +9618,39 @@
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_franja": "29/12/2026 10:00–29/12/2026 22:00"
+  },
+  {
+    "id": "cof-ciudad-real-1294",
+    "nombre": "MEDINA FERNANDEZ, JUAN CARLOS",
+    "direccion": "CAMINO VIEJO DE ALARCOS, 5",
+    "localidad": "Ciudad Real",
+    "sector": "",
+    "provincia": "Ciudad Real",
+    "telefono": "926213586",
+    "telefonos_adicionales": [],
+    "zona": "309",
+    "localidades_atendidas": [
+      "Ciudad Real"
+    ],
+    "guardia": false,
+    "fecha_guardia": "2027-01-01",
+    "fuente": "https://farmaciasdeguardia.cofcam.es/",
+    "guardia_localizada": false,
+    "guardia_intervalos": [
+      {
+        "inicio": "2027-01-01T21:30:00",
+        "fin": "2027-01-02T00:00:00",
+        "inicio_original": "2027-01-01T21:30:00",
+        "fin_original": "2027-01-02T09:30:00"
+      }
+    ],
+    "guardia_franjas": [
+      "01/01/2027 21:30–02/01/2027 09:30"
+    ],
+    "lat": 38.98085452,
+    "lng": -3.93954826,
+    "guardia_franja": "01/01/2027 21:30–02/01/2027 09:30",
+    "precision_ubicacion": "farmacia",
+    "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/"
   }
 ]

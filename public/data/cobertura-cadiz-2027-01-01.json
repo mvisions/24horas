@@ -1,0 +1,14 @@
+{
+  "fecha": "2027-01-01",
+  "provincia": "Cádiz",
+  "fuente": "https://www.cofcadiz.es/wp-json/vcomm/v1/farmacias/guardia",
+  "completa": false,
+  "consultas": [
+    {
+      "nombre": "API provincial",
+      "estado": "error",
+      "error": "fromisoformat: argument must be str"
+    }
+  ],
+  "calendario_actualizado": false
+}
