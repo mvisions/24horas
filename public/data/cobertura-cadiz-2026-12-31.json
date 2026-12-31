@@ -2,13 +2,16 @@
   "fecha": "2026-12-31",
   "provincia": "Cádiz",
   "fuente": "https://www.cofcadiz.es/wp-json/vcomm/v1/farmacias/guardia",
-  "completa": false,
+  "completa": true,
+  "consultado": "2026-12-31T05:07:13.574250+00:00",
   "consultas": [
     {
-      "nombre": "API provincial",
-      "estado": "error",
-      "error": "Expecting value: line 1 column 1 (char 0)"
+      "nombre": "API provincial, todas sus páginas",
+      "estado": "disponible",
+      "farmacias": 83
     }
   ],
-  "calendario_actualizado": false
+  "farmacias": 83,
+  "con_coordenadas": 83,
+  "calendario_actualizado": true
 }
