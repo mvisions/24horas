@@ -286788,7 +286788,7 @@
     "provincia": "Andorra",
     "telefono": "819219",
     "guardia": false,
-    "fecha_guardia": "2026-12-30",
+    "fecha_guardia": "2027-01-01",
     "fuente": "https://www.govern.ad/ca/tematiques/salut/assistencia-sanitaria/farmacies-de-guardia",
     "localidades_atendidas": [
       "Andorra"
@@ -286798,18 +286798,25 @@
     "ubicacion_pendiente_verificacion": true,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-30T00:00:00",
-        "fin": "2026-12-30T09:30:00",
-        "inicio_original": "2026-12-29T22:00:00",
-        "fin_original": "2026-12-30T09:30:00",
-        "tipo": "NIT/ NIGHT 22→9’30 · madrugada iniciada el 2026-12-29"
+        "inicio": "2027-01-01T09:30:00",
+        "fin": "2027-01-01T22:00:00",
+        "inicio_original": "2027-01-01T09:30:00",
+        "fin_original": "2027-01-01T22:00:00",
+        "tipo": "DIA/ DAY 9’30→22"
+      },
+      {
+        "inicio": "2027-01-01T22:00:00",
+        "fin": "2027-01-02T00:00:00",
+        "inicio_original": "2027-01-01T22:00:00",
+        "fin_original": "2027-01-02T09:30:00",
+        "tipo": "NIT/ NIGHT 22→9’30"
       }
     ],
     "guardia_franjas": [
-      "NIT/ NIGHT 22→9’30 · madrugada iniciada el 2026-12-29"
+      "DIA/ DAY 9’30→22",
+      "NIT/ NIGHT 22→9’30"
     ],
-    "fuente_documento": "https://www.govern.ad/documents/d/guest/farmacies_guardia_desembre_2026?download=true",
-    "guardia_desde_ayer": true,
+    "fuente_documento": "https://www.govern.ad/documents/d/guest/farmacies_guardia_gener_2027?download=true",
     "guardia_franja": null
   },
   {
@@ -357239,7 +357246,7 @@
     "telefono": "927147381",
     "fuente": "https://farmacias.cofcaceres.es/",
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-01",
     "localidades_atendidas": [
       "ACEBO",
       "CILLEROS",
@@ -357436,7 +357443,7 @@
     "telefono": "927369288",
     "fuente": "https://farmacias.cofcaceres.es/",
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-01",
     "localidades_atendidas": [
       "ALIA",
       "CAÑAMERO",
@@ -357466,13 +357473,10 @@
     "telefono": "927270054",
     "fuente": "https://farmacias.cofcaceres.es/",
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-01",
     "localidades_atendidas": [
       "ALISEDA",
-      "ARROYO DE LA LUZ",
-      "BROZAS",
-      "GARROVILLAS",
-      "NAVAS DEL MADROÑO"
+      "ARROYO DE LA LUZ"
     ],
     "guardia_franja": null,
     "guardia_franjas": [
@@ -357539,7 +357543,7 @@
     "telefono": "927151676",
     "fuente": "https://farmacias.cofcaceres.es/",
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-01",
     "localidades_atendidas": [
       "BERZOCANA",
       "CASTAÑAR DE IBOR",
@@ -357626,7 +357630,7 @@
     "telefono": "927674114",
     "fuente": "https://farmacias.cofcaceres.es/",
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-01",
     "localidades_atendidas": [
       "CAMINOMORISCO",
       "CASARES DE HURDES",
@@ -357653,7 +357657,7 @@
     "telefono": "927290016",
     "fuente": "https://farmacias.cofcaceres.es/",
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-01",
     "localidades_atendidas": [
       "CAÑAVERAL",
       "CASAR DE CACERES",
@@ -357789,7 +357793,7 @@
     "telefono": "927580023",
     "fuente": "https://farmacias.cofcaceres.es/",
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-01",
     "localidades_atendidas": [
       "CARBAJO",
       "CEDILLO",
@@ -357845,7 +357849,7 @@
     "telefono": "927347731",
     "fuente": "https://farmacias.cofcaceres.es/",
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-01",
     "localidades_atendidas": [
       "ABERTURA",
       "ALBALA",
@@ -357928,7 +357932,7 @@
     "telefono": "927393021",
     "fuente": "https://farmacias.cofcaceres.es/",
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-01",
     "localidades_atendidas": [
       "ACEHUCHE",
       "ALCANTARA",
@@ -357956,7 +357960,7 @@
     "telefono": "927675439",
     "fuente": "https://farmacias.cofcaceres.es/",
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-01",
     "localidades_atendidas": [
       "ACEITUNA",
       "AHIGAL",
@@ -358033,7 +358037,7 @@
     "telefono": "927460192",
     "fuente": "https://farmacias.cofcaceres.es/",
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-01",
     "localidades_atendidas": [
       "ALDEANUEVA DE LA VERA",
       "ARROYOMOLINOS DE LA VERA",
@@ -358225,7 +358229,7 @@
     "telefono": "927501142",
     "fuente": "https://farmacias.cofcaceres.es/",
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-01",
     "localidades_atendidas": [
       "CALZADILLA",
       "CASAS DE DON GOMEZ",
@@ -358340,7 +358344,7 @@
     "telefono": "927566156",
     "fuente": "https://farmacias.cofcaceres.es/",
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-01",
     "localidades_atendidas": [
       "GUIJO DE SANTA BARBARA",
       "JARANDILLA",
@@ -358371,7 +358375,7 @@
     "telefono": "927303149",
     "fuente": "https://farmacias.cofcaceres.es/",
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-01",
     "localidades_atendidas": [
       "HOLGUERA",
       "TORREJONCILLO"
@@ -358609,7 +358613,7 @@
     "telefono": "927320240",
     "fuente": "https://farmacias.cofcaceres.es/",
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-01",
     "localidades_atendidas": [
       "ALDEA DEL OBISPO",
       "ALDEACENTENERA",
@@ -359202,16 +359206,14 @@
     "telefono": "927530377",
     "fuente": "https://farmacias.cofcaceres.es/",
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-01",
     "localidades_atendidas": [
-      "ALMARAZ",
       "BELVIS DE MONROY",
       "BOHONAL DE IBOR",
       "CABAÑAS DEL CASTILLO",
-      "CASAS DE MIRAVETE",
+      "CARRASCALEJO",
       "CASATEJADA",
       "CASTAÑAR DE IBOR",
-      "DELEITOSA",
       "GORDO, EL",
       "MAJADAS DE TIETAR",
       "MILLANES DE LA MATA",
@@ -359220,12 +359222,10 @@
       "Oropesa",
       "PERALEDA DE LA MATA",
       "PERALEDA DE SAN ROMAN",
-      "PUEBLONUEVO DE MIRAMONTES",
       "ROBLEDOLLANO",
       "ROSALEJO",
-      "SAUCEDILLA",
-      "TALAYUELA",
-      "TIETAR"
+      "VALDELACASA DE TAJO",
+      "VILLAR DEL PEDROSO"
     ],
     "guardia_franja": null,
     "guardia_franjas": [
@@ -585884,7 +585884,7 @@
     "provincia": "Valladolid",
     "telefono": "653019355",
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-01",
     "guardia_franjas": [
       "Diurna provincial: hasta las 22:00; confirmar hora de inicio. Guardia localizada/no presencial; llamar antes de acudir."
     ],
@@ -585907,7 +585907,7 @@
     "provincia": "Valladolid",
     "telefono": "623946099",
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-01",
     "guardia_franjas": [
       "Día y noche: 24 horas según el cuadro provincial. Guardia localizada/no presencial; llamar antes de acudir."
     ],
@@ -585999,7 +585999,7 @@
     "provincia": "Valladolid",
     "telefono": "682692483",
     "guardia": false,
-    "fecha_guardia": "2026-12-17",
+    "fecha_guardia": "2027-01-01",
     "guardia_franjas": [
       "Día y noche: 24 horas según el cuadro provincial. Guardia localizada/no presencial; llamar antes de acudir."
     ],
@@ -586183,7 +586183,7 @@
     "provincia": "Valladolid",
     "telefono": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-01",
     "guardia_franjas": [
       "Nocturna capital: 22:00–09:30; sábados, domingos y festivos hasta 10:00 del día siguiente"
     ],
@@ -586252,7 +586252,7 @@
     "provincia": "Valladolid",
     "telefono": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-01",
     "guardia_franjas": [
       "Día y noche: 24 horas según el cuadro provincial."
     ],
@@ -586273,7 +586273,7 @@
     "provincia": "Valladolid",
     "telefono": "615953266",
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-01",
     "guardia_franjas": [
       "Día y noche: 24 horas según el cuadro provincial. Guardia localizada/no presencial; llamar antes de acudir."
     ],
@@ -586296,7 +586296,7 @@
     "provincia": "Valladolid",
     "telefono": "663170883",
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-01",
     "guardia_franjas": [
       "Día y noche: 24 horas según el cuadro provincial. Guardia localizada/no presencial; llamar antes de acudir."
     ],
@@ -586365,7 +586365,7 @@
     "provincia": "Valladolid",
     "telefono": "983373222",
     "guardia": false,
-    "fecha_guardia": "2026-12-29",
+    "fecha_guardia": "2027-01-01",
     "guardia_franjas": [
       "Diurna capital: laborables 09:30–22:00; sábados, domingos y festivos 10:00–22:00"
     ],
@@ -586911,9 +586911,9 @@
     "provincia": "Valladolid",
     "telefono": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-29",
+    "fecha_guardia": "2027-01-01",
     "guardia_franjas": [
-      "Nocturna capital: 22:00–09:30; sábados, domingos y festivos hasta 10:00 del día siguiente"
+      "Diurna capital: laborables 09:30–22:00; sábados, domingos y festivos 10:00–22:00"
     ],
     "localidades_atendidas": [
       "Valladolid"
@@ -587162,7 +587162,7 @@
     "provincia": "Valladolid",
     "telefono": "676825736",
     "guardia": false,
-    "fecha_guardia": "2026-12-20",
+    "fecha_guardia": "2027-01-01",
     "guardia_franjas": [
       "Día y noche: 24 horas según el cuadro provincial. Guardia localizada/no presencial; llamar antes de acudir."
     ],
@@ -587185,7 +587185,7 @@
     "provincia": "Valladolid",
     "telefono": "983811391",
     "guardia": false,
-    "fecha_guardia": "2026-11-08",
+    "fecha_guardia": "2027-01-01",
     "guardia_franjas": [
       "Día y noche: 24 horas según el cuadro provincial."
     ],
@@ -587321,11 +587321,11 @@
     "localidad": "Valladolid",
     "sector": "PILARICA",
     "provincia": "Valladolid",
-    "telefono": "983219734",
+    "telefono": null,
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-01",
     "guardia_franjas": [
-      "Diurna capital: laborables 09:30–22:00; sábados, domingos y festivos 10:00–22:00"
+      "Nocturna capital: 22:00–09:30; sábados, domingos y festivos hasta 10:00 del día siguiente"
     ],
     "localidades_atendidas": [
       "Valladolid"
@@ -587413,11 +587413,11 @@
     "localidad": "Valladolid",
     "sector": "ESPERANTO",
     "provincia": "Valladolid",
-    "telefono": null,
+    "telefono": "983232050",
     "guardia": false,
-    "fecha_guardia": "2026-12-08",
+    "fecha_guardia": "2027-01-01",
     "guardia_franjas": [
-      "Nocturna capital: 22:00–09:30; sábados, domingos y festivos hasta 10:00 del día siguiente"
+      "Diurna capital: laborables 09:30–22:00; sábados, domingos y festivos 10:00–22:00"
     ],
     "localidades_atendidas": [
       "Valladolid"
@@ -587438,7 +587438,7 @@
     "provincia": "Valladolid",
     "telefono": "983293354",
     "guardia": false,
-    "fecha_guardia": "2026-12-05",
+    "fecha_guardia": "2027-01-01",
     "guardia_franjas": [
       "Diurna capital: laborables 09:30–22:00; sábados, domingos y festivos 10:00–22:00"
     ],
@@ -587461,7 +587461,7 @@
     "provincia": "Valladolid",
     "telefono": "983291945",
     "guardia": false,
-    "fecha_guardia": "2026-12-05",
+    "fecha_guardia": "2027-01-01",
     "guardia_franjas": [
       "Diurna capital: laborables 09:30–22:00; sábados, domingos y festivos 10:00–22:00"
     ],
@@ -587484,7 +587484,7 @@
     "provincia": "Valladolid",
     "telefono": "983294024",
     "guardia": false,
-    "fecha_guardia": "2026-12-05",
+    "fecha_guardia": "2027-01-01",
     "guardia_franjas": [
       "Diurna capital: laborables 09:30–22:00; sábados, domingos y festivos 10:00–22:00"
     ],
@@ -587507,7 +587507,7 @@
     "provincia": "Valladolid",
     "telefono": null,
     "guardia": false,
-    "fecha_guardia": "2026-11-08",
+    "fecha_guardia": "2027-01-01",
     "guardia_franjas": [
       "Nocturna capital: 22:00–09:30; sábados, domingos y festivos hasta 10:00 del día siguiente"
     ],
@@ -590607,13 +590607,12 @@
     "telefono": "980510159",
     "fuente": "https://cofzamora.es/admin/config/media/ver_mes_completo",
     "guardia": false,
-    "fecha_guardia": "2026-12-02",
+    "fecha_guardia": "2027-01-01",
     "localidades_atendidas": [
       "Zamora"
     ],
     "guardia_franja": null,
     "guardia_franjas": [
-      "Guardia diurna COF Zamora; horario exacto pendiente, confirmar por teléfono.",
       "Guardia nocturna COF Zamora; horario exacto pendiente, confirmar por teléfono."
     ],
     "guardia_intervalos": [],
@@ -590763,7 +590762,7 @@
     "telefono": "980531417",
     "fuente": "https://cofzamora.es/admin/config/media/ver_mes_completo",
     "guardia": false,
-    "fecha_guardia": "2026-12-29",
+    "fecha_guardia": "2027-01-01",
     "localidades_atendidas": [
       "Zamora"
     ],
