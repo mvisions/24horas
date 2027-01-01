@@ -8,19 +8,19 @@
     "telefono": "975128031",
     "fuente": "https://www.cofsoria.es/ciudadanos/farmacias-de-guardia/",
     "guardia": false,
-    "fecha_guardia": "2026-11-02",
+    "fecha_guardia": "2027-01-02",
     "localidades_atendidas": [
       "Soria"
     ],
-    "guardia_franja": "Madrugada: guardia 24 horas de Soria Capital del día anterior · 00:00–09:00 · Puede ser guardia localizada (Orden de 2/3/1998, BOCYL 10/3/1998): si está cerrada, llamar al teléfono expuesto en la fachada.",
+    "guardia_franja": "Guardia 24 horas COF Soria · 09:00–09:00 del día siguiente · Puede ser guardia localizada (Orden de 2/3/1998, BOCYL 10/3/1998): si está cerrada, llamar al teléfono expuesto en la fachada.",
     "guardia_franjas": [
-      "Madrugada: guardia 24 horas de Soria Capital del día anterior · 00:00–09:00",
+      "Guardia 24 horas COF Soria · 09:00–09:00 del día siguiente",
       "Puede ser guardia localizada (Orden de 2/3/1998, BOCYL 10/3/1998): si está cerrada, llamar al teléfono expuesto en la fachada."
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2026-11-02T00:00:00+01:00",
-        "fin": "2026-11-02T09:00:00+01:00"
+        "inicio": "2027-01-02T09:00:00+01:00",
+        "fin": "2027-01-03T09:00:00+01:00"
       }
     ],
     "lat": 41.7606556,
@@ -31,7 +31,6 @@
       "lng": -2.46821,
       "fuente": "https://www.cofsoria.es/ciudadanos/farmacias-de-guardia/?farmacia=65"
     },
-    "guardia_desde_ayer": true,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://www.openstreetmap.org/node/541474469",
     "nota_ubicacion": "Ubicación contrastada: el mapa oficial de la fuente de guardias y una farmacia de OpenStreetMap coinciden a 9 m.",
@@ -114,7 +113,7 @@
     "telefono": "975301281",
     "fuente": "https://www.cofsoria.es/ciudadanos/farmacias-de-guardia/",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "localidades_atendidas": [
       "Almazán"
     ],
@@ -332,7 +331,7 @@
     "telefono": "975390042",
     "fuente": "https://www.cofsoria.es/ciudadanos/farmacias-de-guardia/",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "localidades_atendidas": [
       "Almenar de Soria"
     ],
@@ -361,7 +360,7 @@
     "telefono": "600561739",
     "fuente": "https://www.cofsoria.es/ciudadanos/farmacias-de-guardia/",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "localidades_atendidas": [
       "Duruelo de la Sierra"
     ],
@@ -395,7 +394,7 @@
     "telefono": "976645512",
     "fuente": "https://www.cofsoria.es/ciudadanos/farmacias-de-guardia/",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "localidades_atendidas": [
       "Ólvega"
     ],
@@ -424,7 +423,7 @@
     "telefono": "975350208",
     "fuente": "https://www.cofsoria.es/ciudadanos/farmacias-de-guardia/",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "localidades_atendidas": [
       "San Esteban de Gormaz"
     ],
@@ -790,7 +789,7 @@
     "telefono": "975340052",
     "fuente": "https://www.cofsoria.es/ciudadanos/farmacias-de-guardia/",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "localidades_atendidas": [
       "Burgo de Osma (El)"
     ],
@@ -887,18 +886,18 @@
     "telefono": "975224645",
     "fuente": "https://www.cofsoria.es/ciudadanos/farmacias-de-guardia/",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "localidades_atendidas": [
       "Soria"
     ],
-    "guardia_franja": "Guardia 24 horas COF Soria · 09:00–09:00 del día siguiente · Puede ser guardia localizada (Orden de 2/3/1998, BOCYL 10/3/1998): si está cerrada, llamar al teléfono expuesto en la fachada.",
+    "guardia_franja": "Madrugada: guardia 24 horas de Soria Capital del día anterior · 00:00–09:00 · Puede ser guardia localizada (Orden de 2/3/1998, BOCYL 10/3/1998): si está cerrada, llamar al teléfono expuesto en la fachada.",
     "guardia_franjas": [
-      "Guardia 24 horas COF Soria · 09:00–09:00 del día siguiente",
+      "Madrugada: guardia 24 horas de Soria Capital del día anterior · 00:00–09:00",
       "Puede ser guardia localizada (Orden de 2/3/1998, BOCYL 10/3/1998): si está cerrada, llamar al teléfono expuesto en la fachada."
     ],
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T09:00:00+01:00",
+        "inicio": "2027-01-02T00:00:00+01:00",
         "fin": "2027-01-02T09:00:00+01:00"
       }
     ],
@@ -910,6 +909,7 @@
       "lng": -2.47364,
       "fuente": "https://www.cofsoria.es/ciudadanos/farmacias-de-guardia/?farmacia=106"
     },
+    "guardia_desde_ayer": true,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://www.openstreetmap.org/node/541474466",
     "nota_ubicacion": "Ubicación contrastada: la dirección y una farmacia de OpenStreetMap coinciden a 5 m.",

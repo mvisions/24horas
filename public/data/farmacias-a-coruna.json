@@ -242,7 +242,7 @@
     "provincia": "A Coruña",
     "telefono": "981293902",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "A Coruña"
@@ -251,10 +251,10 @@
     "lng": null,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T00:00:00",
-        "fin": "2027-01-02T00:00:00",
-        "inicio_original": "2027-01-01T00:00:00",
-        "fin_original": "2027-01-02T00:00:00",
+        "inicio": "2027-01-02T00:00:00",
+        "fin": "2027-01-03T00:00:00",
+        "inicio_original": "2027-01-02T00:00:00",
+        "fin_original": "2027-01-03T00:00:00",
         "tipo": "Diurno y Nocturno"
       }
     ],
@@ -302,7 +302,7 @@
     "provincia": "A Coruña",
     "telefono": "981583156",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "Santiago de Compostela"
@@ -311,10 +311,10 @@
     "lng": -8.526703,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T00:00:00",
-        "fin": "2027-01-02T00:00:00",
-        "inicio_original": "2027-01-01T00:00:00",
-        "fin_original": "2027-01-02T00:00:00",
+        "inicio": "2027-01-02T00:00:00",
+        "fin": "2027-01-03T00:00:00",
+        "inicio_original": "2027-01-02T00:00:00",
+        "fin_original": "2027-01-03T00:00:00",
         "tipo": "Diurno y Nocturno"
       }
     ],
@@ -464,7 +464,7 @@
     "provincia": "A Coruña",
     "telefono": "981885076",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "Negreira"
@@ -473,17 +473,17 @@
     "lng": -8.735947,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T09:00:00",
-        "fin": "2027-01-02T00:00:00",
-        "inicio_original": "2027-01-01T09:00:00",
-        "fin_original": "2027-01-02T09:30:00",
+        "inicio": "2027-01-02T00:00:00",
+        "fin": "2027-01-03T00:00:00",
+        "inicio_original": "2027-01-02T00:00:00",
+        "fin_original": "2027-01-03T00:00:00",
         "tipo": "Diurno y Nocturno"
       }
     ],
     "guardia_franjas": [
-      "Diurno y Nocturno: 09:00 - 09:30 (día posterior)"
+      "Diurno y Nocturno: 24 Horas"
     ],
-    "guardia_franja": "Diurno y Nocturno: 09:00 - 09:30 (día posterior)",
+    "guardia_franja": "Diurno y Nocturno: 24 Horas",
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://www.cofc.es/farmacia/index",
     "ajuste_ubicacion_m": 7.4,
@@ -756,7 +756,7 @@
     "provincia": "A Coruña",
     "telefono": "981643005",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "A Laracha"
@@ -765,17 +765,17 @@
     "lng": null,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T09:00:00",
-        "fin": "2027-01-02T00:00:00",
-        "inicio_original": "2027-01-01T09:00:00",
-        "fin_original": "2027-01-02T09:30:00",
+        "inicio": "2027-01-02T00:00:00",
+        "fin": "2027-01-03T00:00:00",
+        "inicio_original": "2027-01-02T00:00:00",
+        "fin_original": "2027-01-03T00:00:00",
         "tipo": "Diurno y Nocturno"
       }
     ],
     "guardia_franjas": [
-      "Diurno y Nocturno: 09:00 - 09:30 (día posterior)"
+      "Diurno y Nocturno: 24 Horas"
     ],
-    "guardia_franja": "Diurno y Nocturno: 09:00 - 09:30 (día posterior)"
+    "guardia_franja": "Diurno y Nocturno: 24 Horas"
   },
   {
     "id": "cof-a-coruna-C-235-F",
@@ -895,7 +895,7 @@
     "provincia": "A Coruña",
     "telefono": "981680737",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "Ordes"
@@ -904,10 +904,10 @@
     "lng": null,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T09:00:00",
-        "fin": "2027-01-01T22:00:00",
-        "inicio_original": "2027-01-01T09:00:00",
-        "fin_original": "2027-01-01T22:00:00",
+        "inicio": "2027-01-02T09:00:00",
+        "fin": "2027-01-02T22:00:00",
+        "inicio_original": "2027-01-02T09:00:00",
+        "fin_original": "2027-01-02T22:00:00",
         "tipo": "Diurno"
       }
     ],
@@ -925,7 +925,7 @@
     "provincia": "A Coruña",
     "telefono": "981501371",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "Arzúa"
@@ -934,17 +934,17 @@
     "lng": null,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T09:00:00",
-        "fin": "2027-01-02T00:00:00",
-        "inicio_original": "2027-01-01T09:00:00",
-        "fin_original": "2027-01-02T09:30:00",
+        "inicio": "2027-01-02T00:00:00",
+        "fin": "2027-01-03T00:00:00",
+        "inicio_original": "2027-01-02T00:00:00",
+        "fin_original": "2027-01-03T00:00:00",
         "tipo": "Diurno y Nocturno"
       }
     ],
     "guardia_franjas": [
-      "Diurno y Nocturno: 09:00 - 09:30 (día posterior)"
+      "Diurno y Nocturno: 24 Horas"
     ],
-    "guardia_franja": "Diurno y Nocturno: 09:00 - 09:30 (día posterior)"
+    "guardia_franja": "Diurno y Nocturno: 24 Horas"
   },
   {
     "id": "cof-a-coruna-C-343-F",
@@ -997,7 +997,7 @@
     "provincia": "A Coruña",
     "telefono": "981480021",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "Cedeira"
@@ -1006,17 +1006,17 @@
     "lng": null,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T09:30:00",
-        "fin": "2027-01-02T00:00:00",
-        "inicio_original": "2027-01-01T09:30:00",
-        "fin_original": "2027-01-02T09:30:00",
+        "inicio": "2027-01-02T00:00:00",
+        "fin": "2027-01-03T00:00:00",
+        "inicio_original": "2027-01-02T00:00:00",
+        "fin_original": "2027-01-03T00:00:00",
         "tipo": "Diurno y Nocturno"
       }
     ],
     "guardia_franjas": [
-      "Diurno y Nocturno: 09:30 - 09:30 (día posterior)"
+      "Diurno y Nocturno: 24 Horas"
     ],
-    "guardia_franja": "Diurno y Nocturno: 09:30 - 09:30 (día posterior)"
+    "guardia_franja": "Diurno y Nocturno: 24 Horas"
   },
   {
     "id": "cof-a-coruna-C-426-F",
@@ -1122,7 +1122,7 @@
     "provincia": "A Coruña",
     "telefono": "981203842",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "A Coruña"
@@ -1131,10 +1131,10 @@
     "lng": -8.398064,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T00:00:00",
-        "fin": "2027-01-02T00:00:00",
-        "inicio_original": "2027-01-01T00:00:00",
-        "fin_original": "2027-01-02T00:00:00",
+        "inicio": "2027-01-02T00:00:00",
+        "fin": "2027-01-03T00:00:00",
+        "inicio_original": "2027-01-02T00:00:00",
+        "fin_original": "2027-01-03T00:00:00",
         "tipo": "Diurno y Nocturno"
       }
     ],
@@ -1157,7 +1157,7 @@
     "provincia": "A Coruña",
     "telefono": "981460943",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "Mugardos"
@@ -1166,10 +1166,10 @@
     "lng": -8.198694,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T00:00:00",
-        "fin": "2027-01-02T00:00:00",
-        "inicio_original": "2027-01-01T00:00:00",
-        "fin_original": "2027-01-02T00:00:00",
+        "inicio": "2027-01-02T00:00:00",
+        "fin": "2027-01-03T00:00:00",
+        "inicio_original": "2027-01-02T00:00:00",
+        "fin_original": "2027-01-03T00:00:00",
         "tipo": "Diurno y Nocturno"
       }
     ],
@@ -1192,7 +1192,7 @@
     "provincia": "A Coruña",
     "telefono": "981139105",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "A Coruña"
@@ -1201,10 +1201,10 @@
     "lng": -8.3841,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T00:00:00",
-        "fin": "2027-01-02T00:00:00",
-        "inicio_original": "2027-01-01T00:00:00",
-        "fin_original": "2027-01-02T00:00:00",
+        "inicio": "2027-01-02T00:00:00",
+        "fin": "2027-01-03T00:00:00",
+        "inicio_original": "2027-01-02T00:00:00",
+        "fin_original": "2027-01-03T00:00:00",
         "tipo": "Diurno y Nocturno"
       }
     ],
@@ -1227,7 +1227,7 @@
     "provincia": "A Coruña",
     "telefono": "981745165",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "Cee"
@@ -1236,17 +1236,17 @@
     "lng": null,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T09:30:00",
-        "fin": "2027-01-02T00:00:00",
-        "inicio_original": "2027-01-01T09:30:00",
-        "fin_original": "2027-01-02T09:30:00",
+        "inicio": "2027-01-02T00:00:00",
+        "fin": "2027-01-03T00:00:00",
+        "inicio_original": "2027-01-02T00:00:00",
+        "fin_original": "2027-01-03T00:00:00",
         "tipo": "Diurno y Nocturno"
       }
     ],
     "guardia_franjas": [
-      "Diurno y Nocturno: 09:30 - 09:30 (día posterior)"
+      "Diurno y Nocturno: 24 Horas"
     ],
-    "guardia_franja": "Diurno y Nocturno: 09:30 - 09:30 (día posterior)"
+    "guardia_franja": "Diurno y Nocturno: 24 Horas"
   },
   {
     "id": "cof-a-coruna-C-258-F",
@@ -1287,7 +1287,7 @@
     "provincia": "A Coruña",
     "telefono": "981592172",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "Santiago de Compostela"
@@ -1296,10 +1296,10 @@
     "lng": -8.551195,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T00:00:00",
-        "fin": "2027-01-02T00:00:00",
-        "inicio_original": "2027-01-01T00:00:00",
-        "fin_original": "2027-01-02T00:00:00",
+        "inicio": "2027-01-02T00:00:00",
+        "fin": "2027-01-03T00:00:00",
+        "inicio_original": "2027-01-02T00:00:00",
+        "fin_original": "2027-01-03T00:00:00",
         "tipo": "Diurno y Nocturno"
       }
     ],
@@ -1419,7 +1419,7 @@
     "provincia": "A Coruña",
     "telefono": "981593391",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "Santiago de Compostela"
@@ -1428,10 +1428,10 @@
     "lng": -8.5476436,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T09:00:00",
-        "fin": "2027-01-01T22:00:00",
-        "inicio_original": "2027-01-01T09:00:00",
-        "fin_original": "2027-01-01T22:00:00",
+        "inicio": "2027-01-02T09:00:00",
+        "fin": "2027-01-02T22:00:00",
+        "inicio_original": "2027-01-02T09:00:00",
+        "fin_original": "2027-01-02T22:00:00",
         "tipo": "Diurno"
       }
     ],
@@ -1454,7 +1454,7 @@
     "provincia": "A Coruña",
     "telefono": "981599702",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "Santiago de Compostela"
@@ -1463,10 +1463,10 @@
     "lng": -8.5508358,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T09:00:00",
-        "fin": "2027-01-01T22:30:00",
-        "inicio_original": "2027-01-01T09:00:00",
-        "fin_original": "2027-01-01T22:30:00",
+        "inicio": "2027-01-02T09:00:00",
+        "fin": "2027-01-02T22:30:00",
+        "inicio_original": "2027-01-02T09:00:00",
+        "fin_original": "2027-01-02T22:30:00",
         "tipo": "Diurno"
       }
     ],
@@ -1489,7 +1489,7 @@
     "provincia": "A Coruña",
     "telefono": "981352138",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "Ferrol"
@@ -1498,10 +1498,10 @@
     "lng": -8.232275,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T09:30:00",
-        "fin": "2027-01-01T22:00:00",
-        "inicio_original": "2027-01-01T09:30:00",
-        "fin_original": "2027-01-01T22:00:00",
+        "inicio": "2027-01-02T09:30:00",
+        "fin": "2027-01-02T22:00:00",
+        "inicio_original": "2027-01-02T09:30:00",
+        "fin_original": "2027-01-02T22:00:00",
         "tipo": "Diurno"
       }
     ],
@@ -1554,7 +1554,7 @@
     "provincia": "A Coruña",
     "telefono": "981585895",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "Santiago de Compostela"
@@ -1563,10 +1563,10 @@
     "lng": null,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T08:30:00",
-        "fin": "2027-01-01T22:00:00",
-        "inicio_original": "2027-01-01T08:30:00",
-        "fin_original": "2027-01-01T22:00:00",
+        "inicio": "2027-01-02T08:30:00",
+        "fin": "2027-01-02T22:00:00",
+        "inicio_original": "2027-01-02T08:30:00",
+        "fin_original": "2027-01-02T22:00:00",
         "tipo": "Diurno"
       }
     ],
@@ -1584,7 +1584,7 @@
     "provincia": "A Coruña",
     "telefono": "981252438",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "A Coruña"
@@ -1593,10 +1593,10 @@
     "lng": null,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T09:00:00",
-        "fin": "2027-01-01T22:00:00",
-        "inicio_original": "2027-01-01T09:00:00",
-        "fin_original": "2027-01-01T22:00:00",
+        "inicio": "2027-01-02T09:00:00",
+        "fin": "2027-01-02T22:00:00",
+        "inicio_original": "2027-01-02T09:00:00",
+        "fin_original": "2027-01-02T22:00:00",
         "tipo": "Diurno"
       }
     ],
@@ -1614,7 +1614,7 @@
     "provincia": "A Coruña",
     "telefono": "981590397",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "Santiago de Compostela"
@@ -1623,10 +1623,10 @@
     "lng": -8.540861,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T09:00:00",
-        "fin": "2027-01-01T22:30:00",
-        "inicio_original": "2027-01-01T09:00:00",
-        "fin_original": "2027-01-01T22:30:00",
+        "inicio": "2027-01-02T09:00:00",
+        "fin": "2027-01-02T22:30:00",
+        "inicio_original": "2027-01-02T09:00:00",
+        "fin_original": "2027-01-02T22:30:00",
         "tipo": "Diurno"
       }
     ],
@@ -1679,7 +1679,7 @@
     "provincia": "A Coruña",
     "telefono": "981586835",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "Santiago de Compostela"
@@ -1688,10 +1688,10 @@
     "lng": null,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T09:00:00",
-        "fin": "2027-01-01T22:00:00",
-        "inicio_original": "2027-01-01T09:00:00",
-        "fin_original": "2027-01-01T22:00:00",
+        "inicio": "2027-01-02T09:00:00",
+        "fin": "2027-01-02T22:00:00",
+        "inicio_original": "2027-01-02T09:00:00",
+        "fin_original": "2027-01-02T22:00:00",
         "tipo": "Diurno"
       }
     ],
@@ -1709,7 +1709,7 @@
     "provincia": "A Coruña",
     "telefono": "981321468",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "Ferrol"
@@ -1718,10 +1718,10 @@
     "lng": null,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T09:00:00",
-        "fin": "2027-01-01T22:00:00",
-        "inicio_original": "2027-01-01T09:00:00",
-        "fin_original": "2027-01-01T22:00:00",
+        "inicio": "2027-01-02T09:00:00",
+        "fin": "2027-01-02T22:00:00",
+        "inicio_original": "2027-01-02T09:00:00",
+        "fin_original": "2027-01-02T22:00:00",
         "tipo": "Diurno"
       }
     ],
@@ -1739,7 +1739,7 @@
     "provincia": "A Coruña",
     "telefono": "981599225",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "Santiago de Compostela"
@@ -1748,10 +1748,10 @@
     "lng": null,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T08:45:00",
-        "fin": "2027-01-01T22:15:00",
-        "inicio_original": "2027-01-01T08:45:00",
-        "fin_original": "2027-01-01T22:15:00",
+        "inicio": "2027-01-02T08:45:00",
+        "fin": "2027-01-02T22:15:00",
+        "inicio_original": "2027-01-02T08:45:00",
+        "fin_original": "2027-01-02T22:15:00",
         "tipo": "Diurno"
       }
     ],
@@ -1864,7 +1864,7 @@
     "provincia": "A Coruña",
     "telefono": "981252029",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "A Coruña"
@@ -1873,10 +1873,10 @@
     "lng": -8.4227178,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T09:30:00",
-        "fin": "2027-01-01T22:00:00",
-        "inicio_original": "2027-01-01T09:30:00",
-        "fin_original": "2027-01-01T22:00:00",
+        "inicio": "2027-01-02T09:30:00",
+        "fin": "2027-01-02T22:00:00",
+        "inicio_original": "2027-01-02T09:30:00",
+        "fin_original": "2027-01-02T22:00:00",
         "tipo": "Diurno"
       }
     ],
@@ -1899,7 +1899,7 @@
     "provincia": "A Coruña",
     "telefono": "981352034",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "Ferrol"
@@ -1908,17 +1908,17 @@
     "lng": null,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T00:00:00",
-        "fin": "2027-01-01T22:00:00",
-        "inicio_original": "2027-01-01T00:00:00",
-        "fin_original": "2027-01-01T22:00:00",
-        "tipo": "Completo"
+        "inicio": "2027-01-02T09:00:00",
+        "fin": "2027-01-02T22:00:00",
+        "inicio_original": "2027-01-02T09:00:00",
+        "fin_original": "2027-01-02T22:00:00",
+        "tipo": "Diurno"
       }
     ],
     "guardia_franjas": [
-      "Completo: 00:00 - 22:00"
+      "Diurno: 09:00 - 22:00"
     ],
-    "guardia_franja": "Completo: 00:00 - 22:00"
+    "guardia_franja": "Diurno: 09:00 - 22:00"
   },
   {
     "id": "cof-a-coruna-C-022-F",
@@ -1929,7 +1929,7 @@
     "provincia": "A Coruña",
     "telefono": "981253237",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "A Coruña"
@@ -1938,10 +1938,10 @@
     "lng": -8.4229798,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T09:00:00",
-        "fin": "2027-01-01T22:00:00",
-        "inicio_original": "2027-01-01T09:00:00",
-        "fin_original": "2027-01-01T22:00:00",
+        "inicio": "2027-01-02T09:00:00",
+        "fin": "2027-01-02T22:00:00",
+        "inicio_original": "2027-01-02T09:00:00",
+        "fin_original": "2027-01-02T22:00:00",
         "tipo": "Diurno"
       }
     ],
@@ -1963,7 +1963,7 @@
     "provincia": "A Coruña",
     "telefono": "981364089",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "Ferrol"
@@ -1972,10 +1972,10 @@
     "lng": -8.234046,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T09:30:00",
-        "fin": "2027-01-01T22:30:00",
-        "inicio_original": "2027-01-01T09:30:00",
-        "fin_original": "2027-01-01T22:30:00",
+        "inicio": "2027-01-02T09:30:00",
+        "fin": "2027-01-02T22:30:00",
+        "inicio_original": "2027-01-02T09:30:00",
+        "fin_original": "2027-01-02T22:30:00",
         "tipo": "Diurno"
       }
     ],
@@ -2028,7 +2028,7 @@
     "provincia": "A Coruña",
     "telefono": "981255147",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "A Coruña"
@@ -2037,10 +2037,10 @@
     "lng": -8.4182396,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T09:00:00",
-        "fin": "2027-01-01T22:00:00",
-        "inicio_original": "2027-01-01T09:00:00",
-        "fin_original": "2027-01-01T22:00:00",
+        "inicio": "2027-01-02T09:00:00",
+        "fin": "2027-01-02T22:00:00",
+        "inicio_original": "2027-01-02T09:00:00",
+        "fin_original": "2027-01-02T22:00:00",
         "tipo": "Diurno"
       }
     ],
@@ -2063,7 +2063,7 @@
     "provincia": "A Coruña",
     "telefono": "981852004",
     "guardia": false,
-    "fecha_guardia": "2026-12-17",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "Mazaricos"
@@ -2072,17 +2072,17 @@
     "lng": null,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-17T09:15:00",
-        "fin": "2026-12-17T22:00:00",
-        "inicio_original": "2026-12-17T09:15:00",
-        "fin_original": "2026-12-17T22:00:00",
+        "inicio": "2027-01-02T09:30:00",
+        "fin": "2027-01-02T22:00:00",
+        "inicio_original": "2027-01-02T09:30:00",
+        "fin_original": "2027-01-02T22:00:00",
         "tipo": "Diurno"
       }
     ],
     "guardia_franjas": [
-      "Diurno: 09:15 - 22:00"
+      "Diurno: 09:30 - 22:00"
     ],
-    "guardia_franja": "Diurno: 09:15 - 22:00"
+    "guardia_franja": "Diurno: 09:30 - 22:00"
   },
   {
     "id": "cof-a-coruna-C-043-F",
@@ -2093,7 +2093,7 @@
     "provincia": "A Coruña",
     "telefono": "881126573",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "A Coruña"
@@ -2102,10 +2102,10 @@
     "lng": null,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T09:00:00",
-        "fin": "2027-01-01T22:00:00",
-        "inicio_original": "2027-01-01T09:00:00",
-        "fin_original": "2027-01-01T22:00:00",
+        "inicio": "2027-01-02T09:00:00",
+        "fin": "2027-01-02T22:00:00",
+        "inicio_original": "2027-01-02T09:00:00",
+        "fin_original": "2027-01-02T22:00:00",
         "tipo": "Diurno"
       }
     ],
@@ -2123,7 +2123,7 @@
     "provincia": "A Coruña",
     "telefono": "981222134",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "A Coruña"
@@ -2132,10 +2132,10 @@
     "lng": -8.4018634,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T09:00:00",
-        "fin": "2027-01-01T22:30:00",
-        "inicio_original": "2027-01-01T09:00:00",
-        "fin_original": "2027-01-01T22:30:00",
+        "inicio": "2027-01-02T09:00:00",
+        "fin": "2027-01-02T22:30:00",
+        "inicio_original": "2027-01-02T09:00:00",
+        "fin_original": "2027-01-02T22:30:00",
         "tipo": "Diurno"
       }
     ],
@@ -2188,7 +2188,7 @@
     "provincia": "A Coruña",
     "telefono": "981232712",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "A Coruña"
@@ -2197,10 +2197,10 @@
     "lng": -8.4138043,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T09:00:00",
-        "fin": "2027-01-01T22:30:00",
-        "inicio_original": "2027-01-01T09:00:00",
-        "fin_original": "2027-01-01T22:30:00",
+        "inicio": "2027-01-02T09:00:00",
+        "fin": "2027-01-02T22:30:00",
+        "inicio_original": "2027-01-02T09:00:00",
+        "fin_original": "2027-01-02T22:30:00",
         "tipo": "Diurno"
       }
     ],
@@ -2490,7 +2490,7 @@
     "provincia": "A Coruña",
     "telefono": "981405083",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "Cariño"
@@ -2499,17 +2499,17 @@
     "lng": null,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T09:00:00",
-        "fin": "2027-01-02T00:00:00",
-        "inicio_original": "2027-01-01T09:00:00",
-        "fin_original": "2027-01-02T09:30:00",
+        "inicio": "2027-01-02T00:00:00",
+        "fin": "2027-01-03T00:00:00",
+        "inicio_original": "2027-01-02T00:00:00",
+        "fin_original": "2027-01-03T00:00:00",
         "tipo": "Diurno y Nocturno"
       }
     ],
     "guardia_franjas": [
-      "Diurno y Nocturno: 09:00 - 09:30 (día posterior)"
+      "Diurno y Nocturno: 24 Horas"
     ],
-    "guardia_franja": "Diurno y Nocturno: 09:00 - 09:30 (día posterior)"
+    "guardia_franja": "Diurno y Nocturno: 24 Horas"
   },
   {
     "id": "cof-a-coruna-C-564-F",
@@ -2690,7 +2690,7 @@
     "provincia": "A Coruña",
     "telefono": "981411024",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "Cerdido"
@@ -2699,17 +2699,17 @@
     "lng": -7.952179,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T09:00:00",
-        "fin": "2027-01-02T00:00:00",
-        "inicio_original": "2027-01-01T09:00:00",
-        "fin_original": "2027-01-02T09:30:00",
+        "inicio": "2027-01-02T00:00:00",
+        "fin": "2027-01-03T00:00:00",
+        "inicio_original": "2027-01-02T00:00:00",
+        "fin_original": "2027-01-03T00:00:00",
         "tipo": "Diurno y Nocturno"
       }
     ],
     "guardia_franjas": [
-      "Diurno y Nocturno: 09:00 - 09:30 (día posterior)"
+      "Diurno y Nocturno: 24 Horas"
     ],
-    "guardia_franja": "Diurno y Nocturno: 09:00 - 09:30 (día posterior)",
+    "guardia_franja": "Diurno y Nocturno: 24 Horas",
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://www.cofc.es/farmacia/index",
     "ajuste_ubicacion_m": 6.3,
@@ -2797,7 +2797,7 @@
     "provincia": "A Coruña",
     "telefono": "981505307",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "Melide"
@@ -2806,17 +2806,17 @@
     "lng": null,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T09:30:00",
-        "fin": "2027-01-02T00:00:00",
-        "inicio_original": "2027-01-01T09:30:00",
-        "fin_original": "2027-01-02T09:30:00",
+        "inicio": "2027-01-02T00:00:00",
+        "fin": "2027-01-03T00:00:00",
+        "inicio_original": "2027-01-02T00:00:00",
+        "fin_original": "2027-01-03T00:00:00",
         "tipo": "Diurno y Nocturno"
       }
     ],
     "guardia_franjas": [
-      "Diurno y Nocturno: 09:30 - 09:30 (día posterior)"
+      "Diurno y Nocturno: 24 Horas"
     ],
-    "guardia_franja": "Diurno y Nocturno: 09:30 - 09:30 (día posterior)"
+    "guardia_franja": "Diurno y Nocturno: 24 Horas"
   },
   {
     "id": "cof-a-coruna-C-456-F",
@@ -3015,7 +3015,7 @@
     "provincia": "A Coruña",
     "telefono": "981844552",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "Boiro"
@@ -3024,17 +3024,17 @@
     "lng": null,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T09:30:00",
-        "fin": "2027-01-02T00:00:00",
-        "inicio_original": "2027-01-01T09:30:00",
-        "fin_original": "2027-01-02T09:30:00",
+        "inicio": "2027-01-02T00:00:00",
+        "fin": "2027-01-03T00:00:00",
+        "inicio_original": "2027-01-02T00:00:00",
+        "fin_original": "2027-01-03T00:00:00",
         "tipo": "Diurno y Nocturno"
       }
     ],
     "guardia_franjas": [
-      "Diurno y Nocturno: 09:30 - 09:30 (día posterior)"
+      "Diurno y Nocturno: 24 Horas"
     ],
-    "guardia_franja": "Diurno y Nocturno: 09:30 - 09:30 (día posterior)"
+    "guardia_franja": "Diurno y Nocturno: 24 Horas"
   },
   {
     "id": "cof-a-coruna-C-270-F",
@@ -3244,7 +3244,7 @@
     "provincia": "A Coruña",
     "telefono": "981434145",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "Pontedeume"
@@ -3253,17 +3253,17 @@
     "lng": null,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T09:00:00",
-        "fin": "2027-01-02T00:00:00",
-        "inicio_original": "2027-01-01T09:00:00",
-        "fin_original": "2027-01-02T09:30:00",
+        "inicio": "2027-01-02T00:00:00",
+        "fin": "2027-01-03T00:00:00",
+        "inicio_original": "2027-01-02T00:00:00",
+        "fin_original": "2027-01-03T00:00:00",
         "tipo": "Diurno y Nocturno"
       }
     ],
     "guardia_franjas": [
-      "Diurno y Nocturno: 09:00 - 09:30 (día posterior)"
+      "Diurno y Nocturno: 24 Horas"
     ],
-    "guardia_franja": "Diurno y Nocturno: 09:00 - 09:30 (día posterior)"
+    "guardia_franja": "Diurno y Nocturno: 24 Horas"
   },
   {
     "id": "cof-a-coruna-C-151-F",
@@ -3408,7 +3408,7 @@
     "provincia": "A Coruña",
     "telefono": "881935668",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "As Pontes"
@@ -3417,17 +3417,17 @@
     "lng": null,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T09:00:00",
-        "fin": "2027-01-02T00:00:00",
-        "inicio_original": "2027-01-01T09:00:00",
-        "fin_original": "2027-01-02T09:30:00",
+        "inicio": "2027-01-02T00:00:00",
+        "fin": "2027-01-03T00:00:00",
+        "inicio_original": "2027-01-02T00:00:00",
+        "fin_original": "2027-01-03T00:00:00",
         "tipo": "Diurno y Nocturno"
       }
     ],
     "guardia_franjas": [
-      "Diurno y Nocturno: 09:00 - 09:30 (día posterior)"
+      "Diurno y Nocturno: 24 Horas"
     ],
-    "guardia_franja": "Diurno y Nocturno: 09:00 - 09:30 (día posterior)"
+    "guardia_franja": "Diurno y Nocturno: 24 Horas"
   },
   {
     "id": "cof-a-coruna-C-066-F",
@@ -3563,7 +3563,7 @@
     "provincia": "A Coruña",
     "telefono": "981850114",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "Outes"
@@ -3572,17 +3572,17 @@
     "lng": null,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T08:30:00",
-        "fin": "2027-01-01T22:00:00",
-        "inicio_original": "2027-01-01T08:30:00",
-        "fin_original": "2027-01-01T22:00:00",
+        "inicio": "2027-01-02T09:30:00",
+        "fin": "2027-01-02T22:00:00",
+        "inicio_original": "2027-01-02T09:30:00",
+        "fin_original": "2027-01-02T22:00:00",
         "tipo": "Diurno"
       }
     ],
     "guardia_franjas": [
-      "Diurno: 08:30 - 22:00"
+      "Diurno: 09:30 - 22:00"
     ],
-    "guardia_franja": "Diurno: 08:30 - 22:00"
+    "guardia_franja": "Diurno: 09:30 - 22:00"
   },
   {
     "id": "cof-a-coruna-C-196-F",
@@ -3813,7 +3813,7 @@
     "provincia": "A Coruña",
     "telefono": "981812435",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "Padrón"
@@ -3822,10 +3822,10 @@
     "lng": null,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T00:00:00",
-        "fin": "2027-01-02T00:00:00",
-        "inicio_original": "2027-01-01T00:00:00",
-        "fin_original": "2027-01-02T00:00:00",
+        "inicio": "2027-01-02T00:00:00",
+        "fin": "2027-01-03T00:00:00",
+        "inicio_original": "2027-01-02T00:00:00",
+        "fin_original": "2027-01-03T00:00:00",
         "tipo": "Diurno y Nocturno"
       }
     ],
@@ -3959,7 +3959,7 @@
     "provincia": "A Coruña",
     "telefono": "981382030",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "Narón"
@@ -3968,17 +3968,17 @@
     "lng": null,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T09:30:00",
-        "fin": "2027-01-02T00:00:00",
-        "inicio_original": "2027-01-01T09:30:00",
-        "fin_original": "2027-01-02T09:30:00",
+        "inicio": "2027-01-02T00:00:00",
+        "fin": "2027-01-02T14:00:00",
+        "inicio_original": "2027-01-02T00:00:00",
+        "fin_original": "2027-01-02T14:00:00",
         "tipo": "Diurno y Nocturno"
       }
     ],
     "guardia_franjas": [
-      "Diurno y Nocturno: 09:30 - 09:30 (día posterior)"
+      "Diurno y Nocturno: 00:00 - 14:00"
     ],
-    "guardia_franja": "Diurno y Nocturno: 09:30 - 09:30 (día posterior)"
+    "guardia_franja": "Diurno y Nocturno: 00:00 - 14:00"
   },
   {
     "id": "cof-a-coruna-C-418-F",
@@ -3989,7 +3989,7 @@
     "provincia": "A Coruña",
     "telefono": "881942484",
     "guardia": false,
-    "fecha_guardia": "2026-12-21",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "Narón"
@@ -3998,17 +3998,17 @@
     "lng": null,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-21T00:00:00",
-        "fin": "2026-12-21T21:00:00",
-        "inicio_original": "2026-12-21T00:00:00",
-        "fin_original": "2026-12-21T21:00:00",
+        "inicio": "2027-01-02T09:30:00",
+        "fin": "2027-01-03T00:00:00",
+        "inicio_original": "2027-01-02T09:30:00",
+        "fin_original": "2027-01-03T09:30:00",
         "tipo": "Diurno y Nocturno"
       }
     ],
     "guardia_franjas": [
-      "Diurno y Nocturno: 00:00 - 21:00"
+      "Diurno y Nocturno: 09:30 - 09:30 (día posterior)"
     ],
-    "guardia_franja": "Diurno y Nocturno: 00:00 - 21:00"
+    "guardia_franja": "Diurno y Nocturno: 09:30 - 09:30 (día posterior)"
   },
   {
     "id": "cof-a-coruna-C-094-F",
@@ -4276,7 +4276,7 @@
     "provincia": "A Coruña",
     "telefono": "981789660",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "Aranga"
@@ -4285,17 +4285,17 @@
     "lng": null,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T09:30:00",
-        "fin": "2027-01-02T00:00:00",
-        "inicio_original": "2027-01-01T09:30:00",
-        "fin_original": "2027-01-02T09:30:00",
+        "inicio": "2027-01-02T00:00:00",
+        "fin": "2027-01-03T00:00:00",
+        "inicio_original": "2027-01-02T00:00:00",
+        "fin_original": "2027-01-03T00:00:00",
         "tipo": "Diurno y Nocturno"
       }
     ],
     "guardia_franjas": [
-      "Diurno y Nocturno: 09:30 - 09:30 (día posterior)"
+      "Diurno y Nocturno: 24 Horas"
     ],
-    "guardia_franja": "Diurno y Nocturno: 09:30 - 09:30 (día posterior)"
+    "guardia_franja": "Diurno y Nocturno: 24 Horas"
   },
   {
     "id": "cof-a-coruna-C-463-F",
@@ -4777,7 +4777,7 @@
     "provincia": "A Coruña",
     "telefono": "981430028",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "Pontedeume"
@@ -4786,17 +4786,17 @@
     "lng": null,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T08:45:00",
-        "fin": "2027-01-02T00:00:00",
-        "inicio_original": "2027-01-01T08:45:00",
-        "fin_original": "2027-01-02T09:30:00",
+        "inicio": "2027-01-02T00:00:00",
+        "fin": "2027-01-03T00:00:00",
+        "inicio_original": "2027-01-02T00:00:00",
+        "fin_original": "2027-01-03T00:00:00",
         "tipo": "Diurno y Nocturno"
       }
     ],
     "guardia_franjas": [
-      "Diurno y Nocturno: 08:45 - 09:30 (día posterior)"
+      "Diurno y Nocturno: 24 Horas"
     ],
-    "guardia_franja": "Diurno y Nocturno: 08:45 - 09:30 (día posterior)"
+    "guardia_franja": "Diurno y Nocturno: 24 Horas"
   },
   {
     "id": "cof-a-coruna-C-245-F",
@@ -4909,7 +4909,7 @@
     "provincia": "A Coruña",
     "telefono": "981710179",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "Camariñas"
@@ -4918,17 +4918,17 @@
     "lng": null,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T08:30:00",
-        "fin": "2027-01-02T00:00:00",
-        "inicio_original": "2027-01-01T08:30:00",
-        "fin_original": "2027-01-02T09:30:00",
+        "inicio": "2027-01-02T00:00:00",
+        "fin": "2027-01-03T00:00:00",
+        "inicio_original": "2027-01-02T00:00:00",
+        "fin_original": "2027-01-03T00:00:00",
         "tipo": "Diurno y Nocturno"
       }
     ],
     "guardia_franjas": [
-      "Diurno y Nocturno: 08:30 - 09:30 (día posterior)"
+      "Diurno y Nocturno: 24 Horas"
     ],
-    "guardia_franja": "Diurno y Nocturno: 08:30 - 09:30 (día posterior)"
+    "guardia_franja": "Diurno y Nocturno: 24 Horas"
   },
   {
     "id": "cof-a-coruna-C-384-F",
@@ -4974,7 +4974,7 @@
     "provincia": "A Coruña",
     "telefono": "981450602",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "As Pontes"
@@ -4983,17 +4983,17 @@
     "lng": null,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T09:00:00",
-        "fin": "2027-01-02T00:00:00",
-        "inicio_original": "2027-01-01T09:00:00",
-        "fin_original": "2027-01-02T09:30:00",
+        "inicio": "2027-01-02T00:00:00",
+        "fin": "2027-01-03T00:00:00",
+        "inicio_original": "2027-01-02T00:00:00",
+        "fin_original": "2027-01-03T00:00:00",
         "tipo": "Diurno y Nocturno"
       }
     ],
     "guardia_franjas": [
-      "Diurno y Nocturno: 09:00 - 09:30 (día posterior)"
+      "Diurno y Nocturno: 24 Horas"
     ],
-    "guardia_franja": "Diurno y Nocturno: 09:00 - 09:30 (día posterior)"
+    "guardia_franja": "Diurno y Nocturno: 24 Horas"
   },
   {
     "id": "cof-a-coruna-C-470-F",
@@ -5004,7 +5004,7 @@
     "provincia": "A Coruña",
     "telefono": "981734733",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "Cabana de Bergantiños"
@@ -5013,17 +5013,17 @@
     "lng": null,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T09:00:00",
-        "fin": "2027-01-02T00:00:00",
-        "inicio_original": "2027-01-01T09:00:00",
-        "fin_original": "2027-01-02T09:30:00",
+        "inicio": "2027-01-02T00:00:00",
+        "fin": "2027-01-03T00:00:00",
+        "inicio_original": "2027-01-02T00:00:00",
+        "fin_original": "2027-01-03T00:00:00",
         "tipo": "Diurno y Nocturno"
       }
     ],
     "guardia_franjas": [
-      "Diurno y Nocturno: 09:00 - 09:30 (día posterior)"
+      "Diurno y Nocturno: 24 Horas"
     ],
-    "guardia_franja": "Diurno y Nocturno: 09:00 - 09:30 (día posterior)"
+    "guardia_franja": "Diurno y Nocturno: 24 Horas"
   },
   {
     "id": "cof-a-coruna-C-469-F",
@@ -5094,7 +5094,7 @@
     "provincia": "A Coruña",
     "telefono": "881817505",
     "guardia": false,
-    "fecha_guardia": "2026-11-19",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "Teo"
@@ -5103,10 +5103,10 @@
     "lng": null,
     "guardia_intervalos": [
       {
-        "inicio": "2026-11-19T09:00:00",
-        "fin": "2026-11-19T22:00:00",
-        "inicio_original": "2026-11-19T09:00:00",
-        "fin_original": "2026-11-19T22:00:00",
+        "inicio": "2027-01-02T09:00:00",
+        "fin": "2027-01-02T22:00:00",
+        "inicio_original": "2027-01-02T09:00:00",
+        "fin_original": "2027-01-02T22:00:00",
         "tipo": "Diurno"
       }
     ],
@@ -5446,7 +5446,7 @@
     "provincia": "A Coruña",
     "telefono": "981943585",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "Ames"
@@ -5455,10 +5455,10 @@
     "lng": -8.577659,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T09:00:00",
-        "fin": "2027-01-01T22:00:00",
-        "inicio_original": "2027-01-01T09:00:00",
-        "fin_original": "2027-01-01T22:00:00",
+        "inicio": "2027-01-02T09:00:00",
+        "fin": "2027-01-02T22:00:00",
+        "inicio_original": "2027-01-02T09:00:00",
+        "fin_original": "2027-01-02T22:00:00",
         "tipo": "Diurno"
       }
     ],
@@ -5761,7 +5761,7 @@
     "provincia": "A Coruña",
     "telefono": "981408384",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "Ortigueira"
@@ -5770,17 +5770,17 @@
     "lng": null,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T09:00:00",
-        "fin": "2027-01-02T00:00:00",
-        "inicio_original": "2027-01-01T09:00:00",
-        "fin_original": "2027-01-02T09:30:00",
+        "inicio": "2027-01-02T00:00:00",
+        "fin": "2027-01-03T00:00:00",
+        "inicio_original": "2027-01-02T00:00:00",
+        "fin_original": "2027-01-03T00:00:00",
         "tipo": "Diurno y Nocturno"
       }
     ],
     "guardia_franjas": [
-      "Diurno y Nocturno: 09:00 - 09:30 (día posterior)"
+      "Diurno y Nocturno: 24 Horas"
     ],
-    "guardia_franja": "Diurno y Nocturno: 09:00 - 09:30 (día posterior)"
+    "guardia_franja": "Diurno y Nocturno: 24 Horas"
   },
   {
     "id": "cof-a-coruna-C-286-F",
@@ -5932,7 +5932,7 @@
     "provincia": "A Coruña",
     "telefono": "981624762",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "Sada"
@@ -5941,17 +5941,17 @@
     "lng": null,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T09:30:00",
-        "fin": "2027-01-02T00:00:00",
-        "inicio_original": "2027-01-01T09:30:00",
-        "fin_original": "2027-01-02T09:30:00",
+        "inicio": "2027-01-02T00:00:00",
+        "fin": "2027-01-03T00:00:00",
+        "inicio_original": "2027-01-02T00:00:00",
+        "fin_original": "2027-01-03T00:00:00",
         "tipo": "Diurno y Nocturno"
       }
     ],
     "guardia_franjas": [
-      "Diurno y Nocturno: 09:30 - 09:30 (día posterior)"
+      "Diurno y Nocturno: 24 Horas"
     ],
-    "guardia_franja": "Diurno y Nocturno: 09:30 - 09:30 (día posterior)"
+    "guardia_franja": "Diurno y Nocturno: 24 Horas"
   },
   {
     "id": "cof-a-coruna-C-322-F",
@@ -6141,7 +6141,7 @@
     "provincia": "A Coruña",
     "telefono": "981820486",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "Noia"
@@ -6150,17 +6150,17 @@
     "lng": null,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T09:00:00",
-        "fin": "2027-01-02T00:00:00",
-        "inicio_original": "2027-01-01T09:00:00",
-        "fin_original": "2027-01-02T09:30:00",
+        "inicio": "2027-01-02T00:00:00",
+        "fin": "2027-01-03T00:00:00",
+        "inicio_original": "2027-01-02T00:00:00",
+        "fin_original": "2027-01-03T00:00:00",
         "tipo": "Diurno y Nocturno"
       }
     ],
     "guardia_franjas": [
-      "Diurno y Nocturno: 09:00 - 09:30 (día posterior)"
+      "Diurno y Nocturno: 24 Horas"
     ],
-    "guardia_franja": "Diurno y Nocturno: 09:00 - 09:30 (día posterior)"
+    "guardia_franja": "Diurno y Nocturno: 24 Horas"
   },
   {
     "id": "cof-a-coruna-C-242-F",
@@ -6171,7 +6171,7 @@
     "provincia": "A Coruña",
     "telefono": "981680081",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "Ordes"
@@ -6180,17 +6180,17 @@
     "lng": -8.407199,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T00:00:00",
-        "fin": "2027-01-01T22:00:00",
-        "inicio_original": "2027-01-01T00:00:00",
-        "fin_original": "2027-01-01T22:00:00",
-        "tipo": "Completo"
+        "inicio": "2027-01-02T09:00:00",
+        "fin": "2027-01-02T22:00:00",
+        "inicio_original": "2027-01-02T09:00:00",
+        "fin_original": "2027-01-02T22:00:00",
+        "tipo": "Diurno"
       }
     ],
     "guardia_franjas": [
-      "Completo: 00:00 - 22:00"
+      "Diurno: 09:00 - 22:00"
     ],
-    "guardia_franja": "Completo: 00:00 - 22:00",
+    "guardia_franja": "Diurno: 09:00 - 22:00",
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://www.cofc.es/farmacia/index",
     "ajuste_ubicacion_m": 5.3,
@@ -6296,7 +6296,7 @@
     "provincia": "A Coruña",
     "telefono": "981880457",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "Santa Comba"
@@ -6305,17 +6305,17 @@
     "lng": null,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T09:00:00",
-        "fin": "2027-01-02T00:00:00",
-        "inicio_original": "2027-01-01T09:00:00",
-        "fin_original": "2027-01-02T09:30:00",
+        "inicio": "2027-01-02T00:00:00",
+        "fin": "2027-01-03T00:00:00",
+        "inicio_original": "2027-01-02T00:00:00",
+        "fin_original": "2027-01-03T00:00:00",
         "tipo": "Diurno y Nocturno"
       }
     ],
     "guardia_franjas": [
-      "Diurno y Nocturno: 09:00 - 09:30 (día posterior)"
+      "Diurno y Nocturno: 24 Horas"
     ],
-    "guardia_franja": "Diurno y Nocturno: 09:00 - 09:30 (día posterior)"
+    "guardia_franja": "Diurno y Nocturno: 24 Horas"
   },
   {
     "id": "cof-a-coruna-C-221-F",
@@ -6326,7 +6326,7 @@
     "provincia": "A Coruña",
     "telefono": "981763064",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "Muros"
@@ -6335,17 +6335,17 @@
     "lng": null,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T09:00:00",
-        "fin": "2027-01-02T00:00:00",
-        "inicio_original": "2027-01-01T09:00:00",
-        "fin_original": "2027-01-02T09:30:00",
+        "inicio": "2027-01-02T00:00:00",
+        "fin": "2027-01-03T00:00:00",
+        "inicio_original": "2027-01-02T00:00:00",
+        "fin_original": "2027-01-03T00:00:00",
         "tipo": "Diurno y Nocturno"
       }
     ],
     "guardia_franjas": [
-      "Diurno y Nocturno: 09:00 - 09:30 (día posterior)"
+      "Diurno y Nocturno: 24 Horas"
     ],
-    "guardia_franja": "Diurno y Nocturno: 09:00 - 09:30 (día posterior)"
+    "guardia_franja": "Diurno y Nocturno: 24 Horas"
   },
   {
     "id": "cof-a-coruna-C-406-F",
@@ -6356,7 +6356,7 @@
     "provincia": "A Coruña",
     "telefono": "981342452",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "Fene"
@@ -6365,10 +6365,10 @@
     "lng": null,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T09:30:00",
-        "fin": "2027-01-01T22:00:00",
-        "inicio_original": "2027-01-01T09:30:00",
-        "fin_original": "2027-01-01T22:00:00",
+        "inicio": "2027-01-02T09:30:00",
+        "fin": "2027-01-02T22:00:00",
+        "inicio_original": "2027-01-02T09:30:00",
+        "fin_original": "2027-01-02T22:00:00",
         "tipo": "Diurno"
       }
     ],
@@ -6767,7 +6767,7 @@
     "provincia": "A Coruña",
     "telefono": "981311259",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "Ferrol"
@@ -6776,24 +6776,17 @@
     "lng": -8.226094,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T09:00:00",
-        "fin": "2027-01-01T21:00:00",
-        "inicio_original": "2027-01-01T09:00:00",
-        "fin_original": "2027-01-01T21:00:00",
-        "tipo": "Nocturno"
-      },
-      {
-        "inicio": "2027-01-01T22:00:00",
-        "fin": "2027-01-02T00:00:00",
-        "inicio_original": "2027-01-01T22:00:00",
-        "fin_original": "2027-01-02T09:30:00",
+        "inicio": "2027-01-02T00:00:00",
+        "fin": "2027-01-02T21:00:00",
+        "inicio_original": "2027-01-02T00:00:00",
+        "fin_original": "2027-01-02T21:00:00",
         "tipo": "Nocturno"
       }
     ],
     "guardia_franjas": [
-      "Nocturno: 09:00 - 21:00; 22:00 - 09:30 (día posterior)"
+      "Nocturno: 00:00 - 21:00"
     ],
-    "guardia_franja": "Nocturno: 09:00 - 21:00; 22:00 - 09:30 (día posterior)",
+    "guardia_franja": "Nocturno: 00:00 - 21:00",
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://www.cofc.es/farmacia/index",
     "ajuste_ubicacion_m": 10.8,
@@ -6809,7 +6802,7 @@
     "provincia": "A Coruña",
     "telefono": "881083463",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "A Pobra do Caramiñal"
@@ -6818,17 +6811,17 @@
     "lng": null,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T09:30:00",
-        "fin": "2027-01-02T00:00:00",
-        "inicio_original": "2027-01-01T09:30:00",
-        "fin_original": "2027-01-02T09:30:00",
+        "inicio": "2027-01-02T00:00:00",
+        "fin": "2027-01-03T00:00:00",
+        "inicio_original": "2027-01-02T00:00:00",
+        "fin_original": "2027-01-03T00:00:00",
         "tipo": "Diurno y Nocturno"
       }
     ],
     "guardia_franjas": [
-      "Diurno y Nocturno: 09:30 - 09:30 (día posterior)"
+      "Diurno y Nocturno: 24 Horas"
     ],
-    "guardia_franja": "Diurno y Nocturno: 09:30 - 09:30 (día posterior)"
+    "guardia_franja": "Diurno y Nocturno: 24 Horas"
   },
   {
     "id": "cof-a-coruna-C-160-F",
@@ -6946,7 +6939,7 @@
     "provincia": "A Coruña",
     "telefono": "981860425",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "Rianxo"
@@ -6955,17 +6948,17 @@
     "lng": -8.819075,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T09:00:00",
-        "fin": "2027-01-02T00:00:00",
-        "inicio_original": "2027-01-01T09:00:00",
-        "fin_original": "2027-01-02T09:30:00",
+        "inicio": "2027-01-02T00:00:00",
+        "fin": "2027-01-03T00:00:00",
+        "inicio_original": "2027-01-02T00:00:00",
+        "fin_original": "2027-01-03T00:00:00",
         "tipo": "Diurno y Nocturno"
       }
     ],
     "guardia_franjas": [
-      "Diurno y Nocturno: 09:00 - 09:30 (día posterior)"
+      "Diurno y Nocturno: 24 Horas"
     ],
-    "guardia_franja": "Diurno y Nocturno: 09:00 - 09:30 (día posterior)",
+    "guardia_franja": "Diurno y Nocturno: 24 Horas",
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://www.cofc.es/farmacia/index",
     "ajuste_ubicacion_m": 6.6,
@@ -7275,7 +7268,7 @@
     "provincia": "A Coruña",
     "telefono": "981770103",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "Betanzos"
@@ -7284,17 +7277,17 @@
     "lng": null,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T09:00:00",
-        "fin": "2027-01-02T00:00:00",
-        "inicio_original": "2027-01-01T09:00:00",
-        "fin_original": "2027-01-02T09:30:00",
+        "inicio": "2027-01-02T00:00:00",
+        "fin": "2027-01-03T00:00:00",
+        "inicio_original": "2027-01-02T00:00:00",
+        "fin_original": "2027-01-03T00:00:00",
         "tipo": "Diurno y Nocturno"
       }
     ],
     "guardia_franjas": [
-      "Diurno y Nocturno: 09:00 - 09:30 (día posterior)"
+      "Diurno y Nocturno: 24 Horas"
     ],
-    "guardia_franja": "Diurno y Nocturno: 09:00 - 09:30 (día posterior)"
+    "guardia_franja": "Diurno y Nocturno: 24 Horas"
   },
   {
     "id": "cof-a-coruna-C-506-F",
@@ -7417,7 +7410,7 @@
     "provincia": "A Coruña",
     "telefono": "981853426",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "Porto do Son"
@@ -7426,10 +7419,10 @@
     "lng": null,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T09:30:00",
-        "fin": "2027-01-01T22:00:00",
-        "inicio_original": "2027-01-01T09:30:00",
-        "fin_original": "2027-01-01T22:00:00",
+        "inicio": "2027-01-02T09:30:00",
+        "fin": "2027-01-02T22:00:00",
+        "inicio_original": "2027-01-02T09:30:00",
+        "fin_original": "2027-01-02T22:00:00",
         "tipo": "Diurno"
       }
     ],
@@ -7482,7 +7475,7 @@
     "provincia": "A Coruña",
     "telefono": "981692740",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "Ordes"
@@ -7491,24 +7484,31 @@
     "lng": -8.384655,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T09:30:00",
-        "fin": "2027-01-01T20:30:00",
-        "inicio_original": "2027-01-01T09:30:00",
-        "fin_original": "2027-01-01T20:30:00",
+        "inicio": "2027-01-02T00:00:00",
+        "fin": "2027-01-02T09:30:00",
+        "inicio_original": "2027-01-02T00:00:00",
+        "fin_original": "2027-01-02T09:30:00",
         "tipo": "Nocturno"
       },
       {
-        "inicio": "2027-01-01T22:00:00",
-        "fin": "2027-01-02T00:00:00",
-        "inicio_original": "2027-01-01T22:00:00",
-        "fin_original": "2027-01-02T09:30:00",
+        "inicio": "2027-01-02T10:00:00",
+        "fin": "2027-01-02T14:00:00",
+        "inicio_original": "2027-01-02T10:00:00",
+        "fin_original": "2027-01-02T14:00:00",
+        "tipo": "Nocturno"
+      },
+      {
+        "inicio": "2027-01-02T22:00:00",
+        "fin": "2027-01-03T00:00:00",
+        "inicio_original": "2027-01-02T22:00:00",
+        "fin_original": "2027-01-03T09:30:00",
         "tipo": "Nocturno"
       }
     ],
     "guardia_franjas": [
-      "Nocturno: 09:30 - 20:30; 22:00 - 09:30 (día posterior)"
+      "Nocturno: 00:00 - 09:30; 10:00 - 14:00; 22:00 - 09:30 (día posterior)"
     ],
-    "guardia_franja": "Nocturno: 09:30 - 20:30; 22:00 - 09:30 (día posterior)",
+    "guardia_franja": "Nocturno: 00:00 - 09:30; 10:00 - 14:00; 22:00 - 09:30 (día posterior)",
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://www.cofc.es/farmacia/index",
     "ajuste_ubicacion_m": 3.2,
@@ -7524,7 +7524,7 @@
     "provincia": "A Coruña",
     "telefono": "981311499",
     "guardia": false,
-    "fecha_guardia": "2026-11-28",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "Ferrol"
@@ -7533,24 +7533,24 @@
     "lng": null,
     "guardia_intervalos": [
       {
-        "inicio": "2026-11-28T00:00:00",
-        "fin": "2026-11-28T09:30:00",
-        "inicio_original": "2026-11-28T00:00:00",
-        "fin_original": "2026-11-28T09:30:00",
+        "inicio": "2027-01-02T10:00:00",
+        "fin": "2027-01-02T14:00:00",
+        "inicio_original": "2027-01-02T10:00:00",
+        "fin_original": "2027-01-02T14:00:00",
         "tipo": "Nocturno"
       },
       {
-        "inicio": "2026-11-28T10:00:00",
-        "fin": "2026-11-28T14:00:00",
-        "inicio_original": "2026-11-28T10:00:00",
-        "fin_original": "2026-11-28T14:00:00",
+        "inicio": "2027-01-02T22:00:00",
+        "fin": "2027-01-03T00:00:00",
+        "inicio_original": "2027-01-02T22:00:00",
+        "fin_original": "2027-01-03T09:30:00",
         "tipo": "Nocturno"
       }
     ],
     "guardia_franjas": [
-      "Nocturno: 00:00 - 09:30; 10:00 - 14:00"
+      "Nocturno: 10:00 - 14:00; 22:00 - 09:30 (día posterior)"
     ],
-    "guardia_franja": "Nocturno: 00:00 - 09:30; 10:00 - 14:00"
+    "guardia_franja": "Nocturno: 10:00 - 14:00; 22:00 - 09:30 (día posterior)"
   },
   {
     "id": "cof-a-coruna-C-441-F",
@@ -9628,7 +9628,7 @@
     "provincia": "A Coruña",
     "telefono": "981700771",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "Carballo"
@@ -9637,10 +9637,10 @@
     "lng": null,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T00:00:00",
-        "fin": "2027-01-02T00:00:00",
-        "inicio_original": "2027-01-01T00:00:00",
-        "fin_original": "2027-01-02T00:00:00",
+        "inicio": "2027-01-02T00:00:00",
+        "fin": "2027-01-03T00:00:00",
+        "inicio_original": "2027-01-02T00:00:00",
+        "fin_original": "2027-01-03T00:00:00",
         "tipo": "Diurno y Nocturno"
       }
     ],
@@ -9658,7 +9658,7 @@
     "provincia": "A Coruña",
     "telefono": "881041519",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "Cambre"
@@ -9667,17 +9667,17 @@
     "lng": null,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T09:30:00",
-        "fin": "2027-01-02T00:00:00",
-        "inicio_original": "2027-01-01T09:30:00",
-        "fin_original": "2027-01-02T09:30:00",
+        "inicio": "2027-01-02T00:00:00",
+        "fin": "2027-01-03T00:00:00",
+        "inicio_original": "2027-01-02T00:00:00",
+        "fin_original": "2027-01-03T00:00:00",
         "tipo": "Diurno y Nocturno"
       }
     ],
     "guardia_franjas": [
-      "Diurno y Nocturno: 09:30 - 09:30 (día posterior)"
+      "Diurno y Nocturno: 24 Horas"
     ],
-    "guardia_franja": "Diurno y Nocturno: 09:30 - 09:30 (día posterior)"
+    "guardia_franja": "Diurno y Nocturno: 24 Horas"
   },
   {
     "id": "cof-a-coruna-C-524-F",
@@ -9688,7 +9688,7 @@
     "provincia": "A Coruña",
     "telefono": "881896780",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "Culleredo"
@@ -9697,17 +9697,17 @@
     "lng": -8.370591,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T09:30:00",
-        "fin": "2027-01-02T00:00:00",
-        "inicio_original": "2027-01-01T09:30:00",
-        "fin_original": "2027-01-02T09:30:00",
+        "inicio": "2027-01-02T00:00:00",
+        "fin": "2027-01-03T00:00:00",
+        "inicio_original": "2027-01-02T00:00:00",
+        "fin_original": "2027-01-03T00:00:00",
         "tipo": "Diurno y Nocturno"
       }
     ],
     "guardia_franjas": [
-      "Diurno y Nocturno: 09:30 - 09:30 (día posterior)"
+      "Diurno y Nocturno: 24 Horas"
     ],
-    "guardia_franja": "Diurno y Nocturno: 09:30 - 09:30 (día posterior)",
+    "guardia_franja": "Diurno y Nocturno: 24 Horas",
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://www.cofc.es/farmacia/index",
     "ajuste_ubicacion_m": 3.6,
@@ -9723,31 +9723,26 @@
     "provincia": "A Coruña",
     "telefono": "981305417",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "Oleiros"
     ],
-    "lat": 43.330288,
-    "lng": -8.371143,
+    "lat": null,
+    "lng": null,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T09:00:00",
-        "fin": "2027-01-02T00:00:00",
-        "inicio_original": "2027-01-01T09:00:00",
-        "fin_original": "2027-01-02T09:30:00",
+        "inicio": "2027-01-02T00:00:00",
+        "fin": "2027-01-03T00:00:00",
+        "inicio_original": "2027-01-02T00:00:00",
+        "fin_original": "2027-01-03T00:00:00",
         "tipo": "Diurno y Nocturno"
       }
     ],
     "guardia_franjas": [
-      "Diurno y Nocturno: 09:00 - 09:30 (día posterior)"
+      "Diurno y Nocturno: 24 Horas"
     ],
-    "guardia_franja": "Diurno y Nocturno: 09:00 - 09:30 (día posterior)",
-    "precision_ubicacion": "farmacia",
-    "fuente_coordenadas": "https://www.cofc.es/farmacia/index",
-    "ajuste_ubicacion_m": 9.5,
-    "referencia_ubicacion": "https://www.openstreetmap.org/node/11429938677",
-    "nota_ubicacion": "Coordenada del Colegio contrastada con farmacia OSM a 9.5 m."
+    "guardia_franja": "Diurno y Nocturno: 24 Horas"
   },
   {
     "id": "cof-a-coruna-C-438-F",
@@ -9758,7 +9753,7 @@
     "provincia": "A Coruña",
     "telefono": "981607355",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "Arteixo"
@@ -9767,17 +9762,17 @@
     "lng": -8.467018,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T09:30:00",
-        "fin": "2027-01-02T00:00:00",
-        "inicio_original": "2027-01-01T09:30:00",
-        "fin_original": "2027-01-02T09:30:00",
+        "inicio": "2027-01-02T00:00:00",
+        "fin": "2027-01-03T00:00:00",
+        "inicio_original": "2027-01-02T00:00:00",
+        "fin_original": "2027-01-03T00:00:00",
         "tipo": "Diurno y Nocturno"
       }
     ],
     "guardia_franjas": [
-      "Diurno y Nocturno: 09:30 - 09:30 (día posterior)"
+      "Diurno y Nocturno: 24 Horas"
     ],
-    "guardia_franja": "Diurno y Nocturno: 09:30 - 09:30 (día posterior)",
+    "guardia_franja": "Diurno y Nocturno: 24 Horas",
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://www.cofc.es/farmacia/index",
     "ajuste_ubicacion_m": 11.4,
@@ -9793,7 +9788,7 @@
     "provincia": "A Coruña",
     "telefono": "981871095",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "Ribeira"
@@ -9802,17 +9797,17 @@
     "lng": null,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T09:00:00",
-        "fin": "2027-01-02T00:00:00",
-        "inicio_original": "2027-01-01T09:00:00",
-        "fin_original": "2027-01-02T09:30:00",
+        "inicio": "2027-01-02T00:00:00",
+        "fin": "2027-01-03T00:00:00",
+        "inicio_original": "2027-01-02T00:00:00",
+        "fin_original": "2027-01-03T00:00:00",
         "tipo": "Diurno y Nocturno"
       }
     ],
     "guardia_franjas": [
-      "Diurno y Nocturno: 09:00 - 09:30 (día posterior)"
+      "Diurno y Nocturno: 24 Horas"
     ],
-    "guardia_franja": "Diurno y Nocturno: 09:00 - 09:30 (día posterior)"
+    "guardia_franja": "Diurno y Nocturno: 24 Horas"
   },
   {
     "id": "cof-a-coruna-C-417-F",
@@ -9823,7 +9818,7 @@
     "provincia": "A Coruña",
     "telefono": "981296061",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "A Coruña"
@@ -9832,10 +9827,10 @@
     "lng": -8.4037282,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T09:00:00",
-        "fin": "2027-01-01T22:00:00",
-        "inicio_original": "2027-01-01T09:00:00",
-        "fin_original": "2027-01-01T22:00:00",
+        "inicio": "2027-01-02T09:00:00",
+        "fin": "2027-01-02T22:00:00",
+        "inicio_original": "2027-01-02T09:00:00",
+        "fin_original": "2027-01-02T22:00:00",
         "tipo": "Diurno"
       }
     ],
@@ -9858,7 +9853,7 @@
     "provincia": "A Coruña",
     "telefono": "722812681",
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-02",
     "fuente": "https://www.cofc.es/farmacia/index",
     "localidades_atendidas": [
       "Ames"
@@ -9867,23 +9862,30 @@
     "lng": null,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T09:30:00",
-        "fin": "2027-01-01T21:00:00",
-        "inicio_original": "2027-01-01T09:30:00",
-        "fin_original": "2027-01-01T21:00:00",
+        "inicio": "2027-01-02T00:00:00",
+        "fin": "2027-01-02T09:30:00",
+        "inicio_original": "2027-01-02T00:00:00",
+        "fin_original": "2027-01-02T09:30:00",
         "tipo": "Nocturno"
       },
       {
-        "inicio": "2027-01-01T22:00:00",
-        "fin": "2027-01-02T00:00:00",
-        "inicio_original": "2027-01-01T22:00:00",
-        "fin_original": "2027-01-02T09:30:00",
+        "inicio": "2027-01-02T10:00:00",
+        "fin": "2027-01-02T14:00:00",
+        "inicio_original": "2027-01-02T10:00:00",
+        "fin_original": "2027-01-02T14:00:00",
+        "tipo": "Nocturno"
+      },
+      {
+        "inicio": "2027-01-02T22:00:00",
+        "fin": "2027-01-03T00:00:00",
+        "inicio_original": "2027-01-02T22:00:00",
+        "fin_original": "2027-01-03T09:30:00",
         "tipo": "Nocturno"
       }
     ],
     "guardia_franjas": [
-      "Nocturno: 09:30 - 21:00; 22:00 - 09:30 (día posterior)"
+      "Nocturno: 00:00 - 09:30; 10:00 - 14:00; 22:00 - 09:30 (día posterior)"
     ],
-    "guardia_franja": "Nocturno: 09:30 - 21:00; 22:00 - 09:30 (día posterior)"
+    "guardia_franja": "Nocturno: 00:00 - 09:30; 10:00 - 14:00; 22:00 - 09:30 (día posterior)"
   }
 ]

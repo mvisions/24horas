@@ -1,0 +1,34 @@
+{
+  "fecha": "2027-01-02",
+  "provincia": "Segovia",
+  "fuente": "https://cofsegovia.com/farmacias-de-guardia/",
+  "completa": false,
+  "consultas": [
+    {
+      "nombre": "Segovia capital",
+      "estado": "error",
+      "error": "No se encontró un único calendario oficial de Segovia capital para 2027."
+    },
+    {
+      "nombre": "Cuéllar",
+      "estado": "error",
+      "error": "No se encontró un único calendario oficial de Cuéllar para 2027."
+    },
+    {
+      "nombre": "El Espinar",
+      "estado": "error",
+      "error": "No se encontró un único calendario oficial de El Espinar para 2027."
+    },
+    {
+      "nombre": "Servicios rurales de Segovia",
+      "estado": "error",
+      "farmacias": 0,
+      "error": "No se encontró un único calendario rural oficial de Segovia para 2027."
+    }
+  ],
+  "farmacias": 0,
+  "farmacias_confirmadas": 0,
+  "con_coordenadas": 0,
+  "calendario_actualizado": false,
+  "guardias_conservadas_no_reconfirmadas": 0
+}
