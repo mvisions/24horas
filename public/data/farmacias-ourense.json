@@ -8,7 +8,7 @@
     "provincia": "Ourense",
     "telefono": "988440029",
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://www.cofourense.es/buscador-de-farmacias-de-guardia/",
     "localidades_atendidas": [
       "Allariz"
@@ -17,25 +17,25 @@
     "lng": null,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-31T00:00:00",
-        "fin": "2026-12-31T09:00:00",
-        "inicio_original": "2026-12-30T09:00:00",
-        "fin_original": "2026-12-31T09:00:00",
-        "tipo": "Permanente - Localizada"
+        "inicio": "2027-01-03T00:00:00",
+        "fin": "2027-01-03T09:00:00",
+        "inicio_original": "2027-01-02T09:00:00",
+        "fin_original": "2027-01-03T09:00:00",
+        "tipo": "Permanente"
       },
       {
-        "inicio": "2026-12-31T09:00:00",
-        "fin": "2027-01-01T00:00:00",
-        "inicio_original": "2026-12-31T09:00:00",
-        "fin_original": "2027-01-01T09:00:00",
-        "tipo": "Permanente - Localizada"
+        "inicio": "2027-01-03T09:00:00",
+        "fin": "2027-01-04T00:00:00",
+        "inicio_original": "2027-01-03T09:00:00",
+        "fin_original": "2027-01-04T09:00:00",
+        "tipo": "Permanente"
       }
     ],
     "guardia_franjas": [
-      "Permanente - Localizada: 2026-12-31T00:00:00–2026-12-31T09:00:00; llamar antes de acudir",
-      "Permanente - Localizada: 2026-12-31T09:00:00–2027-01-01T00:00:00; llamar antes de acudir"
+      "Permanente: 2027-01-03T00:00:00–2027-01-03T09:00:00",
+      "Permanente: 2027-01-03T09:00:00–2027-01-04T00:00:00"
     ],
-    "guardia_franja": "Permanente - Localizada: 2026-12-31T00:00:00–2026-12-31T09:00:00; llamar antes de acudir · Permanente - Localizada: 2026-12-31T09:00:00–2027-01-01T00:00:00; llamar antes de acudir"
+    "guardia_franja": "Permanente: 2027-01-03T00:00:00–2027-01-03T09:00:00 · Permanente: 2027-01-03T09:00:00–2027-01-04T00:00:00"
   },
   {
     "id": "cof-ourense-0024",
@@ -288,7 +288,7 @@
     "provincia": "Ourense",
     "telefono": "988463153",
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://www.cofourense.es/buscador-de-farmacias-de-guardia/",
     "localidades_atendidas": [
       "Maceda"
@@ -297,25 +297,25 @@
     "lng": null,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-31T00:00:00",
-        "fin": "2026-12-31T09:30:00",
-        "inicio_original": "2026-12-30T09:30:00",
-        "fin_original": "2026-12-31T09:30:00",
+        "inicio": "2027-01-03T00:00:00",
+        "fin": "2027-01-03T09:30:00",
+        "inicio_original": "2027-01-02T09:30:00",
+        "fin_original": "2027-01-03T09:30:00",
         "tipo": "Permanente"
       },
       {
-        "inicio": "2026-12-31T09:30:00",
-        "fin": "2027-01-01T00:00:00",
-        "inicio_original": "2026-12-31T09:30:00",
-        "fin_original": "2027-01-01T09:30:00",
+        "inicio": "2027-01-03T09:30:00",
+        "fin": "2027-01-04T00:00:00",
+        "inicio_original": "2027-01-03T09:30:00",
+        "fin_original": "2027-01-04T09:30:00",
         "tipo": "Permanente"
       }
     ],
     "guardia_franjas": [
-      "Permanente: 2026-12-31T00:00:00–2026-12-31T09:30:00",
-      "Permanente: 2026-12-31T09:30:00–2027-01-01T00:00:00"
+      "Permanente: 2027-01-03T00:00:00–2027-01-03T09:30:00",
+      "Permanente: 2027-01-03T09:30:00–2027-01-04T00:00:00"
     ],
-    "guardia_franja": "Permanente: 2026-12-31T00:00:00–2026-12-31T09:30:00 · Permanente: 2026-12-31T09:30:00–2027-01-01T00:00:00"
+    "guardia_franja": "Permanente: 2027-01-03T00:00:00–2027-01-03T09:30:00 · Permanente: 2027-01-03T09:30:00–2027-01-04T00:00:00"
   },
   {
     "id": "cof-ourense-0452",
@@ -456,7 +456,7 @@
     "provincia": "Ourense",
     "telefono": "988332113",
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://www.cofourense.es/buscador-de-farmacias-de-guardia/",
     "localidades_atendidas": [
       "Pobra de Trives, A"
@@ -465,25 +465,25 @@
     "lng": null,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-31T00:00:00",
-        "fin": "2026-12-31T09:30:00",
-        "inicio_original": "2026-12-30T09:30:00",
-        "fin_original": "2026-12-31T09:30:00",
-        "tipo": "Permanente"
+        "inicio": "2027-01-03T00:00:00",
+        "fin": "2027-01-03T09:30:00",
+        "inicio_original": "2027-01-02T09:30:00",
+        "fin_original": "2027-01-03T09:30:00",
+        "tipo": "Permanente - Localizada"
       },
       {
-        "inicio": "2026-12-31T09:30:00",
-        "fin": "2027-01-01T00:00:00",
-        "inicio_original": "2026-12-31T09:30:00",
-        "fin_original": "2027-01-01T09:30:00",
-        "tipo": "Permanente"
+        "inicio": "2027-01-03T09:30:00",
+        "fin": "2027-01-04T00:00:00",
+        "inicio_original": "2027-01-03T09:30:00",
+        "fin_original": "2027-01-04T09:30:00",
+        "tipo": "Permanente - Localizada"
       }
     ],
     "guardia_franjas": [
-      "Permanente: 2026-12-31T00:00:00–2026-12-31T09:30:00",
-      "Permanente: 2026-12-31T09:30:00–2027-01-01T00:00:00"
+      "Permanente - Localizada: 2027-01-03T00:00:00–2027-01-03T09:30:00; llamar antes de acudir",
+      "Permanente - Localizada: 2027-01-03T09:30:00–2027-01-04T00:00:00; llamar antes de acudir"
     ],
-    "guardia_franja": "Permanente: 2026-12-31T00:00:00–2026-12-31T09:30:00 · Permanente: 2026-12-31T09:30:00–2027-01-01T00:00:00"
+    "guardia_franja": "Permanente - Localizada: 2027-01-03T00:00:00–2027-01-03T09:30:00; llamar antes de acudir · Permanente - Localizada: 2027-01-03T09:30:00–2027-01-04T00:00:00; llamar antes de acudir"
   },
   {
     "id": "cof-ourense-0711",
@@ -524,7 +524,7 @@
     "provincia": "Ourense",
     "telefono": "988470102",
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://www.cofourense.es/buscador-de-farmacias-de-guardia/",
     "localidades_atendidas": [
       "Ribadavia"
@@ -533,25 +533,25 @@
     "lng": null,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-31T00:00:00",
-        "fin": "2026-12-31T09:00:00",
-        "inicio_original": "2026-12-30T09:00:00",
-        "fin_original": "2026-12-31T09:00:00",
+        "inicio": "2027-01-03T00:00:00",
+        "fin": "2027-01-03T09:00:00",
+        "inicio_original": "2027-01-02T09:00:00",
+        "fin_original": "2027-01-03T09:00:00",
         "tipo": "Permanente"
       },
       {
-        "inicio": "2026-12-31T09:00:00",
-        "fin": "2027-01-01T00:00:00",
-        "inicio_original": "2026-12-31T09:00:00",
-        "fin_original": "2027-01-01T09:00:00",
+        "inicio": "2027-01-03T09:00:00",
+        "fin": "2027-01-04T00:00:00",
+        "inicio_original": "2027-01-03T09:00:00",
+        "fin_original": "2027-01-04T09:00:00",
         "tipo": "Permanente"
       }
     ],
     "guardia_franjas": [
-      "Permanente: 2026-12-31T00:00:00–2026-12-31T09:00:00",
-      "Permanente: 2026-12-31T09:00:00–2027-01-01T00:00:00"
+      "Permanente: 2027-01-03T00:00:00–2027-01-03T09:00:00",
+      "Permanente: 2027-01-03T09:00:00–2027-01-04T00:00:00"
     ],
-    "guardia_franja": "Permanente: 2026-12-31T00:00:00–2026-12-31T09:00:00 · Permanente: 2026-12-31T09:00:00–2027-01-01T00:00:00"
+    "guardia_franja": "Permanente: 2027-01-03T00:00:00–2027-01-03T09:00:00 · Permanente: 2027-01-03T09:00:00–2027-01-04T00:00:00"
   },
   {
     "id": "cof-ourense-0873",
@@ -622,7 +622,7 @@
     "provincia": "Ourense",
     "telefono": "988340069",
     "guardia": false,
-    "fecha_guardia": "2026-12-18",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://www.cofourense.es/buscador-de-farmacias-de-guardia/",
     "localidades_atendidas": [
       "Viana do Bolo"
@@ -631,17 +631,25 @@
     "lng": null,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-18T00:00:00",
-        "fin": "2026-12-18T14:00:00",
-        "inicio_original": "2026-12-17T14:00:00",
-        "fin_original": "2026-12-18T14:00:00",
+        "inicio": "2027-01-03T00:00:00",
+        "fin": "2027-01-03T14:00:00",
+        "inicio_original": "2027-01-02T14:00:00",
+        "fin_original": "2027-01-03T14:00:00",
+        "tipo": "Permanente"
+      },
+      {
+        "inicio": "2027-01-03T14:00:00",
+        "fin": "2027-01-04T00:00:00",
+        "inicio_original": "2027-01-03T14:00:00",
+        "fin_original": "2027-01-04T14:00:00",
         "tipo": "Permanente"
       }
     ],
     "guardia_franjas": [
-      "Permanente: 2026-12-18T00:00:00–2026-12-18T14:00:00"
+      "Permanente: 2027-01-03T00:00:00–2027-01-03T14:00:00",
+      "Permanente: 2027-01-03T14:00:00–2027-01-04T00:00:00"
     ],
-    "guardia_franja": "Permanente: 2026-12-18T00:00:00–2026-12-18T14:00:00"
+    "guardia_franja": "Permanente: 2027-01-03T00:00:00–2027-01-03T14:00:00 · Permanente: 2027-01-03T14:00:00–2027-01-04T00:00:00"
   },
   {
     "id": "cof-ourense-0061",
@@ -747,7 +755,7 @@
     "provincia": "Ourense",
     "telefono": "988228467",
     "guardia": false,
-    "fecha_guardia": "2026-12-30",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://www.cofourense.es/buscador-de-farmacias-de-guardia/",
     "localidades_atendidas": [
       "Ourense"
@@ -756,22 +764,22 @@
     "lng": -7.860492,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-30T09:30:00",
-        "fin": "2026-12-30T22:00:00",
-        "inicio_original": "2026-12-30T09:30:00",
-        "fin_original": "2026-12-30T22:00:00",
+        "inicio": "2027-01-03T09:30:00",
+        "fin": "2027-01-03T22:00:00",
+        "inicio_original": "2027-01-03T09:30:00",
+        "fin_original": "2027-01-03T22:00:00",
         "tipo": "Diurna"
       }
     ],
     "guardia_franjas": [
-      "Diurna: 2026-12-30T09:30:00–2026-12-30T22:00:00"
+      "Diurna: 2027-01-03T09:30:00–2027-01-03T22:00:00"
     ],
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://www.cofourense.es/buscador-de-farmacias-de-guardia/",
     "ajuste_ubicacion_m": 5.3,
     "referencia_ubicacion": "https://www.openstreetmap.org/node/4601728448",
     "nota_ubicacion": "Coordenada del Colegio contrastada con farmacia OSM a 5.3 m.",
-    "guardia_franja": "Diurna: 2026-12-30T09:30:00–2026-12-30T22:00:00"
+    "guardia_franja": "Diurna: 2027-01-03T09:30:00–2027-01-03T22:00:00"
   },
   {
     "id": "cof-ourense-0623",
@@ -817,7 +825,7 @@
     "provincia": "Ourense",
     "telefono": "988224297",
     "guardia": false,
-    "fecha_guardia": "2026-12-30",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://www.cofourense.es/buscador-de-farmacias-de-guardia/",
     "localidades_atendidas": [
       "Ourense"
@@ -826,17 +834,17 @@
     "lng": -7.870095,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-30T09:30:00",
-        "fin": "2026-12-30T22:00:00",
-        "inicio_original": "2026-12-30T09:30:00",
-        "fin_original": "2026-12-30T22:00:00",
+        "inicio": "2027-01-03T09:30:00",
+        "fin": "2027-01-03T22:00:00",
+        "inicio_original": "2027-01-03T09:30:00",
+        "fin_original": "2027-01-03T22:00:00",
         "tipo": "Diurna"
       }
     ],
     "guardia_franjas": [
-      "Diurna: 2026-12-30T09:30:00–2026-12-30T22:00:00"
+      "Diurna: 2027-01-03T09:30:00–2027-01-03T22:00:00"
     ],
-    "guardia_franja": "Diurna: 2026-12-30T09:30:00–2026-12-30T22:00:00",
+    "guardia_franja": "Diurna: 2027-01-03T09:30:00–2027-01-03T22:00:00",
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://www.openstreetmap.org/node/4101924541",
     "nota_ubicacion": "Ubicación contrastada: la dirección y una farmacia de OpenStreetMap coinciden a 9 m.",
@@ -852,7 +860,7 @@
     "provincia": "Ourense",
     "telefono": "988233021",
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://www.cofourense.es/buscador-de-farmacias-de-guardia/",
     "localidades_atendidas": [
       "Ourense"
@@ -861,17 +869,17 @@
     "lng": null,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-31T09:30:00",
-        "fin": "2026-12-31T22:00:00",
-        "inicio_original": "2026-12-31T09:30:00",
-        "fin_original": "2026-12-31T22:00:00",
-        "tipo": "Diurna"
+        "inicio": "2027-01-03T00:00:00",
+        "fin": "2027-01-03T09:30:00",
+        "inicio_original": "2027-01-02T22:00:00",
+        "fin_original": "2027-01-03T09:30:00",
+        "tipo": "Nocturna"
       }
     ],
     "guardia_franjas": [
-      "Diurna: 2026-12-31T09:30:00–2026-12-31T22:00:00"
+      "Nocturna: 2027-01-03T00:00:00–2027-01-03T09:30:00"
     ],
-    "guardia_franja": "Diurna: 2026-12-31T09:30:00–2026-12-31T22:00:00"
+    "guardia_franja": "Nocturna: 2027-01-03T00:00:00–2027-01-03T09:30:00"
   },
   {
     "id": "cof-ourense-0636",
@@ -947,7 +955,7 @@
     "provincia": "Ourense",
     "telefono": "988224348",
     "guardia": false,
-    "fecha_guardia": "2026-12-30",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://www.cofourense.es/buscador-de-farmacias-de-guardia/",
     "localidades_atendidas": [
       "Ourense"
@@ -956,17 +964,17 @@
     "lng": null,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-30T09:30:00",
-        "fin": "2026-12-30T22:00:00",
-        "inicio_original": "2026-12-30T09:30:00",
-        "fin_original": "2026-12-30T22:00:00",
+        "inicio": "2027-01-03T09:30:00",
+        "fin": "2027-01-03T22:00:00",
+        "inicio_original": "2027-01-03T09:30:00",
+        "fin_original": "2027-01-03T22:00:00",
         "tipo": "Diurna"
       }
     ],
     "guardia_franjas": [
-      "Diurna: 2026-12-30T09:30:00–2026-12-30T22:00:00"
+      "Diurna: 2027-01-03T09:30:00–2027-01-03T22:00:00"
     ],
-    "guardia_franja": "Diurna: 2026-12-30T09:30:00–2026-12-30T22:00:00"
+    "guardia_franja": "Diurna: 2027-01-03T09:30:00–2027-01-03T22:00:00"
   },
   {
     "id": "cof-ourense-0103",
@@ -1037,7 +1045,7 @@
     "provincia": "Ourense",
     "telefono": "988410845",
     "guardia": false,
-    "fecha_guardia": "2026-12-22",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://www.cofourense.es/buscador-de-farmacias-de-guardia/",
     "localidades_atendidas": [
       "Verín"
@@ -1046,17 +1054,25 @@
     "lng": null,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-22T00:00:00",
-        "fin": "2026-12-22T09:30:00",
-        "inicio_original": "2026-12-21T09:30:00",
-        "fin_original": "2026-12-22T09:30:00",
+        "inicio": "2027-01-03T00:00:00",
+        "fin": "2027-01-03T09:30:00",
+        "inicio_original": "2027-01-02T09:30:00",
+        "fin_original": "2027-01-03T09:30:00",
+        "tipo": "Permanente"
+      },
+      {
+        "inicio": "2027-01-03T09:30:00",
+        "fin": "2027-01-04T00:00:00",
+        "inicio_original": "2027-01-03T09:30:00",
+        "fin_original": "2027-01-04T09:30:00",
         "tipo": "Permanente"
       }
     ],
     "guardia_franjas": [
-      "Permanente: 2026-12-22T00:00:00–2026-12-22T09:30:00"
+      "Permanente: 2027-01-03T00:00:00–2027-01-03T09:30:00",
+      "Permanente: 2027-01-03T09:30:00–2027-01-04T00:00:00"
     ],
-    "guardia_franja": "Permanente: 2026-12-22T00:00:00–2026-12-22T09:30:00"
+    "guardia_franja": "Permanente: 2027-01-03T00:00:00–2027-01-03T09:30:00 · Permanente: 2027-01-03T09:30:00–2027-01-04T00:00:00"
   },
   {
     "id": "cof-ourense-0102",
@@ -1187,7 +1203,7 @@
     "provincia": "Ourense",
     "telefono": "988431682",
     "guardia": false,
-    "fecha_guardia": "2026-12-10",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://www.cofourense.es/buscador-de-farmacias-de-guardia/",
     "localidades_atendidas": [
       "Celanova"
@@ -1196,25 +1212,25 @@
     "lng": null,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-10T00:00:00",
-        "fin": "2026-12-10T09:00:00",
-        "inicio_original": "2026-12-09T09:00:00",
-        "fin_original": "2026-12-10T09:00:00",
+        "inicio": "2027-01-03T00:00:00",
+        "fin": "2027-01-03T09:00:00",
+        "inicio_original": "2027-01-02T09:00:00",
+        "fin_original": "2027-01-03T09:00:00",
         "tipo": "Permanente"
       },
       {
-        "inicio": "2026-12-10T09:00:00",
-        "fin": "2026-12-11T00:00:00",
-        "inicio_original": "2026-12-10T09:00:00",
-        "fin_original": "2026-12-11T09:00:00",
+        "inicio": "2027-01-03T09:00:00",
+        "fin": "2027-01-04T00:00:00",
+        "inicio_original": "2027-01-03T09:00:00",
+        "fin_original": "2027-01-04T09:00:00",
         "tipo": "Permanente"
       }
     ],
     "guardia_franjas": [
-      "Permanente: 2026-12-10T00:00:00–2026-12-10T09:00:00",
-      "Permanente: 2026-12-10T09:00:00–2026-12-11T00:00:00"
+      "Permanente: 2027-01-03T00:00:00–2027-01-03T09:00:00",
+      "Permanente: 2027-01-03T09:00:00–2027-01-04T00:00:00"
     ],
-    "guardia_franja": "Permanente: 2026-12-10T00:00:00–2026-12-10T09:00:00 · Permanente: 2026-12-10T09:00:00–2026-12-11T00:00:00"
+    "guardia_franja": "Permanente: 2027-01-03T00:00:00–2027-01-03T09:00:00 · Permanente: 2027-01-03T09:00:00–2027-01-04T00:00:00"
   },
   {
     "id": "cof-ourense-0345",
@@ -1260,7 +1276,7 @@
     "provincia": "Ourense",
     "telefono": "988292034",
     "guardia": false,
-    "fecha_guardia": "2026-12-24",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://www.cofourense.es/buscador-de-farmacias-de-guardia/",
     "localidades_atendidas": [
       "Montederramo"
@@ -1269,25 +1285,25 @@
     "lng": -7.5032172,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-24T00:00:00",
-        "fin": "2026-12-24T09:00:00",
-        "inicio_original": "2026-12-23T09:00:00",
-        "fin_original": "2026-12-24T09:00:00",
-        "tipo": "Permanente - Localizada"
+        "inicio": "2027-01-03T00:00:00",
+        "fin": "2027-01-03T09:00:00",
+        "inicio_original": "2027-01-02T09:00:00",
+        "fin_original": "2027-01-03T09:00:00",
+        "tipo": "Permanente"
       },
       {
-        "inicio": "2026-12-24T09:00:00",
-        "fin": "2026-12-25T00:00:00",
-        "inicio_original": "2026-12-24T09:00:00",
-        "fin_original": "2026-12-25T09:00:00",
-        "tipo": "Permanente - Localizada"
+        "inicio": "2027-01-03T09:00:00",
+        "fin": "2027-01-04T00:00:00",
+        "inicio_original": "2027-01-03T09:00:00",
+        "fin_original": "2027-01-04T09:00:00",
+        "tipo": "Permanente"
       }
     ],
     "guardia_franjas": [
-      "Permanente - Localizada: 2026-12-24T00:00:00–2026-12-24T09:00:00; llamar antes de acudir",
-      "Permanente - Localizada: 2026-12-24T09:00:00–2026-12-25T00:00:00; llamar antes de acudir"
+      "Permanente: 2027-01-03T00:00:00–2027-01-03T09:00:00",
+      "Permanente: 2027-01-03T09:00:00–2027-01-04T00:00:00"
     ],
-    "guardia_franja": "Permanente - Localizada: 2026-12-24T00:00:00–2026-12-24T09:00:00; llamar antes de acudir · Permanente - Localizada: 2026-12-24T09:00:00–2026-12-25T00:00:00; llamar antes de acudir",
+    "guardia_franja": "Permanente: 2027-01-03T00:00:00–2027-01-03T09:00:00 · Permanente: 2027-01-03T09:00:00–2027-01-04T00:00:00",
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://www.openstreetmap.org/node/6949523846",
     "nota_ubicacion": "Ubicación contrastada: la dirección y una farmacia de OpenStreetMap coinciden a 10 m.",
@@ -1303,7 +1319,7 @@
     "provincia": "Ourense",
     "telefono": "988223141",
     "guardia": false,
-    "fecha_guardia": "2026-11-07",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://www.cofourense.es/buscador-de-farmacias-de-guardia/",
     "localidades_atendidas": [
       "Ourense"
@@ -1312,17 +1328,17 @@
     "lng": -7.872094,
     "guardia_intervalos": [
       {
-        "inicio": "2026-11-07T00:00:00",
-        "fin": "2026-11-07T09:30:00",
-        "inicio_original": "2026-11-06T22:00:00",
-        "fin_original": "2026-11-07T09:30:00",
+        "inicio": "2027-01-03T22:00:00",
+        "fin": "2027-01-04T00:00:00",
+        "inicio_original": "2027-01-03T22:00:00",
+        "fin_original": "2027-01-04T09:30:00",
         "tipo": "Nocturna"
       }
     ],
     "guardia_franjas": [
-      "Nocturna: 2026-11-07T00:00:00–2026-11-07T09:30:00"
+      "Nocturna: 2027-01-03T22:00:00–2027-01-04T00:00:00"
     ],
-    "guardia_franja": "Nocturna: 2026-11-07T00:00:00–2026-11-07T09:30:00",
+    "guardia_franja": "Nocturna: 2027-01-03T22:00:00–2027-01-04T00:00:00",
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://www.openstreetmap.org/node/4101924521",
     "nota_ubicacion": "Ubicación contrastada: la dirección y una farmacia de OpenStreetMap coinciden a 11 m.",
@@ -2218,7 +2234,7 @@
     "provincia": "Ourense",
     "telefono": "988530226",
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://www.cofourense.es/buscador-de-farmacias-de-guardia/",
     "localidades_atendidas": [
       "O Carballiño"
@@ -2227,25 +2243,25 @@
     "lng": null,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-31T00:00:00",
-        "fin": "2026-12-31T09:30:00",
-        "inicio_original": "2026-12-30T09:30:00",
-        "fin_original": "2026-12-31T09:30:00",
+        "inicio": "2027-01-03T00:00:00",
+        "fin": "2027-01-03T09:30:00",
+        "inicio_original": "2027-01-02T09:30:00",
+        "fin_original": "2027-01-03T09:30:00",
         "tipo": "Permanente"
       },
       {
-        "inicio": "2026-12-31T09:30:00",
-        "fin": "2027-01-01T00:00:00",
-        "inicio_original": "2026-12-31T09:30:00",
-        "fin_original": "2027-01-01T09:30:00",
+        "inicio": "2027-01-03T09:30:00",
+        "fin": "2027-01-04T00:00:00",
+        "inicio_original": "2027-01-03T09:30:00",
+        "fin_original": "2027-01-04T09:30:00",
         "tipo": "Permanente"
       }
     ],
     "guardia_franjas": [
-      "Permanente: 2026-12-31T00:00:00–2026-12-31T09:30:00",
-      "Permanente: 2026-12-31T09:30:00–2027-01-01T00:00:00"
+      "Permanente: 2027-01-03T00:00:00–2027-01-03T09:30:00",
+      "Permanente: 2027-01-03T09:30:00–2027-01-04T00:00:00"
     ],
-    "guardia_franja": "Permanente: 2026-12-31T00:00:00–2026-12-31T09:30:00 · Permanente: 2026-12-31T09:30:00–2027-01-01T00:00:00"
+    "guardia_franja": "Permanente: 2027-01-03T00:00:00–2027-01-03T09:30:00 · Permanente: 2027-01-03T09:30:00–2027-01-04T00:00:00"
   },
   {
     "id": "cof-ourense-0592",
@@ -2286,7 +2302,7 @@
     "provincia": "Ourense",
     "telefono": "988326188",
     "guardia": false,
-    "fecha_guardia": "2026-12-04",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://www.cofourense.es/buscador-de-farmacias-de-guardia/",
     "localidades_atendidas": [
       "O Barco de Valdeorras"
@@ -2295,17 +2311,25 @@
     "lng": null,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-04T00:00:00",
-        "fin": "2026-12-04T09:30:00",
-        "inicio_original": "2026-12-03T09:30:00",
-        "fin_original": "2026-12-04T09:30:00",
+        "inicio": "2027-01-03T00:00:00",
+        "fin": "2027-01-03T09:30:00",
+        "inicio_original": "2027-01-02T09:30:00",
+        "fin_original": "2027-01-03T09:30:00",
+        "tipo": "Permanente"
+      },
+      {
+        "inicio": "2027-01-03T09:30:00",
+        "fin": "2027-01-04T00:00:00",
+        "inicio_original": "2027-01-03T09:30:00",
+        "fin_original": "2027-01-04T09:30:00",
         "tipo": "Permanente"
       }
     ],
     "guardia_franjas": [
-      "Permanente: 2026-12-04T00:00:00–2026-12-04T09:30:00"
+      "Permanente: 2027-01-03T00:00:00–2027-01-03T09:30:00",
+      "Permanente: 2027-01-03T09:30:00–2027-01-04T00:00:00"
     ],
-    "guardia_franja": "Permanente: 2026-12-04T00:00:00–2026-12-04T09:30:00"
+    "guardia_franja": "Permanente: 2027-01-03T00:00:00–2027-01-03T09:30:00 · Permanente: 2027-01-03T09:30:00–2027-01-04T00:00:00"
   },
   {
     "id": "cof-ourense-0341",
@@ -2316,7 +2340,7 @@
     "provincia": "Ourense",
     "telefono": "988462368",
     "guardia": false,
-    "fecha_guardia": "2026-12-04",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://www.cofourense.es/buscador-de-farmacias-de-guardia/",
     "localidades_atendidas": [
       "Xinzo de Limia"
@@ -2325,17 +2349,25 @@
     "lng": null,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-04T00:00:00",
-        "fin": "2026-12-04T21:00:00",
-        "inicio_original": "2026-12-03T21:00:00",
-        "fin_original": "2026-12-04T21:00:00",
+        "inicio": "2027-01-03T00:00:00",
+        "fin": "2027-01-03T21:00:00",
+        "inicio_original": "2027-01-02T21:00:00",
+        "fin_original": "2027-01-03T21:00:00",
+        "tipo": "Permanente"
+      },
+      {
+        "inicio": "2027-01-03T21:00:00",
+        "fin": "2027-01-04T00:00:00",
+        "inicio_original": "2027-01-03T21:00:00",
+        "fin_original": "2027-01-04T21:00:00",
         "tipo": "Permanente"
       }
     ],
     "guardia_franjas": [
-      "Permanente: 2026-12-04T00:00:00–2026-12-04T21:00:00"
+      "Permanente: 2027-01-03T00:00:00–2027-01-03T21:00:00",
+      "Permanente: 2027-01-03T21:00:00–2027-01-04T00:00:00"
     ],
-    "guardia_franja": "Permanente: 2026-12-04T00:00:00–2026-12-04T21:00:00"
+    "guardia_franja": "Permanente: 2027-01-03T00:00:00–2027-01-03T21:00:00 · Permanente: 2027-01-03T21:00:00–2027-01-04T00:00:00"
   },
   {
     "id": "cof-ourense-0593",

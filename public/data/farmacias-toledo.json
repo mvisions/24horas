@@ -251,13 +251,13 @@
       "Corral De Almaguer"
     ],
     "guardia": false,
-    "fecha_guardia": "2027-01-02",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-02T00:00:00",
-        "fin": "2027-01-03T00:00:00",
+        "inicio": "2027-01-03T00:00:00",
+        "fin": "2027-01-04T00:00:00",
         "inicio_original": "2027-01-01T10:00:00",
         "fin_original": "2027-01-04T10:00:00"
       }
@@ -353,13 +353,13 @@
       "Esquivias"
     ],
     "guardia": false,
-    "fecha_guardia": "2027-01-02",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-02T00:00:00",
-        "fin": "2027-01-03T00:00:00",
+        "inicio": "2027-01-03T00:00:00",
+        "fin": "2027-01-04T00:00:00",
         "inicio_original": "2027-01-01T09:30:00",
         "fin_original": "2027-01-06T09:30:00"
       }
@@ -421,13 +421,13 @@
       "Illescas"
     ],
     "guardia": false,
-    "fecha_guardia": "2027-01-02",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-02T09:30:00",
-        "fin": "2027-01-03T00:00:00",
+        "inicio": "2027-01-03T00:00:00",
+        "fin": "2027-01-04T00:00:00",
         "inicio_original": "2027-01-02T09:30:00",
         "fin_original": "2027-01-04T09:30:00"
       }
@@ -693,13 +693,13 @@
       "Noblejas"
     ],
     "guardia": false,
-    "fecha_guardia": "2027-01-02",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-02T00:00:00",
-        "fin": "2027-01-03T00:00:00",
+        "inicio": "2027-01-03T00:00:00",
+        "fin": "2027-01-04T00:00:00",
         "inicio_original": "2027-01-01T10:00:00",
         "fin_original": "2027-01-04T10:00:00"
       }
@@ -1033,25 +1033,25 @@
       "Seseña -Urbanizacion El Quiñon"
     ],
     "guardia": false,
-    "fecha_guardia": "2027-01-02",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-02T09:00:00",
-        "fin": "2027-01-02T21:00:00",
-        "inicio_original": "2027-01-02T09:00:00",
-        "fin_original": "2027-01-02T21:00:00"
+        "inicio": "2027-01-03T09:00:00",
+        "fin": "2027-01-03T21:00:00",
+        "inicio_original": "2027-01-03T09:00:00",
+        "fin_original": "2027-01-03T21:00:00"
       }
     ],
     "guardia_franjas": [
-      "02/01/2027 09:00–02/01/2027 21:00"
+      "03/01/2027 09:00–03/01/2027 21:00"
     ],
     "lat": 40.13339,
     "lng": -3.670134,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "02/01/2027 09:00–02/01/2027 21:00"
+    "guardia_franja": "03/01/2027 09:00–03/01/2027 21:00"
   },
   {
     "id": "cof-toledo-TO-0310-F",
@@ -1135,32 +1135,25 @@
       "Talavera  De La Reina"
     ],
     "guardia": false,
-    "fecha_guardia": "2027-01-02",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-02T09:00:00",
-        "fin": "2027-01-02T21:00:00",
-        "inicio_original": "2027-01-02T09:00:00",
-        "fin_original": "2027-01-02T21:00:00"
-      },
-      {
-        "inicio": "2027-01-02T09:00:00",
-        "fin": "2027-01-03T00:00:00",
+        "inicio": "2027-01-03T00:00:00",
+        "fin": "2027-01-03T09:00:00",
         "inicio_original": "2027-01-02T09:00:00",
         "fin_original": "2027-01-03T09:00:00"
       }
     ],
     "guardia_franjas": [
-      "02/01/2027 09:00–02/01/2027 21:00",
       "02/01/2027 09:00–03/01/2027 09:00"
     ],
     "lat": 39.961859,
     "lng": -4.8272451,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "02/01/2027 09:00–02/01/2027 21:00 · 02/01/2027 09:00–03/01/2027 09:00"
+    "guardia_franja": "02/01/2027 09:00–03/01/2027 09:00"
   },
   {
     "id": "cof-toledo-TO-0004-F",
@@ -1176,25 +1169,25 @@
       "Talavera  De La Reina"
     ],
     "guardia": false,
-    "fecha_guardia": "2027-01-02",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-02T00:00:00",
-        "fin": "2027-01-02T09:00:00",
-        "inicio_original": "2027-01-01T09:00:00",
-        "fin_original": "2027-01-02T09:00:00"
+        "inicio": "2027-01-03T09:00:00",
+        "fin": "2027-01-04T00:00:00",
+        "inicio_original": "2027-01-03T09:00:00",
+        "fin_original": "2027-01-04T09:00:00"
       }
     ],
     "guardia_franjas": [
-      "01/01/2027 09:00–02/01/2027 09:00"
+      "03/01/2027 09:00–04/01/2027 09:00"
     ],
     "lat": 39.9630455,
     "lng": -4.8273697,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "01/01/2027 09:00–02/01/2027 09:00"
+    "guardia_franja": "03/01/2027 09:00–04/01/2027 09:00"
   },
   {
     "id": "cof-toledo-TO-0308-F",
@@ -1210,25 +1203,25 @@
       "Toledo"
     ],
     "guardia": false,
-    "fecha_guardia": "2027-01-02",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-02T09:30:00",
-        "fin": "2027-01-02T21:30:00",
-        "inicio_original": "2027-01-02T09:30:00",
-        "fin_original": "2027-01-02T21:30:00"
+        "inicio": "2027-01-03T09:30:00",
+        "fin": "2027-01-03T21:30:00",
+        "inicio_original": "2027-01-03T09:30:00",
+        "fin_original": "2027-01-03T21:30:00"
       }
     ],
     "guardia_franjas": [
-      "02/01/2027 09:30–02/01/2027 21:30"
+      "03/01/2027 09:30–03/01/2027 21:30"
     ],
     "lat": 39.8558913,
     "lng": -4.024265,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "02/01/2027 09:30–02/01/2027 21:30"
+    "guardia_franja": "03/01/2027 09:30–03/01/2027 21:30"
   },
   {
     "id": "cof-toledo-TO-0123-F",
@@ -1278,25 +1271,25 @@
       "Toledo"
     ],
     "guardia": false,
-    "fecha_guardia": "2027-01-02",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-02T00:00:00",
-        "fin": "2027-01-02T09:30:00",
-        "inicio_original": "2027-01-01T21:30:00",
-        "fin_original": "2027-01-02T09:30:00"
+        "inicio": "2027-01-03T21:30:00",
+        "fin": "2027-01-04T00:00:00",
+        "inicio_original": "2027-01-03T21:30:00",
+        "fin_original": "2027-01-04T09:30:00"
       }
     ],
     "guardia_franjas": [
-      "01/01/2027 21:30–02/01/2027 09:30"
+      "03/01/2027 21:30–04/01/2027 09:30"
     ],
     "lat": 39.8701313,
     "lng": -4.0253564,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "01/01/2027 21:30–02/01/2027 09:30"
+    "guardia_franja": "03/01/2027 21:30–04/01/2027 09:30"
   },
   {
     "id": "cof-toledo-TO-0349-F",
@@ -1312,13 +1305,13 @@
       "Toledo"
     ],
     "guardia": false,
-    "fecha_guardia": "2027-01-02",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-02T21:30:00",
-        "fin": "2027-01-03T00:00:00",
+        "inicio": "2027-01-03T00:00:00",
+        "fin": "2027-01-03T09:30:00",
         "inicio_original": "2027-01-02T21:30:00",
         "fin_original": "2027-01-03T09:30:00"
       }
@@ -1346,32 +1339,32 @@
       "Toledo-Sta Mª Benquerencia"
     ],
     "guardia": false,
-    "fecha_guardia": "2027-01-02",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-02T09:30:00",
-        "fin": "2027-01-02T21:30:00",
-        "inicio_original": "2027-01-02T09:30:00",
-        "fin_original": "2027-01-02T21:30:00"
-      },
-      {
-        "inicio": "2027-01-02T21:30:00",
-        "fin": "2027-01-03T00:00:00",
+        "inicio": "2027-01-03T00:00:00",
+        "fin": "2027-01-03T09:30:00",
         "inicio_original": "2027-01-02T21:30:00",
         "fin_original": "2027-01-03T09:30:00"
+      },
+      {
+        "inicio": "2027-01-03T09:30:00",
+        "fin": "2027-01-03T21:30:00",
+        "inicio_original": "2027-01-03T09:30:00",
+        "fin_original": "2027-01-03T21:30:00"
       }
     ],
     "guardia_franjas": [
-      "02/01/2027 09:30–02/01/2027 21:30",
-      "02/01/2027 21:30–03/01/2027 09:30"
+      "02/01/2027 21:30–03/01/2027 09:30",
+      "03/01/2027 09:30–03/01/2027 21:30"
     ],
     "lat": 39.8668053,
     "lng": -3.934769,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "02/01/2027 09:30–02/01/2027 21:30 · 02/01/2027 21:30–03/01/2027 09:30"
+    "guardia_franja": "02/01/2027 21:30–03/01/2027 09:30 · 03/01/2027 09:30–03/01/2027 21:30"
   },
   {
     "id": "cof-toledo-TO-0312-F",
@@ -1387,25 +1380,25 @@
       "Toledo-Sta Mª Benquerencia"
     ],
     "guardia": false,
-    "fecha_guardia": "2027-01-02",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-02T00:00:00",
-        "fin": "2027-01-02T09:30:00",
-        "inicio_original": "2027-01-01T21:30:00",
-        "fin_original": "2027-01-02T09:30:00"
+        "inicio": "2027-01-03T21:30:00",
+        "fin": "2027-01-04T00:00:00",
+        "inicio_original": "2027-01-03T21:30:00",
+        "fin_original": "2027-01-04T09:30:00"
       }
     ],
     "guardia_franjas": [
-      "01/01/2027 21:30–02/01/2027 09:30"
+      "03/01/2027 21:30–04/01/2027 09:30"
     ],
     "lat": 39.8668053,
     "lng": -3.934769,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "01/01/2027 21:30–02/01/2027 09:30"
+    "guardia_franja": "03/01/2027 21:30–04/01/2027 09:30"
   },
   {
     "id": "cof-toledo-TO-0300-F",
@@ -1489,25 +1482,25 @@
       "Ventas De Retamosa"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-28",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-28T00:00:00",
-        "fin": "2026-12-28T10:00:00",
-        "inicio_original": "2026-12-27T10:00:00",
-        "fin_original": "2026-12-28T10:00:00"
+        "inicio": "2027-01-03T10:00:00",
+        "fin": "2027-01-04T00:00:00",
+        "inicio_original": "2027-01-03T10:00:00",
+        "fin_original": "2027-01-04T10:00:00"
       }
     ],
     "guardia_franjas": [
-      "27/12/2026 10:00–28/12/2026 10:00"
+      "03/01/2027 10:00–04/01/2027 10:00"
     ],
     "lat": 40.1558689,
     "lng": -4.1157872,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "27/12/2026 10:00–28/12/2026 10:00"
+    "guardia_franja": "03/01/2027 10:00–04/01/2027 10:00"
   },
   {
     "id": "cof-toledo-TO-0160-F",
@@ -1557,13 +1550,13 @@
       "Villafranca"
     ],
     "guardia": false,
-    "fecha_guardia": "2027-01-02",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-02T00:00:00",
-        "fin": "2027-01-03T00:00:00",
+        "inicio": "2027-01-03T00:00:00",
+        "fin": "2027-01-04T00:00:00",
         "inicio_original": "2027-01-01T09:30:00",
         "fin_original": "2027-01-04T09:30:00"
       }
@@ -1625,13 +1618,13 @@
       "Yebenes, Los"
     ],
     "guardia": false,
-    "fecha_guardia": "2027-01-02",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-02T00:00:00",
-        "fin": "2027-01-03T00:00:00",
+        "inicio": "2027-01-03T00:00:00",
+        "fin": "2027-01-04T00:00:00",
         "inicio_original": "2027-01-01T09:30:00",
         "fin_original": "2027-01-04T09:30:00"
       }
@@ -1727,13 +1720,13 @@
       "Añover De Tajo"
     ],
     "guardia": false,
-    "fecha_guardia": "2027-01-02",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-02T00:00:00",
-        "fin": "2027-01-03T00:00:00",
+        "inicio": "2027-01-03T00:00:00",
+        "fin": "2027-01-04T00:00:00",
         "inicio_original": "2027-01-01T09:30:00",
         "fin_original": "2027-01-04T09:30:00"
       }
@@ -1761,13 +1754,13 @@
       "Bargas"
     ],
     "guardia": false,
-    "fecha_guardia": "2027-01-02",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-02T00:00:00",
-        "fin": "2027-01-03T00:00:00",
+        "inicio": "2027-01-03T00:00:00",
+        "fin": "2027-01-04T00:00:00",
         "inicio_original": "2027-01-01T10:00:00",
         "fin_original": "2027-01-04T10:00:00"
       }
@@ -1863,13 +1856,13 @@
       "Cebolla"
     ],
     "guardia": false,
-    "fecha_guardia": "2027-01-02",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-02T00:00:00",
-        "fin": "2027-01-03T00:00:00",
+        "inicio": "2027-01-03T00:00:00",
+        "fin": "2027-01-04T00:00:00",
         "inicio_original": "2027-01-01T09:30:00",
         "fin_original": "2027-01-04T09:30:00"
       }
@@ -1931,13 +1924,13 @@
       "Corral De Almaguer"
     ],
     "guardia": false,
-    "fecha_guardia": "2027-01-02",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-02T00:00:00",
-        "fin": "2027-01-03T00:00:00",
+        "inicio": "2027-01-03T00:00:00",
+        "fin": "2027-01-04T00:00:00",
         "inicio_original": "2026-04-01T10:00:00",
         "fin_original": "2027-04-05T10:00:00"
       }
@@ -2033,25 +2026,25 @@
       "Illescas - Urb. El Señorio"
     ],
     "guardia": false,
-    "fecha_guardia": "2027-01-02",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-02T09:30:00",
-        "fin": "2027-01-02T21:30:00",
-        "inicio_original": "2027-01-02T09:30:00",
-        "fin_original": "2027-01-02T21:30:00"
+        "inicio": "2027-01-03T09:30:00",
+        "fin": "2027-01-03T21:30:00",
+        "inicio_original": "2027-01-03T09:30:00",
+        "fin_original": "2027-01-03T21:30:00"
       }
     ],
     "guardia_franjas": [
-      "02/01/2027 09:30–02/01/2027 21:30"
+      "03/01/2027 09:30–03/01/2027 21:30"
     ],
     "lat": 40.156987,
     "lng": -3.840498,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "02/01/2027 09:30–02/01/2027 21:30"
+    "guardia_franja": "03/01/2027 09:30–03/01/2027 21:30"
   },
   {
     "id": "cof-toledo-TO-0198-F",
@@ -2135,13 +2128,13 @@
       "Parrillas"
     ],
     "guardia": false,
-    "fecha_guardia": "2027-01-02",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-02T09:30:00",
-        "fin": "2027-01-03T00:00:00",
+        "inicio": "2027-01-03T00:00:00",
+        "fin": "2027-01-04T00:00:00",
         "inicio_original": "2027-01-02T09:30:00",
         "fin_original": "2027-01-04T09:30:00"
       }
@@ -2169,13 +2162,13 @@
       "Polan"
     ],
     "guardia": false,
-    "fecha_guardia": "2027-01-02",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-02T00:00:00",
-        "fin": "2027-01-03T00:00:00",
+        "inicio": "2027-01-03T00:00:00",
+        "fin": "2027-01-04T00:00:00",
         "inicio_original": "2027-01-01T09:30:00",
         "fin_original": "2027-01-04T09:30:00"
       }
@@ -2203,13 +2196,13 @@
       "Puebla De Montalbán, La"
     ],
     "guardia": false,
-    "fecha_guardia": "2027-01-02",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-02T09:00:00",
-        "fin": "2027-01-03T00:00:00",
+        "inicio": "2027-01-03T00:00:00",
+        "fin": "2027-01-04T00:00:00",
         "inicio_original": "2027-01-02T09:00:00",
         "fin_original": "2027-01-04T09:00:00"
       }
@@ -2271,25 +2264,25 @@
       "Sonseca"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-22",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-22T00:00:00",
-        "fin": "2026-12-22T09:45:00",
-        "inicio_original": "2026-12-21T09:45:00",
-        "fin_original": "2026-12-22T09:45:00"
+        "inicio": "2027-01-03T09:45:00",
+        "fin": "2027-01-04T00:00:00",
+        "inicio_original": "2027-01-03T09:45:00",
+        "fin_original": "2027-01-04T09:45:00"
       }
     ],
     "guardia_franjas": [
-      "21/12/2026 09:45–22/12/2026 09:45"
+      "03/01/2027 09:45–04/01/2027 09:45"
     ],
     "lat": 39.6776474,
     "lng": -3.9788649,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "21/12/2026 09:45–22/12/2026 09:45"
+    "guardia_franja": "03/01/2027 09:45–04/01/2027 09:45"
   },
   {
     "id": "cof-toledo-TO-0161-F",
@@ -2339,25 +2332,25 @@
       "Toledo"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-31",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-31T09:30:00",
-        "fin": "2026-12-31T21:30:00",
-        "inicio_original": "2026-12-31T09:30:00",
-        "fin_original": "2026-12-31T21:30:00"
+        "inicio": "2027-01-03T09:30:00",
+        "fin": "2027-01-03T21:30:00",
+        "inicio_original": "2027-01-03T09:30:00",
+        "fin_original": "2027-01-03T21:30:00"
       }
     ],
     "guardia_franjas": [
-      "31/12/2026 09:30–31/12/2026 21:30"
+      "03/01/2027 09:30–03/01/2027 21:30"
     ],
     "lat": 39.8583159,
     "lng": -4.022639,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "31/12/2026 09:30–31/12/2026 21:30"
+    "guardia_franja": "03/01/2027 09:30–03/01/2027 21:30"
   },
   {
     "id": "cof-toledo-TO-0141-F",
@@ -2373,13 +2366,13 @@
       "Villacañas"
     ],
     "guardia": false,
-    "fecha_guardia": "2027-01-02",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-02T00:00:00",
-        "fin": "2027-01-03T00:00:00",
+        "inicio": "2027-01-03T00:00:00",
+        "fin": "2027-01-04T00:00:00",
         "inicio_original": "2027-01-01T09:00:00",
         "fin_original": "2027-01-04T09:00:00"
       }
@@ -2679,13 +2672,13 @@
       "Chozas De Canales"
     ],
     "guardia": false,
-    "fecha_guardia": "2027-01-02",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-02T10:00:00",
-        "fin": "2027-01-03T00:00:00",
+        "inicio": "2027-01-03T00:00:00",
+        "fin": "2027-01-03T10:00:00",
         "inicio_original": "2027-01-02T10:00:00",
         "fin_original": "2027-01-03T10:00:00"
       }
@@ -2815,13 +2808,13 @@
       "Espinoso Del Rey"
     ],
     "guardia": false,
-    "fecha_guardia": "2027-01-02",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-02T10:00:00",
-        "fin": "2027-01-03T00:00:00",
+        "inicio": "2027-01-03T00:00:00",
+        "fin": "2027-01-04T00:00:00",
         "inicio_original": "2027-01-02T10:00:00",
         "fin_original": "2027-01-04T10:00:00"
       }
@@ -3053,13 +3046,13 @@
       "Mora"
     ],
     "guardia": false,
-    "fecha_guardia": "2027-01-02",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-02T09:30:00",
-        "fin": "2027-01-03T00:00:00",
+        "inicio": "2027-01-03T00:00:00",
+        "fin": "2027-01-04T00:00:00",
         "inicio_original": "2027-01-02T09:30:00",
         "fin_original": "2027-01-04T09:30:00"
       }
@@ -3359,13 +3352,13 @@
       "Santa Cruz De La Zarza"
     ],
     "guardia": false,
-    "fecha_guardia": "2027-01-02",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-02T00:00:00",
-        "fin": "2027-01-03T00:00:00",
+        "inicio": "2027-01-03T00:00:00",
+        "fin": "2027-01-04T00:00:00",
         "inicio_original": "2027-01-01T09:00:00",
         "fin_original": "2027-01-04T09:00:00"
       }
@@ -3529,13 +3522,13 @@
       "Sotillo De Las Palomas"
     ],
     "guardia": false,
-    "fecha_guardia": "2027-01-02",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-02T09:30:00",
-        "fin": "2027-01-03T00:00:00",
+        "inicio": "2027-01-03T00:00:00",
+        "fin": "2027-01-04T00:00:00",
         "inicio_original": "2027-01-02T09:30:00",
         "fin_original": "2027-01-04T09:30:00"
       }
@@ -3563,25 +3556,25 @@
       "Talavera  De La Reina"
     ],
     "guardia": false,
-    "fecha_guardia": "2027-01-01",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-01T09:00:00",
-        "fin": "2027-01-01T21:00:00",
-        "inicio_original": "2027-01-01T09:00:00",
-        "fin_original": "2027-01-01T21:00:00"
+        "inicio": "2027-01-03T09:00:00",
+        "fin": "2027-01-03T21:00:00",
+        "inicio_original": "2027-01-03T09:00:00",
+        "fin_original": "2027-01-03T21:00:00"
       }
     ],
     "guardia_franjas": [
-      "01/01/2027 09:00–01/01/2027 21:00"
+      "03/01/2027 09:00–03/01/2027 21:00"
     ],
     "lat": 39.9603798,
     "lng": -4.8311717,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "01/01/2027 09:00–01/01/2027 21:00"
+    "guardia_franja": "03/01/2027 09:00–03/01/2027 21:00"
   },
   {
     "id": "cof-toledo-TO-0116-F",
@@ -3597,13 +3590,13 @@
       "Tembleque"
     ],
     "guardia": false,
-    "fecha_guardia": "2027-01-02",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-02T00:00:00",
-        "fin": "2027-01-03T00:00:00",
+        "inicio": "2027-01-03T00:00:00",
+        "fin": "2027-01-04T00:00:00",
         "inicio_original": "2027-01-01T10:00:00",
         "fin_original": "2027-01-04T10:00:00"
       }
@@ -3869,13 +3862,13 @@
       "Villaluenga De La Sagra"
     ],
     "guardia": false,
-    "fecha_guardia": "2027-01-02",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-02T09:30:00",
-        "fin": "2027-01-03T00:00:00",
+        "inicio": "2027-01-03T00:00:00",
+        "fin": "2027-01-04T00:00:00",
         "inicio_original": "2027-01-02T09:30:00",
         "fin_original": "2027-01-05T09:30:00"
       }
@@ -4277,13 +4270,13 @@
       "Consuegra"
     ],
     "guardia": false,
-    "fecha_guardia": "2027-01-02",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-02T09:30:00",
-        "fin": "2027-01-03T00:00:00",
+        "inicio": "2027-01-03T00:00:00",
+        "fin": "2027-01-04T00:00:00",
         "inicio_original": "2027-01-02T09:30:00",
         "fin_original": "2027-01-04T09:30:00"
       }
@@ -4379,13 +4372,13 @@
       "Escalona"
     ],
     "guardia": false,
-    "fecha_guardia": "2027-01-02",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-02T00:00:00",
-        "fin": "2027-01-03T00:00:00",
+        "inicio": "2027-01-03T00:00:00",
+        "fin": "2027-01-04T00:00:00",
         "inicio_original": "2027-01-01T09:30:00",
         "fin_original": "2027-01-06T09:30:00"
       }
@@ -4651,13 +4644,13 @@
       "Madridejos"
     ],
     "guardia": false,
-    "fecha_guardia": "2027-01-02",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-02T00:00:00",
-        "fin": "2027-01-03T00:00:00",
+        "inicio": "2027-01-03T00:00:00",
+        "fin": "2027-01-04T00:00:00",
         "inicio_original": "2027-01-01T09:30:00",
         "fin_original": "2027-01-04T09:30:00"
       }
@@ -4753,13 +4746,13 @@
       "Menasalbas"
     ],
     "guardia": false,
-    "fecha_guardia": "2027-01-02",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-02T00:00:00",
-        "fin": "2027-01-03T00:00:00",
+        "inicio": "2027-01-03T00:00:00",
+        "fin": "2027-01-04T00:00:00",
         "inicio_original": "2027-01-01T09:30:00",
         "fin_original": "2027-01-06T09:30:00"
       }
@@ -4787,13 +4780,13 @@
       "Navahermosa"
     ],
     "guardia": false,
-    "fecha_guardia": "2027-01-02",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-02T00:00:00",
-        "fin": "2027-01-03T00:00:00",
+        "inicio": "2027-01-03T00:00:00",
+        "fin": "2027-01-04T00:00:00",
         "inicio_original": "2027-01-01T09:30:00",
         "fin_original": "2027-01-06T09:30:00"
       }
@@ -4855,13 +4848,13 @@
       "Ocaña"
     ],
     "guardia": false,
-    "fecha_guardia": "2027-01-02",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-02T00:00:00",
-        "fin": "2027-01-03T00:00:00",
+        "inicio": "2027-01-03T00:00:00",
+        "fin": "2027-01-04T00:00:00",
         "inicio_original": "2027-01-01T10:00:00",
         "fin_original": "2027-01-06T10:00:00"
       }
@@ -5025,13 +5018,13 @@
       "Seseña"
     ],
     "guardia": false,
-    "fecha_guardia": "2027-01-02",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-02T00:00:00",
-        "fin": "2027-01-03T00:00:00",
+        "inicio": "2027-01-03T00:00:00",
+        "fin": "2027-01-04T00:00:00",
         "inicio_original": "2027-01-01T09:30:00",
         "fin_original": "2027-01-04T09:30:00"
       }
@@ -5093,13 +5086,13 @@
       "Sevilleja De La Jara"
     ],
     "guardia": false,
-    "fecha_guardia": "2027-01-02",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-02T10:00:00",
-        "fin": "2027-01-03T00:00:00",
+        "inicio": "2027-01-03T00:00:00",
+        "fin": "2027-01-04T00:00:00",
         "inicio_original": "2027-01-02T10:00:00",
         "fin_original": "2027-01-04T10:00:00"
       }
@@ -5331,13 +5324,13 @@
       "Valmojado"
     ],
     "guardia": false,
-    "fecha_guardia": "2027-01-02",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-02T00:00:00",
-        "fin": "2027-01-03T00:00:00",
+        "inicio": "2027-01-03T00:00:00",
+        "fin": "2027-01-04T00:00:00",
         "inicio_original": "2027-01-01T10:00:00",
         "fin_original": "2027-01-13T10:00:00"
       }
@@ -6045,13 +6038,13 @@
       "Torrijos"
     ],
     "guardia": false,
-    "fecha_guardia": "2027-01-02",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-02T09:00:00",
-        "fin": "2027-01-03T00:00:00",
+        "inicio": "2027-01-03T00:00:00",
+        "fin": "2027-01-04T00:00:00",
         "inicio_original": "2027-01-02T09:00:00",
         "fin_original": "2027-01-04T09:00:00"
       }
@@ -6283,13 +6276,13 @@
       "Yepes"
     ],
     "guardia": false,
-    "fecha_guardia": "2027-01-02",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-02T00:00:00",
-        "fin": "2027-01-03T00:00:00",
+        "inicio": "2027-01-03T00:00:00",
+        "fin": "2027-01-04T00:00:00",
         "inicio_original": "2027-01-01T09:30:00",
         "fin_original": "2027-01-05T09:30:00"
       }
@@ -6453,13 +6446,13 @@
       "Mesegar"
     ],
     "guardia": false,
-    "fecha_guardia": "2027-01-02",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-02T09:30:00",
-        "fin": "2027-01-03T00:00:00",
+        "inicio": "2027-01-03T00:00:00",
+        "fin": "2027-01-04T00:00:00",
         "inicio_original": "2027-01-02T09:30:00",
         "fin_original": "2027-01-04T09:30:00"
       }
@@ -7167,13 +7160,13 @@
       "Sonseca"
     ],
     "guardia": false,
-    "fecha_guardia": "2027-01-02",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-02T09:45:00",
-        "fin": "2027-01-03T00:00:00",
+        "inicio": "2027-01-03T00:00:00",
+        "fin": "2027-01-03T09:45:00",
         "inicio_original": "2027-01-02T09:45:00",
         "fin_original": "2027-01-03T09:45:00"
       }
@@ -7847,25 +7840,25 @@
       "Toledo"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-30",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-30T09:30:00",
-        "fin": "2026-12-30T21:30:00",
-        "inicio_original": "2026-12-30T09:30:00",
-        "fin_original": "2026-12-30T21:30:00"
+        "inicio": "2027-01-03T09:30:00",
+        "fin": "2027-01-03T21:30:00",
+        "inicio_original": "2027-01-03T09:30:00",
+        "fin_original": "2027-01-03T21:30:00"
       }
     ],
     "guardia_franjas": [
-      "30/12/2026 09:30–30/12/2026 21:30"
+      "03/01/2027 09:30–03/01/2027 21:30"
     ],
     "lat": 39.8558913,
     "lng": -4.024265,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "30/12/2026 09:30–30/12/2026 21:30"
+    "guardia_franja": "03/01/2027 09:30–03/01/2027 21:30"
   },
   {
     "id": "cof-toledo-TO-0290-F",
@@ -8901,25 +8894,25 @@
       "Talavera  De La Reina"
     ],
     "guardia": false,
-    "fecha_guardia": "2026-12-27",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2026-12-27T09:00:00",
-        "fin": "2026-12-27T21:00:00",
-        "inicio_original": "2026-12-27T09:00:00",
-        "fin_original": "2026-12-27T21:00:00"
+        "inicio": "2027-01-03T09:00:00",
+        "fin": "2027-01-03T21:00:00",
+        "inicio_original": "2027-01-03T09:00:00",
+        "fin_original": "2027-01-03T21:00:00"
       }
     ],
     "guardia_franjas": [
-      "27/12/2026 09:00–27/12/2026 21:00"
+      "03/01/2027 09:00–03/01/2027 21:00"
     ],
     "lat": 39.9603798,
     "lng": -4.8311717,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "27/12/2026 09:00–27/12/2026 21:00"
+    "guardia_franja": "03/01/2027 09:00–03/01/2027 21:00"
   },
   {
     "id": "cof-toledo-TO-0295-F",
@@ -9105,13 +9098,13 @@
       "Fuensalida"
     ],
     "guardia": false,
-    "fecha_guardia": "2027-01-02",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-02T00:00:00",
-        "fin": "2027-01-03T00:00:00",
+        "inicio": "2027-01-03T00:00:00",
+        "fin": "2027-01-04T00:00:00",
         "inicio_original": "2027-01-01T09:30:00",
         "fin_original": "2027-01-04T09:30:00"
       }
@@ -9513,13 +9506,13 @@
       "Valdeverdeja"
     ],
     "guardia": false,
-    "fecha_guardia": "2027-01-02",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-02T00:00:00",
-        "fin": "2027-01-03T00:00:00",
+        "inicio": "2027-01-03T00:00:00",
+        "fin": "2027-01-04T00:00:00",
         "inicio_original": "2027-01-01T10:00:00",
         "fin_original": "2027-01-04T10:00:00"
       }
@@ -9547,13 +9540,13 @@
       "Alcaudete De La Jara"
     ],
     "guardia": false,
-    "fecha_guardia": "2027-01-02",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-02T00:00:00",
-        "fin": "2027-01-03T00:00:00",
+        "inicio": "2027-01-03T00:00:00",
+        "fin": "2027-01-04T00:00:00",
         "inicio_original": "2027-01-01T10:00:00",
         "fin_original": "2027-01-05T10:00:00"
       }
@@ -9853,13 +9846,13 @@
       "Quintanar De La Orden"
     ],
     "guardia": false,
-    "fecha_guardia": "2027-01-02",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-02T00:00:00",
-        "fin": "2027-01-03T00:00:00",
+        "inicio": "2027-01-03T00:00:00",
+        "fin": "2027-01-04T00:00:00",
         "inicio_original": "2027-01-01T21:00:00",
         "fin_original": "2027-01-08T21:00:00"
       }
@@ -10057,25 +10050,25 @@
       "Yuncos"
     ],
     "guardia": false,
-    "fecha_guardia": "2027-01-02",
+    "fecha_guardia": "2027-01-03",
     "fuente": "https://farmaciasdeguardia.cofcam.es/",
     "guardia_localizada": false,
     "guardia_intervalos": [
       {
-        "inicio": "2027-01-02T09:30:00",
-        "fin": "2027-01-02T21:30:00",
-        "inicio_original": "2027-01-02T09:30:00",
-        "fin_original": "2027-01-02T21:30:00"
+        "inicio": "2027-01-03T09:30:00",
+        "fin": "2027-01-03T21:30:00",
+        "inicio_original": "2027-01-03T09:30:00",
+        "fin_original": "2027-01-03T21:30:00"
       }
     ],
     "guardia_franjas": [
-      "02/01/2027 09:30–02/01/2027 21:30"
+      "03/01/2027 09:30–03/01/2027 21:30"
     ],
     "lat": 40.0839209,
     "lng": -3.866907,
     "precision_ubicacion": "farmacia",
     "fuente_coordenadas": "https://farmaciasdeguardia.cofcam.es/",
-    "guardia_franja": "02/01/2027 09:30–02/01/2027 21:30"
+    "guardia_franja": "03/01/2027 09:30–03/01/2027 21:30"
   },
   {
     "id": "cof-toledo-TO-0138-F",
